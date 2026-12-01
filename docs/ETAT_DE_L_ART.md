@@ -82,6 +82,19 @@ Points scientifiques récents :
   Nasdaq en 2026), Tokamak Energy (partenaire aimants du programme britannique STEP),
   First Light Fusion, Inertia Enterprises (450 M$ en février 2026).
 
+### Veille de décembre 2026 (V-07, 2026-12-01 ; sources secondaires, relecture requise)
+
+Faits issus d'une recherche web (résumés de moteur, pages d'agrégation ; www.ans.org non accessible
+pour lecture directe depuis la session, donc **[à vérifier]** à la source primaire) :
+- IAEA : quatrième édition du *World Fusion Outlook* publiée le 13 novembre 2026, lors d'une réunion du
+  World Fusion Energy Group à Vienne ([ANS](https://www.ans.org/news/article-8577/iaea-publishes-2026-world-fusion-outlook/)) **[à vérifier]**.
+- DOE : 8,5 M$ pour 28 projets INFUSE (exercice 2026) ([DOE](https://www.energy.gov/node/4861034)).
+- Thea Energy et le MIT : test d'aimants de stellarator au PSFC (6 novembre) ; UK : STEP lance ses
+  premiers grands achats, First Light Fusion annonce une collaboration avec une installation laser britannique (12 novembre) **[à vérifier]**.
+- Allemagne : programme « Milestone » de financement des entreprises de fusion (14 octobre 2026) **[à vérifier]**.
+- General Fusion : résultats du T3 2026 publiés ([MENAFN](https://menafn.com/1111971799/General-Fusion-Reports-Third-Quarter-2026-Results)).
+- Rien trouvé de nouveau ce mois-ci sur SPARC, ITER, NIF, Helion : les chiffres du tableau ci-dessus restent ceux de fin novembre.
+
 ## 3. Politiques publiques
 
 - **États-Unis** : feuille de route Fusion S&T du DOE (octobre 2025, version finale juin

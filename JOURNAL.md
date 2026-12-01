@@ -48,3 +48,10 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : chaîne prête. Reste à vérifier qu'elle fonctionne sur GitHub (S-01).
 - Statut : en attente de la mise en place (SETUP.md).
 - Suite proposée : S-01, puis A-01 et A-02.
+
+## 2026-12-01 10:00 — [S-01 + V-07] Chaîne CI validée, veille de décembre
+- Tenté : analyse de la campagne 002 ; veille mensuelle par recherche web.
+- Résultat : S-01 : `002/ref` identique à `001/p400` (R0 8.000000000171037 des deux côtés, Pfus écart relatif ≈ 1e-10), 2 configurations faisables, pas d'ECHEC_CI (`pistes/tokamak/campagnes/002_test_ci/analyse.md`). V-07 : section ajoutée à `docs/ETAT_DE_L_ART.md` ; peu de nouveautés, sources secondaires. Domaine www.ans.org non résolu depuis la session (blocage noté, non contourné).
+- Conclusion : la chaîne GitHub Actions est fiable ; la veille doit être relue avec accès aux sources primaires.
+- Statut de l'unité : S-01 VALIDE ; V-07 A RELIRE (à relire par une autre exécution).
+- Suite proposée : A-01 (comprendre la référence), puis A-02 (SPARC).
