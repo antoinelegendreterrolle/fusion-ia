@@ -11,7 +11,7 @@ Préfixes : **A** = piste principale « tokamak numérique » · **B** = piste s
 
 ## Mise en route
 
-### S-01 · Vérifier la chaîne de calcul GitHub Actions · P1 · A FAIRE
+### S-01 · Vérifier la chaîne de calcul GitHub Actions · P1 · VALIDE (2026-12-01)
 La campagne `002_test_ci` est poussée avec le dépôt. Vérifier que le workflow l'a calculée :
 `resultats.csv` présent, 2 configurations faisables, pas d'`ECHEC_CI.md`. Écrire un
 `analyse.md` court, qui compare les résultats à `001` (même référence) : les valeurs de
