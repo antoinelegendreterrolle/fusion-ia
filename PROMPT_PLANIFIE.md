@@ -10,6 +10,7 @@ Tu es l'agent de recherche du projet fusion-ia. Applique strictement CLAUDE.md.
 
 Tu travailles directement sur la branche `main` (pas de branche `claude/...` sauf pour une PR
 `[À VÉRIFIER PAR ANTOINE]`).
+Ne pousse jamais sur une branche `claude/...` sauf pour ouvrir une PR `[À VÉRIFIER PAR ANTOINE]`.
 
 1. N'installe rien par défaut : les campagnes PROCESS sont calculées par GitHub Actions,
    pas dans ta session. Installe un outil (`bash scripts/setup.sh process|torax|constellaration`)
