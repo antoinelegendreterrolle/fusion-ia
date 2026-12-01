@@ -4,96 +4,138 @@ Statuts : `A FAIRE` · `EN COURS (date)` · `A RELIRE` · `VALIDE` · `REFUTE` �
 Priorité : P1 (d'abord) > P2 > P3. Une unité ne démarre que si ses dépendances sont `VALIDE`.
 Une unité `EN COURS` depuis plus de 24 h est considérée comme abandonnée et peut être reprise.
 
-Préfixes : **V** = veille/compréhension · **C** = calcul · **T** = théorie vérifiable · **D** = décision (réservée à Antoine)
+Préfixes : **A** = piste principale « tokamak numérique » · **B** = piste secondaire ConStellaration ·
+**V** = veille · **T** = théorie vérifiable · **D** = décision (réservée à Antoine)
 
 ---
 
-## Phase 1 — Comprendre
+## Piste A — Tokamak numérique (principale)
+
+Idée : simuler un tokamak par couches de fidélité croissante, faire varier automatiquement des
+milliers de configurations, et **lire les verrous dans les contraintes qui saturent**.
+Couches : 0D (PROCESS, code système) → 1,5D (TORAX, transport ; TokaMaker ou FreeGS pour
+l'équilibre) → zooms (OpenMC pour le tritium, divertor…).
+Règle d'or : **une référence publiée reproduite avant toute conclusion** (voir CLAUDE.md).
+
+### Couche 0D — PROCESS
+
+#### A-01 · Comprendre le cas de référence · P1 · A FAIRE
+Pour le « grand tokamak » de PROCESS (`references/large_tokamak_IN.DAT`, déjà calculé dans la
+campagne 001), expliquer **chaque** contrainte saturée et chaque variable bloquée contre sa borne :
+quelle physique ou ingénierie, pourquoi cette valeur limite, à quel verrou de `docs/VERROUS.md`
+elle se rattache. S'appuyer sur la documentation PROCESS (https://ukaea.github.io/PROCESS/) et les
+articles Kovari 2014 et 2016.
+**Validé si** : `pistes/tokamak/fiches/reference_large_tokamak.md` couvre les 12 contraintes et
+les 5 bornes de la campagne 001, avec une source par explication.
+
+#### A-02 · Reproduire SPARC en 0D · P1 · A FAIRE
+Construire `references/sparc_IN.DAT` à partir des paramètres publiés (Creely et al., J. Plasma
+Phys. 2020, et les articles associés : R0, a, B0, Ip, κ, δ, puissance de chauffage, densité). Lancer
+PROCESS **en mode évaluation** (géométrie fixée, sans optimisation ; voir
+`ext/PROCESS/examples/data/large_tokamak_eval_IN.DAT`). Comparer Pfus et Q aux valeurs publiées.
+**Validé si** : écart ≤ 15 % sur Pfus et sur Q, ou écart plus grand expliqué terme par terme
+(modèle de confinement, profils…). Tableau de comparaison dans `fiches/sparc_0D.md`.
+
+#### A-03 · Reproduire ITER en 0D · P2 · A FAIRE
+Même démarche avec le scénario de référence ITER (Q = 10, 500 MW de fusion, 15 MA).
+**Validé si** : même critère que A-02.
+
+#### A-04 · Reproduire ARC en 0D · P3 · A FAIRE · dépend de A-02
+Sorbom et al., Fusion Eng. Des. 2015. Intéressant car c'est une centrale (et non une expérience) à aimants HTS.
+
+#### A-05 · Campagnes de cartographie des verrous · P1 · A FAIRE · dépend de A-01
+Une campagne par question, avec continuation (`depart_de`) depuis la référence. Questions de départ :
+- **A-05a** Champ maximal sur les bobines TF (`b_tf_inboard_max` de 12 à 20 T, pari des aimants HTS) :
+  comment la taille et le coût évoluent, quelle contrainte prend le relais ?
+- **A-05b** Hypothèse de confinement (borne max de `hfact` de 1,0 à 1,4) : combien vaut un meilleur confinement ?
+- **A-05c** Limite de densité et q95 minimal : sensibilité de la machine aux limites de stabilité.
+- **A-05d** Puissance électrique visée (déjà commencée avec la campagne 001, de 400 à 700 MWe) : la prolonger
+  jusqu'à la perte de faisabilité, et identifier ce qui casse.
+**Validé si** : pour chaque campagne, un `analyse.md` répond à la question en citant les chiffres de
+`resultats.csv` et nomme la contrainte responsable de chaque changement de régime.
+
+#### A-06 · Le « prix » de chaque verrou · P2 · A FAIRE · dépend de A-05
+Pour chaque contrainte saturée et chaque borne atteinte de la référence, relâcher la limite de
+10 % (une config par limite) et mesurer le gain sur l'objectif (R0) et sur le coût de l'électricité.
+C'est un classement *quantitatif* des verrous : lequel rapporterait le plus s'il était levé ?
+**Validé si** : `fiches/prix_des_verrous.md` donne un tableau trié, et il est confronté au tableau
+qualitatif de `docs/VERROUS.md` (accords et désaccords commentés).
+
+### Couche 1,5D — TORAX
+
+#### A-10 · Reproduire un cas publié de TORAX · P2 · A FAIRE
+Le cas ITER hybrid de l'article TORAX (Citrin et al., arXiv 2406.06718), comparé à RAPTOR.
+Exemples fournis : `iterhybrid_rampup.py`, `iterhybrid_predictor_corrector.py`. NB : l'exemple
+de montée en courant tourne en 38 s ici, mais donne Q ≈ 0,14 en fin de simulation. C'est
+normal pour une montée en courant, mais ce n'est pas un scénario de performance : trouver le
+bon cas de référence.
+**Validé si** : profils et grandeurs globales comparés aux figures de l'article, script commité.
+
+#### A-11 · Passerelle PROCESS → TORAX · P2 · A FAIRE · dépend de A-02, A-10
+Script qui transforme un point de fonctionnement PROCESS (R0, a, κ, δ, B0, Ip, densité, chauffage)
+en configuration TORAX, puis compare le Q prédit en 0D et en 1,5D. Les écarts disent quelles
+hypothèses 0D sont fragiles.
+**Validé si** : la passerelle tourne sur SPARC et sur la référence, avec une analyse des écarts.
+
+#### A-12 · Marge L–H de SPARC · P3 · A FAIRE · dépend de A-11
+Des travaux de l'EPFL (arXiv 2605.00624) prédisent 26 MW minimum pour SPARC contre 25 MW prévus.
+Explorer avec TORAX la sensibilité du scénario SPARC à cette marge.
+
+### Zooms
+
+#### A-20 · Régénération du tritium (TBR) sur la géométrie PROCESS · P3 · A FAIRE · dépend de V-03
+Reprendre l'épaisseur et la composition des couvertures d'un point PROCESS, calculer le TBR avec
+OpenMC (vérifier d'abord que l'installation par pip fonctionne ; sinon BLOQUE), et comparer à la
+valeur supposée par PROCESS.
+
+---
+
+## Veille (au service de la piste A)
 
 ### V-01 · Lever les [à vérifier] · P1 · A FAIRE
 Trouver une source primaire pour chaque mention **[à vérifier]** de `docs/ETAT_DE_L_ART.md` et
-`docs/VERROUS.md` (record de JET, consommation électrique d'un tir de NIF, FESTIM, PROCESS,
-BOUT++/Hermes-3), ou supprimer la mention.
-**Validé si** : plus aucun [à vérifier] dans ces deux fichiers, et chaque remplacement porte un lien.
+`docs/VERROUS.md`, ou supprimer la mention.
+**Validé si** : plus aucun [à vérifier] dans ces fichiers, et chaque remplacement porte un lien.
 
 ### V-02 · Relecture croisée de l'état de l'art · P2 · A RELIRE
-`docs/ETAT_DE_L_ART.md` a été rédigé le 29/11/2026 par une seule exécution. Ouvrir chaque
-source de `docs/SOURCES.md`, vérifier que le chiffre cité y figure bien, corriger sinon.
-Remplacer les sources secondaires (par ex. SPARC à 80 %) par des sources primaires si possible.
-**Validé si** : une note « relu le … » en tête du fichier et une liste des corrections dans le journal.
-
-### V-08 · Classement ConStellaration et méthodes publiées · P1 · A FAIRE
-Relever les meilleurs scores publics sur les 3 problèmes (leaderboard Hugging Face, page
-dynamique : si elle est illisible, chercher les articles et dépôts qui citent arXiv 2506.19583).
-Lister les méthodes utilisées (gradient, ALM, modèles génératifs, etc.).
-**Validé si** : `pistes/constellaration/ETAT_DU_CLASSEMENT.md` donne un score de référence
-par problème, avec ses sources.
-
-### V-10 · Équilibres MHD 3D après Grad · P1 · A FAIRE
-Lire arXiv 2609.26742 (Landreman), 2610.07304 (DeepMind) et 2609.24739. Résumer en une page :
-ce qui a été montré, comment c'est vérifié, et **les questions ouvertes énoncées par les auteurs**.
-**Validé si** : `docs/fiches/equilibres_analytiques.md` existe, avec au moins 3 questions
-ouvertes citées précisément (section, page).
+Ouvrir chaque source de `docs/SOURCES.md` et vérifier le chiffre cité. Remplacer les sources secondaires.
+**Validé si** : une note « relu le … » en tête du fichier et la liste des corrections dans le journal.
 
 ### V-03 · Fiche verrou : tritium · P2 · A FAIRE
-TBR requis, inventaire de démarrage, temps de doublement, modèles ouverts (OpenMC, modèles
-de cycle), chiffres publiés de référence, questions **calculables** encore ouvertes.
-**Validé si** : `docs/fiches/tritium.md` contient au moins 2 cas de référence reproductibles
-(géométrie, matériaux, TBR publié).
-
-### V-06 · Plan Q > 1 de SPARC · P3 · A FAIRE
-Ce que CFS a présenté à l'APS-DPP 2026 (blog CFS du 2/11/2026), et quelles incertitudes
-(marge L–H, etc.) sont simulables avec TORAX.
-**Validé si** : `docs/fiches/sparc.md` existe.
-
-### V-04 · Fiche verrou : matériaux · P3 · A FAIRE
-### V-05 · Fiche verrou : divertor et évacuation de puissance · P3 · A FAIRE
+TBR requis, inventaire de démarrage, modèles ouverts, au moins 2 cas de référence reproductibles
+(géométrie, matériaux, TBR publié). Elle prépare A-20.
 
 ### V-07 · Veille du mois · P3 · récurrente (1re exécution de chaque mois)
-Chercher les actualités du mois écoulé (SPARC, BEST, NIF, ITER, W7-X, Helion, Proxima,
-stratégie UE, nouveaux benchmarks ouverts). Mettre à jour les sections 2 et 4 de l'état de
-l'art. Ajouter des unités si un nouveau benchmark ou outil ouvert apparaît.
+Actualités du mois (SPARC, BEST, NIF, ITER, W7-X, Helion, Proxima, UE, nouveaux codes ouverts).
+Mettre à jour les sections 2 et 4 de l'état de l'art.
+
+### V-10 · Équilibres MHD 3D après Grad · P3 · A FAIRE
+Résumer arXiv 2609.26742, 2610.07304, 2609.24739 et les questions ouvertes. Elle prépare T-01.
 
 ---
 
-## Phase 2 — Calcul
+## Piste B — ConStellaration (secondaire)
 
-### C-01 · Première solution faisable, problème géométrique · P1 · A FAIRE
-Écrire `pistes/constellaration/approches/baseline_scipy/run.py`, qui reproduit
-`optimization_examples/launch_scipy_minimize_geometric_problem.py` du dépôt officiel (tag
-v0.2.6, à cloner dans `ext/`) avec un budget d'itérations réduit pour tenir dans le créneau.
-Sauvegarder la frontière obtenue, puis :
-`python -I pistes/constellaration/evaluate.py geometrical <fichier> --approche baseline_scipy --update-best`
-**Validé si** : score > 0 (solution faisable) dans `best/geometrical.score.json`.
+Juge déjà branché : `pistes/constellaration/evaluate.py` (environ 2 min par évaluation).
 
-### C-03 · Accès au jeu de données (160 000 frontières) · P2 · A FAIRE
-Tester le téléchargement depuis huggingface.co. S'il est bloqué : `BLOQUE (réseau)`, et noter
-dans le journal qu'Antoine doit ajouter le domaine à l'allowlist ou lancer l'unité sur le VPS.
+### B-01 · Première solution faisable, problème géométrique · P3 · A FAIRE
+Reproduire `optimization_examples/launch_scipy_minimize_geometric_problem.py` (tag v0.2.6) avec un budget
+réduit, puis `evaluate.py geometrical ... --update-best`. **Validé si** : score > 0 dans `best/`.
 
-### C-02 · Première solution faisable, simple_to_build · P2 · A FAIRE · dépend de C-01
-Même démarche avec `launch_alm_simple_to_build_stellarator.py`.
-
-### C-04 · Démarrage à chaud depuis le jeu de données · P2 · A FAIRE · dépend de C-03
-Filtrer les frontières du jeu de données qui satisfont déjà (ou presque) les contraintes de
-chaque problème, les évaluer, et les utiliser comme points de départ.
-
-### C-05 · Ligne de base mhd_stable · P3 · A FAIRE · dépend de C-02
+### B-02 · Classement public et méthodes · P3 · A FAIRE
+### B-03 · Accès au jeu de données Hugging Face (160 000 frontières) · P3 · A FAIRE
 
 ---
 
 ## Théorie vérifiable
 
-### T-01 · Reproduire une famille de solutions de Landreman · P2 · A FAIRE · dépend de V-10
-Coder en sympy une famille de solutions de 2609.26742 et vérifier symboliquement que
-(∇×B)×B − ∇p = 0 et ∇·B = 0. Vérifier numériquement l'existence de surfaces emboîtées
-(tracé de lignes de champ, section de Poincaré).
-**Validé si** : `pistes/equilibres/verif_landreman.py` s'exécute et affiche des résidus nuls ;
-la figure de Poincaré est commitée.
+### T-01 · Reproduire une famille de solutions de Landreman · P3 · A FAIRE · dépend de V-10
+Vérification symbolique de (∇×B)×B − ∇p = 0 et ∇·B = 0 (sympy), puis section de Poincaré.
 
 ---
 
 ## Décisions (Antoine)
 
-### D-01 · Choisir la piste n°2 · A FAIRE · dépend de V-03, V-08, V-10
-Candidates : équilibres analytiques (T), TBR et inventaire tritium, TokaMark. L'agent prépare
-un comparatif dans `docs/decision_D01.md` ; Antoine tranche.
+### D-01 · Choisir le premier zoom après la couche 0D · A FAIRE · dépend de A-02, A-05, A-06
+Selon ce que le « prix des verrous » fait ressortir : transport (TORAX), tritium (OpenMC) ou
+divertor. L'agent prépare un comparatif dans `docs/decision_D01.md`.

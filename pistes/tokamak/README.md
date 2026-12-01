@@ -1,0 +1,53 @@
+# Piste A — Tokamak numérique
+
+Simuler un tokamak par couches, faire varier automatiquement beaucoup de configurations, et
+**lire les verrous dans les limites qui saturent**.
+
+## Principe : l'agent réfléchit, les scripts calculent
+Une exécution de l'agent coûte des tokens ; une exécution de PROCESS coûte 20 à 90 s de CPU
+et zéro token. L'agent ne lance donc pas les simulations une par une : il **conçoit une
+campagne** (une question, une liste de configurations), le moteur l'exécute en lot, puis
+l'agent **analyse** le tableau de résultats et conçoit la campagne suivante.
+
+```
+question.md ──► campagne.json ──► campagne.py (sans LLM) ──► resultats.csv + verrous.md ──► analyse.md
+     ▲                                                                                          │
+     └────────────────────────────── prochaine question ◄──────────────────────────────────────┘
+```
+
+## Couches et outils (versions figées)
+| Couche | Outil | Version | Temps mesuré ici (2 cœurs) |
+|---|---|---|---|
+| 0D, code système | PROCESS (UKAEA, Python, licence MIT) | v3.4.2 | 20 à 90 s par configuration |
+| 1,5D, transport | TORAX (Google DeepMind, JAX) | 2.0.0 | 38 s pour l'exemple de montée en courant ITER (80 s simulées) |
+| Équilibre libre | TokaMaker / FreeGS | à installer (A-11) | — |
+| Neutronique, tritium | OpenMC | à installer (A-20) | — |
+
+## Le moteur de campagnes : `campagne.py`
+```
+source .venv-process/bin/activate
+python -I pistes/tokamak/campagne.py pistes/tokamak/campagnes/001_continuation_puissance --workers 2
+```
+- `campagne.json` : une base (IN.DAT de référence) + des configurations explicites et/ou une
+  grille (produit cartésien).
+- `depart_de` : **continuation**. Une config démarre à chaud depuis la solution d'une autre.
+  C'est indispensable pour s'éloigner de la référence (voir l'analyse de la campagne 001).
+- Sorties :
+  - `resultats.csv` : une ligne par configuration ;
+  - `resultats.jsonl` : toutes les marges de contraintes et la solution ;
+  - `verrous.md` : contraintes saturées (marge normalisée < 0,001) ou proches (< 0,02), et
+    variables bloquées contre leur borne ;
+  - `runs/` : fichiers bruts, non versionnés.
+- Débit sur 2 cœurs : environ 100 à 300 configurations par heure selon la difficulté.
+
+## Organisation
+- `references/` : fichiers d'entrée de référence. Seul `large_tokamak_IN.DAT` (exemple
+  officiel PROCESS) existe pour l'instant. SPARC, ITER et ARC viendront avec A-02 à A-04.
+  **Une référence n'est utilisable pour conclure qu'une fois validée** (voir le DESK).
+- `campagnes/NNN_nom/` : `campagne.json`, `analyse.md`, et les sorties du moteur.
+- `fiches/` : explications physiques (A-01), comparaisons avec les machines publiées, prix des verrous.
+
+## Campagnes
+| N° | Question | Statut |
+|---|---|---|
+| 001 | Que sature-t-il quand on passe de 400 à 700 MWe ? | Calculée, analyse préliminaire |

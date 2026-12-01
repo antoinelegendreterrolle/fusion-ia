@@ -1,4 +1,4 @@
-# Piste n°1 — Optimisation de stellarators (ConStellaration)
+# Piste B (secondaire) — Optimisation de stellarators (ConStellaration)
 
 ## Le problème
 Trouver des formes de plasma (frontières décrites par des coefficients de Fourier
@@ -29,9 +29,9 @@ python -I pistes/constellaration/evaluate.py geometrical exemples/boundary_exemp
   résultats) et ses sorties.
 - `best/` : records (écrits seulement par evaluate.py).
 - `exemples/` : fichiers d'exemple officiels (format seulement, non faisables).
-- `ETAT_DU_CLASSEMENT.md` : scores de référence publics (unité V-08).
+- `ETAT_DU_CLASSEMENT.md` : scores de référence publics (unité B-02).
 
-## Idées d'approches (à détailler dans le DESK après C-01)
+## Idées d'approches (à détailler dans le DESK après B-01)
 1. Reproduire les baselines officielles (scipy/COBYQA, Lagrangien augmenté).
 2. Démarrage à chaud depuis les frontières faisables du jeu de données de 160 000 frontières.
 3. Basse fidélité pour explorer, haute fidélité pour confirmer.

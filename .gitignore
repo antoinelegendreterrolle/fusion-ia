@@ -1,5 +1,8 @@
 .venv/
+.venv-process/
+.venv-torax/
 ext/
+pistes/tokamak/campagnes/*/runs/
 __pycache__/
 *.pyc
 *.nc

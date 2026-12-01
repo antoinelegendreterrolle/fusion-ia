@@ -27,15 +27,14 @@
 
 ## Lecture
 
-- **Piste n°1 retenue : ConStellaration (verrou 1).** C'est le seul cas où le juge est le
-  même que celui des chercheurs, et où l'on peut se comparer à un classement public.
-  Le juge est déjà branché : `pistes/constellaration/evaluate.py` (environ 2 min par
-  évaluation haute fidélité sur le serveur de travail).
-- **Pistes candidates n°2** (à trancher après la phase 1) :
-  - *Équilibres analytiques (verrou 2)* : c'est ce qui ressemble le plus à pequalnp,
-    puisque le résultat est vérifiable par calcul formel. Le champ vient de s'ouvrir.
-  - *TBR et inventaire de démarrage (verrou 3)* : le verrou le plus critique parmi
-    ceux qui restent attaquables.
-  - *TokaMark (verrou 4)* : un benchmark ML classique, très bien outillé.
-- **À ne pas viser** : matériaux, aimants, inertiel. On peut les *comprendre* (veille),
-  pas les faire avancer depuis un abonnement.
+- Ce tableau est **qualitatif** et rédigé à la main. La piste A (tokamak numérique) doit le
+  remplacer progressivement par une carte **issue de la simulation** : les contraintes qui
+  saturent dans les campagnes PROCESS, puis leur « prix » (unité A-06 : combien on gagne si on
+  relâche chaque limite de 10 %). Les désaccords entre les deux tableaux sont intéressants en soi.
+- Premier signal (campagne 001, provisoire) : dans un grand tokamak de 400 à 700 MWe, les
+  limites des **aimants TF**, la **limite de densité** et les **hypothèses de confinement et de
+  stabilité** (H = 1,2 et q95 = 3 en butée) dimensionnent la machine. Cela recoupe les verrous
+  « aimants HTS » (9) et « scénarios et transport » (5).
+- **Piste B (secondaire) : ConStellaration (verrou 1).** Le juge est déjà branché.
+- **À ne pas viser directement** : matériaux, aimants (fabrication), inertiel. La simulation
+  permet de mesurer *combien ils coûtent* à la conception d'une machine, pas de les résoudre.

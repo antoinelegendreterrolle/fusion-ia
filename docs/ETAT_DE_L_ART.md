@@ -112,4 +112,6 @@ Les jalons plasma de 2027-2031 se jouent dans des machines auxquelles on n'a pas
 Un projet personnel avec des IA peut contribuer là où **trois conditions** sont réunies :
 le problème est **calculable**, il existe un **juge automatique** (benchmark, calcul
 formel, reproduction d'un résultat publié), et les **outils sont ouverts**.
-Voir [VERROUS.md](VERROUS.md) pour la cartographie.
+Voir [VERROUS.md](VERROUS.md) pour la cartographie. Démarche retenue : un **tokamak
+numérique** par couches (codes ouverts PROCESS, TORAX, puis OpenMC…), validé d'abord sur des
+machines publiées, puis exploré automatiquement pour voir quelles limites saturent.

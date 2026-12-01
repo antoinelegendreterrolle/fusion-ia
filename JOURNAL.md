@@ -17,3 +17,23 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
   démarre avec V-01, V-08 et V-10.
 - Statut : dépôt initialisé.
 - Suite proposée : C-01 en premier (pour valider toute la chaîne), puis V-01.
+
+## 2026-11-29 17:45 — [INIT-2] Réorientation vers le tokamak numérique
+- Tenté : à la demande d'Antoine, la piste principale devient la simulation d'un tokamak par
+  couches, avec exploration automatique des configurations. Installation et test de PROCESS
+  v3.4.2 et de TORAX 2.0.0. Écriture du moteur de campagnes `pistes/tokamak/campagne.py`.
+- Résultat :
+  - PROCESS : le cas de référence « large tokamak » converge (solution faisable, 40 à 90 s).
+    TORAX : l'exemple de montée en courant ITER tourne en 38 s (Q ≈ 0,14 en fin de montée : ce
+    n'est pas un scénario de performance).
+  - Campagne 001 (400 → 700 MWe, voir `pistes/tokamak/campagnes/001_continuation_puissance/`) :
+    4 configurations faisables par continuation. 600 MWe demandé directement depuis le point
+    par défaut échoue, mais converge en une vingtaine de secondes en passant par 500 MWe. Les contraintes toujours
+    saturées sont les aimants TF (4 contraintes), la limite de densité, τα/τE et la puissance
+    nette ; H = 1,2 et q95 = 3 restent en butée.
+  - Bug corrigé : la base PROCESS définit `f_nd_impurity_electrons(13)` deux fois ; le moteur
+    remplace désormais toutes les occurrences.
+- Conclusion : la chaîne 0D est opérationnelle. Les conclusions physiques restent provisoires
+  tant que SPARC et ITER ne sont pas reproduits (A-02, A-03). ConStellaration passe en piste B.
+- Statut : DESK restructuré (piste A en tête).
+- Suite proposée : A-01 (expliquer la référence), A-02 (SPARC), puis A-05a (champ maximal des aimants).

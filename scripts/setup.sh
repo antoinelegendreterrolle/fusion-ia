@@ -1,23 +1,42 @@
 #!/usr/bin/env bash
-# Installe l'environnement du projet (Ubuntu 22.04 / 24.04).
-# Usage : bash scripts/setup.sh
+# Installe les environnements du projet (Ubuntu 22.04 / 24.04, Python >= 3.11).
+# Usage : bash scripts/setup.sh [tout|process|torax|constellaration]   (défaut : tout)
+# Versions figées : ne pas les changer sans une unité dédiée (voir CLAUDE.md).
 set -euo pipefail
 cd "$(dirname "$0")/.."
+CIBLE="${1:-tout}"
 
-if ! dpkg -s libnetcdf-dev >/dev/null 2>&1; then
-  echo "Installation de libnetcdf-dev (requis par VMEC++)..."
-  SUDO=""; [ "$(id -u)" -ne 0 ] && SUDO="sudo"
-  $SUDO apt-get update -qq
-  $SUDO apt-get install -y -qq build-essential cmake libnetcdf-dev
+PROCESS_TAG="v3.4.2"
+TORAX_VERSION="2.0.0"
+CONSTELLARATION_VERSION="0.2.6"
+
+creer_venv() {  # $1 = dossier
+  [ -d "$1" ] || python3 -m venv "$1"
+  "$1/bin/pip" install -q --upgrade pip
+}
+
+if [[ "$CIBLE" == tout || "$CIBLE" == process ]]; then
+  echo "== PROCESS $PROCESS_TAG"
+  creer_venv .venv-process
+  .venv-process/bin/pip install -q "git+https://github.com/ukaea/PROCESS.git@${PROCESS_TAG}"
+  .venv-process/bin/python -I -c "import importlib.metadata as m; print('OK process', m.version('process'))"
 fi
 
-if [ ! -d .venv ]; then
-  python3 -m venv .venv
+if [[ "$CIBLE" == tout || "$CIBLE" == torax ]]; then
+  echo "== TORAX $TORAX_VERSION"
+  creer_venv .venv-torax
+  .venv-torax/bin/pip install -q "torax==${TORAX_VERSION}"
+  .venv-torax/bin/python -I -c "import importlib.metadata as m; print('OK torax', m.version('torax'), '| jax', m.version('jax'))"
 fi
-# shellcheck disable=SC1091
-source .venv/bin/activate
-pip install -q --upgrade pip
-# Version figée : c'est celle du leaderboard ConStellaration. Ne pas changer.
-pip install -q "constellaration==0.2.6" sympy matplotlib
 
-python -I -c "import importlib.metadata as m; v=m.version('constellaration'); assert v=='0.2.6', v; print('OK constellaration', v, '| vmecpp', m.version('vmecpp'))"
+if [[ "$CIBLE" == tout || "$CIBLE" == constellaration ]]; then
+  echo "== constellaration $CONSTELLARATION_VERSION"
+  if ! dpkg -s libnetcdf-dev >/dev/null 2>&1; then
+    SUDO=""; [ "$(id -u)" -ne 0 ] && SUDO="sudo"
+    $SUDO apt-get update -qq
+    $SUDO apt-get install -y -qq build-essential cmake libnetcdf-dev
+  fi
+  creer_venv .venv
+  .venv/bin/pip install -q "constellaration==${CONSTELLARATION_VERSION}" sympy matplotlib
+  .venv/bin/python -I -c "import importlib.metadata as m; v=m.version('constellaration'); assert v=='${CONSTELLARATION_VERSION}', v; print('OK constellaration', v)"
+fi
