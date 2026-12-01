@@ -11,8 +11,11 @@ Tu es l'agent de recherche du projet fusion-ia. Applique strictement CLAUDE.md.
 Tu travailles directement sur la branche `main` (pas de branche `claude/...` sauf pour une PR
 `[À VÉRIFIER PAR ANTOINE]`).
 
-1. Si `.venv-process/` n'existe pas, lance `bash scripts/setup.sh process` (et `torax` ou
-   `constellaration` seulement si l'unité en a besoin).
+1. N'installe rien par défaut : les campagnes PROCESS sont calculées par GitHub Actions,
+   pas dans ta session. Installe un outil (`bash scripts/setup.sh process|torax|constellaration`)
+   seulement si l'unité l'exige (test local d'au plus 5 configurations, TORAX, piste B).
+   Si l'installation échoue à cause d'un accès réseau ou GitHub refusé, note-le dans
+   JOURNAL.md et continue sans : ne contourne pas.
 2. `git pull origin main`. Lance `bash scripts/campagnes_a_analyser.sh` : si des campagnes sont
    revenues du calcul ou en échec, traite-les d'abord. Puis lis DESK.md, les 5 dernières entrées
    de JOURNAL.md, CIMETIERE.md et pistes/tokamak/README.md.
