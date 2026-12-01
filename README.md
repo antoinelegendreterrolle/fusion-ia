@@ -32,36 +32,20 @@ Toute « percée » passe par une PR que je relis moi-même.
 | `pistes/tokamak/` | **Piste A (principale)** : tokamak numérique, moteur de campagnes PROCESS, première campagne |
 | `pistes/constellaration/` | Piste B (secondaire) : optimisation de stellarators, juge déjà branché |
 | `scripts/setup.sh` | Installation (PROCESS v3.4.2, TORAX 2.0.0, constellaration 0.2.6) |
+| `.github/workflows/campagnes.yml` | Calcul automatique des campagnes poussées sur `main` |
+| `SETUP.md` | Guide de mise en place |
 
 ## Mise en route
-1. **Créer un dépôt GitHub privé** et pousser ce dossier :
-   ```
-   git remote add origin git@github.com:<moi>/fusion-ia.git
-   git push -u origin main
-   ```
-2. **Tester localement** (ou sur le VPS) : `bash scripts/setup.sh`, puis une campagne à la main :
-   ```
-   source .venv-process/bin/activate
-   python -I pistes/tokamak/campagne.py pistes/tokamak/campagnes/001_continuation_puissance
-   ```
-   puis
-   `claude -p "$(sed -n '/^---$/,$p' PROMPT_PLANIFIE.md)"` pour une exécution à la main.
-3. **Planifier**, au choix :
-   - *Tâche planifiée cloud* : claude.ai/code/routines (ou `/schedule` dans le CLI), dépôt
-     `fusion-ia`, prompt de `PROMPT_PLANIFIE.md`. Intervalle minimum : 1 h. Il faut que
-     l'environnement cloud autorise PyPI et GitHub (et `apt` et huggingface.co pour la piste B).
-     Le cloud convient pour la veille ; pour les campagnes, le VPS donne plus de cœurs.
-   - *Cron sur le VPS* (plus de puissance de calcul et de contrôle), par exemple :
-     ```
-     15 1,3,5 * * * cd ~/fusion-ia && git pull -q && claude -p "$(sed -n '/^---$/,$p' PROMPT_PLANIFIE.md)" --permission-mode acceptEdits >> ~/fusion-ia.log 2>&1
-     ```
-     Autoriser au préalable les commandes nécessaires (git, python, bash scripts/setup.sh,
-     WebSearch/WebFetch) dans `.claude/settings.json`, plutôt que de tout désactiver. Je
-     conseille aussi d'interdire l'édition de `pistes/*/evaluate.py` et de `pistes/*/best/`.
-     Ce fichier n'est volontairement pas fourni : c'est à moi de choisir ce que l'agent a le
-     droit de faire sans demander.
-4. **Quotas** : la fenêtre de 5 h se renouvelle, mais le plafond hebdomadaire est partagé
-   avec mon usage normal de Claude. Commencer avec 2 ou 3 exécutions par nuit, et surveiller `/usage`.
+Tout est décrit pas à pas dans **[SETUP.md](SETUP.md)** : dépôt public GitHub, GitHub Actions
+pour les calculs (gratuit, 4 cœurs, sans IA), tâche planifiée Claude dans le cloud pour la
+réflexion et l'analyse.
+
+Pour tester en local (facultatif) :
+```
+bash scripts/setup.sh process
+source .venv-process/bin/activate
+python -I pistes/tokamak/campagne.py pistes/tokamak/campagnes/002_test_ci --workers 2
+```
 
 ## Ma routine de relecture (10 min, 2 fois par semaine)
 - Lire les nouvelles entrées du JOURNAL.

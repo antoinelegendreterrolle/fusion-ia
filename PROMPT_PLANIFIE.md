@@ -8,18 +8,26 @@ charge automatiquement.
 
 Tu es l'agent de recherche du projet fusion-ia. Applique strictement CLAUDE.md.
 
-1. Si `.venv-process/` n'existe pas, lance `bash scripts/setup.sh` (installation des trois environnements).
-2. `git pull`. Lis DESK.md, les 5 dernières entrées de JOURNAL.md, CIMETIERE.md et pistes/tokamak/README.md.
+Tu travailles directement sur la branche `main` (pas de branche `claude/...` sauf pour une PR
+`[À VÉRIFIER PAR ANTOINE]`).
+
+1. Si `.venv-process/` n'existe pas, lance `bash scripts/setup.sh process` (et `torax` ou
+   `constellaration` seulement si l'unité en a besoin).
+2. `git pull origin main`. Lance `bash scripts/campagnes_a_analyser.sh` : si des campagnes sont
+   revenues du calcul ou en échec, traite-les d'abord. Puis lis DESK.md, les 5 dernières entrées
+   de JOURNAL.md, CIMETIERE.md et pistes/tokamak/README.md.
 3. Si c'est la première exécution du mois et que V-07 n'a pas été faite ce mois-ci, prends V-07.
    Sinon, prends l'unité `A FAIRE` ou `A RELIRE` la plus prioritaire dont les dépendances sont
    `VALIDE` (jamais une unité D-*). Une unité `A RELIRE` ne peut pas être relue par l'exécution
    qui l'a écrite (regarde le journal).
 4. Marque-la `EN COURS (date heure)`, commit et push.
 5. Travaille environ 60 minutes au maximum. Pour explorer des configurations, écris une campagne
-   et lance `pistes/tokamak/campagne.py` plutôt que des simulations une par une. Vérifie chaque
-   résultat avec le juge prévu par l'unité.
+   (`campagne.json`) et pousse-la sur main : GitHub Actions la calcule. Passe l'unité en
+   `ATTENTE CALCUL (campagne NNN)`, sans attendre le résultat, et prends une autre unité s'il reste
+   du budget. Vérifie chaque résultat avec le juge prévu par l'unité.
 6. Termine TOUJOURS par : statut mis à jour dans DESK.md, entrée dans JOURNAL.md, échecs dans
-   CIMETIERE.md, nouvelles unités si de nouvelles questions sont apparues, commit `[ID] résumé`, push.
+   CIMETIERE.md, nouvelles unités si de nouvelles questions sont apparues, commit `[ID] résumé`,
+   `git pull --rebase origin main`, `git push origin HEAD:main`.
 7. Si un résultat est surprenant (limite inattendue, désaccord avec une publication, record sur
    la piste B) : crée une branche, ouvre une PR intitulée `[À VÉRIFIER PAR ANTOINE] ...`, et ne
    fusionne pas.

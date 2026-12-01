@@ -1,11 +1,24 @@
 # DESK — unités de travail
 
-Statuts : `A FAIRE` · `EN COURS (date)` · `A RELIRE` · `VALIDE` · `REFUTE` · `ABANDONNE` · `BLOQUE (raison)`
+Statuts : `A FAIRE` · `EN COURS (date)` · `ATTENTE CALCUL (campagne NNN)` · `A RELIRE` · `VALIDE` · `REFUTE` · `ABANDONNE` · `BLOQUE (raison)`
 Priorité : P1 (d'abord) > P2 > P3. Une unité ne démarre que si ses dépendances sont `VALIDE`.
 Une unité `EN COURS` depuis plus de 24 h est considérée comme abandonnée et peut être reprise.
 
 Préfixes : **A** = piste principale « tokamak numérique » · **B** = piste secondaire ConStellaration ·
 **V** = veille · **T** = théorie vérifiable · **D** = décision (réservée à Antoine)
+
+---
+
+## Mise en route
+
+### S-01 · Vérifier la chaîne de calcul GitHub Actions · P1 · A FAIRE
+La campagne `002_test_ci` est poussée avec le dépôt. Vérifier que le workflow l'a calculée :
+`resultats.csv` présent, 2 configurations faisables, pas d'`ECHEC_CI.md`. Écrire un
+`analyse.md` court, qui compare les résultats à `001` (même référence) : les valeurs de
+`ref` doivent être identiques à celles de `p400` à l'arrondi près.
+**Validé si** : les deux points sont faisables et l'écart sur R0 et Pfus entre `002/ref` et
+`001/p400` est inférieur à 0,1 %. Sinon, l'environnement GitHub donne des résultats
+différents du serveur de création : à comprendre avant toute autre campagne.
 
 ---
 

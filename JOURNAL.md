@@ -37,3 +37,14 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
   tant que SPARC et ITER ne sont pas reproduits (A-02, A-03). ConStellaration passe en piste B.
 - Statut : DESK restructuré (piste A en tête).
 - Suite proposée : A-01 (expliquer la référence), A-02 (SPARC), puis A-05a (champ maximal des aimants).
+
+## 2026-11-30 20:45 — [INIT-3] Calcul sur GitHub Actions
+- Tenté : dépôt public, les campagnes sont désormais calculées par GitHub Actions
+  (`.github/workflows/campagnes.yml`) et non plus pendant les exécutions de l'agent. Ajout des
+  scripts `campagnes_en_attente.sh` et `campagnes_a_analyser.sh`, du statut
+  `ATTENTE CALCUL`, de la campagne de test `002_test_ci` et de l'unité S-01.
+- Résultat : simulation locale des étapes du workflow sur 002 : 2 configurations faisables,
+  `ref` identique à `001/p400` (écart 0 sur R0 et Pfus). Le dossier `runs/` est bien exclu du commit.
+- Conclusion : chaîne prête. Reste à vérifier qu'elle fonctionne sur GitHub (S-01).
+- Statut : en attente de la mise en place (SETUP.md).
+- Suite proposée : S-01, puis A-01 et A-02.

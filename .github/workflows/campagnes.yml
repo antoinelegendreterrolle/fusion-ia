@@ -1,0 +1,117 @@
+# Calcule les campagnes PROCESS poussées par l'agent, sans aucun appel à une IA.
+# Déclenchement : push sur main qui touche le dossier des campagnes, ou lancement manuel.
+# Une campagne est « en attente » si elle a un campagne.json et pas encore de resultats.csv.
+# Pour relancer une campagne : supprimer son resultats.csv (et ECHEC_CI.md), puis pousser.
+# S'il n'y a rien en attente, le job s'arrête en quelques secondes.
+name: Campagnes PROCESS
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "pistes/tokamak/campagnes/**"
+      - "pistes/tokamak/campagne.py"
+  workflow_dispatch:
+    inputs:
+      dossier:
+        description: "Dossier de campagne à (re)calculer (vide = toutes les campagnes en attente)"
+        required: false
+        default: ""
+
+# Une seule exécution à la fois, pour éviter les conflits de push.
+concurrency:
+  group: campagnes
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+env:
+  PROCESS_TAG: v3.4.2
+
+jobs:
+  calculer:
+    runs-on: ubuntu-latest   # dépôt public : 4 vCPU, 16 Go, gratuit
+    timeout-minutes: 350     # limite GitHub : 6 h par job
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: scripts/setup.sh
+
+      - name: Lister les campagnes à calculer
+        id: liste
+        env:
+          DOSSIER: ${{ inputs.dossier }}   # passé par variable d'environnement (pas d'injection shell)
+        run: |
+          if [ -n "$DOSSIER" ]; then
+            if [[ ! "$DOSSIER" =~ ^pistes/tokamak/campagnes/[A-Za-z0-9_.-]+$ ]] || [ ! -f "$DOSSIER/campagne.json" ]; then
+              echo "Dossier invalide : $DOSSIER"; exit 1
+            fi
+            echo "$DOSSIER" > a_calculer.txt
+          else
+            bash scripts/campagnes_en_attente.sh > a_calculer.txt
+          fi
+          echo "Campagnes à calculer :"; cat a_calculer.txt
+          echo "nb=$(grep -c . a_calculer.txt || true)" >> "$GITHUB_OUTPUT"
+
+      - name: Installer PROCESS ${{ env.PROCESS_TAG }}
+        if: steps.liste.outputs.nb != '0'
+        run: |
+          python -m pip install -q --upgrade pip
+          pip install -q "git+https://github.com/ukaea/PROCESS.git@${PROCESS_TAG}"
+          python -I -c "import importlib.metadata as m; print('process', m.version('process'))"
+
+      - name: Calculer
+        if: steps.liste.outputs.nb != '0'
+        run: |
+          while read -r d; do
+            [ -z "$d" ] && continue
+            echo "::group::$d"
+            python -I pistes/tokamak/campagne.py "$d" --workers "$(nproc)" 2>&1 | grep -v Warning | tee "$d/ci.log"
+            echo "::endgroup::"
+          done < a_calculer.txt
+
+      - name: Archiver les fichiers bruts (MFILE, OUT.DAT) pendant 30 jours
+        if: always() && steps.liste.outputs.nb != '0'
+        uses: actions/upload-artifact@v4
+        with:
+          name: runs-${{ github.run_id }}
+          path: pistes/tokamak/campagnes/*/runs/
+          retention-days: 30
+          if-no-files-found: ignore
+
+      - name: Signaler un échec dans le dépôt (pour que l'agent le voie)
+        if: failure() && steps.liste.outputs.nb != '0'
+        run: |
+          while read -r d; do
+            [ -z "$d" ] && continue
+            {
+              echo "# Échec du calcul — $(date -u +%FT%TZ)"
+              echo
+              echo "Exécution : ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+              echo
+              echo '```'
+              tail -n 60 "$d/ci.log" 2>/dev/null || echo "(pas de journal)"
+              echo '```'
+            } > "$d/ECHEC_CI.md"
+          done < a_calculer.txt
+
+      - name: Pousser les résultats
+        if: always() && steps.liste.outputs.nb != '0'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A pistes/tokamak/campagnes   # runs/ est exclu par .gitignore
+          if git diff --cached --quiet; then
+            echo "Rien à pousser"; exit 0
+          fi
+          git commit -m "[CI] résultats de campagne ($(paste -sd' ' a_calculer.txt))"
+          for essai in 1 2 3; do
+            git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0
+            sleep 10
+          done
+          echo "Push impossible après 3 essais"; exit 1

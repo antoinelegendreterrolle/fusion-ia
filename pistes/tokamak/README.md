@@ -23,6 +23,11 @@ question.md ──► campagne.json ──► campagne.py (sans LLM) ──► r
 | Équilibre libre | TokaMaker / FreeGS | à installer (A-11) | — |
 | Neutronique, tritium | OpenMC | à installer (A-20) | — |
 
+## Où tournent les calculs
+Sur **GitHub Actions** : dès qu'une campagne sans `resultats.csv` arrive sur `main`, le workflow
+`.github/workflows/campagnes.yml` la calcule sur 4 vCPU et pousse les résultats. L'agent n'attend
+pas : il analysera à l'exécution suivante. Le moteur peut aussi tourner en local, comme ci-dessous.
+
 ## Le moteur de campagnes : `campagne.py`
 ```
 source .venv-process/bin/activate
@@ -51,3 +56,4 @@ python -I pistes/tokamak/campagne.py pistes/tokamak/campagnes/001_continuation_p
 | N° | Question | Statut |
 |---|---|---|
 | 001 | Que sature-t-il quand on passe de 400 à 700 MWe ? | Calculée, analyse préliminaire |
+| 002 | Test de la chaîne GitHub Actions (unité S-01) | En attente du premier calcul sur GitHub |
