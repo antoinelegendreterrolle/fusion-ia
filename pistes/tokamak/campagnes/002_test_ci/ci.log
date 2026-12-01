@@ -1,0 +1,5 @@
+2 configurations, 4 en parallèle (~90 s chacune sur 1 cœur pour le grand tokamak de référence)
+  ref: ok, faisable=True, 100.2 s, saturées=7
+  p450: ok, faisable=True, 21.2 s, saturées=12
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/002_test_ci/resultats.csv
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/002_test_ci/verrous.md
