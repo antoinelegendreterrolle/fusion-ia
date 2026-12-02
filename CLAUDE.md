@@ -87,6 +87,8 @@ dépôt est ta seule mémoire.
   git). Ne jamais exécuter un interpréteur depuis l'intérieur de `ext/`.
 - Les dossiers `runs/` des campagnes ne sont pas versionnés : tout ce qui sert à conclure doit
   être dans `resultats.csv`, `resultats.jsonl` ou `analyse.md`.
-- Si un domaine réseau est bloqué, noter le blocage dans le journal et passer à une autre
-  unité. Ne pas contourner.
+- Si un domaine réseau est bloqué : ne pas contourner. Ajouter une ligne dans
+  `docs/domaines_a_autoriser.md` (domaine, URL, pourquoi il est utile), puis chercher une
+  source ouverte équivalente (documentation officielle, arXiv, version auteur sur un site
+  autorisé). Ne bloquer l'unité que si aucune alternative n'existe.
 - Langue des documents : français.
