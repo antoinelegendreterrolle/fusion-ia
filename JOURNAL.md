@@ -55,3 +55,10 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : la chaîne GitHub Actions est fiable ; la veille doit être relue avec accès aux sources primaires.
 - Statut de l'unité : S-01 VALIDE ; V-07 A RELIRE (à relire par une autre exécution).
 - Suite proposée : A-01 (comprendre la référence), puis A-02 (SPARC).
+
+## 2026-12-02 00:45 — [A-01] Fiche du cas de référence (v1)
+- Tenté : expliquer les 12 contraintes saturées et les 5 bornes atteintes de la campagne 001. V-07 non reprise (déjà faite le 2026-12-01). Aucune installation (inutile pour A-01).
+- Résultat : `pistes/tokamak/fiches/reference_large_tokamak.md`. Les définitions (modèle, limite, valeur) viennent du code PROCESS v3.4.2 (`constraints.py`) et de la documentation en ligne. Marges et valeurs viennent de `campagnes/001_continuation_puissance/resultats.jsonl`. Deux faits utiles : la limite de champ TF (icc 25, 14 T) est active mais jamais saturée (marge 0,146 → 0,079 de p400 à p700) ; les contraintes « durée de palier » et « puissance injectée » ne sont saturées qu'à p500-p700 (marges 2,8·10⁻² et 9,5·10⁻² à p400).
+- Conclusion : la documentation en ligne de PROCESS donne les modèles mais pas la raison physique des seuils (τα/τE ≥ 5, q95 ≥ 3, H = 1,2, PsepBt/qAR ≤ 10, 7200 s, 750 MPa). Ces points restent [à vérifier] dans la fiche, donc elle ne respecte pas encore « une source par explication ». Lecture d'ensemble provisoire (chaîne non validée) : blocs « aimants TF + solénoïde » et « hypothèses de scénario ».
+- Statut de l'unité : A-01 repasse A FAIRE (reprise : sourcer les [à vérifier] avec Kovari 2014 et 2016). A-05 reste bloquée (dépend de A-01 VALIDE).
+- Suite proposée : reprendre A-01 (articles Kovari) ; en parallèle A-02 (SPARC), qui n'a pas de dépendance, nécessitera l'installation de PROCESS (`bash scripts/setup.sh process`). V-07 est à relire par une autre exécution.
