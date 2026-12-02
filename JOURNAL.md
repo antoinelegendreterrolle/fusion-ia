@@ -62,3 +62,11 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : la documentation en ligne de PROCESS donne les modèles mais pas la raison physique des seuils (τα/τE ≥ 5, q95 ≥ 3, H = 1,2, PsepBt/qAR ≤ 10, 7200 s, 750 MPa). Ces points restent [à vérifier] dans la fiche, donc elle ne respecte pas encore « une source par explication ». Lecture d'ensemble provisoire (chaîne non validée) : blocs « aimants TF + solénoïde » et « hypothèses de scénario ».
 - Statut de l'unité : A-01 repasse A FAIRE (reprise : sourcer les [à vérifier] avec Kovari 2014 et 2016). A-05 reste bloquée (dépend de A-01 VALIDE).
 - Suite proposée : reprendre A-01 (articles Kovari) ; en parallèle A-02 (SPARC), qui n'a pas de dépendance, nécessitera l'installation de PROCESS (`bash scripts/setup.sh process`). V-07 est à relire par une autre exécution.
+
+## 2026-12-02 03:20 — [A-01] Reprise : sourçage avec Kovari 2016 (partie 2)
+- Tenté : lever les [à vérifier] de `fiches/reference_large_tokamak.md` avec Kovari 2014 et 2016. Aucune installation.
+- Résultat : la partie 2 (arXiv 1601.06147, lue en texte intégral) source 5 lignes : la limite de contrainte est choisie par l'utilisateur (DEMO A : 660 MPa von Mises, tableau 5, contre 750 MPa Tresca ici : le 750 n'est pas justifié par l'article) ; tension de décharge V = 2E/(t_dump·I_op), DEMO A < 20 kV (ici 10 kV) ; quench : T < 150 K dans DEMO A ; marge de température CS décrite mais non appliquée dans DEMO A ; DEMO A utilise Psep/R ≤ 17 MW/m et non PsepBt/(q95·A·R0). La partie 1 (physique) est inaccessible : `scientific-publications.ukaea.uk` refusé (HTTP 403, non contourné), la copie EUROfusion trouvée est la partie 2. Six [à vérifier] restent (τα/τE ≥ 5, q95 ≥ 3, H = 1,2, `i_density_limit`, PsepBt/qAR ≤ 10, 7200 s).
+- Conclusion : A-01 ne peut pas être validée sans la partie 1 ; question posée à Antoine (D-02). Entrée ajoutée au CIMETIÈRE.
+- Statut de l'unité : A-01 reste A FAIRE (reprise 2).
+- Suite proposée : A-02 (SPARC, sans dépendance, nécessite `bash scripts/setup.sh process`) ; V-01. Antoine : répondre à D-02.
+
