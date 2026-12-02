@@ -50,6 +50,10 @@ PROCESS **en mode évaluation** (géométrie fixée, sans optimisation ; voir
 `ext/PROCESS/examples/data/large_tokamak_eval_IN.DAT`). Comparer Pfus et Q aux valeurs publiées.
 **Validé si** : écart ≤ 15 % sur Pfus et sur Q, ou écart plus grand expliqué terme par terme
 (modèle de confinement, profils…). Tableau de comparaison dans `fiches/sparc_0D.md`.
+Calcul : ne pas installer PROCESS dans la session. Écrire `references/sparc_IN.DAT`, puis une
+campagne d'une seule configuration dont la base est ce fichier, et la pousser : GitHub Actions
+la calcule. En mode évaluation, PROCESS n'affiche pas « feasible solution » : la colonne
+`faisable` sera False, c'est normal ; lire Pfus et Q dans `resultats.jsonl`.
 
 #### A-03 · Reproduire ITER en 0D · P2 · A FAIRE
 Même démarche avec le scénario de référence ITER (Q = 10, 500 MW de fusion, 15 MA).
@@ -157,3 +161,11 @@ divertor. L'agent prépare un comparatif dans `docs/decision_D01.md`.
 
 ### D-02 · Accès à Kovari 2014 (PROCESS, partie 1 : physique) · A FAIRE
 Bloque la fin de A-01 (donc A-05). Le texte de la partie 1 n'est pas récupérable : `scientific-publications.ukaea.uk` est refusé par le proxy de la session, et la copie `scipub.euro-fusion.org` trouvée est la partie 2. Options pour Antoine : (a) autoriser ce domaine dans la politique réseau de l'environnement ; (b) déposer le PDF dans `docs/sources/` ; (c) accepter que les 6 seuils de physique restent « choix du cas, non justifiés » et valider A-01 avec cette mention.
+
+Décision d'Antoine (02/12/2026) :
+- Domaine scientific-publications.ukaea.uk (et *.ukaea.uk) autorisé dans l'environnement.
+- Sources acceptées en complément : documentation officielle PROCESS (ukaea.github.io/PROCESS),
+  ITER Physics Basis (Nucl. Fusion 1999), articles EU-DEMO.
+- Un seuil propre au cas d'exemple sans justification trouvée peut être validé avec la mention
+  « choix du cas, non justifié dans les sources consultées ».
+- Ne jamais committer de PDF d'article dans le dépôt (dépôt public, droits d'auteur).
