@@ -44,7 +44,7 @@ les 5 bornes de la campagne 001, avec une source par explication.
 *Reprise 2 (2026-12-02)* : bornes et limites d'ingénierie (750 MPa, 10 kV, quench, marge CS, Psep/R) sourcées avec Kovari 2016. Restent 6 [à vérifier] de physique (τα/τE ≥ 5, q95 ≥ 3, H = 1,2, `i_density_limit`, PsepBt/qAR ≤ 10, 7200 s) : il faut la partie 1 (Kovari 2014), inaccessible (hôte refusé) — voir D-02.
 *Reprise 1* : la fiche v1 couvre les 12 + 5 avec les définitions PROCESS v3.4.2 (code et doc). Restent les [à vérifier] : raison physique de τα/τE ≥ 5, q95 ≥ 3, H = 1,2, PsepBt/qAR ≤ 10, 7200 s, 750 MPa, modèle de densité actif (`i_density_limit`). Sources visées : Kovari 2014 et 2016 (la doc en ligne ne les donne pas). Supprimer chaque [à vérifier] ou le sourcer.
 
-#### A-02 · Reproduire SPARC en 0D · P1 · EN COURS (2026-12-03 03:50)
+#### A-02 · Reproduire SPARC en 0D · P1 · ATTENTE CALCUL (campagne 004)
 Construire `references/sparc_IN.DAT` à partir des paramètres publiés (Creely et al., J. Plasma
 Phys. 2020, et les articles associés : R0, a, B0, Ip, κ, δ, puissance de chauffage, densité). Lancer
 PROCESS **en mode évaluation** (géométrie fixée, sans optimisation ; voir

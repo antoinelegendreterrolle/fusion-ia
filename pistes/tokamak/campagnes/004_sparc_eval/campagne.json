@@ -1,0 +1,71 @@
+{
+ "base": "references/sparc_IN.DAT",
+ "description": "A-02. Question : la chaîne PROCESS v3.4.2 en mode évaluation, alimentée par les paramètres publiés de SPARC (Creely 2020 : R0 1,85 m, a 0,57 m, B0 12,2 T, κ 1,97, δ 0,54, H98y2 = 1, ne 3,1e20 m-3, chauffage 11,1 MW), retrouve-t-elle Pfus ≈ 140 MW et Q ≈ 11 (écart ≤ 15 %) ? Balayage de q95 pour caler Ip sur 8,7 MA, puis sensibilités : profil de densité (alphan), pic de température (alphat), hfact. (q95 = 3,4 fixé pour les sensibilités ; H = 0,7 : la publication affirme Q > 2.)",
+ "configs": [
+  {
+   "nom": "q95_3_0",
+   "params": {
+    "q95": 3.0
+   }
+  },
+  {
+   "nom": "q95_3_2",
+   "params": {
+    "q95": 3.2
+   }
+  },
+  {
+   "nom": "q95_3_4",
+   "params": {
+    "q95": 3.4
+   }
+  },
+  {
+   "nom": "q95_3_6",
+   "params": {
+    "q95": 3.6
+   }
+  },
+  {
+   "nom": "q95_3_8",
+   "params": {
+    "q95": 3.8
+   }
+  },
+  {
+   "nom": "alphan_0_33",
+   "params": {
+    "alphan": 0.33,
+    "q95": 3.4
+   }
+  },
+  {
+   "nom": "alphan_0_8",
+   "params": {
+    "alphan": 0.8,
+    "q95": 3.4
+   }
+  },
+  {
+   "nom": "alphat_1_2",
+   "params": {
+    "alphat": 1.2,
+    "q95": 3.4
+   }
+  },
+  {
+   "nom": "alphat_1_8",
+   "params": {
+    "alphat": 1.8,
+    "q95": 3.4
+   }
+  },
+  {
+   "nom": "H0_7",
+   "params": {
+    "hfact": 0.7,
+    "q95": 3.4
+   }
+  }
+ ]
+}
