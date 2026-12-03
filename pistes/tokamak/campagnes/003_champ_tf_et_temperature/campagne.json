@@ -1,0 +1,188 @@
+{
+ "base": "references/large_tokamak_IN.DAT",
+ "description": "A-05a (version Nb3Sn). Question : à 400 MWe, quel champ crête sur les bobines TF la référence exploite-t-elle vraiment, et que se passe-t-il quand on abaisse le plafond b_tf_inboard_max de 14 à 9 T (série b*), quand on le relâche à 16 et 20 T (témoins), et quand on change la température de l'hélium des TF de 3,5 à 6,5 K (série t*, levier de performance du supraconducteur Nb3Sn ITER) ? Quelle contrainte prend le relais, comment évoluent R0, Pfus et le coût ? NB : le conducteur reste du Nb3Sn (i_tf_sc_mat = 1) : le pari HTS exige une autre formulation (REBCO), donc une nouvelle référence, voir A-05a2. Toutes les configs partent par continuation de la référence (R0 libre jusqu'à 12 m).",
+ "configs": [
+  {
+   "nom": "ref",
+   "params": {
+    "boundu(3)": 12.0
+   }
+  },
+  {
+   "nom": "b13",
+   "depart_de": "ref",
+   "params": {
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 13.0
+   }
+  },
+  {
+   "nom": "b12_5",
+   "depart_de": "b13",
+   "params": {
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 12.5
+   }
+  },
+  {
+   "nom": "b12",
+   "depart_de": "b12_5",
+   "params": {
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 12.0
+   }
+  },
+  {
+   "nom": "b11_5",
+   "depart_de": "b12",
+   "params": {
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 11.5
+   }
+  },
+  {
+   "nom": "b11",
+   "depart_de": "b11_5",
+   "params": {
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 11.0
+   }
+  },
+  {
+   "nom": "b10_5",
+   "depart_de": "b11",
+   "params": {
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 10.5
+   }
+  },
+  {
+   "nom": "b10",
+   "depart_de": "b10_5",
+   "params": {
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 10.0
+   }
+  },
+  {
+   "nom": "b9_5",
+   "depart_de": "b10",
+   "params": {
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 9.5
+   }
+  },
+  {
+   "nom": "b9",
+   "depart_de": "b9_5",
+   "params": {
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 9.0
+   }
+  },
+  {
+   "nom": "b16",
+   "depart_de": "ref",
+   "params": {
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 16.0
+   }
+  },
+  {
+   "nom": "b20",
+   "depart_de": "ref",
+   "params": {
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0
+   }
+  },
+  {
+   "nom": "t4_5",
+   "depart_de": "ref",
+   "params": {
+    "boundu(3)": 12.0,
+    "tftmp": 4.5
+   }
+  },
+  {
+   "nom": "t4_25",
+   "depart_de": "t4_5",
+   "params": {
+    "boundu(3)": 12.0,
+    "tftmp": 4.25
+   }
+  },
+  {
+   "nom": "t4_0",
+   "depart_de": "t4_25",
+   "params": {
+    "boundu(3)": 12.0,
+    "tftmp": 4.0
+   }
+  },
+  {
+   "nom": "t3_75",
+   "depart_de": "t4_0",
+   "params": {
+    "boundu(3)": 12.0,
+    "tftmp": 3.75
+   }
+  },
+  {
+   "nom": "t3_5",
+   "depart_de": "t3_75",
+   "params": {
+    "boundu(3)": 12.0,
+    "tftmp": 3.5
+   }
+  },
+  {
+   "nom": "t5_0",
+   "depart_de": "ref",
+   "params": {
+    "boundu(3)": 12.0,
+    "tftmp": 5.0
+   }
+  },
+  {
+   "nom": "t5_25",
+   "depart_de": "t5_0",
+   "params": {
+    "boundu(3)": 12.0,
+    "tftmp": 5.25
+   }
+  },
+  {
+   "nom": "t5_5",
+   "depart_de": "t5_25",
+   "params": {
+    "boundu(3)": 12.0,
+    "tftmp": 5.5
+   }
+  },
+  {
+   "nom": "t5_75",
+   "depart_de": "t5_5",
+   "params": {
+    "boundu(3)": 12.0,
+    "tftmp": 5.75
+   }
+  },
+  {
+   "nom": "t6_0",
+   "depart_de": "t5_75",
+   "params": {
+    "boundu(3)": 12.0,
+    "tftmp": 6.0
+   }
+  },
+  {
+   "nom": "t6_5",
+   "depart_de": "t6_0",
+   "params": {
+    "boundu(3)": 12.0,
+    "tftmp": 6.5
+   }
+  }
+ ]
+}
