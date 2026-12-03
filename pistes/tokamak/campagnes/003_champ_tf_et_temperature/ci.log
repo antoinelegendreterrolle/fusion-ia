@@ -1,0 +1,29 @@
+23 configurations, 4 en parallèle (~90 s chacune sur 1 cœur pour le grand tokamak de référence)
+  ref: ok, faisable=True, 96.1 s, saturées=7
+  t4_5: ok, faisable=True, 23.0 s, saturées=8
+  b20: ok, faisable=True, 23.1 s, saturées=8
+  b13: ok, faisable=True, 23.1 s, saturées=8
+  b16: ok, faisable=True, 23.4 s, saturées=8
+  t5_0: ok, faisable=True, 15.5 s, saturées=9
+  t4_25: code_1, faisable=False, 7.6 s, saturées=0
+  b12_5: ok, faisable=True, 13.3 s, saturées=8
+  t5_25: ok, faisable=True, 13.5 s, saturées=9
+  t4_0: départ t4_25 non faisable, démarrage à froid
+  t4_0: code_1, faisable=False, 7.7 s, saturées=0
+  b12: ok, faisable=True, 8.1 s, saturées=8
+  t5_5: ok, faisable=True, 18.5 s, saturées=7
+  t3_75: départ t4_0 non faisable, démarrage à froid
+  t3_75: code_1, faisable=False, 5.0 s, saturées=0
+  t5_75: ok, faisable=True, 17.8 s, saturées=7
+  b11_5: ok, faisable=True, 26.0 s, saturées=12
+  t3_5: départ t3_75 non faisable, démarrage à froid
+  t3_5: code_1, faisable=False, 7.7 s, saturées=0
+  t6_0: ok, faisable=True, 18.7 s, saturées=6
+  b11: ok, faisable=True, 23.7 s, saturées=12
+  t6_5: ok, faisable=True, 15.9 s, saturées=9
+  b10_5: ok, faisable=True, 286.9 s, saturées=11
+  b10: ok, faisable=True, 144.1 s, saturées=10
+  b9_5: ok, faisable=True, 118.7 s, saturées=10
+  b9: ok, faisable=True, 67.5 s, saturées=10
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/003_champ_tf_et_temperature/resultats.csv
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/003_champ_tf_et_temperature/verrous.md
