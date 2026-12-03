@@ -70,3 +70,10 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Statut de l'unité : A-01 reste A FAIRE (reprise 2).
 - Suite proposée : A-02 (SPARC, sans dépendance, nécessite `bash scripts/setup.sh process`) ; V-01. Antoine : répondre à D-02.
 
+## 2026-12-03 00:50 — [A-01] Reprise 3 : fiche du cas de référence validée (provisoire)
+- Tenté : lever les 6 [à vérifier] restants de `fiches/reference_large_tokamak.md` avec Kovari 2014 partie 1, désormais accessible (D-02). Aucune installation. V-07 non reprise (déjà faite le 2026-12-01 ; reste A RELIRE).
+- Résultat : (1) densité : `i_density_limit = 7` = Greenwald sur densité de ligne, multiplicateur par défaut 1,0 (constraint_variables.py v3.4.2) ; ITER à 0,85 et DEMO A/B à 1,08 dans Kovari 2014 (tableau 6) ; (2) τα/τE ≥ 5 = défaut du code = valeur ITER (τHe/τE = 5, PROCESS 4,58, tableau 5B) ; (3) H : loi n°34 = IPB98(y,2), H = 1,0 ITER / 1,1 DEMO A / 1,3 DEMO B ; plafond 1,2 du cas entre les deux DEMO ; (4) q95 = 3,0 pour ITER et DEMO A, 3,5 pour DEMO B ; (5) 7200 s = 2 h du cas d'étude DEMO 1 (figures 9-10), DEMO A = 1,65 h ; (6) PsepBt/qAR : défaut du code 9,5, cas 10, valeur de référence EU-DEMO non chiffrée par la doc. Restent marqués « choix du cas, non justifié dans les sources consultées » : PsepBt/qAR ≤ 10, justification MHD fine de q95 ≥ 3, 750 MPa, 10 kV, 200 MW injectés, gaine 0,008 m. Un PDF de 2,1 Mo a été téléchargé hors dépôt (non commité).
+- Conclusion : la fiche couvre les 12 contraintes et les 5 bornes, avec une source ou la mention de D-02. Elle reste provisoire (règle 3). Constat utile pour A-05/A-06 : le cas est plus prudent que DEMO sur la densité (1,0 contre 1,08 de Greenwald) et sur H (1,2 contre 1,3 de DEMO B) : le « prix » de ces deux hypothèses est un test naturel pour A-05b/c. Un lien causal reste une hypothèse : c_tf_turn et tension de décharge.
+- Statut de l'unité : A-01 VALIDE ; D-02 VALIDE ; A-05 débloquée.
+- Suite proposée : A-05a (champ max des aimants TF, campagne par continuation), et A-02 (SPARC, installe PROCESS).
+

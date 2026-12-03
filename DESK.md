@@ -32,7 +32,7 @@ Règle d'or : **une référence publiée reproduite avant toute conclusion** (vo
 
 ### Couche 0D — PROCESS
 
-#### A-01 · Comprendre le cas de référence · P1 · EN COURS (2026-12-03 00:20, reprise 3 : D-02 décidée par Antoine, domaine ukaea.uk autorisé)
+#### A-01 · Comprendre le cas de référence · P1 · VALIDE (2026-12-03)
 Pour le « grand tokamak » de PROCESS (`references/large_tokamak_IN.DAT`, déjà calculé dans la
 campagne 001), expliquer **chaque** contrainte saturée et chaque variable bloquée contre sa borne :
 quelle physique ou ingénierie, pourquoi cette valeur limite, à quel verrou de `docs/VERROUS.md`
@@ -40,6 +40,7 @@ elle se rattache. S'appuyer sur la documentation PROCESS (https://ukaea.github.i
 articles Kovari 2014 et 2016.
 **Validé si** : `pistes/tokamak/fiches/reference_large_tokamak.md` couvre les 12 contraintes et
 les 5 bornes de la campagne 001, avec une source par explication.
+*Reprise 3 (2026-12-03)* : partie 1 de Kovari 2014 lue (domaine autorisé, D-02) ; plus aucun [à vérifier] dans la fiche ; les seuils sans justification sont marqués « choix du cas, non justifié dans les sources consultées » (décision D-02). Fiche toujours **provisoire** (chaîne non validée, A-02 à A-04).
 *Reprise 2 (2026-12-02)* : bornes et limites d'ingénierie (750 MPa, 10 kV, quench, marge CS, Psep/R) sourcées avec Kovari 2016. Restent 6 [à vérifier] de physique (τα/τE ≥ 5, q95 ≥ 3, H = 1,2, `i_density_limit`, PsepBt/qAR ≤ 10, 7200 s) : il faut la partie 1 (Kovari 2014), inaccessible (hôte refusé) — voir D-02.
 *Reprise 1* : la fiche v1 couvre les 12 + 5 avec les définitions PROCESS v3.4.2 (code et doc). Restent les [à vérifier] : raison physique de τα/τE ≥ 5, q95 ≥ 3, H = 1,2, PsepBt/qAR ≤ 10, 7200 s, 750 MPa, modèle de densité actif (`i_density_limit`). Sources visées : Kovari 2014 et 2016 (la doc en ligne ne les donne pas). Supprimer chaque [à vérifier] ou le sourcer.
 
@@ -159,7 +160,7 @@ Vérification symbolique de (∇×B)×B − ∇p = 0 et ∇·B = 0 (sympy), puis
 Selon ce que le « prix des verrous » fait ressortir : transport (TORAX), tritium (OpenMC) ou
 divertor. L'agent prépare un comparatif dans `docs/decision_D01.md`.
 
-### D-02 · Accès à Kovari 2014 (PROCESS, partie 1 : physique) · A FAIRE
+### D-02 · Accès à Kovari 2014 (PROCESS, partie 1 : physique) · VALIDE (décision d'Antoine 02/12/2026, appliquée le 03/12/2026)
 Bloque la fin de A-01 (donc A-05). Le texte de la partie 1 n'est pas récupérable : `scientific-publications.ukaea.uk` est refusé par le proxy de la session, et la copie `scipub.euro-fusion.org` trouvée est la partie 2. Options pour Antoine : (a) autoriser ce domaine dans la politique réseau de l'environnement ; (b) déposer le PDF dans `docs/sources/` ; (c) accepter que les 6 seuils de physique restent « choix du cas, non justifiés » et valider A-01 avec cette mention.
 
 Décision d'Antoine (02/12/2026) :
