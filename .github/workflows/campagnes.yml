@@ -35,6 +35,9 @@ jobs:
     timeout-minutes: 350     # limite GitHub : 6 h par job
     steps:
       - uses: actions/checkout@v6
+        with:
+          ref: main   # dernier état de main, pas le commit qui a déclenché le run :
+                      # un run resté en file d'attente voit ainsi les résultats déjà poussés
 
       - uses: actions/setup-python@v6
         with:
@@ -84,34 +87,78 @@ jobs:
           retention-days: 30
           if-no-files-found: ignore
 
-      - name: Signaler un échec dans le dépôt (pour que l'agent le voie)
-        if: failure() && steps.liste.outputs.nb != '0'
-        run: |
-          while read -r d; do
-            [ -z "$d" ] && continue
-            {
-              echo "# Échec du calcul — $(date -u +%FT%TZ)"
-              echo
-              echo "Exécution : ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
-              echo
-              echo '```'
-              tail -n 60 "$d/ci.log" 2>/dev/null || echo "(pas de journal)"
-              echo '```'
-            } > "$d/ECHEC_CI.md"
-          done < a_calculer.txt
-
       - name: Pousser les résultats
         if: always() && steps.liste.outputs.nb != '0'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A pistes/tokamak/campagnes   # runs/ est exclu par .gitignore
-          if git diff --cached --quiet; then
-            echo "Rien à pousser"; exit 0
-          fi
-          git commit -m "[CI] résultats de campagne ($(paste -sd' ' a_calculer.txt))"
+          git fetch -q origin main
+          # Ne garder que les campagnes encore sans résultats sur origin/main
+          # (si un autre run les a déjà poussées entre-temps, on ne les écrase pas).
+          : > a_pousser.txt
+          while read -r d; do
+            [ -z "$d" ] && continue
+            if git cat-file -e "origin/main:$d/resultats.csv" 2>/dev/null; then
+              echo "Déjà calculée sur main, ignorée : $d"
+            elif [ -f "$d/resultats.csv" ]; then
+              echo "$d" >> a_pousser.txt
+            fi
+          done < a_calculer.txt
+          if [ ! -s a_pousser.txt ]; then echo "Rien à pousser"; exit 0; fi
+          # Repartir de origin/main et n'y ajouter que les fichiers de ces campagnes.
+          mkdir -p /tmp/resultats
+          while read -r d; do
+            mkdir -p "/tmp/resultats/$d"
+            for f in resultats.csv resultats.jsonl verrous.md ci.log; do
+              [ -f "$d/$f" ] && cp "$d/$f" "/tmp/resultats/$d/"
+            done
+          done < a_pousser.txt
+          git reset -q --hard && git clean -fdq pistes/tokamak/campagnes   # les fichiers utiles sont dans /tmp
+          git checkout -q -B resultats origin/main
+          cp -r /tmp/resultats/pistes .
+          git add -A pistes/tokamak/campagnes
+          git commit -q -m "[CI] résultats de campagne ($(paste -sd' ' a_pousser.txt))"
           for essai in 1 2 3; do
-            git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0
+            git push -q origin HEAD:main && exit 0
             sleep 10
+            git pull -q --rebase origin main
           done
           echo "Push impossible après 3 essais"; exit 1
+
+      # En dernier : couvre aussi un échec du calcul ou du push ci-dessus.
+      - name: Signaler un échec dans le dépôt (pour que l'agent le voie)
+        if: failure() && steps.liste.outputs.nb != '0'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p /tmp/logs
+          while read -r d; do
+            [ -z "$d" ] && continue
+            mkdir -p "/tmp/logs/$d"
+            tail -n 60 "$d/ci.log" > "/tmp/logs/$d/ci_tail.txt" 2>/dev/null || echo "(pas de journal)" > "/tmp/logs/$d/ci_tail.txt"
+          done < a_calculer.txt
+          git fetch -q origin main
+          git reset -q --hard && git clean -fdq pistes/tokamak/campagnes
+          git checkout -q -B echec origin/main
+          while read -r d; do
+            [ -z "$d" ] && continue
+            git cat-file -e "origin/main:$d/resultats.csv" 2>/dev/null && continue   # déjà calculée : rien à signaler
+            {
+              echo "# Échec du calcul — $(date -u +%FT%TZ)"
+              echo
+              echo "Exécution : ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+              echo "Fichiers bruts : artefact runs-${{ github.run_id }} de cette exécution (30 jours)."
+              echo
+              echo '```'
+              cat "/tmp/logs/$d/ci_tail.txt"
+              echo '```'
+            } > "$d/ECHEC_CI.md"
+            git add "$d/ECHEC_CI.md"
+          done < a_calculer.txt
+          git diff --cached --quiet && exit 0
+          git commit -q -m "[CI] échec de campagne"
+          for essai in 1 2 3; do
+            git push -q origin HEAD:main && exit 0
+            sleep 10
+            git pull -q --rebase origin main
+          done
