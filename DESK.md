@@ -44,7 +44,7 @@ les 5 bornes de la campagne 001, avec une source par explication.
 *Reprise 2 (2026-12-02)* : bornes et limites d'ingénierie (750 MPa, 10 kV, quench, marge CS, Psep/R) sourcées avec Kovari 2016. Restent 6 [à vérifier] de physique (τα/τE ≥ 5, q95 ≥ 3, H = 1,2, `i_density_limit`, PsepBt/qAR ≤ 10, 7200 s) : il faut la partie 1 (Kovari 2014), inaccessible (hôte refusé) — voir D-02.
 *Reprise 1* : la fiche v1 couvre les 12 + 5 avec les définitions PROCESS v3.4.2 (code et doc). Restent les [à vérifier] : raison physique de τα/τE ≥ 5, q95 ≥ 3, H = 1,2, PsepBt/qAR ≤ 10, 7200 s, 750 MPa, modèle de densité actif (`i_density_limit`). Sources visées : Kovari 2014 et 2016 (la doc en ligne ne les donne pas). Supprimer chaque [à vérifier] ou le sourcer.
 
-#### A-02 · Reproduire SPARC en 0D · P1 · A FAIRE
+#### A-02 · Reproduire SPARC en 0D · P1 · EN COURS (2026-12-03 03:50)
 Construire `references/sparc_IN.DAT` à partir des paramètres publiés (Creely et al., J. Plasma
 Phys. 2020, et les articles associés : R0, a, B0, Ip, κ, δ, puissance de chauffage, densité). Lancer
 PROCESS **en mode évaluation** (géométrie fixée, sans optimisation ; voir
@@ -63,10 +63,11 @@ Même démarche avec le scénario de référence ITER (Q = 10, 500 MW de fusion,
 #### A-04 · Reproduire ARC en 0D · P3 · A FAIRE · dépend de A-02
 Sorbom et al., Fusion Eng. Des. 2015. Intéressant car c'est une centrale (et non une expérience) à aimants HTS.
 
-#### A-05 · Campagnes de cartographie des verrous · P1 · EN COURS (2026-12-03 03:20, sous-unité A-05a) · dépend de A-01
+#### A-05 · Campagnes de cartographie des verrous · P1 · A FAIRE (A-05a : ATTENTE CALCUL (campagne 003), version Nb3Sn) · dépend de A-01
 Une campagne par question, avec continuation (`depart_de`) depuis la référence. Questions de départ :
 - **A-05a** Champ maximal sur les bobines TF (`b_tf_inboard_max` de 12 à 20 T, pari des aimants HTS) :
   comment la taille et le coût évoluent, quelle contrainte prend le relais ?
+- **A-05a2** Version HTS de A-05a : le conducteur REBCO (`i_tf_sc_mat` 6, 8 ou 9) exige d'autres variables d'itération (`icc`/`ixc` non modifiables via `params`) ; le test local `i_tf_sc_mat = 8, tftmp = 20 K` sur la formulation actuelle échoue (code_1, 5,6 s). Il faut une nouvelle référence PROCESS documentée (unité à part, après A-02).
 - **A-05b** Hypothèse de confinement (borne max de `hfact` de 1,0 à 1,4) : combien vaut un meilleur confinement ?
 - **A-05c** Limite de densité et q95 minimal : sensibilité de la machine aux limites de stabilité.
 - **A-05d** Puissance électrique visée (déjà commencée avec la campagne 001, de 400 à 700 MWe) : la prolonger
