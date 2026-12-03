@@ -1,0 +1,11 @@
+nom,depart_de,statut,faisable,duree_s,R0_m,A,B0_T,Pfus_MW,Pnet_MW,Q,H,ne_m3,q_div_MW_m2,capex_MUSD1990,coe_mUSD_kWh_1990,actives,proches,violees,bornes_atteintes
+H0_7,,code_1,False,3.3,,,,,,,,,,,,,,,
+alphan_0_33,,code_1,False,4.9,,,,,,,,,,,,,,,
+alphan_0_8,,code_1,False,4.9,,,,,,,,,,,,,,,
+alphat_1_2,,code_1,False,5.1,,,,,,,,,,,,,,,
+alphat_1_8,,code_1,False,3.2,,,,,,,,,,,,,,,
+q95_3_0,,code_1,False,5.5,,,,,,,,,,,,,,,
+q95_3_2,,code_1,False,5.6,,,,,,,,,,,,,,,
+q95_3_4,,code_1,False,5.6,,,,,,,,,,,,,,,
+q95_3_6,,code_1,False,5.5,,,,,,,,,,,,,,,
+q95_3_8,,code_1,False,4.9,,,,,,,,,,,,,,,

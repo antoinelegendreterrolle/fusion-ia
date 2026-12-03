@@ -1,0 +1,13 @@
+10 configurations, 4 en parallèle (~90 s chacune sur 1 cœur pour le grand tokamak de référence)
+  q95_3_0: code_1, faisable=False, 5.5 s, saturées=0
+  q95_3_6: code_1, faisable=False, 5.5 s, saturées=0
+  q95_3_2: code_1, faisable=False, 5.6 s, saturées=0
+  q95_3_4: code_1, faisable=False, 5.6 s, saturées=0
+  q95_3_8: code_1, faisable=False, 4.9 s, saturées=0
+  alphan_0_33: code_1, faisable=False, 4.9 s, saturées=0
+  alphan_0_8: code_1, faisable=False, 4.9 s, saturées=0
+  alphat_1_2: code_1, faisable=False, 5.1 s, saturées=0
+  alphat_1_8: code_1, faisable=False, 3.2 s, saturées=0
+  H0_7: code_1, faisable=False, 3.3 s, saturées=0
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/004_sparc_eval/resultats.csv
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/004_sparc_eval/verrous.md
