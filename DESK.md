@@ -32,7 +32,7 @@ Règle d'or : **une référence publiée reproduite avant toute conclusion** (vo
 
 ### Couche 0D — PROCESS
 
-#### A-01 · Comprendre le cas de référence · P1 · A FAIRE (reprise 2 : partie 2 de Kovari 2016 sourcée le 2026-12-02 ; reste la partie 1, voir D-02)
+#### A-01 · Comprendre le cas de référence · P1 · EN COURS (2026-12-03 00:20, reprise 3 : D-02 décidée par Antoine, domaine ukaea.uk autorisé)
 Pour le « grand tokamak » de PROCESS (`references/large_tokamak_IN.DAT`, déjà calculé dans la
 campagne 001), expliquer **chaque** contrainte saturée et chaque variable bloquée contre sa borne :
 quelle physique ou ingénierie, pourquoi cette valeur limite, à quel verrou de `docs/VERROUS.md`
