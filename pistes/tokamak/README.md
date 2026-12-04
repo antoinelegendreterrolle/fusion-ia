@@ -61,3 +61,4 @@ python -I pistes/tokamak/campagne.py pistes/tokamak/campagnes/001_continuation_p
 | 004 | SPARC en mode évaluation (A-02) | Calculée, analysée |
 | 005 | Champ crête TF avec R0 libre (14 → 20 T) | Calculée, analysée (provisoire) : plateau à 12,2 T, R0 −0,08 % |
 | 006 | Valeurs de calage SPARC (A-02b) | Calculée, analysée |
+| 007 | Facteur de confinement : borne de hfact de 0,8 à 1,5, R0 libre (A-05b) | Poussée le 2026-12-04, en calcul |

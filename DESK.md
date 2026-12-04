@@ -69,14 +69,14 @@ Même démarche avec le scénario de référence ITER (Q = 10, 500 MW de fusion,
 #### A-04 · Reproduire ARC en 0D · P3 · A FAIRE · dépend de A-02
 Sorbom et al., Fusion Eng. Des. 2015. Intéressant car c'est une centrale (et non une expérience) à aimants HTS.
 
-#### A-05 · Campagnes de cartographie des verrous · P1 · EN COURS (2026-12-04 A-05b) (A-05a Nb3Sn : analyses de 003 et 005 faites le 2026-12-04, provisoires ; reste A-05a4) · dépend de A-01
+#### A-05 · Campagnes de cartographie des verrous · P1 · ATTENTE CALCUL (campagne 007 = A-05b, hfact ; poussée le 2026-12-04) (A-05a Nb3Sn : analyses de 003 et 005 faites, provisoires ; reste A-05a4, A-05c, A-05d) · dépend de A-01
 Une campagne par question, avec continuation (`depart_de`) depuis la référence. Questions de départ :
 - **A-05a** Champ maximal sur les bobines TF (`b_tf_inboard_max` de 12 à 20 T, pari des aimants HTS) :
   comment la taille et le coût évoluent, quelle contrainte prend le relais ?
 - **A-05a4** Le plateau à B_pk = 12,2 T (campagne 005 : R0 −0,08 % de 14 à 20 T) vient-il du conducteur ou des bornes de la référence ? Relâcher `boundu(60)` (`c_tf_turn` max 90 kA) puis `boundl(...)` de `dx_tf_turn_steel` (8 mm) par continuation depuis `b15` ; R0 libre. Priorité P2.
 - **A-05a3** Échecs de 003 sous 4,5 K d'hélium TF (`t4_25` à `t3_5`, code_1 en 5-8 s) : relancer par pas de 0,1 K depuis `t4_5` ; la campagne enregistre maintenant l'erreur (colonne `erreur` du jsonl). Erreur d'entrée/exception ou vraie limite ? Priorité P3.
 - **A-05a2** Version HTS de A-05a : le conducteur REBCO (`i_tf_sc_mat` 6, 8 ou 9) exige d'autres variables d'itération (`icc`/`ixc` non modifiables via `params`) ; le test local `i_tf_sc_mat = 8, tftmp = 20 K` sur la formulation actuelle échoue (code_1, 5,6 s). Il faut une nouvelle référence PROCESS documentée (unité à part, après A-02).
-- **A-05b** Hypothèse de confinement (borne max de `hfact` de 1,0 à 1,4) : combien vaut un meilleur confinement ?
+- **A-05b** *(campagne 007, en calcul : borne max de `hfact` de 0,8 à 1,5 ; la référence est à 1,2)* Hypothèse de confinement (borne max de `hfact` de 1,0 à 1,4) : combien vaut un meilleur confinement ?
 - **A-05c** Limite de densité et q95 minimal : sensibilité de la machine aux limites de stabilité.
 - **A-05d** Puissance électrique visée (déjà commencée avec la campagne 001, de 400 à 700 MWe) : la prolonger
   jusqu'à la perte de faisabilité, et identifier ce qui casse.
