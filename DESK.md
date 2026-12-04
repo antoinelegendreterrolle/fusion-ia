@@ -121,7 +121,7 @@ valeur supposée par PROCESS.
 
 ## Veille (au service de la piste A)
 
-### V-01 · Lever les [à vérifier] · P1 · A FAIRE
+### V-01 · Lever les [à vérifier] · P1 · EN COURS (2026-12-04 05:00)
 Trouver une source primaire pour chaque mention **[à vérifier]** de `docs/ETAT_DE_L_ART.md` et
 `docs/VERROUS.md`, ou supprimer la mention.
 **Validé si** : plus aucun [à vérifier] dans ces fichiers, et chaque remplacement porte un lien.
