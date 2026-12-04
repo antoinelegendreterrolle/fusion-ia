@@ -1,0 +1,5 @@
+2 configurations, 4 en parallèle (~90 s chacune sur 1 cœur pour le grand tokamak de référence)
+  q95_3_44: ok, faisable=True, 37.6 s, saturées=0
+  q95_3_4: ok, faisable=True, 37.6 s, saturées=0
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/006_sparc_calage/resultats.csv
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/006_sparc_calage/verrous.md
