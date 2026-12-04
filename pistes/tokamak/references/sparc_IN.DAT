@@ -5,6 +5,13 @@
 *   tableau 2 (H-mode pleine performance) : H98y2 = 1, <ne> = 3,1e20 m-3, P_RF = 11,1 MW, Pohm = 1,7 MW, Zeff = 1,5, nu_T = 2,5
 *   texte : nu_ne = nu_ni + 0,2 = 1,53 ; 6 % d'helium ; W 1,5e-5 ; impurete Z = 8 groupee
 * NON PUBLIE (choix de construction, sans effet sur Pfus et Q) : toute l'epaisseur de la structure (dr_*), les aimants (Nb3Sn par defaut).
+* CORRECTIONS du 2026-12-04 (campagne 004 : 10/10 en erreur ; chaque point ci-dessous a fait planter PROCESS v3.4.2) :
+*   f_nd_impurity_electrons(2) = 0,1 (He : fixe par le code ; l'helium thermique se regle par f_nd_alpha_thermal_electron) ;
+*   i_div_heat_load = 0 et suppression de icc 81 : sans piedestal (i_plasma_pedestal = 0) la densite a la separatrice vaut 0 (modele Wade et contrainte 81 divisent par 0) ;
+*   epaisseurs TF 0,07 + 0,22 + 0,06 m (avant : 0,28 + 0,52 m, aires negatives) et couverture sortante 0,1 m (avant 0 : chauffage de couverture NaN) ;
+*   courant piloté : SPARC n'en a pas, mais l'ajout de chauffage passe par le bloc de CD de PROCESS, qui divise par 0 si la fraction auxiliaire est nulle.
+*     Contournement ARTIFICIEL : f_c_plasma_non_inductive = 0,2 (> bootstrap Wilson 0,195 ? voir analyse), eta_cd_norm_ecrh = 1,0 (borne haute), i_bootstrap_current = 3 (Wilson ; Sauter donne inf) ;
+*     la puissance de CD qui en resulte (~0,25 MW) est retranchee de p_hcd_primary_extra_heat_mw (10,85 MW) pour que la puissance injectee totale soit ~11,1 MW.
 * q95 : sert a fixer Ip ; calibre pour Ip = 8,7 MA par la campagne (balayage).
 * Evaluation problem: evaluate models consistently by solving equality constraints only
 i_process_run_mode  = -2
@@ -37,7 +44,6 @@ icc = 60 * Central solenoid temperature margin lower limit
 icc = 62 * t_alpha_confinement
 icc = 65 * Dump time set by VV loads
 icc = 72 * central solenoid shear stress limit
-icc = 81 * Ne
 icc = 68 * Psep
 icc = 31 * TF coil case stress upper limit
 icc = 32 * TF coil conduit stress upper limit
@@ -66,7 +72,7 @@ ixc = 5 * beta_total_vol_avg
 *-----------------Build Variables------------------*
 
 dr_blkt_inboard  = 0.0 * inboard blanket thickness (m); (calculated if `blktmodel>0`) (=0;0 if `i_blkt_inboard=0`)
-dr_blkt_outboard  = 0.0 * outboard blanket thickness (m); calculated if `blktmodel>0`
+dr_blkt_outboard  = 0.1 * outboard blanket thickness (m); calculated if `blktmodel>0`
 dr_bore     = 0.1 * central solenoid inboard radius (m) (`iteration variable 29`)
 dr_cryostat    = 0.15 * cryostat thickness (m)
 dr_vv_inboard  = 0.03 * vacuum vessel inboard thickness (TF coil / shield) (m)
@@ -128,9 +134,9 @@ output_costs = 1 * Switch for costs output;
 
 f_c_plasma_bootstrap_max  = 0.95 * maximum fraction of plasma current from bootstrap; if `f_c_plasma_bootstrap_max < 0`;
 eta_ecrh_injector_wall_plug   = 0.5 * ECH wall plug to injector efficiency
-eta_cd_norm_ecrh = 0.30 * User input ECRH gamma (1;0e20 A/(W m^2))
+eta_cd_norm_ecrh = 1.0 * ARTIFICIEL (SPARC est inductif, sans courant piloté) : borne haute (0 à 1) du rendement de courant piloté pour minimiser la puissance de CD ; sans courant auxiliaire PROCESS divise par zéro
 i_hcd_primary    = 10 * Switch for current drive efficiency model;
-p_hcd_primary_extra_heat_mw    = 11.1 * heating power not used for current drive (MW) (`iteration variable 11`)
+p_hcd_primary_extra_heat_mw    = 10.85 * heating power not used for current drive (MW) (`iteration variable 11`)
 p_hcd_injected_max  = 200.0 * maximum allowable value for injected power (MW) (`constraint equation 30`)
 
 *-------------------Dcll Module--------------------*
@@ -144,7 +150,7 @@ p_hcd_injected_max  = 200.0 * maximum allowable value for injected power (MW) (`
 dz_divertor   = 0.62 * divertor structure vertical thickness (m)
 
 * Use Wade divertor heat load model
-i_div_heat_load = 2
+i_div_heat_load = 0 * charge au divertor saisie par l utilisateur : le modèle Wade (2) divise par nd_plasma_separatrix_electron = 0 quand i_plasma_pedestal = 0 (SPARC : profils parabolique, sans piédestal)
 
 *------------------Error Handling------------------*
 
@@ -204,7 +210,7 @@ i_shld_primary_heat = 1 * Switch for shield thermal power destiny;
 radius_plasma_core_norm = 0.75 * radius_plasma_core_norm /0;6/ ; normalised radius defining the 'core' region
 f_p_plasma_core_rad_reduction = 0.6 * f_p_plasma_core_rad_reduction /1;0/ ; fraction of radiation from 'core' region that is subtracted from the loss power
 f_nd_impurity_electrons(1) = 1.0
-f_nd_impurity_electrons(2) = 0.0
+f_nd_impurity_electrons(2) = 0.1
 f_nd_impurity_electrons(3) = 0.0
 f_nd_impurity_electrons(4) = 0.0
 f_nd_impurity_electrons(5) = 0.0
@@ -287,10 +293,10 @@ nd_plasma_electrons_vol_avg     = 3.1e+20 * electron density (/m3) (`iteration v
 beta_norm_max   = 3.0 * Troyon-like coefficient for beta scaling calculated
 f_nd_plasma_separatrix_greenwald   = 0.5 * fraction of Greenwald density to set as separatrix density; If `<0`; separatrix
 fkzohm   = 1.02 * Zohm elongation scaling adjustment factor (`i_plasma_geometry=2; 3`)
-f_c_plasma_non_inductive = 0.1 * fraction of the plasma current produced by non-inductive means (`iteration variable 44`)
+f_c_plasma_non_inductive = 0.2 * fraction of the plasma current produced by non-inductive means (`iteration variable 44`)
 ejima_coeff    = 0.3 * Ejima coefficient for resistive startup V-s formula
 hfact    = 1.0 * H factor on energy confinement times; radiation corrected (`iteration variable 10`);
-i_bootstrap_current     = 4 * switch for bootstrap current scaling
+i_bootstrap_current     = 3 * switch for bootstrap current scaling
 i_beta_component   = 1 * switch for beta limit scaling (`constraint equation 24`)
 i_plasma_current = 4 * switch for plasma current scaling to use
 i_density_limit   = 7 * switch for density limit to enforce (`constraint equation 5`)
@@ -382,8 +388,8 @@ ripple_b_tf_plasma_edge_max   = 0.6 * maximum allowable toroidal field ripple am
 t_tf_superconductor_quench   = 17.97282589344206 * fast discharge time for TF coil in event of quench (s) (`iteration variable 56`)
 n_tf_coils     = 16 * Number of TF coils (default = 50 for stellarators); Number of TF coils outer legs for ST
 tftmp    = 4.75 * peak helium coolant temperature in TF coils and PF coils (K)
-dr_tf_nose_case   = 0.2816873221155309 * inboard TF coil case outer (non-plasma side) thickness (m) (`iteration variable 57`)
-dr_tf_wp_with_insulation = 0.5153787768966674 * radial thickness of winding pack (m) (`iteration variable 140`) (issue #514)
+dr_tf_nose_case   = 0.07 * inboard TF coil case outer (non-plasma side) thickness (m) (`iteration variable 57`)
+dr_tf_wp_with_insulation = 0.22 * radial thickness of winding pack (m) (`iteration variable 140`) (issue #514)
 dx_tf_turn_steel = 0.008012110032981922 * TF coil conduit case thickness (m) (`iteration variable 58`)
 dx_tf_wp_insulation   = 0.008 * Thickness of the ground insulation layer surrounding (m)
 temp_cs_superconductor_margin_min = 1.5 * minimum allowable temperature margin ; CS (K)
