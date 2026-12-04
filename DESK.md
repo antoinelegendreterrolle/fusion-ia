@@ -44,20 +44,24 @@ les 5 bornes de la campagne 001, avec une source par explication.
 *Reprise 2 (2026-12-02)* : bornes et limites d'ingénierie (750 MPa, 10 kV, quench, marge CS, Psep/R) sourcées avec Kovari 2016. Restent 6 [à vérifier] de physique (τα/τE ≥ 5, q95 ≥ 3, H = 1,2, `i_density_limit`, PsepBt/qAR ≤ 10, 7200 s) : il faut la partie 1 (Kovari 2014), inaccessible (hôte refusé) — voir D-02.
 *Reprise 1* : la fiche v1 couvre les 12 + 5 avec les définitions PROCESS v3.4.2 (code et doc). Restent les [à vérifier] : raison physique de τα/τE ≥ 5, q95 ≥ 3, H = 1,2, PsepBt/qAR ≤ 10, 7200 s, 750 MPa, modèle de densité actif (`i_density_limit`). Sources visées : Kovari 2014 et 2016 (la doc en ligne ne les donne pas). Supprimer chaque [à vérifier] ou le sourcer.
 
-#### A-02 · Reproduire SPARC en 0D · P1 · ATTENTE CALCUL (campagne 004, relancée le 2026-12-04 après correction de sparc_IN.DAT)
+#### A-02 · Reproduire SPARC en 0D · P1 · VALIDE (2026-12-04, provisoire pour le grand tokamak : voir A-03)
 Construire `references/sparc_IN.DAT` à partir des paramètres publiés (Creely et al., J. Plasma
 Phys. 2020, et les articles associés : R0, a, B0, Ip, κ, δ, puissance de chauffage, densité). Lancer
 PROCESS **en mode évaluation** (géométrie fixée, sans optimisation ; voir
 `ext/PROCESS/examples/data/large_tokamak_eval_IN.DAT`). Comparer Pfus et Q aux valeurs publiées.
 **Validé si** : écart ≤ 15 % sur Pfus et sur Q, ou écart plus grand expliqué terme par terme
 (modèle de confinement, profils…). Tableau de comparaison dans `fiches/sparc_0D.md`.
+*Validation (2026-12-04)* : campagne 004 relancée et analysée (`fiches/sparc_0D.md`, `campagnes/004_sparc_eval/analyse.md`) : Pfus 147,8 MW (+5,6 %) et Q 11,9 (+8,0 %) au point de calage q95 = 3,44 ; limites listées dans la fiche (Ip non versionné → A-02b, campagne 006 en attente de calcul).
 *Reprise 1 (2026-12-04)* : la campagne 004 avait échoué 10/10 (code_1, 3-6 s) : `sparc_IN.DAT` plantait PROCESS pour 6 raisons (voir CIMETIÈRE) ; corrigé, un essai local donne Pfus ≈ 155 MW, 11,14 MW injectés, Ip 8,81 MA à q95 = 3,4 ; campagne relancée (11 configurations). À l'analyse : comparer à Pfus 140 MW, Q 11 = Pfus/(P_RF + P_ohm) (Creely 2020, tableau 2), Ip 8,7 MA ; écrire `fiches/sparc_0D.md` ; signaler que le contournement du courant piloté est artificiel.
 Calcul : ne pas installer PROCESS dans la session. Écrire `references/sparc_IN.DAT`, puis une
 campagne d'une seule configuration dont la base est ce fichier, et la pousser : GitHub Actions
 la calcule. En mode évaluation, PROCESS n'affiche pas « feasible solution » : la colonne
 `faisable` sera False, c'est normal ; lire Pfus et Q dans `resultats.jsonl`.
 
-#### A-03 · Reproduire ITER en 0D · P2 · A FAIRE
+#### A-02b · Versionner Ip, Te, τE, Pohm, Pinj du point de calage SPARC · P3 · ATTENTE CALCUL (campagne 006)
+Les colonnes `Ip_MA`, `Te_keV`, `tauE_s`, `Pohm_MW`, `Pinj_MW` ajoutées à `campagne.py`. À l'analyse de 006 : compléter la limite 1 de `fiches/sparc_0D.md` (Ip ≈ 8,7 MA, τE publié 0,77 s, Pohm 1,7 MW). **Validé si** les valeurs de 006 remplacent les valeurs « déduites » dans la fiche.
+
+#### A-03 · Reproduire ITER en 0D · P2 · A FAIRE · réutiliser les 6 corrections de sparc_IN.DAT (CIMETIÈRE 2026-12-04)
 Même démarche avec le scénario de référence ITER (Q = 10, 500 MW de fusion, 15 MA).
 **Validé si** : même critère que A-02.
 

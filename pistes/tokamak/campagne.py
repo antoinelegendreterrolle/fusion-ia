@@ -67,6 +67,11 @@ GRANDEURS = {
     "pflux_div_heat_load_mw": "q_div_MW_m2",
     "capcost": "capex_MUSD1990",
     "coe": "coe_mUSD_kWh_1990",
+    "plasma_current_MA": "Ip_MA",
+    "temp_plasma_electron_vol_avg_kev": "Te_keV",
+    "t_energy_confinement": "tauE_s",
+    "p_plasma_ohmic_mw": "Pohm_MW",
+    "p_hcd_injected_total_mw": "Pinj_MW",
 }
 
 LIGNE_MFILE = re.compile(r"^(?P<desc>.*?)\s+\((?P<var>[^)]+?)\)_*\s+(?P<val>\S+)")

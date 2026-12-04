@@ -10,7 +10,7 @@
 *   i_div_heat_load = 0 et suppression de icc 81 : sans piedestal (i_plasma_pedestal = 0) la densite a la separatrice vaut 0 (modele Wade et contrainte 81 divisent par 0) ;
 *   epaisseurs TF 0,07 + 0,22 + 0,06 m (avant : 0,28 + 0,52 m, aires negatives) et couverture sortante 0,1 m (avant 0 : chauffage de couverture NaN) ;
 *   courant piloté : SPARC n'en a pas, mais l'ajout de chauffage passe par le bloc de CD de PROCESS, qui divise par 0 si la fraction auxiliaire est nulle.
-*     Contournement ARTIFICIEL : f_c_plasma_non_inductive = 0,2 (> bootstrap Wilson 0,195 ? voir analyse), eta_cd_norm_ecrh = 1,0 (borne haute), i_bootstrap_current = 3 (Wilson ; Sauter donne inf) ;
+*     Contournement ARTIFICIEL : f_c_plasma_non_inductive = 0,2 (fraction auxiliaire = 0,2 - bootstrap > 0 ; voir fiches/sparc_0D.md), eta_cd_norm_ecrh = 1,0 (borne haute), i_bootstrap_current = 3 (Wilson ; Sauter donne inf) ;
 *     la puissance de CD qui en resulte (~0,25 MW) est retranchee de p_hcd_primary_extra_heat_mw (10,85 MW) pour que la puissance injectee totale soit ~11,1 MW.
 * q95 : sert a fixer Ip ; calibre pour Ip = 8,7 MA par la campagne (balayage).
 * Evaluation problem: evaluate models consistently by solving equality constraints only

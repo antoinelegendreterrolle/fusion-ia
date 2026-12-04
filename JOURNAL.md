@@ -97,3 +97,10 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : le test d'exécution complète d'une config manquait avant la poussée de 004 (leçon au CIMETIÈRE). Le contournement du courant piloté (SPARC est inductif) est artificiel, à signaler dans la fiche SPARC.
 - Statut de l'unité : A-02 ATTENTE CALCUL (004 relancée) ; A-05a analysée (003), 005 en attente ; A-05a3 ajoutée (P3).
 - Suite proposée : prochaine exécution : `campagnes_a_analyser.sh` → analyser 004 (fiche `fiches/sparc_0D.md`, A-02) puis 005 ; ensuite A-03 (ITER) en réutilisant les 6 corrections de `sparc_IN.DAT`.
+
+## 2026-12-04 00:40 — [A-02] Campagne 004 relancée, analysée : SPARC reproduit à ±10 % (suite de l'entrée précédente)
+- Tenté : le robot de calcul a rendu la campagne 004 corrigée pendant l'exécution ; analyse immédiate. Campagne 006 (2 configs) ajoutée pour versionner Ip, Te, τE, Pohm, Pinj (colonnes ajoutées à `campagne.py`, testées sur un MFILE local).
+- Résultat : `campagnes/004_sparc_eval/analyse.md`, `fiches/sparc_0D.md`. Au point de calage q95 = 3,44 : Pfus 147,8 MW (+5,6 % vs 140), Q 11,88 (+8,0 % vs 11). Pfus ∝ q95^−3,6 : le test vaut ce que vaut le calage d'Ip (±4 % d'Ip = ±15 % de Pfus). Sensibilités : αT 1,2/1,8 → −15 %/+13 % de Pfus ; H = 0,7 → Q 2,4. 2 configs en code_1 (αn = 0,8 ; q95 = 3,8), cause non capturée.
+- Conclusion : critère de A-02 (≤ 15 %) satisfait ; limites : Ip déduit (pas dans le csv), contournement artificiel du courant piloté, ingénierie non publiée. Pas de désaccord avec la publication → pas de PR.
+- Statut de l'unité : A-02 VALIDE (provisoire pour le grand tokamak) ; A-02b ATTENTE CALCUL (campagne 006).
+- Suite proposée : analyser 005 (R0 libre) et 006 ; A-03 (ITER) avec les corrections de `sparc_IN.DAT` ; V-07 reste à relire.
