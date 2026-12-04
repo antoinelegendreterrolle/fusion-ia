@@ -1,9 +1,9 @@
 # État de l'art de la fusion — fin novembre 2026
 
 > Synthèse préliminaire rédigée le 29/11/2026. Chaque chiffre renvoie à une source
-> (liste complète dans [SOURCES.md](SOURCES.md)). Les éléments marqués **[à vérifier]**
-> viennent de connaissances générales et n'ont pas encore été recoupés avec une source
-> primaire : c'est une des premières tâches du DESK.
+> (liste complète dans [SOURCES.md](SOURCES.md)). Une mention d'incertitude signalerait un
+> élément issu de connaissances générales et non recoupé ; la relecture V-01 (2026-12-04) a
+> sourcé ou corrigé toutes les mentions de ce type (relecture par une autre exécution requise).
 
 ## 1. Le résumé en cinq phrases
 
@@ -33,8 +33,11 @@
   2,6 MJ. LLNL signale aussi une gestion de l'endommagement optique qui limite
   temporairement l'énergie laser.
 - **Limite fondamentale** : le gain mesuré est un gain *cible*. Le gain « à la prise » reste
-  très inférieur à 1, car les lasers de NIF ont un rendement de l'ordre du pourcent
-  **[à vérifier : ~300 MJ électriques par tir]**. Une centrale inertielle demanderait des
+  très inférieur à 1, car les lasers de NIF ont un rendement de l'ordre du pourcent : pour le tir d'ignition, NIF a
+  « tiré environ 300 à 400 mégajoules du réseau électrique »
+  ([LLNL, J.-M. Di Nicola](https://lmf.llnl.gov/news/iaea-webinar-explores-nifs-ignition-energy-gain-breakthroughs)),
+  et, avec des lampes flash, l'installation exige 100 fois plus d'énergie du réseau que
+  d'énergie laser livrée à la cible ([LLNL, S&TR mars 2026](https://str.llnl.gov/str-march-2026/pursuit-higher-power)). Une centrale inertielle demanderait des
   lasers efficaces, des tirs à plusieurs Hz et des cibles bon marché.
 
 ### 2.2 Tokamaks
@@ -46,7 +49,7 @@
 | **BEST** (Chine, Hefei) | Assemblage à plus de la moitié, achèvement fin 2027 | Plasma DT en combustion, Q = 1 à 5, 20 à 200 MW de fusion |
 | **EAST** (Chine) | Opérationnel | Mode H stationnaire de 1066 s (2025) |
 | **WEST** (CEA, France) | Opérationnel | Plasma de 1337 s avec divertor tungstène de grade ITER (2025) |
-| **JET** (UK) | Arrêté fin 2023 | Record d'énergie de fusion **[à vérifier : 69 MJ en 2023]** |
+| **JET** (UK) | Arrêté fin 2023 | Record d'énergie de fusion : 69 MJ sur 5 s (expériences DT d'août à octobre 2023, annoncé le 9/2/2024 ; record précédent 59 MJ en 2021) ([World Nuclear News](https://world-nuclear-news.org/Articles/New-world-record-set-in-JET-s-final-fusion-experim)) |
 
 Points scientifiques récents :
 - **Transition L–H** : des simulations EPFL du premier principe (2026) reproduisent la
@@ -84,14 +87,22 @@ Points scientifiques récents :
 
 ### Veille de décembre 2026 (V-07, 2026-12-01 ; sources secondaires, relecture requise)
 
-Faits issus d'une recherche web (résumés de moteur, pages d'agrégation ; www.ans.org non accessible
-pour lecture directe depuis la session, donc **[à vérifier]** à la source primaire) :
-- IAEA : quatrième édition du *World Fusion Outlook* publiée le 13 novembre 2026, lors d'une réunion du
-  World Fusion Energy Group à Vienne ([ANS](https://www.ans.org/news/article-8577/iaea-publishes-2026-world-fusion-outlook/)) **[à vérifier]**.
+Faits issus d'une recherche web, puis relus le 2026-12-04 par lecture directe des pages ANS (Nuclear Newswire) :
+- IAEA : quatrième édition du *World Fusion Outlook* (128 pages), disponible lors de la 3e réunion du
+  World Fusion Energy Group à Vienne le 12 novembre 2026 (article ANS du 13 novembre : correction de la
+  date « 13 novembre » de la première version, qui était celle de l'article). Chiffres : installations
+  (en service, en construction ou prévues) 134 en 2022 → 174 en 2026 ; 4,5 Md$ de financement nouveau
+  de juillet 2025 à juillet 2026 ; environ 22 Md$ de capital privé engagé
+  ([ANS](https://www.ans.org/news/article-8577/iaea-publishes-2026-world-fusion-outlook/)).
 - DOE : 8,5 M$ pour 28 projets INFUSE (exercice 2026) ([DOE](https://www.energy.gov/node/4861034)).
 - Thea Energy et le MIT : test d'aimants de stellarator au PSFC (6 novembre) ; UK : STEP lance ses
-  premiers grands achats, First Light Fusion annonce une collaboration avec une installation laser britannique (12 novembre) **[à vérifier]**.
-- Allemagne : programme « Milestone » de financement des entreprises de fusion (14 octobre 2026) **[à vérifier]**.
+  premiers grands achats (jusqu'à 115 M£ de contrats de deux ans sur cinq domaines : couverture
+  fertile, cycle du combustible, contrôle-commande, installations d'essai, ingénierie système) ; First Light
+  Fusion collabore avec le Central Laser Facility sur la physique de l'allumage rapide (article ANS du
+  12 novembre : [ANS](https://www.ans.org/news/article-8575/step-begins-major-procurements-first-light-collaborates-with-uk-laser-facility/)).
+- Allemagne : programme « Milestone » de l'agence SPRIND pour le compte du BMFTR, 500 M€ jusqu'en 2029
+  (jusqu'à 2,5 Md€ ensuite), paiements par jalons, dernier jalon = rapport de conception technique
+  d'une centrale de démonstration (14 octobre 2026 : [ANS](https://www.ans.org/news/2026-10-14/article-8485/germany-launches-its-own-fusion-milestone-program/)).
 - General Fusion : résultats du T3 2026 publiés ([MENAFN](https://menafn.com/1111971799/General-Fusion-Reports-Third-Quarter-2026-Results)).
 - Rien trouvé de nouveau ce mois-ci sur SPARC, ITER, NIF, Helion : les chiffres du tableau ci-dessus restent ceux de fin novembre.
 

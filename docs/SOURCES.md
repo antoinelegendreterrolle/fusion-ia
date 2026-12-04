@@ -44,3 +44,14 @@ Consultées le 29/11/2026. Format : thème — source — ce qu'elle établit.
 - Tritium et cycle du combustible (Proxima) — https://www.proximafusion.com/press-news/fueling-our-star-on-earth-the-tritium-challenge-explained
 - TokaMark (benchmark MAST) — https://arxiv.org/abs/2602.10132 ; code : https://github.com/UKAEA-IBM-STFC-Fusion-FMs/tokamark_baseline
 - Agents IA pour la conception de cibles ICF (LLNL, MADA) — https://arxiv.org/abs/2510.17830
+
+## Sources ajoutées par V-01 (2026-12-04)
+- NIF, 300 à 400 MJ du réseau pour le tir d'ignition — https://lmf.llnl.gov/news/iaea-webinar-explores-nifs-ignition-energy-gain-breakthroughs
+- NIF, 100 fois plus d'énergie du réseau que d'énergie laser livrée (S&TR LLNL, mars 2026) — https://str.llnl.gov/str-march-2026/pursuit-higher-power
+- JET, 69 MJ (record, 2023) — https://world-nuclear-news.org/Articles/New-world-record-set-in-JET-s-final-fusion-experim
+- IAEA World Fusion Outlook 2026 (ANS) — https://www.ans.org/news/article-8577/iaea-publishes-2026-world-fusion-outlook/
+- STEP, achats ; First Light × CLF (ANS) — https://www.ans.org/news/article-8575/step-begins-major-procurements-first-light-collaborates-with-uk-laser-facility/
+- Programme allemand Milestone (ANS) — https://www.ans.org/news/2026-10-14/article-8485/germany-launches-its-own-fusion-milestone-program/
+- FESTIM — https://www.osti.gov/pages/biblio/2333073-festim-open-source-code-hydrogen-transport-simulations ; v2.0 : https://arxiv.org/pdf/2509.24760
+- PROCESS (licence MIT) — https://github.com/ukaea/PROCESS
+- Hermes-3 — https://arxiv.org/abs/2303.12131 ; https://github.com/bendudson/hermes-3
