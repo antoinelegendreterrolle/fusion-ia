@@ -1,0 +1,103 @@
+{
+ "base": "references/large_tokamak_IN.DAT",
+ "description": "A-05a, 2e campagne (Nb3Sn). La campagne 003 a montré que la référence n'utilise que 11,9 T de champ crête et que R0 y est bloqué sur la borne basse boundl(3) = 8 m : relâcher le plafond de champ ne pouvait donc rien changer. Question : quand la borne basse de R0 est abaissée à 5 m (R0 libre, objectif i_figure_merit = 1 : minimiser R0), de combien la machine à 400 MWe rétrécit-elle si on relâche le plafond b_tf_inboard_max de 14 à 20 T (série montante), et quelle contrainte l'arrête ? Série descendante (12 → 10 T) pour comparer à 003 avec R0 libre. Le conducteur reste du Nb3Sn (i_tf_sc_mat = 1), donc le résultat à champ élevé est un test du modèle Nb3Sn, pas du HTS (voir A-05a2).",
+ "configs": [
+  {
+   "nom": "ref",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0
+   }
+  },
+  {
+   "nom": "b15",
+   "depart_de": "ref",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "b_tf_inboard_max": 15.0
+   }
+  },
+  {
+   "nom": "b16",
+   "depart_de": "b15",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "b_tf_inboard_max": 16.0
+   }
+  },
+  {
+   "nom": "b17",
+   "depart_de": "b16",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "b_tf_inboard_max": 17.0
+   }
+  },
+  {
+   "nom": "b18",
+   "depart_de": "b17",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "b_tf_inboard_max": 18.0
+   }
+  },
+  {
+   "nom": "b20",
+   "depart_de": "b18",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "b_tf_inboard_max": 20.0
+   }
+  },
+  {
+   "nom": "b12",
+   "depart_de": "ref",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "b_tf_inboard_max": 12.0
+   }
+  },
+  {
+   "nom": "b11_5",
+   "depart_de": "b12",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "b_tf_inboard_max": 11.5
+   }
+  },
+  {
+   "nom": "b11",
+   "depart_de": "b11_5",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "b_tf_inboard_max": 11.0
+   }
+  },
+  {
+   "nom": "b10_5",
+   "depart_de": "b11",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "b_tf_inboard_max": 10.5
+   }
+  },
+  {
+   "nom": "b10",
+   "depart_de": "b10_5",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "b_tf_inboard_max": 10.0
+   }
+  }
+ ]
+}

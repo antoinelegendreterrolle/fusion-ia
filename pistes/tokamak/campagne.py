@@ -174,7 +174,11 @@ def executer(nom: str, in_dat: str, dossier_runs: Path) -> dict:
     duree = round(time.time() - debut, 1)
     mfile = dossier / f"{nom}_MFILE.DAT"
     if not mfile.exists():
-        return {"nom": nom, "statut": statut, "duree_s": duree, "faisable": False}
+        # Diagnostic : dernière ligne utile de la console (erreur d'entrée, exception Python…)
+        cons = dossier / "console.log"
+        lignes = [l.strip() for l in cons.read_text(errors="replace").splitlines() if l.strip()] if cons.exists() else []
+        return {"nom": nom, "statut": statut, "duree_s": duree, "faisable": False,
+                "erreur": (lignes[-1][:300] if lignes else "")}
     res = analyser(mfile)
     res["bornes_atteintes"] = bornes_atteintes(dossier / f"{nom}_OUT.DAT")
     console = (dossier / "console.log").read_text(errors="replace") if (dossier / "console.log").exists() else ""
