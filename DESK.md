@@ -58,7 +58,7 @@ campagne d'une seule configuration dont la base est ce fichier, et la pousser : 
 la calcule. En mode évaluation, PROCESS n'affiche pas « feasible solution » : la colonne
 `faisable` sera False, c'est normal ; lire Pfus et Q dans `resultats.jsonl`.
 
-#### A-02b · Versionner Ip, Te, τE, Pohm, Pinj du point de calage SPARC · P3 · ATTENTE CALCUL (campagne 006)
+#### A-02b · Versionner Ip, Te, τE, Pohm, Pinj du point de calage SPARC · P3 · EN COURS (2026-12-04 08:00)
 Les colonnes `Ip_MA`, `Te_keV`, `tauE_s`, `Pohm_MW`, `Pinj_MW` ajoutées à `campagne.py`. À l'analyse de 006 : compléter la limite 1 de `fiches/sparc_0D.md` (Ip ≈ 8,7 MA, τE publié 0,77 s, Pohm 1,7 MW). **Validé si** les valeurs de 006 remplacent les valeurs « déduites » dans la fiche.
 
 #### A-03 · Reproduire ITER en 0D · P2 · A FAIRE · réutiliser les 6 corrections de sparc_IN.DAT (CIMETIÈRE 2026-12-04)
@@ -68,7 +68,7 @@ Même démarche avec le scénario de référence ITER (Q = 10, 500 MW de fusion,
 #### A-04 · Reproduire ARC en 0D · P3 · A FAIRE · dépend de A-02
 Sorbom et al., Fusion Eng. Des. 2015. Intéressant car c'est une centrale (et non une expérience) à aimants HTS.
 
-#### A-05 · Campagnes de cartographie des verrous · P1 · A FAIRE (A-05a : analyse de 003 faite le 2026-12-04, version Nb3Sn ; ATTENTE CALCUL (campagne 005, R0 libre)) · dépend de A-01
+#### A-05 · Campagnes de cartographie des verrous · P1 · EN COURS (2026-12-04 08:00) (A-05a : analyse de 003 faite le 2026-12-04, version Nb3Sn ; ATTENTE CALCUL (campagne 005, R0 libre)) · dépend de A-01
 Une campagne par question, avec continuation (`depart_de`) depuis la référence. Questions de départ :
 - **A-05a** Champ maximal sur les bobines TF (`b_tf_inboard_max` de 12 à 20 T, pari des aimants HTS) :
   comment la taille et le coût évoluent, quelle contrainte prend le relais ?
