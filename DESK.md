@@ -44,13 +44,14 @@ les 5 bornes de la campagne 001, avec une source par explication.
 *Reprise 2 (2026-12-02)* : bornes et limites d'ingénierie (750 MPa, 10 kV, quench, marge CS, Psep/R) sourcées avec Kovari 2016. Restent 6 [à vérifier] de physique (τα/τE ≥ 5, q95 ≥ 3, H = 1,2, `i_density_limit`, PsepBt/qAR ≤ 10, 7200 s) : il faut la partie 1 (Kovari 2014), inaccessible (hôte refusé) — voir D-02.
 *Reprise 1* : la fiche v1 couvre les 12 + 5 avec les définitions PROCESS v3.4.2 (code et doc). Restent les [à vérifier] : raison physique de τα/τE ≥ 5, q95 ≥ 3, H = 1,2, PsepBt/qAR ≤ 10, 7200 s, 750 MPa, modèle de densité actif (`i_density_limit`). Sources visées : Kovari 2014 et 2016 (la doc en ligne ne les donne pas). Supprimer chaque [à vérifier] ou le sourcer.
 
-#### A-02 · Reproduire SPARC en 0D · P1 · EN COURS (2026-12-04 00:20) (campagne 004 revenue : 10/10 en code_1)
+#### A-02 · Reproduire SPARC en 0D · P1 · ATTENTE CALCUL (campagne 004, relancée le 2026-12-04 après correction de sparc_IN.DAT)
 Construire `references/sparc_IN.DAT` à partir des paramètres publiés (Creely et al., J. Plasma
 Phys. 2020, et les articles associés : R0, a, B0, Ip, κ, δ, puissance de chauffage, densité). Lancer
 PROCESS **en mode évaluation** (géométrie fixée, sans optimisation ; voir
 `ext/PROCESS/examples/data/large_tokamak_eval_IN.DAT`). Comparer Pfus et Q aux valeurs publiées.
 **Validé si** : écart ≤ 15 % sur Pfus et sur Q, ou écart plus grand expliqué terme par terme
 (modèle de confinement, profils…). Tableau de comparaison dans `fiches/sparc_0D.md`.
+*Reprise 1 (2026-12-04)* : la campagne 004 avait échoué 10/10 (code_1, 3-6 s) : `sparc_IN.DAT` plantait PROCESS pour 6 raisons (voir CIMETIÈRE) ; corrigé, un essai local donne Pfus ≈ 155 MW, 11,14 MW injectés, Ip 8,81 MA à q95 = 3,4 ; campagne relancée (11 configurations). À l'analyse : comparer à Pfus 140 MW, Q 11 = Pfus/(P_RF + P_ohm) (Creely 2020, tableau 2), Ip 8,7 MA ; écrire `fiches/sparc_0D.md` ; signaler que le contournement du courant piloté est artificiel.
 Calcul : ne pas installer PROCESS dans la session. Écrire `references/sparc_IN.DAT`, puis une
 campagne d'une seule configuration dont la base est ce fichier, et la pousser : GitHub Actions
 la calcule. En mode évaluation, PROCESS n'affiche pas « feasible solution » : la colonne
@@ -63,10 +64,11 @@ Même démarche avec le scénario de référence ITER (Q = 10, 500 MW de fusion,
 #### A-04 · Reproduire ARC en 0D · P3 · A FAIRE · dépend de A-02
 Sorbom et al., Fusion Eng. Des. 2015. Intéressant car c'est une centrale (et non une expérience) à aimants HTS.
 
-#### A-05 · Campagnes de cartographie des verrous · P1 · A FAIRE (A-05a : EN COURS (2026-12-04 00:20), analyse de la campagne 003, version Nb3Sn) · dépend de A-01
+#### A-05 · Campagnes de cartographie des verrous · P1 · A FAIRE (A-05a : analyse de 003 faite le 2026-12-04, version Nb3Sn ; ATTENTE CALCUL (campagne 005, R0 libre)) · dépend de A-01
 Une campagne par question, avec continuation (`depart_de`) depuis la référence. Questions de départ :
 - **A-05a** Champ maximal sur les bobines TF (`b_tf_inboard_max` de 12 à 20 T, pari des aimants HTS) :
   comment la taille et le coût évoluent, quelle contrainte prend le relais ?
+- **A-05a3** Échecs de 003 sous 4,5 K d'hélium TF (`t4_25` à `t3_5`, code_1 en 5-8 s) : relancer par pas de 0,1 K depuis `t4_5` ; la campagne enregistre maintenant l'erreur (colonne `erreur` du jsonl). Erreur d'entrée/exception ou vraie limite ? Priorité P3.
 - **A-05a2** Version HTS de A-05a : le conducteur REBCO (`i_tf_sc_mat` 6, 8 ou 9) exige d'autres variables d'itération (`icc`/`ixc` non modifiables via `params`) ; le test local `i_tf_sc_mat = 8, tftmp = 20 K` sur la formulation actuelle échoue (code_1, 5,6 s). Il faut une nouvelle référence PROCESS documentée (unité à part, après A-02).
 - **A-05b** Hypothèse de confinement (borne max de `hfact` de 1,0 à 1,4) : combien vaut un meilleur confinement ?
 - **A-05c** Limite de densité et q95 minimal : sensibilité de la machine aux limites de stabilité.

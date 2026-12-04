@@ -87,3 +87,13 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : rien à conclure avant les calculs. Risque : la configuration d'évaluation pourrait encore échouer à l'exécution (TF Nb3Sn à 12 T, bornes ixc) ; alors lire l'ECHEC_CI.
 - Statut de l'unité : A-05 reste A FAIRE (A-05a ATTENTE CALCUL 003 ; A-05a2 ajoutée) ; A-02 ATTENTE CALCUL (campagne 004).
 - Suite proposée : à la prochaine exécution, `bash scripts/campagnes_a_analyser.sh` : analyser 003 puis 004 (comparaison à Pfus 140 MW, Q 11, Ip 8,7 MA, Te 7,3 keV ; fiche `fiches/sparc_0D.md`).
+
+## 2026-12-04 00:15 — [A-02 + A-05a] Campagne 003 analysée, campagne 004 (SPARC) diagnostiquée et relancée
+- Tenté : traiter d'abord les campagnes revenues (`campagnes_a_analyser.sh` : 003 et 004). PROCESS v3.4.2 installé (`bash scripts/setup.sh process`) pour reproduire l'échec de 004. V-07 non reprise (déjà faite le 2026-12-01 ; reste A RELIRE, à relire par une autre exécution que celle du 01/12 : non prise ici car A-02 prioritaire).
+- Résultat :
+  - **003** (`campagnes/003_champ_tf_et_temperature/analyse.md`, provisoire) : la référence n'utilise que 11,9 T de champ crête ; plafond de 12 à 20 T : R0 = 8,000 m, Pfus 2057 MW partout (le plafond n'est pas le verrou) ; sous 12 T, R0 = 9,60 m à 9 T (+20 %) ; hélium TF 4,5 → 6,5 K : Pfus −0,25 %, coût de l'électricité +1,4 % ; 4 configs sous 4,5 K en code_1 (cause inconnue). Limite : R0 est bloqué sur `boundl(3) = 8 m`, donc le gain d'un champ plus élevé n'est pas mesurable ; test local avec la borne à 5 m : R0 = 7,93 m (ref), 7,92 m (15 T) → campagne **005** (R0 libre, 11 configs) poussée.
+  - **004** : les 10 configurations ont échoué en code_1 (3-6 s) : `sparc_IN.DAT` plantait PROCESS pour 6 raisons enchaînées (détail au CIMETIÈRE). Après correction, un essai local (1 config, q95 = 3,4) : Ip 8,81 MA, Te 6,8 keV, Pfus 154,7 MW (+10,5 % vs 140), injection 11,14 MW + Pohm 1,31 MW → Q ≈ 12,4 (publié 11). Provisoire : un seul point local, la comparaison officielle viendra de la campagne relancée. Les anciens résultats sont conservés dans `004_sparc_eval/historique_echec_1/`.
+  - `campagne.py` : les échecs enregistrent maintenant la dernière ligne de la console (`erreur`).
+- Conclusion : le test d'exécution complète d'une config manquait avant la poussée de 004 (leçon au CIMETIÈRE). Le contournement du courant piloté (SPARC est inductif) est artificiel, à signaler dans la fiche SPARC.
+- Statut de l'unité : A-02 ATTENTE CALCUL (004 relancée) ; A-05a analysée (003), 005 en attente ; A-05a3 ajoutée (P3).
+- Suite proposée : prochaine exécution : `campagnes_a_analyser.sh` → analyser 004 (fiche `fiches/sparc_0D.md`, A-02) puis 005 ; ensuite A-03 (ITER) en réutilisant les 6 corrections de `sparc_IN.DAT`.
