@@ -9,7 +9,7 @@ Pfus = 140 MW ; Q = 11 ; Ip = 8,7 MA ; H98y2 = 1 ; ⟨ne⟩ = 3,1·10²⁰ m⁻�
 ## Comparaison
 | Config (campagne 004) | q95 | Ip (MA) | Pfus (MW) | écart vs 140 | Q | écart vs 11 |
 |---|---|---|---|---|---|---|
-| q95_3_44 (**point de calage**) | 3,44 | ≈ 8,7 (déduit, voir limite 1) | 147,8 | **+5,6 %** | 11,88 | **+8,0 %** |
+| q95_3_44 (**point de calage**) | 3,44 | 8,705 (campagne 006) | 147,8 | **+5,6 %** | 11,88 | **+8,0 %** |
 | q95_3_4 | 3,4 | 8,81 (essai local, non versionné) | 154,7 | +10,5 % | 12,43 | +13,0 % |
 | q95_3_6 | 3,6 | — | 122,5 | −12,5 % | 9,86 | −10,4 % |
 | q95_3_2 | 3,2 | — | 192,7 | +37,6 % | 15,37 | +39,7 % |
@@ -33,7 +33,7 @@ Critère du DESK : écart ≤ 15 % sur Pfus et sur Q → **satisfait** (+5,6 % e
 - H = 0,7 donne Q = 2,37. La publication annonce Q > 2 à H = 0,7 (énoncé repris de la description de la campagne 004, écrite après lecture de l'article ; la phrase exacte n'a pas été recopiée : à confirmer en relisant l'article).
 
 ## Limites (à lire avant d'utiliser ce résultat)
-1. **Ip n'est pas dans `resultats.csv`** : 8,81 MA à q95 = 3,4 vient d'un essai local (non versionné, `Plasma current` du MFILE) ; 8,7 MA à q95 = 3,44 est déduit par proportionnalité Ip ∝ 1/q95 (≈ 8,71). À versionner : ajouter Ip aux grandeurs de `campagne.py` (A-02b).
+1. **Ip, τE, Pohm, Pinj versionnés (campagne 006, A-02b)** : à q95 = 3,44, `resultats.csv` de `campagnes/006_sparc_calage/` donne Ip = 8,705 MA (publié 8,7), τE = 0,764 s (0,77), Pinj = 11,12 MW (11,1), Pohm = 1,32 MW (1,7 : −22 %, seul écart notable, 3 % du bilan de puissance), Te moyen = 6,66 keV (valeur publiée non vérifiée). Détail : `campagnes/006_sparc_calage/analyse.md`. À q95 = 3,4 : Ip = 8,808 MA, Pfus = 154,68 MW (identique à 004 et à l'essai local).
 2. **Le calage de q95 (3,44) est un réglage**, pas une prédiction : Ip est imposé par la publication. Le test porte sur la chaîne « loi de confinement IPB98(y,2) (H = 1) + profils + bilan de puissance + réactivité », avec B0, R0, a, κ, δ, ⟨ne⟩, H et puissance de chauffage imposés.
 3. **Contournement artificiel du courant piloté** : SPARC n'a pas de courant piloté, mais PROCESS fait passer l'ajout de chauffage par son bloc de courant piloté, qui divise par zéro si la fraction auxiliaire est nulle. `sparc_IN.DAT` fixe donc `f_c_plasma_non_inductive = 0,2`, `eta_cd_norm_ecrh = 1,0` (borne haute) et `i_bootstrap_current = 3` (Wilson ; Sauter donne `inf`) ; la puissance de CD résultante (≈ 0,25 MW, essai local) est retranchée du chauffage (`p_hcd_primary_extra_heat_mw = 10,85` MW). La puissance injectée totale (≈ 11,14 MW en local) est proche des 11,1 MW publiés ; Pfus/Q du csv donne 12,44 MW (injection + ohmique) contre 12,8 MW publiés (−2,8 %).
 4. **Construction radiale et aimants non publiés** : choix de `sparc_IN.DAT` (TF 0,35 m en Nb3Sn, couverture sortante 0,1 m), sans effet attendu sur Pfus et Q en mode évaluation, mais ces modèles d'ingénierie ne sont pas validés ; contraintes d'ingénierie non lues.

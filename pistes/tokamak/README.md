@@ -56,4 +56,8 @@ python -I pistes/tokamak/campagne.py pistes/tokamak/campagnes/001_continuation_p
 | N° | Question | Statut |
 |---|---|---|
 | 001 | Que sature-t-il quand on passe de 400 à 700 MWe ? | Calculée, analyse préliminaire |
-| 002 | Test de la chaîne GitHub Actions (unité S-01) | En attente du premier calcul sur GitHub |
+| 002 | Test de la chaîne GitHub Actions (unité S-01) | Calculée, validée |
+| 003 | Champ crête TF et température de l'hélium (Nb3Sn) | Calculée, analysée (provisoire) |
+| 004 | SPARC en mode évaluation (A-02) | Calculée, analysée |
+| 005 | Champ crête TF avec R0 libre (14 → 20 T) | Calculée, analysée (provisoire) : plateau à 12,2 T, R0 −0,08 % |
+| 006 | Valeurs de calage SPARC (A-02b) | Calculée, analysée |

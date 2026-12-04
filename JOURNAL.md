@@ -104,3 +104,13 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : critère de A-02 (≤ 15 %) satisfait ; limites : Ip déduit (pas dans le csv), contournement artificiel du courant piloté, ingénierie non publiée. Pas de désaccord avec la publication → pas de PR.
 - Statut de l'unité : A-02 VALIDE (provisoire pour le grand tokamak) ; A-02b ATTENTE CALCUL (campagne 006).
 - Suite proposée : analyser 005 (R0 libre) et 006 ; A-03 (ITER) avec les corrections de `sparc_IN.DAT` ; V-07 reste à relire.
+
+## 2026-12-04 08:30 — [A-05 + A-02b] Campagnes 005 (champ TF, R0 libre) et 006 (valeurs de calage SPARC) analysées
+- Tenté : `campagnes_a_analyser.sh` → 005 et 006 revenues du calcul ; analysées sans rien installer. V-07 non reprise (déjà faite le 2026-12-01 ; reste A RELIRE, sa relecture par une exécution différente n'est pas passée devant ces analyses prioritaires).
+- Résultat :
+  - **005** (`campagnes/005_champ_tf_r0_libre/analyse.md`, provisoire) : 11/11 faisables. Avec R0 libre, relâcher le plafond de 14 à 20 T donne R0 7,926 → 7,920 m (−0,08 %), et rien au-delà de 15 T (B_pk = 12,21 T, Pfus 2143 MW). Ce qui arrête : courant critique, quench (tension, point chaud), boîtier TF, avec `c_tf_turn` à 90 kA et `dx_tf_turn_steel` à 8 mm sur leurs bornes, puis densité, τα/τE, PsepBt/qAR, Paux 200 MW, q95 et hfact. Vers le bas : plafond 10 T → R0 8,748 m (+9,9 % vs 7,960 m à 12 T). Coût de l'électricité minimal à 11 T (518,6 m$/kWh), comme en 003. Les points ≥ 11 T recoupent 003.
+  - **006** (`campagnes/006_sparc_calage/analyse.md`) : q95 = 3,44 → Ip 8,705 MA (publié 8,7), τE 0,764 s (0,77), Pinj 11,12 MW (11,1), Pohm 1,32 MW (1,7, −22 %). Pfus 154,68 MW à q95 = 3,4 : identique à 004 et à l'essai local. Te publié (7,3 keV cité au journal du 03/12) sans source : marqué [à vérifier] dans l'analyse.
+  - Fiche `sparc_0D.md` : limite 1 remplacée par les valeurs versionnées. README de la piste : tableau des campagnes mis à jour.
+- Conclusion : le plafond de champ n'est pas le verrou de la référence Nb3Sn ; c'est le conducteur (ou ses bornes), puis la physique. Le désaccord avec une publication n'existe pas : pas de PR. Pas de résultat surprenant.
+- Statut de l'unité : A-02b VALIDE ; A-05 reste A FAIRE (A-05a analysée ; A-05a4 ajoutée, P2 ; A-05b à A-05d, A-05a2 et A-05a3 restent à faire).
+- Suite proposée : A-05a4 (bornes du conducteur) ; A-03 (ITER) pour valider le grand tokamak ; V-07 à relire par une autre exécution.
