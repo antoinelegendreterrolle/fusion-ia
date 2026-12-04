@@ -69,7 +69,7 @@ Même démarche avec le scénario de référence ITER (Q = 10, 500 MW de fusion,
 #### A-04 · Reproduire ARC en 0D · P3 · A FAIRE · dépend de A-02
 Sorbom et al., Fusion Eng. Des. 2015. Intéressant car c'est une centrale (et non une expérience) à aimants HTS.
 
-#### A-05 · Campagnes de cartographie des verrous · P1 · A FAIRE (A-05a Nb3Sn : analyses de 003 et 005 faites le 2026-12-04, provisoires ; reste A-05a4) · dépend de A-01
+#### A-05 · Campagnes de cartographie des verrous · P1 · EN COURS (2026-12-04 A-05b) (A-05a Nb3Sn : analyses de 003 et 005 faites le 2026-12-04, provisoires ; reste A-05a4) · dépend de A-01
 Une campagne par question, avec continuation (`depart_de`) depuis la référence. Questions de départ :
 - **A-05a** Champ maximal sur les bobines TF (`b_tf_inboard_max` de 12 à 20 T, pari des aimants HTS) :
   comment la taille et le coût évoluent, quelle contrainte prend le relais ?
