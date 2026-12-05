@@ -62,4 +62,5 @@ python -I pistes/tokamak/campagne.py pistes/tokamak/campagnes/001_continuation_p
 | 005 | Champ crête TF avec R0 libre (14 → 20 T) | Calculée, analysée (provisoire) : plateau à 12,2 T, R0 −0,08 % |
 | 006 | Valeurs de calage SPARC (A-02b) | Calculée, analysée |
 | 007 | Facteur de confinement : borne de hfact de 0,8 à 1,5, R0 libre (A-05b) | Analysée le 2026-12-05 (`analyse.md`, provisoire) : 7/11 faisables ; R0 −6,5 % à hfact 1,4 ; ⟨β⟩ arrête à 1,47 |
-| 008 | Bas de plage de hfact (1,2 → 0,8, pas de 0,02 + 3 démarrages à froid) (A-05b2) | Poussée le 2026-12-05, en calcul |
+| 008 | Bas de plage de hfact (1,2 → 0,8, pas de 0,02 + 3 démarrages à froid) (A-05b2) | Analysée le 2026-12-05 (`analyse.md`, provisoire) : 4/18 faisables ; 14 échecs = `hfact` de départ au-dessus de la borne (erreur d'entrée), pas une infaisabilité |
+| 009 | Bas de plage de hfact, départ sous la borne (1,18 → 0,6, + 5 démarrages à froid) (A-05b3) | Poussée le 2026-12-05, en calcul |

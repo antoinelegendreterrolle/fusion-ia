@@ -1,0 +1,238 @@
+{
+ "base": "references/large_tokamak_IN.DAT",
+ "description": "A-05b3 (Nb3Sn, R0 libre). La campagne 008 a échoué à 14 configurations sur 17 en 2,6-5,2 s (code_1) : test local du 2026-12-05 = ValueError de pyvmcon « x is initially in an infeasible region because at least one x is greater than an upper bound » : la valeur de départ de hfact (solution du pas précédent, ou 1,1 de la base) dépassait la nouvelle borne boundu(10). Ce n'était donc pas une infaisabilité. Ici, `hfact` de départ est placé 0,01 (ou 0,02 sous 1,0) sous la nouvelle borne. Question : jusqu'où le grand tokamak reste-t-il faisable quand on baisse la borne de hfact de 1,2 à 0,6 (R0 libre), quelle contrainte casse en premier, et un démarrage à froid donne-t-il le même optimum que la continuation ? Test local d'une config à froid (borne 1,0, départ 0,95) : faisable, R0 = 8,79 m, Pfus = 1641 MW, Q = 21,5, un autre optimum local que la tendance de 007. Réponse provisoire (chaîne non validée sur le grand tokamak, A-03).",
+ "configs": [
+  {
+   "nom": "ref",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0
+   }
+  },
+  {
+   "nom": "c118",
+   "depart_de": "ref",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.18,
+    "hfact": 1.17
+   }
+  },
+  {
+   "nom": "c116",
+   "depart_de": "c118",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.16,
+    "hfact": 1.15
+   }
+  },
+  {
+   "nom": "c114",
+   "depart_de": "c116",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.14,
+    "hfact": 1.13
+   }
+  },
+  {
+   "nom": "c112",
+   "depart_de": "c114",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.12,
+    "hfact": 1.11
+   }
+  },
+  {
+   "nom": "c110",
+   "depart_de": "c112",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.1,
+    "hfact": 1.09
+   }
+  },
+  {
+   "nom": "c108",
+   "depart_de": "c110",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.08,
+    "hfact": 1.07
+   }
+  },
+  {
+   "nom": "c106",
+   "depart_de": "c108",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.06,
+    "hfact": 1.05
+   }
+  },
+  {
+   "nom": "c104",
+   "depart_de": "c106",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.04,
+    "hfact": 1.03
+   }
+  },
+  {
+   "nom": "c102",
+   "depart_de": "c104",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.02,
+    "hfact": 1.01
+   }
+  },
+  {
+   "nom": "c100",
+   "depart_de": "c102",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.0,
+    "hfact": 0.99
+   }
+  },
+  {
+   "nom": "c095",
+   "depart_de": "c100",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.95,
+    "hfact": 0.93
+   }
+  },
+  {
+   "nom": "c090",
+   "depart_de": "c095",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.9,
+    "hfact": 0.88
+   }
+  },
+  {
+   "nom": "c085",
+   "depart_de": "c090",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.85,
+    "hfact": 0.83
+   }
+  },
+  {
+   "nom": "c080",
+   "depart_de": "c085",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.8,
+    "hfact": 0.78
+   }
+  },
+  {
+   "nom": "c075",
+   "depart_de": "c080",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.75,
+    "hfact": 0.73
+   }
+  },
+  {
+   "nom": "c070",
+   "depart_de": "c075",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.7,
+    "hfact": 0.68
+   }
+  },
+  {
+   "nom": "c065",
+   "depart_de": "c070",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.65,
+    "hfact": 0.63
+   }
+  },
+  {
+   "nom": "c060",
+   "depart_de": "c065",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.6,
+    "hfact": 0.58
+   }
+  },
+  {
+   "nom": "froid100",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.0,
+    "hfact": 0.95
+   }
+  },
+  {
+   "nom": "froid090",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.9,
+    "hfact": 0.85
+   }
+  },
+  {
+   "nom": "froid080",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.8,
+    "hfact": 0.75
+   }
+  },
+  {
+   "nom": "froid070",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.7,
+    "hfact": 0.65
+   }
+  },
+  {
+   "nom": "froid060",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.6,
+    "hfact": 0.55
+   }
+  }
+ ]
+}

@@ -188,7 +188,12 @@ def executer(nom: str, in_dat: str, dossier_runs: Path) -> dict:
     res["bornes_atteintes"] = bornes_atteintes(dossier / f"{nom}_OUT.DAT")
     console = (dossier / "console.log").read_text(errors="replace") if (dossier / "console.log").exists() else ""
     res["faisable"] = "found a feasible solution" in console and res["ifail"] == 1
-    return {"nom": nom, "statut": statut, "duree_s": duree, **res}
+    sortie = {"nom": nom, "statut": statut, "duree_s": duree, **res}
+    if statut != "ok":
+        # Un MFILE partiel peut exister même si PROCESS a planté : garder la fin de la console
+        lignes = [l.strip() for l in console.splitlines() if l.strip()]
+        sortie["erreur"] = " | ".join(lignes[-3:])[:400]
+    return sortie
 
 
 def construire_configs(spec: dict) -> list[dict]:

@@ -69,7 +69,7 @@ Même démarche avec le scénario de référence ITER (Q = 10, 500 MW de fusion,
 #### A-04 · Reproduire ARC en 0D · P3 · A FAIRE · dépend de A-02
 Sorbom et al., Fusion Eng. Des. 2015. Intéressant car c'est une centrale (et non une expérience) à aimants HTS.
 
-#### A-05 · Campagnes de cartographie des verrous · P1 · A FAIRE (A-05a Nb3Sn : 003 et 005 analysées ; A-05b : 007 analysée le 2026-12-05, provisoire ; reste A-05a4, A-05b2 en ATTENTE CALCUL (campagne 008), A-05c, A-05d) · dépend de A-01
+#### A-05 · Campagnes de cartographie des verrous · P1 · A FAIRE (A-05a Nb3Sn : 003 et 005 analysées ; A-05b : 007 et 008 analysées, provisoire ; reste A-05a4, A-05b3 en ATTENTE CALCUL (campagne 009), A-05c, A-05d) · dépend de A-01
 Une campagne par question, avec continuation (`depart_de`) depuis la référence. Questions de départ :
 - **A-05a** Champ maximal sur les bobines TF (`b_tf_inboard_max` de 12 à 20 T, pari des aimants HTS) :
   comment la taille et le coût évoluent, quelle contrainte prend le relais ?
@@ -77,7 +77,8 @@ Une campagne par question, avec continuation (`depart_de`) depuis la référence
 - **A-05a3** Échecs de 003 sous 4,5 K d'hélium TF (`t4_25` à `t3_5`, code_1 en 5-8 s) : relancer par pas de 0,1 K depuis `t4_5` ; la campagne enregistre maintenant l'erreur (colonne `erreur` du jsonl). Erreur d'entrée/exception ou vraie limite ? Priorité P3.
 - **A-05a2** Version HTS de A-05a : le conducteur REBCO (`i_tf_sc_mat` 6, 8 ou 9) exige d'autres variables d'itération (`icc`/`ixc` non modifiables via `params`) ; le test local `i_tf_sc_mat = 8, tftmp = 20 K` sur la formulation actuelle échoue (code_1, 5,6 s). Il faut une nouvelle référence PROCESS documentée (unité à part, après A-02).
 - **A-05b** *(campagne 007 analysée le 2026-12-05, provisoire)* Hypothèse de confinement : borne max de `hfact` de 1,1 à 1,5 (réf. 1,2). R0 −6,5 % et coût −7,4 % à 1,4 ; +4,2 % et +5,2 % à 1,1 ; ⟨β⟩ = 6,0 % arrête la série à hfact = 1,472. Échecs en bas de plage (1,15 ; 1,0 ; 0,9 ; 0,8) : voir A-05b2.
-- **A-05b2** *(EN COURS (2026-12-05 02:30) : campagne 008 revenue, analyse en cours)* Bas de plage de `hfact` : pas de 0,02 depuis `ref` et trois démarrages à froid (1,15 ; 1,0 ; 0,8). À l'analyse : où commence l'infaisabilité réelle, quelle contrainte la provoque ; la comparer à l'échec de 007 (départ inadapté ou limite ?). Analyse `campagnes/008_hfact_bas/analyse.md`.
+- **A-05b2** *(VALIDE (2026-12-05) : campagne 008 analysée, provisoire)* Les 14 échecs de 008 (et les 4 de 007) viennent d'un `hfact` de départ au-dessus de la nouvelle borne (erreur d'entrée pyvmcon, essai local), pas d'une infaisabilité : voir `campagnes/008_hfact_bas/analyse.md`. La question « où commence l'infaisabilité réelle » passe à A-05b3.
+- **A-05b3** *(ATTENTE CALCUL (campagne 009, poussée le 2026-12-05))* Bas de plage de `hfact` avec `hfact` de départ placé sous la borne : chaîne de 1,18 à 0,6 depuis `ref` et 5 démarrages à froid (1,0 à 0,6). À l'analyse : où commence l'infaisabilité réelle, quelle contrainte casse en premier, la continuation et le démarrage à froid donnent-ils le même optimum (un essai local à 1,0 donne Pfus 1641 MW, Q 21,5, R0 8,79 m : autre optimum local ?). Analyse `campagnes/009_hfact_bas_continuation/analyse.md`.
 - **A-05c** Limite de densité et q95 minimal : sensibilité de la machine aux limites de stabilité.
 - **A-05d** Puissance électrique visée (déjà commencée avec la campagne 001, de 400 à 700 MWe) : la prolonger
   jusqu'à la perte de faisabilité, et identifier ce qui casse.
