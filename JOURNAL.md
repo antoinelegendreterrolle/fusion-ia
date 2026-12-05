@@ -137,3 +137,14 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : V-01 ne peut pas passer VALIDE tant que ces deux licences ne sont pas relues.
 - Statut de l'unité : V-01 reste A RELIRE (relecture partielle).
 - Suite proposée : relire les deux licences quand l'accès existe ; A-03 (ITER) ; A-05a4 ; analyser 008.
+
+## 2026-12-05 02:15 — [A-05b2 + A-05b3 + A-05a4] Campagne 008 analysée (échecs = erreur d'entrée) ; campagnes 009 et 010 poussées
+- Tenté : `campagnes_a_analyser.sh` → 008 revenue. Analyse, puis diagnostic des 14 échecs : installation de PROCESS v3.4.2 (réussie) pour un essai local de 2 configurations (borne `hfact` 1,0 avec départ 1,1 puis 0,95). V-07 non reprise (déjà faite ce mois-ci, A RELIRE).
+- Résultat :
+  - `campagnes/008_hfact_bas/analyse.md` (provisoire) : 4/18 faisables (ref 7,926 m ; h116 8,053 ; h112 8,188 ; froid_h115 8,086, cohérents avec 007). Les 14 échecs (2,6-5,2 s) suivent une règle exacte : `hfact` de départ > nouvelle borne. Essai local : `ValueError: x is initially in an infeasible region because at least one x is greater than an upper bound` (pyvmcon). Même cause pour les 4 échecs de 007. Donc pas d'infaisabilité démontrée (règle 4).
+  - Essai local hors campagne : borne 1,0, départ 0,95 → faisable, R0 8,792 m, Pfus 1641 MW, Q 21,5, coût 577,6 (149 s) : probablement un autre optimum local que la tendance de 007 (Pfus 2143 MW) ; à vérifier par la campagne 009.
+  - `campagne.py` : la colonne `erreur` est maintenant remplie aussi quand un MFILE partiel existe (elle était vide pour 007/008).
+  - Campagne `009_hfact_bas_continuation` (24 configs : chaîne 1,18 → 0,6 avec `hfact` de départ sous la borne + 5 démarrages à froid) et campagne `010_tf_bornes_conducteur` (17 configs : A-05a4, `c_tf_turn` max et `dx_tf_turn_steel` min à plafond 20 T) poussées ; 010 non testée localement (analyse syntaxique des params seulement, bornes en direction relâchée, donc sans le piège de 008).
+- Conclusion : rien de surprenant côté physique (pas de PR). Leçon de méthode inscrite au CIMETIÈRE : un échec en < 5 s est une erreur d'entrée avant d'être une limite.
+- Statut de l'unité : A-05b2 VALIDE (analyse citée à `resultats.csv`, provisoire) ; A-05b3 ATTENTE CALCUL (009) ; A-05a4 ATTENTE CALCUL (010) ; A-05 reste A FAIRE (A-05c, A-05d).
+- Suite proposée : analyser 009 puis 010 ; A-03 (ITER, réutiliser les 6 corrections de sparc_IN.DAT) ; A-05c/A-05d ; relectures V-01, V-02, V-07.

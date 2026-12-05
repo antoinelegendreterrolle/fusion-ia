@@ -1,0 +1,176 @@
+{
+ "base": "references/large_tokamak_IN.DAT",
+ "description": "A-05a4 (Nb3Sn, R0 libre, plafond de champ TF 20 T). La campagne 005 a montré un plateau à B_pk = 12,2 T (R0 −0,08 % de 14 à 20 T) : vient-il du conducteur ou des bornes de la référence ? Variables bloquées contre leur borne dans la référence : c_tf_turn max 90 kA (boundu(60)) et dx_tf_turn_steel min 8 mm (boundl(58)). Série I : relâcher c_tf_turn max de 100 à 200 kA ; série E : abaisser dx_tf_turn_steel min de 7 à 4 mm ; série IE : les deux (c_tf_turn max 120 kA). Toutes par continuation depuis la solution à plafond 20 T. Ce sont des bornes en direction relâchée (pas de valeur de départ hors borne, leçon de la campagne 008). Réponse provisoire (chaîne non validée sur le grand tokamak, A-03).",
+ "configs": [
+  {
+   "nom": "ref",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "b_tf_inboard_max": 14.0
+   }
+  },
+  {
+   "nom": "b15",
+   "depart_de": "ref",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "b_tf_inboard_max": 15.0
+   }
+  },
+  {
+   "nom": "b20",
+   "depart_de": "b15",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "b_tf_inboard_max": 20.0
+   }
+  },
+  {
+   "nom": "i100",
+   "depart_de": "b20",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 100000.0
+   }
+  },
+  {
+   "nom": "i110",
+   "depart_de": "i100",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 110000.0
+   }
+  },
+  {
+   "nom": "i120",
+   "depart_de": "i110",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 120000.0
+   }
+  },
+  {
+   "nom": "i140",
+   "depart_de": "i120",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 140000.0
+   }
+  },
+  {
+   "nom": "i170",
+   "depart_de": "i140",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 170000.0
+   }
+  },
+  {
+   "nom": "i200",
+   "depart_de": "i170",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0
+   }
+  },
+  {
+   "nom": "e7",
+   "depart_de": "b20",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "b_tf_inboard_max": 20.0,
+    "boundl(58)": 0.007
+   }
+  },
+  {
+   "nom": "e6",
+   "depart_de": "e7",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "b_tf_inboard_max": 20.0,
+    "boundl(58)": 0.006
+   }
+  },
+  {
+   "nom": "e5",
+   "depart_de": "e6",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "b_tf_inboard_max": 20.0,
+    "boundl(58)": 0.005
+   }
+  },
+  {
+   "nom": "e4",
+   "depart_de": "e5",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "b_tf_inboard_max": 20.0,
+    "boundl(58)": 0.004
+   }
+  },
+  {
+   "nom": "ie120_7",
+   "depart_de": "i120",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 120000.0,
+    "boundl(58)": 0.007
+   }
+  },
+  {
+   "nom": "ie120_6",
+   "depart_de": "ie120_7",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 120000.0,
+    "boundl(58)": 0.006
+   }
+  },
+  {
+   "nom": "ie120_5",
+   "depart_de": "ie120_6",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 120000.0,
+    "boundl(58)": 0.005
+   }
+  },
+  {
+   "nom": "ie120_4",
+   "depart_de": "ie120_5",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 120000.0,
+    "boundl(58)": 0.004
+   }
+  }
+ ]
+}
