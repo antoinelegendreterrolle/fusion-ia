@@ -1,0 +1,27 @@
+24 configurations, 4 en parallèle (~90 s chacune sur 1 cœur pour le grand tokamak de référence)
+  ref: ok, faisable=True, 178.8 s, saturées=12
+  froid080: ok, faisable=True, 236.3 s, saturées=11
+  froid070: ok, faisable=True, 117.6 s, saturées=10
+  froid090: ok, faisable=True, 313.1 s, saturées=11
+  froid060: ok, faisable=True, 88.8 s, saturées=11
+  froid100: ok, faisable=True, 346.1 s, saturées=11
+  c118: ok, faisable=True, 15.8 s, saturées=12
+  c116: ok, faisable=True, 15.5 s, saturées=12
+  c114: ok, faisable=True, 15.3 s, saturées=12
+  c112: ok, faisable=True, 18.0 s, saturées=12
+  c110: ok, faisable=True, 17.9 s, saturées=12
+  c108: ok, faisable=True, 15.8 s, saturées=12
+  c106: ok, faisable=True, 16.0 s, saturées=12
+  c104: ok, faisable=True, 16.1 s, saturées=12
+  c102: ok, faisable=True, 15.9 s, saturées=12
+  c100: ok, faisable=True, 25.9 s, saturées=12
+  c095: ok, faisable=True, 18.7 s, saturées=12
+  c090: ok, faisable=True, 18.7 s, saturées=12
+  c085: ok, faisable=True, 18.6 s, saturées=12
+  c080: ok, faisable=True, 28.8 s, saturées=12
+  c075: ok, faisable=True, 18.2 s, saturées=11
+  c070: ok, faisable=True, 18.4 s, saturées=11
+  c065: ok, faisable=True, 18.4 s, saturées=11
+  c060: ok, faisable=True, 18.7 s, saturées=11
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/009_hfact_bas_continuation/resultats.csv
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/009_hfact_bas_continuation/verrous.md
