@@ -1,0 +1,20 @@
+17 configurations, 4 en parallèle (~90 s chacune sur 1 cœur pour le grand tokamak de référence)
+  ref: ok, faisable=True, 79.7 s, saturées=12
+  b15: ok, faisable=True, 12.0 s, saturées=12
+  b20: ok, faisable=True, 10.0 s, saturées=12
+  e7: ok, faisable=True, 13.9 s, saturées=12
+  i100: ok, faisable=True, 14.0 s, saturées=12
+  i110: ok, faisable=True, 14.2 s, saturées=12
+  e6: ok, faisable=True, 16.3 s, saturées=12
+  i120: ok, faisable=True, 14.3 s, saturées=12
+  e5: ok, faisable=True, 16.4 s, saturées=12
+  ie120_7: ok, faisable=True, 16.5 s, saturées=12
+  e4: ok, faisable=True, 21.0 s, saturées=12
+  i140: ok, faisable=True, 22.7 s, saturées=12
+  ie120_6: ok, faisable=True, 16.1 s, saturées=12
+  i170: ok, faisable=True, 18.1 s, saturées=12
+  i200: ok, faisable=True, 16.6 s, saturées=12
+  ie120_5: ok, faisable=True, 16.7 s, saturées=12
+  ie120_4: ok, faisable=True, 10.2 s, saturées=12
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/010_tf_bornes_conducteur/resultats.csv
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/010_tf_bornes_conducteur/verrous.md
