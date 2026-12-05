@@ -1,0 +1,32 @@
+18 configurations, 4 en parallèle (~90 s chacune sur 1 cœur pour le grand tokamak de référence)
+  froid_h80: code_1, faisable=False, 5.0 s, saturées=0
+  froid_h100: code_1, faisable=False, 5.2 s, saturées=0
+  ref: ok, faisable=True, 60.3 s, saturées=12
+  froid_h115: ok, faisable=True, 60.4 s, saturées=12
+  h118: code_1, faisable=False, 3.0 s, saturées=0
+  h116: départ h118 non faisable, démarrage à froid
+  h116: ok, faisable=True, 29.3 s, saturées=12
+  h114: code_1, faisable=False, 2.6 s, saturées=0
+  h112: départ h114 non faisable, démarrage à froid
+  h112: ok, faisable=True, 28.5 s, saturées=12
+  h110: code_1, faisable=False, 2.7 s, saturées=0
+  h108: départ h110 non faisable, démarrage à froid
+  h108: code_1, faisable=False, 2.6 s, saturées=0
+  h106: départ h108 non faisable, démarrage à froid
+  h106: code_1, faisable=False, 2.9 s, saturées=0
+  h104: départ h106 non faisable, démarrage à froid
+  h104: code_1, faisable=False, 2.9 s, saturées=0
+  h102: départ h104 non faisable, démarrage à froid
+  h102: code_1, faisable=False, 2.7 s, saturées=0
+  h100: départ h102 non faisable, démarrage à froid
+  h100: code_1, faisable=False, 2.8 s, saturées=0
+  h95: départ h100 non faisable, démarrage à froid
+  h95: code_1, faisable=False, 2.7 s, saturées=0
+  h90: départ h95 non faisable, démarrage à froid
+  h90: code_1, faisable=False, 2.8 s, saturées=0
+  h85: départ h90 non faisable, démarrage à froid
+  h85: code_1, faisable=False, 2.7 s, saturées=0
+  h80: départ h85 non faisable, démarrage à froid
+  h80: code_1, faisable=False, 2.8 s, saturées=0
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/008_hfact_bas/resultats.csv
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/008_hfact_bas/verrous.md
