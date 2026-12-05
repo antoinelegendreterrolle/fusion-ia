@@ -130,3 +130,10 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : le confinement est un levier de même ordre que le champ vers le bas, mais saturé par β vers le haut. Aucun désaccord avec une publication : pas de PR.
 - Statut de l'unité : A-05b VALIDE (analyse, chaque affirmation citée à `resultats.csv`/`jsonl`) ; A-05b2 ATTENTE CALCUL (campagne 008) ; A-05 reste A FAIRE (A-05a4, A-05c, A-05d).
 - Suite proposée : analyser 008 ; A-03 (ITER) pour lever le « provisoire » ; A-05a4 ; relectures V-01, V-02, V-07.
+
+## 2026-12-05 00:50 — [V-01] Relecture partielle des sources ajoutées
+- Tenté : rouvrir chaque lien ajouté par V-01 (SOURCES.md) et revérifier le chiffre, sans rien installer.
+- Résultat : confirmés à la source : NIF 300 à 400 MJ du réseau (LLNL) et facteur 100 (S&TR mars 2026) ; JET 69 MJ sur 5 s, record précédent 59 MJ, annonce du 9/2/2024, août-octobre 2023 (WNN) ; WFO : réunion du 12/11, 128 pages, 134 → 174 installations, 4,5 Md$, environ 22 Md$ (ANS, article du 13/11) ; STEP jusqu'à 115 M£, contrats de deux ans, cinq domaines, First Light × Central Laser Facility, allumage rapide (ANS 12/11) ; Milestone : SPRIND/BMFTR, 500 M€ jusqu'à 2029, jusqu'à 2,5 Md€ après, dernier jalon = rapport de conception technique (ANS 14/10) ; Hermes-3 : GPL-3, simulations 1D de divertor (arXiv 2303.12131). **Non relues** : licence Apache-2.0 de FESTIM (www.osti.gov ne se résout pas ; l'arXiv 2509.24760 la mentionne pas) et licence MIT de PROCESS (le dépôt ukaea/PROCESS est hors du périmètre GitHub de la session ; la doc ne la donne pas). Remises en [à vérifier] dans `docs/VERROUS.md` ; domaines ajoutés à `docs/domaines_a_autoriser.md`.
+- Conclusion : V-01 ne peut pas passer VALIDE tant que ces deux licences ne sont pas relues.
+- Statut de l'unité : V-01 reste A RELIRE (relecture partielle).
+- Suite proposée : relire les deux licences quand l'accès existe ; A-03 (ITER) ; A-05a4 ; analyser 008.
