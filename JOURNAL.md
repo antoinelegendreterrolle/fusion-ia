@@ -123,3 +123,10 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : rien de surprenant, pas de PR.
 - Statut de l'unité : A-05 ATTENTE CALCUL (campagne 007) ; V-01 A RELIRE.
 - Suite proposée : analyser 007 ; A-03 (ITER) ; relecture de V-01, V-07 et V-02 par une autre exécution.
+
+## 2026-12-05 00:15 — [A-05b + A-05b2] Campagne 007 (confinement) analysée ; campagne 008 poussée
+- Tenté : `campagnes_a_analyser.sh` → 007 revenue du calcul ; analyse sans rien installer. Les échecs du bas de plage justifient une nouvelle campagne (règle 4). V-07 non reprise (déjà faite ce mois-ci, reste A RELIRE).
+- Résultat : `campagnes/007_confinement_hfact/analyse.md` (provisoire). 7/11 faisables. R0 7,926 m (hfact 1,2) → 7,412 m à 1,4 (−6,5 %), coût 565,1 → 523,2 m$/kWh (−7,4 %) ; à 1,1 R0 8,260 m (+4,2 %), coût 594,4 (+5,2 %). Rendements décroissants (−4,0 % de R0 par +0,1 vers 1,15, −2,9 % vers 1,35). Avec borne 1,5 : hfact = 1,472 (borne non atteinte), ⟨β⟩ = 6,00 % saturée : la limite de β prend le relais. Échecs `h1_15`, `h1_0`, `h0_9`, `h0_8` : code_1 en < 5 s, alors que `h1_1` converge à froid : pas une infaisabilité démontrée → CIMETIÈRE + campagne `008_hfact_bas` (18 configs, pas de 0,02 depuis ref, 3 démarrages à froid).
+- Conclusion : le confinement est un levier de même ordre que le champ vers le bas, mais saturé par β vers le haut. Aucun désaccord avec une publication : pas de PR.
+- Statut de l'unité : A-05b VALIDE (analyse, chaque affirmation citée à `resultats.csv`/`jsonl`) ; A-05b2 ATTENTE CALCUL (campagne 008) ; A-05 reste A FAIRE (A-05a4, A-05c, A-05d).
+- Suite proposée : analyser 008 ; A-03 (ITER) pour lever le « provisoire » ; A-05a4 ; relectures V-01, V-02, V-07.

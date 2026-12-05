@@ -1,0 +1,163 @@
+{
+ "base": "references/large_tokamak_IN.DAT",
+ "description": "A-05b2 (Nb3Sn, R0 libre). La campagne 007 a échoué en 4,8 s (code_1) à hfact max = 1,15, 1,0, 0,9 et 0,8, alors que 1,1 converge (démarrage à froid) : probablement un point de départ inadapté (pas de 0,05 depuis ref), pas une infaisabilité. Question : jusqu'où le grand tokamak reste-t-il faisable quand on baisse la borne de hfact de 1,2 à 0,8 ? Une chaîne de continuation par pas de 0,02 (puis 0,05 sous 1,0) depuis ref, et trois démarrages à froid (1,15 ; 1,0 ; 0,8) pour séparer échec de départ et échec réel. Réponse provisoire (chaîne non validée sur le grand tokamak, A-03).",
+ "configs": [
+  {
+   "nom": "ref",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0
+   }
+  },
+  {
+   "nom": "h118",
+   "depart_de": "ref",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.18
+   }
+  },
+  {
+   "nom": "h116",
+   "depart_de": "h118",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.16
+   }
+  },
+  {
+   "nom": "h114",
+   "depart_de": "h116",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.14
+   }
+  },
+  {
+   "nom": "h112",
+   "depart_de": "h114",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.12
+   }
+  },
+  {
+   "nom": "h110",
+   "depart_de": "h112",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.1
+   }
+  },
+  {
+   "nom": "h108",
+   "depart_de": "h110",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.08
+   }
+  },
+  {
+   "nom": "h106",
+   "depart_de": "h108",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.06
+   }
+  },
+  {
+   "nom": "h104",
+   "depart_de": "h106",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.04
+   }
+  },
+  {
+   "nom": "h102",
+   "depart_de": "h104",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.02
+   }
+  },
+  {
+   "nom": "h100",
+   "depart_de": "h102",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.0
+   }
+  },
+  {
+   "nom": "h95",
+   "depart_de": "h100",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.95
+   }
+  },
+  {
+   "nom": "h90",
+   "depart_de": "h95",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.9
+   }
+  },
+  {
+   "nom": "h85",
+   "depart_de": "h90",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.85
+   }
+  },
+  {
+   "nom": "h80",
+   "depart_de": "h85",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.8
+   }
+  },
+  {
+   "nom": "froid_h115",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.15
+   }
+  },
+  {
+   "nom": "froid_h100",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.0
+   }
+  },
+  {
+   "nom": "froid_h80",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.8
+   }
+  }
+ ]
+}
