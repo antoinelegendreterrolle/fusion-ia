@@ -1,0 +1,201 @@
+{
+ "base": "references/large_tokamak_IN.DAT",
+ "description": "A-05d suite (grand tokamak PROCESS, R0 libre, provisoire : chaîne non validée sur ITER, A-03). La campagne 011 est faisable de 100 à 900 MWe et échoue à 1000 MWe (ifail 5, un seul pas de +100 MWe depuis p900, règle 4) ; p1100 et au-delà sont des non-informations (départ à froid rejeté, valeurs de l'entrée). Questions : (1) où la faisabilité se perd-elle réellement quand on avance par pas de 25 MWe depuis p900 (f925 à f1075), et quelle contrainte casse en premier ? (2) un démarrage à froid à 1000 MWe (froid1000) donne-t-il un autre résultat que la continuation ? (3) la branche à faible puissance injectée (Pinj 79-84 MW, Q 34) vue à 800-900 MWe en 011 existe-t-elle à plus basse puissance : remontée b800 à b400 depuis p900 (par pas de 100 MWe), comparée à la branche à Pinj = 200 MW de 011 (p400 à p700), avec démarrages à froid à 600 et 900 MWe comme contrôles ? (4) f1000_q25 : à 1000 MWe, abaisser la borne basse de q95 (3,0 → 2,5, borne relâchée) lève-t-il l'infaisabilité (diagnostic de la contrainte PsepBt/qAR, la plus violée à p1000 en 011) ? La chaîne p400 à p900 refait 011 (contrôle : mêmes valeurs à 0,1 % près). Toutes les bornes sont modifiées en direction relâchée (leçon de la campagne 008).",
+ "configs": [
+  {
+   "nom": "p400",
+   "params": {
+    "p_plant_electric_net_required_mw": 400,
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0
+   }
+  },
+  {
+   "nom": "p500",
+   "params": {
+    "p_plant_electric_net_required_mw": 500,
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "p400"
+  },
+  {
+   "nom": "p600",
+   "params": {
+    "p_plant_electric_net_required_mw": 600,
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "p500"
+  },
+  {
+   "nom": "p700",
+   "params": {
+    "p_plant_electric_net_required_mw": 700,
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "p600"
+  },
+  {
+   "nom": "p800",
+   "params": {
+    "p_plant_electric_net_required_mw": 800,
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "p700"
+  },
+  {
+   "nom": "p900",
+   "params": {
+    "p_plant_electric_net_required_mw": 900,
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "p800"
+  },
+  {
+   "nom": "f925",
+   "params": {
+    "p_plant_electric_net_required_mw": 925,
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "p900"
+  },
+  {
+   "nom": "f950",
+   "params": {
+    "p_plant_electric_net_required_mw": 950,
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "f925"
+  },
+  {
+   "nom": "f975",
+   "params": {
+    "p_plant_electric_net_required_mw": 975,
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "f950"
+  },
+  {
+   "nom": "f1000",
+   "params": {
+    "p_plant_electric_net_required_mw": 1000,
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "f975"
+  },
+  {
+   "nom": "f1025",
+   "params": {
+    "p_plant_electric_net_required_mw": 1025,
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "f1000"
+  },
+  {
+   "nom": "f1050",
+   "params": {
+    "p_plant_electric_net_required_mw": 1050,
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "f1025"
+  },
+  {
+   "nom": "f1075",
+   "params": {
+    "p_plant_electric_net_required_mw": 1075,
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "f1050"
+  },
+  {
+   "nom": "b800",
+   "params": {
+    "p_plant_electric_net_required_mw": 800,
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "p900"
+  },
+  {
+   "nom": "b700",
+   "params": {
+    "p_plant_electric_net_required_mw": 700,
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "b800"
+  },
+  {
+   "nom": "b600",
+   "params": {
+    "p_plant_electric_net_required_mw": 600,
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "b700"
+  },
+  {
+   "nom": "b500",
+   "params": {
+    "p_plant_electric_net_required_mw": 500,
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "b600"
+  },
+  {
+   "nom": "b400",
+   "params": {
+    "p_plant_electric_net_required_mw": 400,
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "b500"
+  },
+  {
+   "nom": "froid600",
+   "params": {
+    "p_plant_electric_net_required_mw": 600,
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0
+   }
+  },
+  {
+   "nom": "froid900",
+   "params": {
+    "p_plant_electric_net_required_mw": 900,
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0
+   }
+  },
+  {
+   "nom": "froid1000",
+   "params": {
+    "p_plant_electric_net_required_mw": 1000,
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0
+   }
+  },
+  {
+   "nom": "f1000_q25",
+   "params": {
+    "p_plant_electric_net_required_mw": 1000,
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundl(18)": 2.5
+   },
+   "depart_de": "f975"
+  }
+ ]
+}
