@@ -1,0 +1,62 @@
+39 configurations, 4 en parallèle (~90 s chacune sur 1 cœur pour le grand tokamak de référence)
+  p400: ok, faisable=True, 106.5 s, saturées=12
+  L500: ok, faisable=True, 24.3 s, saturées=12
+  p500: ok, faisable=True, 25.9 s, saturées=12
+  d350: ok, faisable=True, 32.6 s, saturées=12
+  d300: ok, faisable=True, 24.0 s, saturées=12
+  p600: ok, faisable=True, 37.9 s, saturées=12
+  L600: ok, faisable=True, 38.1 s, saturées=12
+  p700: ok, faisable=True, 30.0 s, saturées=12
+  d250: ok, faisable=True, 34.4 s, saturées=12
+  L700: ok, faisable=True, 42.7 s, saturées=12
+  d200: ok, faisable=True, 24.7 s, saturées=12
+  p800: ok, faisable=True, 689.7 s, saturées=11
+  L800: ok, faisable=True, 690.4 s, saturées=11
+  p900: ok, faisable=True, 33.1 s, saturées=11
+  d150: ok, faisable=True, 36.6 s, saturées=11
+  L900: ok, faisable=True, 44.8 s, saturées=11
+  L1000: ok, faisable=False, 25.0 s, saturées=4
+  d100: ok, faisable=True, 33.2 s, saturées=11
+  p1000: ok, faisable=False, 34.3 s, saturées=4
+  p1100: départ p1000 non faisable, démarrage à froid
+  L1100: départ L1000 non faisable, démarrage à froid
+  p1100: ok, faisable=False, 12.5 s, saturées=0
+  L1100: ok, faisable=False, 12.8 s, saturées=0
+  p1200: départ p1100 non faisable, démarrage à froid
+  L1200: départ L1100 non faisable, démarrage à froid
+  L1200: ok, faisable=False, 12.5 s, saturées=0
+  p1200: ok, faisable=False, 12.5 s, saturées=0
+  p1300: départ p1200 non faisable, démarrage à froid
+  L1300: départ L1200 non faisable, démarrage à froid
+  p1300: ok, faisable=False, 12.4 s, saturées=0
+  L1300: ok, faisable=False, 12.4 s, saturées=0
+  p1400: départ p1300 non faisable, démarrage à froid
+  L1400: départ L1300 non faisable, démarrage à froid
+  L1400: ok, faisable=False, 12.3 s, saturées=0
+  p1400: ok, faisable=False, 12.4 s, saturées=0
+  p1500: départ p1400 non faisable, démarrage à froid
+  L1500: départ L1400 non faisable, démarrage à froid
+  p1500: ok, faisable=False, 12.4 s, saturées=0
+  L1500: ok, faisable=False, 12.4 s, saturées=0
+  p1600: départ p1500 non faisable, démarrage à froid
+  L1600: départ L1500 non faisable, démarrage à froid
+  L1600: ok, faisable=False, 12.4 s, saturées=0
+  p1600: ok, faisable=False, 12.9 s, saturées=0
+  p1700: départ p1600 non faisable, démarrage à froid
+  L1700: départ L1600 non faisable, démarrage à froid
+  L1700: ok, faisable=False, 11.9 s, saturées=0
+  p1700: ok, faisable=False, 12.0 s, saturées=0
+  p1800: départ p1700 non faisable, démarrage à froid
+  L1800: départ L1700 non faisable, démarrage à froid
+  L1800: ok, faisable=False, 11.9 s, saturées=0
+  p1800: ok, faisable=False, 12.0 s, saturées=0
+  p1900: départ p1800 non faisable, démarrage à froid
+  L1900: départ L1800 non faisable, démarrage à froid
+  L1900: ok, faisable=False, 12.3 s, saturées=0
+  p1900: ok, faisable=False, 12.4 s, saturées=0
+  p2000: départ p1900 non faisable, démarrage à froid
+  L2000: départ L1900 non faisable, démarrage à froid
+  p2000: ok, faisable=False, 12.4 s, saturées=0
+  L2000: ok, faisable=False, 12.5 s, saturées=0
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/011_puissance_electrique/resultats.csv
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/011_puissance_electrique/verrous.md
