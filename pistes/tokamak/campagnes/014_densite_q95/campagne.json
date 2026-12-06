@@ -1,0 +1,116 @@
+{
+ "base": "references/large_tokamak_IN.DAT",
+ "description": "A-05c (grand tokamak PROCESS, R0 libre, provisoire : chaîne non validée sur ITER, A-03 ; voir 012). Sensibilité de la machine aux limites de stabilité. Série q : borne basse de q95 (boundl(18), 3,0 dans la référence) abaissée à 2,75, 2,5, 2,25, 2,0 par continuation depuis ref ; borne relâchée, mais q95 < 3 sort du domaine habituel (limite de kink) : la série mesure le gain en R0 et la contrainte qui prend le relais, pas une machine réaliste. Séries dnh / dnb : facteur d'échelle de la limite de densité de la contrainte 5 (`f_nd_plasma_electron_limit_max`, défaut PROCESS 1,0 : doc UKAEA, constraint_variables ; absent de large_tokamak_IN.DAT, donc `ref` = 1,0), relevé (1,1 ; 1,2 ; 1,4 ; 1,6 ; 2,0) puis abaissé (0,9 ; 0,8 ; 0,7 ; 0,6), chaînes par continuation depuis ref. Questions : de combien R0 et le coût varient-ils quand on relâche chacune de ces limites, quelle contrainte prend le relais, et où la machine devient-elle infaisable vers le bas (règle 4 : pas de conclusion d'infaisabilité sans les pas fins déjà prévus ici) ? Contrôle : les configurations sont des chaînes depuis `ref` ; si dnh1_1 est identique à ref, la contrainte de densité n'est pas saturée (ou le paramètre n'est pas pris en compte) : à diagnostiquer avant toute interprétation. La valeur de départ de ne n'est pas une borne de variable : abaisser le facteur ne crée pas l'erreur d'entrée de 008.",
+ "configs": [
+  {
+   "nom": "ref",
+   "params": {
+    "boundl(3)": 5.0
+   }
+  },
+  {
+   "nom": "q2_75",
+   "params": {
+    "boundl(18)": 2.75,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "ref"
+  },
+  {
+   "nom": "q2_5",
+   "params": {
+    "boundl(18)": 2.5,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "q2_75"
+  },
+  {
+   "nom": "q2_25",
+   "params": {
+    "boundl(18)": 2.25,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "q2_5"
+  },
+  {
+   "nom": "q2_0",
+   "params": {
+    "boundl(18)": 2.0,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "q2_25"
+  },
+  {
+   "nom": "dnh1_1",
+   "params": {
+    "f_nd_plasma_electron_limit_max": 1.1,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "ref"
+  },
+  {
+   "nom": "dnh1_2",
+   "params": {
+    "f_nd_plasma_electron_limit_max": 1.2,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "dnh1_1"
+  },
+  {
+   "nom": "dnh1_4",
+   "params": {
+    "f_nd_plasma_electron_limit_max": 1.4,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "dnh1_2"
+  },
+  {
+   "nom": "dnh1_6",
+   "params": {
+    "f_nd_plasma_electron_limit_max": 1.6,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "dnh1_4"
+  },
+  {
+   "nom": "dnh2_0",
+   "params": {
+    "f_nd_plasma_electron_limit_max": 2.0,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "dnh1_6"
+  },
+  {
+   "nom": "dnb0_9",
+   "params": {
+    "f_nd_plasma_electron_limit_max": 0.9,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "ref"
+  },
+  {
+   "nom": "dnb0_8",
+   "params": {
+    "f_nd_plasma_electron_limit_max": 0.8,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "dnb0_9"
+  },
+  {
+   "nom": "dnb0_7",
+   "params": {
+    "f_nd_plasma_electron_limit_max": 0.7,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "dnb0_8"
+  },
+  {
+   "nom": "dnb0_6",
+   "params": {
+    "f_nd_plasma_electron_limit_max": 0.6,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "dnb0_7"
+  }
+ ]
+}
