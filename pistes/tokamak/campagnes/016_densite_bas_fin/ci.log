@@ -1,0 +1,27 @@
+16 configurations, 4 en parallèle (~90 s chacune sur 1 cœur pour le grand tokamak de référence)
+  ref: ok, faisable=True, 37.2 s, saturées=12
+  dnb0_95: ok, faisable=True, 11.3 s, saturées=12
+  dnb0_90: ok, faisable=True, 15.2 s, saturées=12
+  dnb080_ne: ok, faisable=False, 8.6 s, saturées=6
+  dnb088: ok, faisable=True, 399.4 s, saturées=12
+  dnb070_ne: départ dnb080_ne non faisable, démarrage à froid
+  dnb070_ne: ok, faisable=False, 8.5 s, saturées=0
+  dnb086: ok, faisable=True, 73.7 s, saturées=12
+  dnb060_ne: départ dnb070_ne non faisable, démarrage à froid
+  dnb060_ne: code_1, faisable=False, 4.1 s, saturées=0
+  dnb084: ok, faisable=True, 117.3 s, saturées=12
+  dnb082: ok, faisable=False, 8.7 s, saturées=9
+  dnb080: départ dnb082 non faisable, démarrage à froid
+  dnb080: ok, faisable=False, 8.3 s, saturées=0
+  dnb078: départ dnb080 non faisable, démarrage à froid
+  dnb078: ok, faisable=False, 8.3 s, saturées=0
+  dnb076: départ dnb078 non faisable, démarrage à froid
+  dnb076: ok, faisable=False, 8.4 s, saturées=0
+  dnb074: départ dnb076 non faisable, démarrage à froid
+  dnb074: ok, faisable=False, 8.3 s, saturées=0
+  dnb072: départ dnb074 non faisable, démarrage à froid
+  dnb072: ok, faisable=False, 8.2 s, saturées=0
+  dnb070: départ dnb072 non faisable, démarrage à froid
+  dnb070: ok, faisable=False, 8.3 s, saturées=0
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/016_densite_bas_fin/resultats.csv
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/016_densite_bas_fin/verrous.md
