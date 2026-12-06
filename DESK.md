@@ -62,7 +62,7 @@ la calcule. En mode évaluation, PROCESS n'affiche pas « feasible solution » :
 *Validation (2026-12-04)* : campagne 006 analysée ; Ip 8,705 MA, τE 0,764 s, Pinj 11,12 MW, Pohm 1,32 MW (−22 % vs 1,7) ; fiche mise à jour (limite 1 levée) ; Te publié à vérifier.
 Les colonnes `Ip_MA`, `Te_keV`, `tauE_s`, `Pohm_MW`, `Pinj_MW` ajoutées à `campagne.py`. À l'analyse de 006 : compléter la limite 1 de `fiches/sparc_0D.md` (Ip ≈ 8,7 MA, τE publié 0,77 s, Pohm 1,7 MW). **Validé si** les valeurs de 006 remplacent les valeurs « déduites » dans la fiche.
 
-#### A-03 · Reproduire ITER en 0D · P2 · A FAIRE · réutiliser les 6 corrections de sparc_IN.DAT (CIMETIÈRE 2026-12-04)
+#### A-03 · Reproduire ITER en 0D · P2 · EN COURS (2026-12-06 00:40) · réutiliser les 6 corrections de sparc_IN.DAT (CIMETIÈRE 2026-12-04)
 Même démarche avec le scénario de référence ITER (Q = 10, 500 MW de fusion, 15 MA).
 **Validé si** : même critère que A-02.
 
