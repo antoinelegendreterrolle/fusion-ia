@@ -1,0 +1,23 @@
+20 configurations, 4 en parallèle (~90 s chacune sur 1 cœur pour le grand tokamak de référence)
+  ref: ok, faisable=True, 90.5 s, saturées=0
+  q95_2_9: ok, faisable=True, 90.5 s, saturées=0
+  q95_3_0: ok, faisable=True, 90.6 s, saturées=0
+  q95_2_8: ok, faisable=True, 90.7 s, saturées=0
+  chauf40: ok, faisable=True, 11.3 s, saturées=0
+  chauf73: ok, faisable=True, 11.5 s, saturées=0
+  alphan_0_3: ok, faisable=True, 11.6 s, saturées=0
+  alphan_0_5: ok, faisable=True, 11.6 s, saturées=0
+  alphat_1_5: ok, faisable=True, 11.5 s, saturées=0
+  ne_0_9e20: ok, faisable=True, 11.5 s, saturées=0
+  alphat_2_0: ok, faisable=True, 11.6 s, saturées=0
+  ne_1_1e20: ok, faisable=True, 11.5 s, saturées=0
+  he_0_10: ok, faisable=True, 11.6 s, saturées=0
+  imp6_0_02: ok, faisable=True, 11.3 s, saturées=0
+  W_5e-5: ok, faisable=True, 11.3 s, saturées=0
+  imp6_0_01: ok, faisable=True, 11.5 s, saturées=0
+  hf_0_95: ok, faisable=True, 12.0 s, saturées=0
+  hf_0_9: ok, faisable=True, 11.7 s, saturées=0
+  hf_0_85: ok, faisable=True, 11.6 s, saturées=0
+  hf_0_8: ok, faisable=True, 11.7 s, saturées=0
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/012_iter_eval/resultats.csv
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/012_iter_eval/verrous.md
