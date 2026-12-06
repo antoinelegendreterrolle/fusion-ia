@@ -1,0 +1,135 @@
+{
+ "base": "references/large_tokamak_IN.DAT",
+ "description": "A-05c2 (grand tokamak PROCESS, R0 libre, provisoire : chaîne non validée sur ITER, A-03). La campagne 014 est faisable à un facteur de limite de densité de 0,9 (R0 8,341 m, +5,2 %, nₑ 7,67e19) ; à 0,8, un seul pas de -0,1 donne ifail 5 en 10,6 s avec le point de départ inchangé et la densité violée de -0,125 (le solveur n'a pas bougé) ; 0,7 et 0,6 sont des non-informations. Questions : (1) en descendant par pas de 0,02 depuis 0,9 (dnb088 à dnb070), où commence réellement l'infaisabilité et quelle contrainte casse en premier ? (2) un échec à 0,8 vient-il du point de départ ? dnb080_ne repart de dnb0_90 avec la densité de départ `nd_plasma_electrons_vol_avg` abaissée sous la nouvelle limite (6,5e19 ; la valeur de départ des params prime sur la solution de continuation, leçon de 008), puis dnb070_ne (5,6e19) et dnb060_ne (4,8e19). Contrôle : ref et dnb0_90 doivent redonner 014 (R0 7,926 m et 8,341 m à 0,1 % près). Règle 4 : pas de conclusion d'infaisabilité sans les pas fins ni l'essai à densité de départ abaissée.",
+ "configs": [
+  {
+   "nom": "ref",
+   "params": {
+    "boundl(3)": 5.0
+   }
+  },
+  {
+   "nom": "dnb0_95",
+   "params": {
+    "f_nd_plasma_electron_limit_max": 0.95,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "ref"
+  },
+  {
+   "nom": "dnb0_90",
+   "params": {
+    "f_nd_plasma_electron_limit_max": 0.9,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "dnb0_95"
+  },
+  {
+   "nom": "dnb088",
+   "params": {
+    "f_nd_plasma_electron_limit_max": 0.88,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "dnb0_90"
+  },
+  {
+   "nom": "dnb086",
+   "params": {
+    "f_nd_plasma_electron_limit_max": 0.86,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "dnb088"
+  },
+  {
+   "nom": "dnb084",
+   "params": {
+    "f_nd_plasma_electron_limit_max": 0.84,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "dnb086"
+  },
+  {
+   "nom": "dnb082",
+   "params": {
+    "f_nd_plasma_electron_limit_max": 0.82,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "dnb084"
+  },
+  {
+   "nom": "dnb080",
+   "params": {
+    "f_nd_plasma_electron_limit_max": 0.8,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "dnb082"
+  },
+  {
+   "nom": "dnb078",
+   "params": {
+    "f_nd_plasma_electron_limit_max": 0.78,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "dnb080"
+  },
+  {
+   "nom": "dnb076",
+   "params": {
+    "f_nd_plasma_electron_limit_max": 0.76,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "dnb078"
+  },
+  {
+   "nom": "dnb074",
+   "params": {
+    "f_nd_plasma_electron_limit_max": 0.74,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "dnb076"
+  },
+  {
+   "nom": "dnb072",
+   "params": {
+    "f_nd_plasma_electron_limit_max": 0.72,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "dnb074"
+  },
+  {
+   "nom": "dnb070",
+   "params": {
+    "f_nd_plasma_electron_limit_max": 0.7,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "dnb072"
+  },
+  {
+   "nom": "dnb080_ne",
+   "params": {
+    "f_nd_plasma_electron_limit_max": 0.8,
+    "nd_plasma_electrons_vol_avg": 6.5e+19,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "dnb0_90"
+  },
+  {
+   "nom": "dnb070_ne",
+   "params": {
+    "f_nd_plasma_electron_limit_max": 0.7,
+    "nd_plasma_electrons_vol_avg": 5.6e+19,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "dnb080_ne"
+  },
+  {
+   "nom": "dnb060_ne",
+   "params": {
+    "f_nd_plasma_electron_limit_max": 0.6,
+    "nd_plasma_electrons_vol_avg": 4.8e+19,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "dnb070_ne"
+  }
+ ]
+}
