@@ -158,3 +158,10 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : le plateau de champ de la référence Nb3Sn est structurel (conducteur, quench, boîtier), pas dû aux bornes ; le confinement reste un levier plus fort que le champ vers le bas (+9,2 % de R0 à hfact 1,0). Le critère de minimisation de R0 et celui du coût donnent des machines différentes (009) : point à surveiller. Aucun désaccord avec une publication, rien de surprenant au sens de la règle 9 : pas de PR.
 - Statut de l'unité : A-05a4 VALIDE ; A-05b3 VALIDE ; A-05 reste A FAIRE (A-05a5, A-05c, A-05d, A-05e).
 - Suite proposée : A-03 (ITER, réutiliser les 6 corrections de sparc_IN.DAT) pour lever le « provisoire » ; A-05d (puissance électrique jusqu'à la perte de faisabilité) ; relectures V-01, V-02, V-07.
+
+## 2026-12-06 00:35 — [A-05d] Campagne 011 (puissance électrique jusqu'à la perte de faisabilité) poussée
+- Tenté : `campagnes_a_analyser.sh` : rien à analyser (001-010 toutes analysées). V-07 non reprise (déjà faite ce mois-ci, reste A RELIRE). A-05d (P1) : conception de la campagne, sans installer PROCESS (bornes toutes modifiées en direction relâchée, leçon de 008 ; `p400` est identique à `001/p400`, ce qui sert de contrôle de la chaîne).
+- Résultat : `campagnes/011_puissance_electrique/campagne.json` : 39 configurations par continuation depuis `p400` : série p (500 à 2000 MWe, pas de 100, R0 max 12 m), série L (mêmes puissances, R0 max 20 m : sépare la taille imposée de la physique), série d (350 à 100 MWe, pas de 50, R0 min 8 → 5 m). Poussée sur `main`, calcul par GitHub Actions. Non testée localement (aucun résultat à citer).
+- Conclusion : rien à conclure avant le retour du calcul.
+- Statut de l'unité : A-05d ATTENTE CALCUL (campagne 011) ; A-05 reste A FAIRE (A-05a5, A-05c, A-05e).
+- Suite proposée : analyser 011 (règle 4 : si une chaîne casse, la relancer par pas plus fins avant de parler d'infaisabilité) ; A-03 (ITER) pour lever le « provisoire » ; A-05c ; relectures V-01, V-02, V-07.

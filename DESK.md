@@ -69,7 +69,7 @@ Même démarche avec le scénario de référence ITER (Q = 10, 500 MW de fusion,
 #### A-04 · Reproduire ARC en 0D · P3 · A FAIRE · dépend de A-02
 Sorbom et al., Fusion Eng. Des. 2015. Intéressant car c'est une centrale (et non une expérience) à aimants HTS.
 
-#### A-05 · Campagnes de cartographie des verrous · P1 · A FAIRE (A-05a Nb3Sn : 003 et 005 analysées ; A-05b : 007 et 008 analysées, provisoire ; A-05a4 et A-05b3 analysées le 2026-12-05 ; restent A-05a5, A-05c, A-05d, A-05e ; A-05d EN COURS (2026-12-06 00:20)) · dépend de A-01
+#### A-05 · Campagnes de cartographie des verrous · P1 · A FAIRE (A-05a Nb3Sn : 003 et 005 analysées ; A-05b : 007 et 008 analysées, provisoire ; A-05a4 et A-05b3 analysées le 2026-12-05 ; restent A-05a5, A-05c, A-05d, A-05e ; A-05d ATTENTE CALCUL (campagne 011)) · dépend de A-01
 Une campagne par question, avec continuation (`depart_de`) depuis la référence. Questions de départ :
 - **A-05a** Champ maximal sur les bobines TF (`b_tf_inboard_max` de 12 à 20 T, pari des aimants HTS) :
   comment la taille et le coût évoluent, quelle contrainte prend le relais ?
@@ -82,7 +82,7 @@ Une campagne par question, avec continuation (`depart_de`) depuis la référence
 - **A-05a5** Ajouter B_pk (champ crête TF, variable `b_tf_inboard_peak` ou équivalent PROCESS v3.4.2 à vérifier dans le MFILE) aux colonnes de `campagne.py` et à la solution du jsonl, puis relancer 010 (sous un autre numéro) avec la borne `dr_tf_wp_with_insulation` min relâchée (0,4 → 0,3 m) : le plateau de B_pk = 12,2 T de 005 tient-il, et que donne la levée de la borne qui prend le relais ? Priorité P3.
 - **A-05e** Critère de coût au lieu de R0 : les démarrages à froid de 009 donnent un coût plus bas de 6,7-8,6 % (R0 plus grand de 0,1-1,6 %, Pinj 75 MW au lieu de 200 MW). Refaire quelques points clés de A-05a/b avec `i_figure_merit` = coût de l'électricité (variante de la base, pas de la référence figée) et comparer à R0 minimal. Priorité P3, dépend de A-03 pour lever le provisoire.
 - **A-05c** Limite de densité et q95 minimal : sensibilité de la machine aux limites de stabilité.
-- **A-05d** Puissance électrique visée (déjà commencée avec la campagne 001, de 400 à 700 MWe) : la prolonger
+- **A-05d** *(ATTENTE CALCUL (campagne 011), poussée le 2026-12-06 : 39 configurations, séries p, L, d)* Puissance électrique visée (déjà commencée avec la campagne 001, de 400 à 700 MWe) : la prolonger
   jusqu'à la perte de faisabilité, et identifier ce qui casse.
 **Validé si** : pour chaque campagne, un `analyse.md` répond à la question en citant les chiffres de
 `resultats.csv` et nomme la contrainte responsable de chaque changement de régime.
