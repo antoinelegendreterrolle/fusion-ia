@@ -62,8 +62,8 @@ la calcule. En mode évaluation, PROCESS n'affiche pas « feasible solution » :
 *Validation (2026-12-04)* : campagne 006 analysée ; Ip 8,705 MA, τE 0,764 s, Pinj 11,12 MW, Pohm 1,32 MW (−22 % vs 1,7) ; fiche mise à jour (limite 1 levée) ; Te publié à vérifier.
 Les colonnes `Ip_MA`, `Te_keV`, `tauE_s`, `Pohm_MW`, `Pinj_MW` ajoutées à `campagne.py`. À l'analyse de 006 : compléter la limite 1 de `fiches/sparc_0D.md` (Ip ≈ 8,7 MA, τE publié 0,77 s, Pohm 1,7 MW). **Validé si** les valeurs de 006 remplacent les valeurs « déduites » dans la fiche.
 
-#### A-03 · Reproduire ITER en 0D · P2 · EN COURS (2026-12-06 00:40) · réutiliser les 6 corrections de sparc_IN.DAT (CIMETIÈRE 2026-12-04)
-Même démarche avec le scénario de référence ITER (Q = 10, 500 MW de fusion, 15 MA).
+#### A-03 · Reproduire ITER en 0D · P2 · ATTENTE CALCUL (campagne 012, poussée le 2026-12-06) · réutiliser les 6 corrections de sparc_IN.DAT (CIMETIÈRE 2026-12-04)
+Même démarche avec le scénario de référence ITER (Q = 10, 500 MW de fusion, 15 MA). `references/iter_IN.DAT` écrit (sources : Loarte 2025, Hawryluk 2008 ; a, κ, δ à vérifier) ; essai local : Ip 15,06 MA, Pfus 650 MW (+30 %), Q 12,5 (+25 %), hors tolérance : la campagne 012 (20 configurations) cherche, terme par terme, ce qui explique l'écart.
 **Validé si** : même critère que A-02.
 
 #### A-04 · Reproduire ARC en 0D · P3 · A FAIRE · dépend de A-02

@@ -46,8 +46,7 @@ python -I pistes/tokamak/campagne.py pistes/tokamak/campagnes/001_continuation_p
 - Débit sur 2 cœurs : environ 100 à 300 configurations par heure selon la difficulté.
 
 ## Organisation
-- `references/` : fichiers d'entrée de référence. Seul `large_tokamak_IN.DAT` (exemple
-  officiel PROCESS) existe pour l'instant. SPARC, ITER et ARC viendront avec A-02 à A-04.
+- `references/` : fichiers d'entrée de référence. `large_tokamak_IN.DAT` (exemple officiel PROCESS), `sparc_IN.DAT` (A-02) et `iter_IN.DAT` (A-03, en cours). ARC viendra avec A-04.
   **Une référence n'est utilisable pour conclure qu'une fois validée** (voir le DESK).
 - `campagnes/NNN_nom/` : `campagne.json`, `analyse.md`, et les sorties du moteur.
 - `fiches/` : explications physiques (A-01), comparaisons avec les machines publiées, prix des verrous.
@@ -66,3 +65,4 @@ python -I pistes/tokamak/campagne.py pistes/tokamak/campagnes/001_continuation_p
 | 009 | Bas de plage de hfact, départ sous la borne (1,18 → 0,6, + 5 démarrages à froid) (A-05b3) | Analysée le 2026-12-05 (`analyse.md`, provisoire) : 24/24 faisables, faisable jusqu'à hfact = 0,6 (R0 +46,5 %) ; deux optima locaux (froid : R0 +0,1-1,6 %, coût −6,7 à −8,6 %) |
 | 010 | Bornes du conducteur TF (c_tf_turn max, dx_tf_turn_steel min) à plafond de champ 20 T (A-05a4) | Analysée le 2026-12-05 (`analyse.md`, provisoire) : 17/17 faisables ; relâcher les bornes rend au plus −1,3 % de R0 ; `dr_tf_wp` min (0,4 m) prend le relais |
 | 011 | Puissance électrique nette de 100 à 2000 MWe (séries p : R0 max 12 m ; L : R0 max 20 m ; d : vers le bas) (A-05d) | Poussée le 2026-12-06, en attente de calcul (39 configurations) |
+| 012 | ITER en mode évaluation : calage d'Ip, chauffage, profils, densité, impuretés, hfact (A-03) | Poussée le 2026-12-06, en attente de calcul (20 configurations) |

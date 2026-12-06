@@ -165,3 +165,14 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : rien à conclure avant le retour du calcul.
 - Statut de l'unité : A-05d ATTENTE CALCUL (campagne 011) ; A-05 reste A FAIRE (A-05a5, A-05c, A-05e).
 - Suite proposée : analyser 011 (règle 4 : si une chaîne casse, la relancer par pas plus fins avant de parler d'infaisabilité) ; A-03 (ITER) pour lever le « provisoire » ; A-05c ; relectures V-01, V-02, V-07.
+
+## 2026-12-06 01:15 — [A-03] ITER en 0D : `iter_IN.DAT` écrit, campagne 012 poussée
+- Tenté : lecture des sources accessibles (iter.org Loarte 2025 ; IAEA FEC 2008 Hawryluk IT/1-2 ; TORAX arXiv) ; fire.pppl.gov, idus.us.es, ANU, QST : refusés ou 403 (ajoutés à `docs/domaines_a_autoriser.md`). PROCESS v3.4.2 installé (`setup.sh process`). `references/iter_IN.DAT` construit à partir de `sparc_IN.DAT` (6 corrections conservées), épaisseurs du grand tokamak. Essais locaux : 6 configurations en tout.
+- Résultat :
+  - Sourcés : R0 6,2 m, B ≤ 5,3 T, Ip ≤ 15 MA, volume > 800 m³, Pfus 500 MW, Pheat ≤ 50 MW, H98 = 1, q95 ≥ 3, courant non inductif ~ 35 % (Loarte 2025) ; densité 0,85 nGW, Q = 10 avec 40 MW de chauffage, τE = 3,8 s, 73 MW installés (Hawryluk 2008). **Non lus** (marqués [à vérifier] dans le fichier) : a = 2,0 m, κsep 1,85, δsep 0,49, profils, Te, Zeff.
+  - v1 en échec (division par zéro du bloc CD, f_non_inductive 0,2 < bootstrap) → CIMETIÈRE ; avec 0,35 : faisable.
+  - Essai local q95 = 2,85, Pinj 51,3 MW : Ip 15,06 MA, **Pfus 650 MW (+30 %), Q 12,5 (+25 %)**, τE 2,42 s (publié 3,8 s à 40 MW : non comparable tel quel), Te 9,6 keV. À 42 MW injectés : Pfus 607 MW, Q 14,1. Hors du critère de 15 %.
+  - Campagne `012_iter_eval` (20 configurations : q95, chauffage, profils, densité, hélium, impuretés, hfact) poussée pour expliquer l'écart terme par terme (critère A-03).
+- Conclusion : rien d'établi avant l'analyse ; un écart de +25-30 % est plausiblement dû aux profils et à la densité non publiés, pas à un désaccord avec une publication (pas de PR pour l'instant).
+- Statut de l'unité : A-03 ATTENTE CALCUL (campagne 012) ; A-05d ATTENTE CALCUL (campagne 011).
+- Suite proposée : analyser 011 et 012 ; si l'écart demeure, compléter les paramètres ITER avec un accès aux domaines listés.
