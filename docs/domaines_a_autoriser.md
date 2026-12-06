@@ -2,6 +2,8 @@
 
 | Domaine | URL | Pourquoi il est utile |
 |---|---|---|
-| api.github.com (dépôts ukaea/PROCESS, bendudson/hermes-3) | https://github.com/ukaea/PROCESS | Licence de PROCESS (MIT) : non relue, dépôt hors du périmètre GitHub de la session |
 
-Les liens d'accès aux documents extérieurs pour la biblio ont étés ajoutés
+Autorisés le 06/12/2026 : www.gov.uk, www.ukri.org, osti.gov, fire.pppl.gov,
+people.physics.anu.edu.au, www.fusion.qst.go.jp, idus.us.es.
+api.github.com : non applicable (proxy GitHub limité au dépôt) ; licence PROCESS vérifiée
+par Antoine : MIT (LICENSE.txt du dépôt ukaea/PROCESS, v3.4.2).
