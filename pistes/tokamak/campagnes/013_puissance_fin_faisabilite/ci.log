@@ -1,0 +1,32 @@
+22 configurations, 4 en parallèle (~90 s chacune sur 1 cœur pour le grand tokamak de référence)
+  froid1000: ok, faisable=False, 81.9 s, saturées=0
+  froid600: ok, faisable=False, 82.3 s, saturées=0
+  froid900: ok, faisable=False, 82.3 s, saturées=0
+  p400: ok, faisable=True, 113.2 s, saturées=12
+  p500: ok, faisable=True, 15.2 s, saturées=12
+  p600: ok, faisable=True, 21.6 s, saturées=12
+  p700: ok, faisable=True, 23.8 s, saturées=12
+  p800: ok, faisable=True, 500.8 s, saturées=11
+  p900: ok, faisable=True, 23.9 s, saturées=11
+  f925: ok, faisable=False, 358.1 s, saturées=10
+  b800: ok, faisable=True, 553.4 s, saturées=11
+  f950: départ f925 non faisable, démarrage à froid
+  f950: ok, faisable=False, 10.2 s, saturées=0
+  b700: ok, faisable=True, 89.0 s, saturées=11
+  f975: départ f950 non faisable, démarrage à froid
+  f975: ok, faisable=False, 10.0 s, saturées=0
+  b600: ok, faisable=True, 30.2 s, saturées=12
+  f1000: départ f975 non faisable, démarrage à froid
+  f1000_q25: départ f975 non faisable, démarrage à froid
+  f1000_q25: ok, faisable=False, 10.4 s, saturées=0
+  f1000: ok, faisable=False, 13.7 s, saturées=0
+  b500: ok, faisable=True, 21.2 s, saturées=12
+  f1025: départ f1000 non faisable, démarrage à froid
+  f1025: ok, faisable=False, 10.0 s, saturées=0
+  b400: ok, faisable=True, 19.7 s, saturées=12
+  f1050: départ f1025 non faisable, démarrage à froid
+  f1050: ok, faisable=False, 9.9 s, saturées=0
+  f1075: départ f1050 non faisable, démarrage à froid
+  f1075: ok, faisable=False, 9.9 s, saturées=0
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/013_puissance_fin_faisabilite/resultats.csv
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/013_puissance_fin_faisabilite/verrous.md

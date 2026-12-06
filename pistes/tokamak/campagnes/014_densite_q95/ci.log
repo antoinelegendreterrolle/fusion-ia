@@ -1,0 +1,19 @@
+14 configurations, 4 en parallèle (~90 s chacune sur 1 cœur pour le grand tokamak de référence)
+  ref: ok, faisable=True, 42.6 s, saturées=12
+  dnb0_9: ok, faisable=True, 23.9 s, saturées=12
+  dnh1_1: ok, faisable=True, 28.0 s, saturées=12
+  q2_75: ok, faisable=True, 29.2 s, saturées=12
+  dnb0_8: ok, faisable=False, 10.6 s, saturées=11
+  q2_5: ok, faisable=True, 23.6 s, saturées=12
+  dnh1_2: ok, faisable=True, 33.8 s, saturées=12
+  dnb0_7: départ dnb0_8 non faisable, démarrage à froid
+  dnb0_7: ok, faisable=False, 16.0 s, saturées=0
+  dnh1_4: ok, faisable=True, 24.9 s, saturées=13
+  q2_25: ok, faisable=True, 36.5 s, saturées=12
+  dnb0_6: départ dnb0_7 non faisable, démarrage à froid
+  dnb0_6: ok, faisable=False, 12.8 s, saturées=0
+  q2_0: ok, faisable=True, 24.7 s, saturées=13
+  dnh1_6: ok, faisable=True, 28.8 s, saturées=13
+  dnh2_0: ok, faisable=True, 50.7 s, saturées=11
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/014_densite_q95/resultats.csv
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/014_densite_q95/verrous.md
