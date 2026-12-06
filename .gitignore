@@ -9,3 +9,5 @@ __pycache__/
 wout_*
 .ipynb_checkpoints/
 a_calculer.txt
+site/
+prs.json

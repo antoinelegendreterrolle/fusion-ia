@@ -1,0 +1,54 @@
+# Publie le tableau de bord du projet sur GitHub Pages, sans aucun appel à une IA.
+# Déclenchement : chaque push sur main, la fin de chaque calcul de campagne, chaque matin, ou à la main.
+# Réglage requis une fois : Settings → Pages → Source : « GitHub Actions ».
+name: Tableau de bord
+
+on:
+  push:
+    branches: [main]
+  workflow_run:            # les push du robot de calcul ne déclenchent pas « push » : on suit la fin du calcul
+    workflows: ["Campagnes PROCESS"]
+    types: [completed]
+  schedule:
+    - cron: "17 5 * * *"   # chaque matin vers 6 h 17 (heure de Paris en hiver)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+  pull-requests: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploiement.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Lister les PR ouvertes (pour « À faire de ton côté »)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh pr list --state open --json title,url > prs.json || echo "[]" > prs.json
+
+      - name: Générer la page
+        run: python -I scripts/tableau_de_bord.py --sortie site --prs prs.json
+
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - id: deploiement
+        uses: actions/deploy-pages@v5

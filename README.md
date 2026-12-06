@@ -1,5 +1,7 @@
 # fusion-ia
 
+**📊 Tableau de bord : https://antoinelegendreterrolle.github.io/fusion-ia/** (mis à jour automatiquement)
+
 Projet personnel : utiliser des créneaux inutilisés de mes abonnements IA pour
 **comprendre où en est la fusion et quels sont ses prochains verrous, en simulant un tokamak
 par couches** (code système 0D, puis transport 1,5D, puis zooms) et en laissant des agents
