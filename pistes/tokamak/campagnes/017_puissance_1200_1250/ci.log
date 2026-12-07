@@ -1,0 +1,25 @@
+22 configurations, 4 en parallèle (~90 s chacune sur 1 cœur pour le grand tokamak de référence)
+  p400: ok, faisable=True, 101.8 s, saturées=12
+  p500: ok, faisable=True, 18.3 s, saturées=12
+  p600: ok, faisable=True, 26.5 s, saturées=12
+  p700: ok, faisable=True, 28.9 s, saturées=12
+  p800: ok, faisable=True, 31.7 s, saturées=11
+  p900: ok, faisable=True, 39.8 s, saturées=11
+  g925: ok, faisable=True, 15.7 s, saturées=11
+  g950: ok, faisable=True, 28.9 s, saturées=11
+  g975: ok, faisable=True, 23.7 s, saturées=11
+  g1000: ok, faisable=True, 15.7 s, saturées=11
+  g1050: ok, faisable=True, 23.7 s, saturées=11
+  g1100: ok, faisable=True, 99.4 s, saturées=12
+  g1150: ok, faisable=True, 384.2 s, saturées=11
+  g1200: ok, faisable=True, 148.2 s, saturées=11
+  r1250: ok, faisable=True, 116.6 s, saturées=10
+  e1210: ok, faisable=True, 246.2 s, saturées=11
+  s1225: ok, faisable=True, 325.9 s, saturées=11
+  r1250_cond: ok, faisable=True, 506.7 s, saturées=11
+  e1220: ok, faisable=True, 301.9 s, saturées=11
+  e1230: ok, faisable=True, 78.4 s, saturées=10
+  e1240: ok, faisable=True, 136.0 s, saturées=10
+  e1250: ok, faisable=True, 82.2 s, saturées=10
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/017_puissance_1200_1250/resultats.csv
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/017_puissance_1200_1250/verrous.md

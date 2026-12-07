@@ -1,0 +1,15 @@
+12 configurations, 4 en parallèle (~90 s chacune sur 1 cœur pour le grand tokamak de référence)
+  ref: ok, faisable=True, 52.7 s, saturées=12
+  dnb0_95: ok, faisable=True, 15.7 s, saturées=12
+  dnb0_90: ok, faisable=True, 21.1 s, saturées=12
+  dnb088: ok, faisable=True, 566.9 s, saturées=12
+  dnb086: ok, faisable=True, 104.5 s, saturées=12
+  dnb084: ok, faisable=True, 147.0 s, saturées=12
+  dnb0835: ok, faisable=False, 21.3 s, saturées=9
+  dnb082: ok, faisable=False, 21.3 s, saturées=9
+  dnb0825: ok, faisable=False, 21.5 s, saturées=9
+  dnb083: ok, faisable=False, 21.5 s, saturées=9
+  dnb080_ne: ok, faisable=False, 11.8 s, saturées=4
+  dnb082_ne: ok, faisable=False, 11.9 s, saturées=4
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/018_densite_fin_pas_fins/resultats.csv
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/018_densite_fin_pas_fins/verrous.md
