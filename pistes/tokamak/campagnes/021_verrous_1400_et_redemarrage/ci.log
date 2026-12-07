@@ -1,0 +1,39 @@
+36 configurations, 4 en parallèle (~90 s chacune sur 1 cœur pour le grand tokamak de référence)
+  ref: ok, faisable=True, 64.7 s, saturées=12
+  p400: ok, faisable=True, 64.7 s, saturées=12
+  dnb0_95: ok, faisable=True, 10.3 s, saturées=12
+  p500: ok, faisable=True, 11.9 s, saturées=12
+  dnb0_90: ok, faisable=True, 13.5 s, saturées=12
+  p600: ok, faisable=True, 16.6 s, saturées=12
+  p700: ok, faisable=True, 18.3 s, saturées=12
+  dnb088: ok, faisable=True, 338.5 s, saturées=12
+  p800: ok, faisable=True, 20.1 s, saturées=11
+  dnb086: ok, faisable=True, 63.0 s, saturées=12
+  s0825: ok, faisable=False, 12.1 s, saturées=11
+  s083: ok, faisable=False, 12.2 s, saturées=11
+  s080: ok, faisable=False, 12.2 s, saturées=11
+  p900: ok, faisable=True, 32.8 s, saturées=11
+  dnb084: ok, faisable=True, 105.1 s, saturées=12
+  g925: ok, faisable=True, 10.2 s, saturées=11
+  rep084: ok, faisable=True, 16.7 s, saturées=12
+  g950: ok, faisable=True, 18.2 s, saturées=11
+  g975: ok, faisable=True, 15.1 s, saturées=11
+  g1000: ok, faisable=True, 10.2 s, saturées=11
+  g1050: ok, faisable=True, 15.0 s, saturées=11
+  g1100: ok, faisable=True, 59.9 s, saturées=12
+  g1150: ok, faisable=True, 199.0 s, saturées=11
+  g1200: ok, faisable=True, 113.3 s, saturées=11
+  h1250: ok, faisable=True, 55.0 s, saturées=10
+  h1300: ok, faisable=True, 102.0 s, saturées=10
+  h1350: ok, faisable=True, 41.8 s, saturées=10
+  b1400_dr: ok, faisable=True, 80.2 s, saturées=10
+  b1400_ns: ok, faisable=False, 145.3 s, saturées=10
+  b1375: ok, faisable=True, 167.4 s, saturées=10
+  b1400_pd: ok, faisable=True, 36.1 s, saturées=11
+  b1375_all: ok, faisable=True, 93.1 s, saturées=12
+  b1400_ct: ok, faisable=True, 221.7 s, saturées=10
+  b1400_qt: ok, faisable=True, 313.8 s, saturées=10
+  b1400_all: ok, faisable=True, 174.0 s, saturées=12
+  b1450_all: ok, faisable=True, 59.5 s, saturées=12
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/021_verrous_1400_et_redemarrage/resultats.csv
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/021_verrous_1400_et_redemarrage/verrous.md
