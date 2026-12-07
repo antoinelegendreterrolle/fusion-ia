@@ -1,0 +1,22 @@
+15 configurations, 4 en parallèle (~90 s chacune sur 1 cœur pour le grand tokamak de référence)
+  ref: ok, faisable=True, 40.0 s, saturées=12
+  dnb0_95: ok, faisable=True, 12.0 s, saturées=12
+  dnb0_90: ok, faisable=True, 16.0 s, saturées=12
+  dnb088: ok, faisable=True, 425.5 s, saturées=12
+  dnb086: ok, faisable=True, 81.0 s, saturées=12
+  dnb084: ok, faisable=True, 129.6 s, saturées=12
+  hf083: ok, faisable=False, 15.5 s, saturées=9
+  ct082: ok, faisable=False, 15.5 s, saturées=9
+  hf082: ok, faisable=False, 15.6 s, saturées=9
+  hf080: ok, faisable=False, 15.7 s, saturées=9
+  hc082: ok, faisable=False, 9.7 s, saturées=9
+  hc080: départ hc082 non faisable, démarrage à froid
+  hc080: ok, faisable=False, 9.3 s, saturées=0
+  hc078: départ hc080 non faisable, démarrage à froid
+  hc078: ok, faisable=False, 9.2 s, saturées=0
+  hc076: départ hc078 non faisable, démarrage à froid
+  hc076: ok, faisable=False, 9.1 s, saturées=0
+  hc074: départ hc076 non faisable, démarrage à froid
+  hc074: ok, faisable=False, 8.8 s, saturées=0
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/020_densite_hfact_relache/resultats.csv
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/020_densite_hfact_relache/verrous.md
