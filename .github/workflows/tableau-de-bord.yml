@@ -19,9 +19,11 @@ permissions:
   id-token: write
   pull-requests: read
 
+# Comme le modèle officiel de GitHub Pages : un seul déploiement à la fois, on n'interrompt
+# jamais un déploiement en cours (seuls les runs en attente intermédiaires sont sautés).
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   publier:
@@ -50,5 +52,18 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: site
-      - id: deploiement
+      # Le service de déploiement de Pages échoue parfois de façon passagère
+      # (« Deployment failed, try again later », « No artifacts named github-pages ») :
+      # on retente une fois après 60 s avant de déclarer l'échec.
+      - id: essai1
         uses: actions/deploy-pages@v5
+        continue-on-error: true
+      - name: Attendre avant de retenter
+        if: steps.essai1.outcome == 'failure'
+        run: sleep 60
+      - id: essai2
+        if: steps.essai1.outcome == 'failure'
+        uses: actions/deploy-pages@v5
+      - id: deploiement
+        name: Adresse de la page
+        run: echo "page_url=${{ steps.essai2.outputs.page_url || steps.essai1.outputs.page_url }}" >> "$GITHUB_OUTPUT"
