@@ -1,0 +1,424 @@
+{
+ "base": "references/large_tokamak_IN.DAT",
+ "description": "A-05d6 + A-05c6 (grand tokamak PROCESS, R0 libre, provisoire : chaine non validee sur ITER, A-03). (1) Prix de la limite de divertor PsepBt/(q95 A R0) (p_div_bt_q_aspect_rmajor_max_mw, 10 dans le cas) selon la puissance : en 021, la relever a 12 donne a 1400 MWe R0 11,934 m contre 14,627 m au mieux en relachant une borne d'ingenierie (-18,4 %) et un cout -13,6 %. Quel est ce prix a 400, 900, 1200 et 1350 MWe ? Branches paralleles depuis p400, p900, g1200, h1350 (chaine de 021) avec la limite a 9,5 / 11 / 12 / 14 (pas 9,5 a 1350). A lire : R0 et cout vs le point de depart, contrainte qui prend le relais (actives, bornes). Une limite abaissee (9,5) part d'un point qui la viole : un echec sans deplacement du solveur n'est pas une infaisabilite (regle 4). (2) Limite de densite sous x0,84 : 016-021 echouent sans aucun pas du solveur, depuis dnb084 comme depuis dnb086 ; le redemarrage n'est pas en cause (rep084 faisable en 021). Idee nouvelle : relacher en meme temps une autre contrainte active pour donner un degre de liberte : PsepBt/qAR 12 (c082_pd12), puissance nette visee 390 MWe au lieu de 400 (c082_p390), q95 min 2,9 (c082_q29), ou les trois (c082_all), tous a x0,82 depuis dnb084. Controles : la chaine p400-h1350 doit redonner 021 (R0 7,9261 / 9,4268 / 11,7429 / 13,8392 m) ; ref-dnb084 doit redonner 021 (R0 8,5643 m).",
+ "configs": [
+  {
+   "nom": "p400",
+   "params": {
+    "p_plant_electric_net_required_mw": 400,
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000
+   }
+  },
+  {
+   "nom": "p500",
+   "params": {
+    "p_plant_electric_net_required_mw": 500,
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000
+   },
+   "depart_de": "p400"
+  },
+  {
+   "nom": "p600",
+   "params": {
+    "p_plant_electric_net_required_mw": 600,
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000
+   },
+   "depart_de": "p500"
+  },
+  {
+   "nom": "p700",
+   "params": {
+    "p_plant_electric_net_required_mw": 700,
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000
+   },
+   "depart_de": "p600"
+  },
+  {
+   "nom": "p800",
+   "params": {
+    "p_plant_electric_net_required_mw": 800,
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000
+   },
+   "depart_de": "p700"
+  },
+  {
+   "nom": "p900",
+   "params": {
+    "p_plant_electric_net_required_mw": 900,
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000
+   },
+   "depart_de": "p800"
+  },
+  {
+   "nom": "g925",
+   "params": {
+    "p_plant_electric_net_required_mw": 925,
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000
+   },
+   "depart_de": "p900"
+  },
+  {
+   "nom": "g950",
+   "params": {
+    "p_plant_electric_net_required_mw": 950,
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000
+   },
+   "depart_de": "g925"
+  },
+  {
+   "nom": "g975",
+   "params": {
+    "p_plant_electric_net_required_mw": 975,
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000
+   },
+   "depart_de": "g950"
+  },
+  {
+   "nom": "g1000",
+   "params": {
+    "p_plant_electric_net_required_mw": 1000,
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000
+   },
+   "depart_de": "g975"
+  },
+  {
+   "nom": "g1050",
+   "params": {
+    "p_plant_electric_net_required_mw": 1050,
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000
+   },
+   "depart_de": "g1000"
+  },
+  {
+   "nom": "g1100",
+   "params": {
+    "p_plant_electric_net_required_mw": 1100,
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000
+   },
+   "depart_de": "g1050"
+  },
+  {
+   "nom": "g1150",
+   "params": {
+    "p_plant_electric_net_required_mw": 1150,
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000
+   },
+   "depart_de": "g1100"
+  },
+  {
+   "nom": "g1200",
+   "params": {
+    "p_plant_electric_net_required_mw": 1200,
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000
+   },
+   "depart_de": "g1150"
+  },
+  {
+   "nom": "h1250",
+   "params": {
+    "p_plant_electric_net_required_mw": 1250,
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000
+   },
+   "depart_de": "g1200"
+  },
+  {
+   "nom": "h1300",
+   "params": {
+    "p_plant_electric_net_required_mw": 1300,
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000
+   },
+   "depart_de": "h1250"
+  },
+  {
+   "nom": "h1350",
+   "params": {
+    "p_plant_electric_net_required_mw": 1350,
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000
+   },
+   "depart_de": "h1300"
+  },
+  {
+   "nom": "p400_pd9_5",
+   "params": {
+    "p_plant_electric_net_required_mw": 400,
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_div_bt_q_aspect_rmajor_max_mw": 9.5
+   },
+   "depart_de": "p400"
+  },
+  {
+   "nom": "p400_pd11",
+   "params": {
+    "p_plant_electric_net_required_mw": 400,
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_div_bt_q_aspect_rmajor_max_mw": 11
+   },
+   "depart_de": "p400"
+  },
+  {
+   "nom": "p400_pd12",
+   "params": {
+    "p_plant_electric_net_required_mw": 400,
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_div_bt_q_aspect_rmajor_max_mw": 12
+   },
+   "depart_de": "p400"
+  },
+  {
+   "nom": "p400_pd14",
+   "params": {
+    "p_plant_electric_net_required_mw": 400,
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_div_bt_q_aspect_rmajor_max_mw": 14
+   },
+   "depart_de": "p400"
+  },
+  {
+   "nom": "p900_pd9_5",
+   "params": {
+    "p_plant_electric_net_required_mw": 900,
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_div_bt_q_aspect_rmajor_max_mw": 9.5
+   },
+   "depart_de": "p900"
+  },
+  {
+   "nom": "p900_pd11",
+   "params": {
+    "p_plant_electric_net_required_mw": 900,
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_div_bt_q_aspect_rmajor_max_mw": 11
+   },
+   "depart_de": "p900"
+  },
+  {
+   "nom": "p900_pd12",
+   "params": {
+    "p_plant_electric_net_required_mw": 900,
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_div_bt_q_aspect_rmajor_max_mw": 12
+   },
+   "depart_de": "p900"
+  },
+  {
+   "nom": "p900_pd14",
+   "params": {
+    "p_plant_electric_net_required_mw": 900,
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_div_bt_q_aspect_rmajor_max_mw": 14
+   },
+   "depart_de": "p900"
+  },
+  {
+   "nom": "g1200_pd9_5",
+   "params": {
+    "p_plant_electric_net_required_mw": 1200,
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_div_bt_q_aspect_rmajor_max_mw": 9.5
+   },
+   "depart_de": "g1200"
+  },
+  {
+   "nom": "g1200_pd11",
+   "params": {
+    "p_plant_electric_net_required_mw": 1200,
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_div_bt_q_aspect_rmajor_max_mw": 11
+   },
+   "depart_de": "g1200"
+  },
+  {
+   "nom": "g1200_pd12",
+   "params": {
+    "p_plant_electric_net_required_mw": 1200,
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_div_bt_q_aspect_rmajor_max_mw": 12
+   },
+   "depart_de": "g1200"
+  },
+  {
+   "nom": "g1200_pd14",
+   "params": {
+    "p_plant_electric_net_required_mw": 1200,
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_div_bt_q_aspect_rmajor_max_mw": 14
+   },
+   "depart_de": "g1200"
+  },
+  {
+   "nom": "h1350_pd11",
+   "params": {
+    "p_plant_electric_net_required_mw": 1350,
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_div_bt_q_aspect_rmajor_max_mw": 11
+   },
+   "depart_de": "h1350"
+  },
+  {
+   "nom": "h1350_pd12",
+   "params": {
+    "p_plant_electric_net_required_mw": 1350,
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_div_bt_q_aspect_rmajor_max_mw": 12
+   },
+   "depart_de": "h1350"
+  },
+  {
+   "nom": "h1350_pd14",
+   "params": {
+    "p_plant_electric_net_required_mw": 1350,
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_div_bt_q_aspect_rmajor_max_mw": 14
+   },
+   "depart_de": "h1350"
+  },
+  {
+   "nom": "ref",
+   "params": {
+    "boundl(3)": 5.0
+   }
+  },
+  {
+   "nom": "dnb0_95",
+   "params": {
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 0.95
+   },
+   "depart_de": "ref"
+  },
+  {
+   "nom": "dnb0_90",
+   "params": {
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 0.9
+   },
+   "depart_de": "dnb0_95"
+  },
+  {
+   "nom": "dnb088",
+   "params": {
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 0.88
+   },
+   "depart_de": "dnb0_90"
+  },
+  {
+   "nom": "dnb086",
+   "params": {
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 0.86
+   },
+   "depart_de": "dnb088"
+  },
+  {
+   "nom": "dnb084",
+   "params": {
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 0.84
+   },
+   "depart_de": "dnb086"
+  },
+  {
+   "nom": "c082_pd12",
+   "params": {
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 0.82,
+    "p_div_bt_q_aspect_rmajor_max_mw": 12.0
+   },
+   "depart_de": "dnb084"
+  },
+  {
+   "nom": "c082_p390",
+   "params": {
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 0.82,
+    "p_plant_electric_net_required_mw": 390
+   },
+   "depart_de": "dnb084"
+  },
+  {
+   "nom": "c082_q29",
+   "params": {
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 0.82,
+    "boundl(18)": 2.9
+   },
+   "depart_de": "dnb084"
+  },
+  {
+   "nom": "c082_all",
+   "params": {
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 0.82,
+    "p_div_bt_q_aspect_rmajor_max_mw": 12.0,
+    "p_plant_electric_net_required_mw": 390,
+    "boundl(18)": 2.9
+   },
+   "depart_de": "dnb084"
+  }
+ ]
+}
