@@ -137,7 +137,7 @@ valeur supposée par PROCESS.
 
 ## Veille (au service de la piste A)
 
-### V-01 · Lever les [à vérifier] · P1 · A RELIRE (relecture partielle le 2026-12-05 : 8 sources sur 10 revérifiées, chiffres confirmés ; restent à relire les licences de FESTIM (Apache-2.0, OSTI inaccessible) et de PROCESS (MIT, dépôt hors périmètre) : marquées [à vérifier] dans docs/VERROUS.md ; une autre exécution, ou un accès réseau, peut conclure)
+### V-01 · Lever les [à vérifier] · P1 · EN COURS (2026-12-08 00:50 : licences FESTIM et PROCESS) ; avant : A RELIRE (relecture partielle le 2026-12-05 : 8 sources sur 10 revérifiées, chiffres confirmés ; restent à relire les licences de FESTIM (Apache-2.0, OSTI inaccessible) et de PROCESS (MIT, dépôt hors périmètre) : marquées [à vérifier] dans docs/VERROUS.md ; une autre exécution, ou un accès réseau, peut conclure)
 Trouver une source primaire pour chaque mention **[à vérifier]** de `docs/ETAT_DE_L_ART.md` et
 `docs/VERROUS.md`, ou supprimer la mention.
 **Validé si** : plus aucun [à vérifier] dans ces fichiers, et chaque remplacement porte un lien.
