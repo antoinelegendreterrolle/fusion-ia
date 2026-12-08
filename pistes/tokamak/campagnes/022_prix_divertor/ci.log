@@ -1,0 +1,45 @@
+42 configurations, 4 en parallèle (~90 s chacune sur 1 cœur pour le grand tokamak de référence)
+  p400: ok, faisable=True, 64.4 s, saturées=12
+  ref: ok, faisable=True, 64.4 s, saturées=12
+  p400_pd12: ok, faisable=True, 15.4 s, saturées=12
+  p400_pd11: ok, faisable=True, 15.7 s, saturées=12
+  p400_pd9_5: ok, faisable=True, 15.7 s, saturées=12
+  p500: ok, faisable=True, 17.8 s, saturées=12
+  dnb0_95: ok, faisable=True, 10.3 s, saturées=12
+  p400_pd14: ok, faisable=True, 12.7 s, saturées=12
+  dnb0_90: ok, faisable=True, 13.5 s, saturées=12
+  p600: ok, faisable=True, 16.4 s, saturées=12
+  p700: ok, faisable=True, 18.1 s, saturées=12
+  dnb088: ok, faisable=True, 336.8 s, saturées=12
+  p800: ok, faisable=True, 19.3 s, saturées=11
+  dnb086: ok, faisable=True, 61.8 s, saturées=12
+  p900: ok, faisable=True, 24.5 s, saturées=11
+  dnb084: ok, faisable=True, 99.3 s, saturées=12
+  g925: ok, faisable=True, 15.2 s, saturées=11
+  p900_pd9_5: ok, faisable=True, 25.9 s, saturées=11
+  c082_pd12: ok, faisable=False, 11.7 s, saturées=8
+  c082_p390: ok, faisable=False, 12.1 s, saturées=8
+  c082_q29: ok, faisable=False, 12.1 s, saturées=9
+  c082_all: ok, faisable=False, 12.0 s, saturées=7
+  p900_pd14: ok, faisable=True, 62.7 s, saturées=11
+  p900_pd11: ok, faisable=True, 85.0 s, saturées=11
+  p900_pd12: ok, faisable=True, 100.4 s, saturées=11
+  g950: ok, faisable=True, 17.7 s, saturées=11
+  g975: ok, faisable=True, 14.8 s, saturées=11
+  g1000: ok, faisable=True, 10.3 s, saturées=11
+  g1050: ok, faisable=True, 14.6 s, saturées=11
+  g1100: ok, faisable=True, 59.1 s, saturées=12
+  g1150: ok, faisable=True, 197.7 s, saturées=11
+  g1200: ok, faisable=True, 110.5 s, saturées=11
+  g1200_pd11: ok, faisable=True, 31.6 s, saturées=11
+  g1200_pd12: ok, faisable=True, 85.5 s, saturées=11
+  h1250: ok, faisable=True, 85.8 s, saturées=10
+  g1200_pd14: ok, faisable=True, 60.3 s, saturées=11
+  g1200_pd9_5: ok, faisable=True, 329.0 s, saturées=10
+  h1300: ok, faisable=True, 100.0 s, saturées=10
+  h1350: ok, faisable=True, 40.8 s, saturées=10
+  h1350_pd14: ok, faisable=True, 38.9 s, saturées=11
+  h1350_pd11: ok, faisable=True, 39.3 s, saturées=11
+  h1350_pd12: ok, faisable=True, 57.7 s, saturées=11
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/022_prix_divertor/resultats.csv
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/022_prix_divertor/verrous.md
