@@ -1,0 +1,26 @@
+23 configurations, 4 en parallèle (~90 s chacune sur 1 cœur pour le grand tokamak de référence)
+  p400: ok, faisable=True, 68.9 s, saturées=12
+  p400_pd12: ok, faisable=True, 10.8 s, saturées=12
+  p500: ok, faisable=True, 12.5 s, saturées=12
+  a95: ok, faisable=True, 10.7 s, saturées=12
+  p600: ok, faisable=True, 17.3 s, saturées=12
+  p700: ok, faisable=True, 19.1 s, saturées=12
+  a90: ok, faisable=True, 73.9 s, saturées=11
+  p800: ok, faisable=True, 20.4 s, saturées=11
+  a88: ok, faisable=True, 31.7 s, saturées=11
+  p900: ok, faisable=True, 25.5 s, saturées=11
+  a86: ok, faisable=True, 36.6 s, saturées=11
+  a82_de86: ok, faisable=False, 12.6 s, saturées=10
+  a84: ok, faisable=True, 31.9 s, saturées=12
+  b95: ok, faisable=True, 355.3 s, saturées=11
+  a82_de84: ok, faisable=False, 11.3 s, saturées=11
+  a80_de84: ok, faisable=False, 12.2 s, saturées=11
+  b90: ok, faisable=True, 51.3 s, saturées=11
+  b88: ok, faisable=True, 40.0 s, saturées=11
+  b86: ok, faisable=True, 69.9 s, saturées=12
+  b82_de86: ok, faisable=False, 8.2 s, saturées=11
+  b84: ok, faisable=True, 55.1 s, saturées=12
+  b80_de84: ok, faisable=False, 8.3 s, saturées=11
+  b82_de84: ok, faisable=False, 8.3 s, saturées=11
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/023_densite_autres_branches/resultats.csv
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/023_densite_autres_branches/verrous.md
