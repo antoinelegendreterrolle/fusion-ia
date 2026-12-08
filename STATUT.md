@@ -1,6 +1,6 @@
 # Statut du projet
 
-Mis à jour : 2026-12-08 00:45
+Mis à jour : 2026-12-08 00:55
 
 ## Où on en est
 - La chaîne fonctionne de bout en bout : 21 campagnes PROCESS calculées et analysées sur GitHub Actions, une nouvelle (022, 42 configurations) en calcul.
@@ -14,4 +14,4 @@ Mis à jour : 2026-12-08 00:45
 - A-06, le « prix » de chaque verrou, en s'appuyant sur ces mesures.
 - A-03b : compléter ITER (géométrie, profils) pour valider la chaîne ; plusieurs sources sont bloquées (voir les domaines à autoriser).
 - A-05e : refaire les points clés avec le coût de l'électricité comme critère.
-- Relectures de la veille (V-01, V-02, V-07).
+- Relectures de la veille (V-02, V-07) ; V-01 est validée (plus aucun « à vérifier » dans l'état de l'art et les verrous).

@@ -236,3 +236,10 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : au-dessus de ~1375 MWe, la taille du grand tokamak est fixée par la limite d'évacuation de puissance au divertor (seuil de 10 = choix du cas), bien plus que par les bornes d'ingénierie des bobines. C'est cohérent avec `docs/VERROUS.md` (divertor ★★★) : pas de désaccord avec une publication, résultat provisoire, donc pas de PR (règle 9). La limite de densité sous ×0,84 reste non établie.
 - Statut de l'unité : A-05d5 VALIDE ; A-05c5 VALIDE (analyse citée à `resultats.csv`/jsonl, provisoire) ; nouvelles unités A-05d6 et A-05c6 (ATTENTE CALCUL 022) ; A-05 reste A FAIRE (A-05a5, A-05c6, A-05d6, A-05e).
 - Suite proposée : analyser 022 (prix du divertor selon la puissance) ; A-06 pourra s'appuyer sur ces mesures ; A-03b (ITER) ; A-05a5, A-05e ; relectures V-01, V-02, V-07.
+
+## 2026-12-08 00:55 — [V-01] Relecture achevée : licences FESTIM et PROCESS
+- Tenté : relire à la source les deux dernières mentions [à vérifier] de `docs/VERROUS.md` (laissées par la relecture partielle du 2026-12-05, exécution différente), par `curl` des fichiers de licence publics.
+- Résultat : FESTIM : `LICENSE` du dépôt festim-dev/FESTIM = Apache License 2.0 (https://raw.githubusercontent.com/festim-dev/FESTIM/main/LICENSE). PROCESS : `LICENSE` absent (HTTP 404) mais `LICENSE.txt` de la v3.4.2 = MIT License, et `license = "MIT"` dans `pyproject.toml` (https://raw.githubusercontent.com/ukaea/PROCESS/v3.4.2/LICENSE.txt). Les deux chiffres cités étaient justes ; mentions remplacées par les liens. `grep "à vérifier"` : 0 dans `docs/ETAT_DE_L_ART.md` et `docs/VERROUS.md`.
+- Conclusion : critère de V-01 rempli (plus aucun [à vérifier], chaque remplacement porte un lien).
+- Statut de l'unité : V-01 VALIDE.
+- Suite proposée : relectures V-02 et V-07 (par une autre exécution que leurs auteurs) ; analyser 022.
