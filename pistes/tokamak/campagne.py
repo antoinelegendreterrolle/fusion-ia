@@ -72,6 +72,14 @@ GRANDEURS = {
     "t_energy_confinement": "tauE_s",
     "p_plasma_ohmic_mw": "Pohm_MW",
     "p_hcd_injected_total_mw": "Pinj_MW",
+    # ajoutées le 2026-12-09 (A-03, comparaison ITER) ; noms lus dans PROCESS v3.4.2
+    # (models/physics/physics.py et plasma_geometry.py)
+    "n_charge_plasma_effective_vol_avg": "Zeff",
+    "p_plasma_rad_mw": "Prad_MW",
+    "vol_plasma": "V_m3",
+    "kappa95": "kappa95",
+    "triang95": "triang95",
+    "beta_norm_total": "betaN",
 }
 
 LIGNE_MFILE = re.compile(r"^(?P<desc>.*?)\s+\((?P<var>[^)]+?)\)_*\s+(?P<val>\S+)")

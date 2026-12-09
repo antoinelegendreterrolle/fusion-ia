@@ -1,0 +1,202 @@
+{
+ "base": "references/iter_pub_IN.DAT",
+ "description": "A-03 reprise 2 (ITER, mode évaluation, provisoire). Question : avec les entrées du plasma désormais lues dans une source publiée (ITER Technical Basis, IAEA 2002, scénario inductif 2, reproduit dans arXiv 2408.14404 tableau 1 et figure 3a : a 2,0 m, κ95 1,70, δ95 0,33, q95 3,0, <ne> 1,01e20, profils, Ti/Te 0,909, fHe 3,2 %, fBe 2 %, fAr 0,12 %), PROCESS v3.4.2 retrouve-t-il Pfus = 400 MW et Q = 10 avec 40 MW de chauffage, à ±15 % ? Base `references/iter_pub_IN.DAT` (v2). Un test local donne Ip 14,98 MA, Zeff 1,667 (publié 1,66), mais Pfus ≈ 600 MW et Prad 79 MW (publié 47) : hors tolérance. Séries : retour un par un aux valeurs v1 de la campagne 012 (attribution terme par terme ; ctrl_v1 = 012/q95_3_0), incertitude de lecture des profils (alphat, alphan), réduction de rayonnement du cœur (non publiée), calage d'Ip (q95), décote de confinement hfact (mesure, pas hypothèse), chauffage 50 MW (objectif de 500 MW, Loarte 2025).",
+ "configs": [
+  {
+   "nom": "pub",
+   "params": {
+    "p_hcd_primary_extra_heat_mw": 30.1
+   }
+  },
+  {
+   "nom": "geom_v1",
+   "params": {
+    "p_hcd_primary_extra_heat_mw": 30.1,
+    "i_plasma_geometry": 0,
+    "kappa": 1.85,
+    "triang": 0.49
+   }
+  },
+  {
+   "nom": "alphat_v1",
+   "params": {
+    "p_hcd_primary_extra_heat_mw": 30.1,
+    "alphat": 1.0
+   }
+  },
+  {
+   "nom": "alphan_v1",
+   "params": {
+    "p_hcd_primary_extra_heat_mw": 30.1,
+    "alphan": 0.1
+   }
+  },
+  {
+   "nom": "prof_v1",
+   "params": {
+    "p_hcd_primary_extra_heat_mw": 30.1,
+    "alphat": 1.0,
+    "alphan": 0.1
+   }
+  },
+  {
+   "nom": "ne_v1",
+   "params": {
+    "p_hcd_primary_extra_heat_mw": 30.1,
+    "nd_plasma_electrons_vol_avg": 1e+20
+   }
+  },
+  {
+   "nom": "he_v1",
+   "params": {
+    "p_hcd_primary_extra_heat_mw": 30.1,
+    "f_nd_alpha_thermal_electron": 0.06
+   }
+  },
+  {
+   "nom": "imp_v1",
+   "params": {
+    "p_hcd_primary_extra_heat_mw": 30.1,
+    "f_nd_impurity_electrons(3)": 0.0,
+    "f_nd_impurity_electrons(6)": 0.0055,
+    "f_nd_impurity_electrons(9)": 0.0,
+    "f_nd_impurity_electrons(14)": 1.5e-05
+   }
+  },
+  {
+   "nom": "w_v1",
+   "params": {
+    "p_hcd_primary_extra_heat_mw": 30.1,
+    "f_nd_impurity_electrons(14)": 1.5e-05
+   }
+  },
+  {
+   "nom": "tie_v1",
+   "params": {
+    "p_hcd_primary_extra_heat_mw": 30.1,
+    "f_temp_plasma_ion_electron": 1.0
+   }
+  },
+  {
+   "nom": "chauf_v1",
+   "params": {
+    "p_hcd_primary_extra_heat_mw": 43.2
+   }
+  },
+  {
+   "nom": "ctrl_v1",
+   "params": {
+    "p_hcd_primary_extra_heat_mw": 43.2,
+    "i_plasma_geometry": 0,
+    "kappa": 1.85,
+    "triang": 0.49,
+    "alphat": 1.0,
+    "alphan": 0.1,
+    "nd_plasma_electrons_vol_avg": 1e+20,
+    "f_nd_alpha_thermal_electron": 0.06,
+    "f_nd_impurity_electrons(3)": 0.0,
+    "f_nd_impurity_electrons(6)": 0.0055,
+    "f_nd_impurity_electrons(9)": 0.0,
+    "f_nd_impurity_electrons(14)": 1.5e-05,
+    "f_temp_plasma_ion_electron": 1.0
+   }
+  },
+  {
+   "nom": "alphat_1_30",
+   "params": {
+    "p_hcd_primary_extra_heat_mw": 30.1,
+    "alphat": 1.3
+   }
+  },
+  {
+   "nom": "alphat_1_45",
+   "params": {
+    "p_hcd_primary_extra_heat_mw": 30.1,
+    "alphat": 1.45
+   }
+  },
+  {
+   "nom": "alphat_1_70",
+   "params": {
+    "p_hcd_primary_extra_heat_mw": 30.1,
+    "alphat": 1.7
+   }
+  },
+  {
+   "nom": "alphat_1_85",
+   "params": {
+    "p_hcd_primary_extra_heat_mw": 30.1,
+    "alphat": 1.85
+   }
+  },
+  {
+   "nom": "alphan_0_00",
+   "params": {
+    "p_hcd_primary_extra_heat_mw": 30.1,
+    "alphan": 0.0
+   }
+  },
+  {
+   "nom": "radred_0_4",
+   "params": {
+    "p_hcd_primary_extra_heat_mw": 30.1,
+    "f_p_plasma_core_rad_reduction": 0.4
+   }
+  },
+  {
+   "nom": "radred_0_8",
+   "params": {
+    "p_hcd_primary_extra_heat_mw": 30.1,
+    "f_p_plasma_core_rad_reduction": 0.8
+   }
+  },
+  {
+   "nom": "q95_2_95",
+   "params": {
+    "p_hcd_primary_extra_heat_mw": 30.1,
+    "q95": 2.95
+   }
+  },
+  {
+   "nom": "q95_3_05",
+   "params": {
+    "p_hcd_primary_extra_heat_mw": 30.1,
+    "q95": 3.05
+   }
+  },
+  {
+   "nom": "hf_0_95",
+   "params": {
+    "p_hcd_primary_extra_heat_mw": 30.1,
+    "hfact": 0.95
+   }
+  },
+  {
+   "nom": "hf_0_90",
+   "params": {
+    "p_hcd_primary_extra_heat_mw": 30.1,
+    "hfact": 0.9
+   }
+  },
+  {
+   "nom": "hf_0_85",
+   "params": {
+    "p_hcd_primary_extra_heat_mw": 30.1,
+    "hfact": 0.85
+   }
+  },
+  {
+   "nom": "hf_0_80",
+   "params": {
+    "p_hcd_primary_extra_heat_mw": 30.1,
+    "hfact": 0.8
+   }
+  },
+  {
+   "nom": "chauf50",
+   "params": {
+    "p_hcd_primary_extra_heat_mw": 38.7
+   }
+  }
+ ]
+}
