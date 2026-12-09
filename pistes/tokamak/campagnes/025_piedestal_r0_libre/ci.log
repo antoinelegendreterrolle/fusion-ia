@@ -1,0 +1,34 @@
+30 configurations, 4 en parallèle (~90 s chacune sur 1 cœur pour le grand tokamak de référence)
+  ref: ok, faisable=True, 54.9 s, saturées=12
+  ref_fp80: ok, faisable=True, 8.4 s, saturées=12
+  dnb0_95: ok, faisable=True, 8.6 s, saturées=12
+  ref_fp75: ok, faisable=True, 8.4 s, saturées=12
+  dnb0_90: ok, faisable=True, 11.0 s, saturées=12
+  ref_fp70: ok, faisable=True, 8.4 s, saturées=12
+  dnb088: ok, faisable=True, 280.4 s, saturées=12
+  ref_fp65: ok, faisable=True, 11.1 s, saturées=12
+  dnb086: ok, faisable=True, 52.4 s, saturées=12
+  dnb084: ok, faisable=True, 164.3 s, saturées=12
+  fp75_084: ok, faisable=True, 20.1 s, saturées=11
+  fp75_080: ok, faisable=True, 44.9 s, saturées=11
+  fp70_084: ok, faisable=True, 74.5 s, saturées=11
+  fp65_084: ok, faisable=True, 69.8 s, saturées=11
+  fp75_078: ok, faisable=True, 114.7 s, saturées=11
+  fp65_082: ok, faisable=True, 19.4 s, saturées=11
+  fp75_076: ok, faisable=True, 311.0 s, saturées=11
+  fp75_075: ok, faisable=True, 21.9 s, saturées=11
+  fp65_080: ok, faisable=True, 95.8 s, saturées=11
+  fp65_078: ok, faisable=True, 34.3 s, saturées=11
+  fp75_745: ok, faisable=True, 243.9 s, saturées=11
+  fp75_074: ok, faisable=False, 6.6 s, saturées=10
+  fp65_076: ok, faisable=False, 525.0 s, saturées=0
+  fp65_074: départ fp65_076 non faisable, démarrage à froid
+  fp65_074: ok, faisable=True, 112.9 s, saturées=11
+  fp65_072: ok, faisable=True, 287.7 s, saturées=11
+  fp65_070: ok, faisable=True, 25.7 s, saturées=11
+  fp65_068: ok, faisable=True, 36.6 s, saturées=12
+  fp65_066: ok, faisable=True, 155.5 s, saturées=11
+  fp65_065: ok, faisable=True, 43.6 s, saturées=11
+  fp65_064: ok, faisable=False, 6.3 s, saturées=10
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/025_piedestal_r0_libre/resultats.csv
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/025_piedestal_r0_libre/verrous.md
