@@ -1,0 +1,294 @@
+{
+ "base": "references/large_tokamak_IN.DAT",
+ "description": "A-05c9 (grand tokamak PROCESS, 400 MWe, provisoire : chaine non validee sur ITER, A-03). 024 a confirme le seuil de piedestal a f_ped 0,75 (zero de la marge con081 = 0,74250, fp75_075 faisable, fp75_074 infaisable) mais n'a pas pu tester f_ped 0,65 : sous f_lim 0,80 la chaine bute sur la borne R0 <= 9 m (boundu(3) de la base ; fp65_072_de84 R0 = 9,000 m, Pnet -5,8 %, PsepBt/qAR -10,9 %), et deux timeouts (ref_fp65, fp65_076). Question : en relevant la borne R0 a 12 m, la chaine f_ped 0,65 descend-elle jusqu'au seuil predit 0,6455 (fp65_066 et fp65_065 faisables, fp65_064 infaisable) ? Quel R0 et quel cout pour une limite de densite a 0,66 n_GW ? Controles : dnb084 R0 8,56428 m et fp75_075 R0 8,9239 m (024, borne non atteinte). fp75_074 doit rester infaisable (seuil 0,7425 : analytique). Continuation ref -> ref_fp65 par pas de 0,05 en f_ped (regle 4).",
+ "configs": [
+  {
+   "nom": "ref",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0
+   }
+  },
+  {
+   "nom": "dnb0_95",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "f_nd_plasma_electron_limit_max": 0.95
+   },
+   "depart_de": "ref"
+  },
+  {
+   "nom": "dnb0_90",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "f_nd_plasma_electron_limit_max": 0.9
+   },
+   "depart_de": "dnb0_95"
+  },
+  {
+   "nom": "dnb088",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "f_nd_plasma_electron_limit_max": 0.88
+   },
+   "depart_de": "dnb0_90"
+  },
+  {
+   "nom": "dnb086",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "f_nd_plasma_electron_limit_max": 0.86
+   },
+   "depart_de": "dnb088"
+  },
+  {
+   "nom": "dnb084",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "f_nd_plasma_electron_limit_max": 0.84
+   },
+   "depart_de": "dnb086"
+  },
+  {
+   "nom": "fp75_084",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "f_nd_plasma_pedestal_greenwald": 0.75,
+    "f_nd_plasma_electron_limit_max": 0.84
+   },
+   "depart_de": "dnb084"
+  },
+  {
+   "nom": "fp75_080",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "f_nd_plasma_pedestal_greenwald": 0.75,
+    "f_nd_plasma_electron_limit_max": 0.8
+   },
+   "depart_de": "fp75_084"
+  },
+  {
+   "nom": "fp75_078",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "f_nd_plasma_pedestal_greenwald": 0.75,
+    "f_nd_plasma_electron_limit_max": 0.78
+   },
+   "depart_de": "fp75_080"
+  },
+  {
+   "nom": "fp75_076",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "f_nd_plasma_pedestal_greenwald": 0.75,
+    "f_nd_plasma_electron_limit_max": 0.76
+   },
+   "depart_de": "fp75_078"
+  },
+  {
+   "nom": "fp75_075",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "f_nd_plasma_pedestal_greenwald": 0.75,
+    "f_nd_plasma_electron_limit_max": 0.75
+   },
+   "depart_de": "fp75_076"
+  },
+  {
+   "nom": "fp75_745",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "f_nd_plasma_pedestal_greenwald": 0.75,
+    "f_nd_plasma_electron_limit_max": 0.745
+   },
+   "depart_de": "fp75_075"
+  },
+  {
+   "nom": "fp75_074",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "f_nd_plasma_pedestal_greenwald": 0.75,
+    "f_nd_plasma_electron_limit_max": 0.74
+   },
+   "depart_de": "fp75_745"
+  },
+  {
+   "nom": "fp70_084",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "f_nd_plasma_pedestal_greenwald": 0.7,
+    "f_nd_plasma_electron_limit_max": 0.84
+   },
+   "depart_de": "fp75_084"
+  },
+  {
+   "nom": "fp65_084",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "f_nd_plasma_pedestal_greenwald": 0.65,
+    "f_nd_plasma_electron_limit_max": 0.84
+   },
+   "depart_de": "fp70_084"
+  },
+  {
+   "nom": "fp65_082",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "f_nd_plasma_pedestal_greenwald": 0.65,
+    "f_nd_plasma_electron_limit_max": 0.82
+   },
+   "depart_de": "fp65_084"
+  },
+  {
+   "nom": "fp65_080",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "f_nd_plasma_pedestal_greenwald": 0.65,
+    "f_nd_plasma_electron_limit_max": 0.8
+   },
+   "depart_de": "fp65_082"
+  },
+  {
+   "nom": "fp65_078",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "f_nd_plasma_pedestal_greenwald": 0.65,
+    "f_nd_plasma_electron_limit_max": 0.78
+   },
+   "depart_de": "fp65_080"
+  },
+  {
+   "nom": "fp65_076",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "f_nd_plasma_pedestal_greenwald": 0.65,
+    "f_nd_plasma_electron_limit_max": 0.76
+   },
+   "depart_de": "fp65_078"
+  },
+  {
+   "nom": "fp65_074",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "f_nd_plasma_pedestal_greenwald": 0.65,
+    "f_nd_plasma_electron_limit_max": 0.74
+   },
+   "depart_de": "fp65_076"
+  },
+  {
+   "nom": "fp65_072",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "f_nd_plasma_pedestal_greenwald": 0.65,
+    "f_nd_plasma_electron_limit_max": 0.72
+   },
+   "depart_de": "fp65_074"
+  },
+  {
+   "nom": "fp65_070",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "f_nd_plasma_pedestal_greenwald": 0.65,
+    "f_nd_plasma_electron_limit_max": 0.7
+   },
+   "depart_de": "fp65_072"
+  },
+  {
+   "nom": "fp65_068",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "f_nd_plasma_pedestal_greenwald": 0.65,
+    "f_nd_plasma_electron_limit_max": 0.68
+   },
+   "depart_de": "fp65_070"
+  },
+  {
+   "nom": "fp65_066",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "f_nd_plasma_pedestal_greenwald": 0.65,
+    "f_nd_plasma_electron_limit_max": 0.66
+   },
+   "depart_de": "fp65_068"
+  },
+  {
+   "nom": "fp65_065",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "f_nd_plasma_pedestal_greenwald": 0.65,
+    "f_nd_plasma_electron_limit_max": 0.65
+   },
+   "depart_de": "fp65_066"
+  },
+  {
+   "nom": "fp65_064",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "f_nd_plasma_pedestal_greenwald": 0.65,
+    "f_nd_plasma_electron_limit_max": 0.64
+   },
+   "depart_de": "fp65_065"
+  },
+  {
+   "nom": "ref_fp80",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "f_nd_plasma_pedestal_greenwald": 0.8
+   },
+   "depart_de": "ref"
+  },
+  {
+   "nom": "ref_fp75",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "f_nd_plasma_pedestal_greenwald": 0.75
+   },
+   "depart_de": "ref_fp80"
+  },
+  {
+   "nom": "ref_fp70",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "f_nd_plasma_pedestal_greenwald": 0.7
+   },
+   "depart_de": "ref_fp75"
+  },
+  {
+   "nom": "ref_fp65",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "f_nd_plasma_pedestal_greenwald": 0.65
+   },
+   "depart_de": "ref_fp70"
+  }
+ ]
+}
