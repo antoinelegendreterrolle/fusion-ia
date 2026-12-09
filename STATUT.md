@@ -1,6 +1,6 @@
 # Statut du projet
 
-Mis à jour : 2026-12-09 01:30
+Mis à jour : 2026-12-09 00:20
 
 ## Où on en est
 - La chaîne fonctionne de bout en bout : 24 campagnes PROCESS calculées et analysées sur GitHub Actions, une nouvelle (025, 30 configurations) en calcul.
