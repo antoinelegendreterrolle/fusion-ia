@@ -1,0 +1,29 @@
+26 configurations, 4 en parallèle (~90 s chacune sur 1 cœur pour le grand tokamak de référence)
+  geom_v1: ok, faisable=True, 67.8 s, saturées=0
+  alphat_v1: ok, faisable=True, 67.9 s, saturées=0
+  alphan_v1: ok, faisable=True, 68.1 s, saturées=0
+  pub: ok, faisable=True, 68.1 s, saturées=0
+  ne_v1: ok, faisable=True, 8.6 s, saturées=0
+  prof_v1: ok, faisable=True, 8.7 s, saturées=0
+  imp_v1: ok, faisable=True, 8.5 s, saturées=0
+  he_v1: ok, faisable=True, 8.6 s, saturées=0
+  tie_v1: ok, faisable=True, 8.5 s, saturées=0
+  w_v1: ok, faisable=True, 8.6 s, saturées=0
+  chauf_v1: ok, faisable=True, 8.7 s, saturées=0
+  ctrl_v1: ok, faisable=True, 8.8 s, saturées=0
+  alphat_1_30: ok, faisable=True, 8.4 s, saturées=0
+  alphat_1_45: ok, faisable=True, 8.6 s, saturées=0
+  alphat_1_85: ok, faisable=True, 8.5 s, saturées=0
+  alphat_1_70: ok, faisable=True, 8.6 s, saturées=0
+  alphan_0_00: code_1, faisable=False, 6.2 s, saturées=0
+  radred_0_4: ok, faisable=True, 8.7 s, saturées=0
+  radred_0_8: ok, faisable=True, 8.5 s, saturées=0
+  q95_2_95: ok, faisable=True, 8.5 s, saturées=0
+  q95_3_05: ok, faisable=True, 8.0 s, saturées=0
+  hf_0_95: ok, faisable=True, 8.3 s, saturées=0
+  hf_0_90: ok, faisable=True, 8.6 s, saturées=0
+  hf_0_85: ok, faisable=True, 8.6 s, saturées=0
+  hf_0_80: ok, faisable=True, 6.9 s, saturées=0
+  chauf50: ok, faisable=True, 5.6 s, saturées=0
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/026_iter_entrees_publiees/resultats.csv
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/026_iter_entrees_publiees/verrous.md
