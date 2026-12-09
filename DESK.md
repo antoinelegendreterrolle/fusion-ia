@@ -62,7 +62,7 @@ la calcule. En mode évaluation, PROCESS n'affiche pas « feasible solution » :
 *Validation (2026-12-04)* : campagne 006 analysée ; Ip 8,705 MA, τE 0,764 s, Pinj 11,12 MW, Pohm 1,32 MW (−22 % vs 1,7) ; fiche mise à jour (limite 1 levée) ; Te publié à vérifier.
 Les colonnes `Ip_MA`, `Te_keV`, `tauE_s`, `Pohm_MW`, `Pinj_MW` ajoutées à `campagne.py`. À l'analyse de 006 : compléter la limite 1 de `fiches/sparc_0D.md` (Ip ≈ 8,7 MA, τE publié 0,77 s, Pohm 1,7 MW). **Validé si** les valeurs de 006 remplacent les valeurs « déduites » dans la fiche.
 
-#### A-03 · Reproduire ITER en 0D · P2 · A FAIRE (reprise 1, 2026-12-06 : campagne 012 analysée, non validé ; suite = A-03b) · réutiliser les 6 corrections de sparc_IN.DAT (CIMETIÈRE 2026-12-04)
+#### A-03 · Reproduire ITER en 0D · P2 · EN COURS (2026-12-09 reprise 2 : entrées sourcées, contenu de A-03b) (reprise 1, 2026-12-06 : campagne 012 analysée, non validé ; suite = A-03b) · réutiliser les 6 corrections de sparc_IN.DAT (CIMETIÈRE 2026-12-04)
 Même démarche avec le scénario de référence ITER (Q = 10, 500 MW de fusion, 15 MA). `references/iter_IN.DAT` écrit (sources : Loarte 2025, Hawryluk 2008 ; a, κ, δ à vérifier). *Reprise 1 (2026-12-06)* : campagne 012 (20/20 faisables, `campagnes/012_iter_eval/analyse.md`) : à Ip = 15,06 MA, Pfus 649,8 MW (+30,0 %), Q 12,48 (+24,8 %) ; à q95 = 3,0 (borne publiée), Ip 14,31 MA (−4,6 %), Pfus 545,4 MW (+9,1 %), Q 10,64 (+6,4 %). Les entrées non lues (profils, densité, hélium, impuretés, hfact) déplacent chacune Pfus de plus que l'écart ; non validé car le point au courant publié est hors tolérance et le point dans la tolérance repose sur des paramètres non lus. Reste **provisoire** pour le grand tokamak.
 **Validé si** : même critère que A-02.
 
