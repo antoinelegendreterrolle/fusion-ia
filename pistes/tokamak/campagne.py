@@ -80,6 +80,12 @@ GRANDEURS = {
     "kappa95": "kappa95",
     "triang95": "triang95",
     "beta_norm_total": "betaN",
+    # ajoutées le 2026-12-10 (A-03c, bilan de puissance ITER) ; noms lus dans le MFILE v3.4.2
+    "p_alpha_total_mw": "Palpha_MW",
+    "p_plasma_loss_mw": "Ploss_MW",
+    "p_plasma_inner_rad_mw": "Prad_coeur_soustrait_MW",
+    "p_plasma_outer_rad_mw": "Prad_bord_MW",
+    "e_plasma_thermal_total": "W_J",
 }
 
 LIGNE_MFILE = re.compile(r"^(?P<desc>.*?)\s+\((?P<var>[^)]+?)\)_*\s+(?P<val>\S+)")
