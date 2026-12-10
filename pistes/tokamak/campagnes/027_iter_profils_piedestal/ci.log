@@ -1,0 +1,24 @@
+21 configurations, 4 en parallèle (~90 s chacune sur 1 cœur pour le grand tokamak de référence)
+  ped_rr08: ok, faisable=True, 91.0 s, saturées=0
+  ped: ok, faisable=True, 91.3 s, saturées=0
+  ped_rr10: ok, faisable=True, 91.3 s, saturées=0
+  pub: ok, faisable=True, 91.6 s, saturées=0
+  ped_rc06: ok, faisable=True, 11.4 s, saturées=0
+  ped_rc06_rr10: ok, faisable=True, 11.8 s, saturées=0
+  ped_tp35: ok, faisable=True, 11.5 s, saturées=0
+  ped_tp29: ok, faisable=True, 11.9 s, saturées=0
+  ped_at13: ok, faisable=True, 11.9 s, saturées=0
+  ped_tb20: ok, faisable=True, 11.8 s, saturées=0
+  ped_at17: ok, faisable=True, 12.1 s, saturées=0
+  ped_rpt094: ok, faisable=True, 12.1 s, saturées=0
+  ped_np90: ok, faisable=True, 11.6 s, saturées=0
+  ped_an10: ok, faisable=True, 11.9 s, saturées=0
+  ped_q2_95: ok, faisable=True, 11.8 s, saturées=0
+  ped_tie10: ok, faisable=True, 11.9 s, saturées=0
+  ped_q3_05: ok, faisable=True, 11.3 s, saturées=0
+  ped_hf095: ok, faisable=True, 11.8 s, saturées=0
+  ped_hf105: ok, faisable=True, 11.5 s, saturées=0
+  ped_chauf50: ok, faisable=True, 11.7 s, saturées=0
+  ped_rr10_chauf50: ok, faisable=True, 7.4 s, saturées=0
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/027_iter_profils_piedestal/resultats.csv
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/027_iter_profils_piedestal/verrous.md
