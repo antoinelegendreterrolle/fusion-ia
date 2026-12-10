@@ -1,0 +1,19 @@
+16 configurations, 4 en parallèle (~90 s chacune sur 1 cœur pour le grand tokamak de référence)
+  rr10_at13: ok, faisable=True, 57.0 s, saturées=0
+  rr10_tp29: ok, faisable=True, 57.0 s, saturées=0
+  rr10: ok, faisable=True, 57.2 s, saturées=0
+  rr10_at17: ok, faisable=True, 57.3 s, saturées=0
+  rr10_tp35: ok, faisable=True, 7.5 s, saturées=0
+  rr10_tb20: ok, faisable=True, 7.7 s, saturées=0
+  rr10_rpt094: ok, faisable=True, 7.7 s, saturées=0
+  rr10_np90: ok, faisable=True, 7.7 s, saturées=0
+  rr10_an10: ok, faisable=True, 7.6 s, saturées=0
+  rr10_q2_95: ok, faisable=True, 7.5 s, saturées=0
+  rr10_hf095: ok, faisable=True, 7.5 s, saturées=0
+  rr10_q3_05: ok, faisable=True, 7.6 s, saturées=0
+  rr10_tie10: ok, faisable=True, 7.3 s, saturées=0
+  rr10_hf105: ok, faisable=True, 7.6 s, saturées=0
+  rr10_rc06: ok, faisable=True, 7.3 s, saturées=0
+  rr09: ok, faisable=True, 7.4 s, saturées=0
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/028_iter_rr10_robustesse/resultats.csv
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/028_iter_rr10_robustesse/verrous.md
