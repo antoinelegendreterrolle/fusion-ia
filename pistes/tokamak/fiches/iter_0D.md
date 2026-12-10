@@ -1,8 +1,10 @@
 # ITER en 0D avec PROCESS v3.4.2 (mode évaluation) — unités A-03 et A-03b
 
 > Statut : **comparaison validée dans la tolérance du DESK (±15 %)** pour Pfus et Q, avec
-> `f_p_plasma_core_rad_reduction` = 1,0 (justification section 3). Robustesse à l'incertitude
-> de lecture des profils avec ce choix : campagne 028 (A-03c), en attente.
+> `f_p_plasma_core_rad_reduction` = 1,0 (justification section 3). Robustesse vérifiée (A-03c,
+> `campagnes/028_iter_rr10_robustesse/analyse.md`) : sur toute la bande de lecture des profils et
+> de calage d'Ip (q95 2,95-3,05), Pfus 381,55-450,95 MW et Q 9,139-10,730, dans ±15 % ; hfact
+> ±5 % en sort (324,99 / 509,52 MW).
 > Sources : cible et entrées = scénario inductif 2, ITER Technical Basis (IAEA 2002), reproduit
 > dans le tableau 1 et la figure 3a d'arXiv [2408.14404](https://arxiv.org/pdf/2408.14404) ;
 > base `references/iter_pub_IN.DAT` ; résultats `campagnes/026_iter_entrees_publiees/` et

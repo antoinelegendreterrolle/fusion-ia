@@ -295,3 +295,17 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : ITER (scénario inductif 2, IAEA 2002) est reproduit dans la tolérance de ±15 % avec des entrées toutes sourcées ; le seul paramètre non publié qui comptait (rr) est fixé par le bilan publié, pas par ajustement. Pas de désaccord : pas de PR. Le « provisoire » du grand tokamak n'est pas levé : sa base a rr 0,6 (≈ −10 % de Pfus à entrées égales sur ITER) → A-05f ; ARC (A-04) non fait.
 - Statut de l'unité : A-03 VALIDE ; A-03b VALIDE ; A-03c (nouvelle) ATTENTE CALCUL (campagne 028) ; A-05f (nouvelle, P2) A FAIRE. CIMETIÈRE : 1 entrée (rr 0,6 hérité).
 - Suite proposée : analyser 028 ; A-05f (grand tokamak et SPARC à rr 1,0) pour lever le provisoire ; A-04 (ARC) ; relectures V-02, V-07.
+
+## 2026-12-10 04:40 — [A-03c] Campagne 028 analysée : la reproduction d'ITER tient ±15 % sur toute la bande de lecture
+- Tenté : `campagnes_a_analyser.sh` → 028 revenue du calcul (16/16 ok). V-07 déjà faite ce mois-ci. Analyse de 028 ; script `campagnes/028_iter_rr10_robustesse/ecart_figure.py` (écart de chaque variante de profil à la figure 3a d'arXiv 2408.14404).
+- Résultat (`pistes/tokamak/campagnes/028_iter_rr10_robustesse/analyse.md`) : `rr10` = 027 `ped_rr10` (Pfus 415,69 MW, Q 9,927). Lecture des profils et q95 2,95-3,05 : Pfus 381,55 (`rr10_q3_05`) à 450,95 MW (`rr10_q2_95`, +12,7 %), Q 9,139 à 10,730. Chaque variante est 3 à 12 fois plus loin de la figure que le profil ajusté (Te 0,37-1,52 keV contre 0,122). Hors critère : hfact 0,95 / 1,05 → 324,99 / 509,52 MW (−18,8 % / +27,4 % vs 400) ; Ti = Te 510,97 MW ; rr 0,9 428,57 MW ; rayon de cœur 0,6 456,47 MW. W 328,2 MJ (+2,2 %), Ploss 95,48 MW (+10 %), Palpha 83,60 MW (+4,5 %).
+- Conclusion : la reproduction 0D d'ITER est robuste à l'incertitude de lecture et de calage d'Ip ; elle n'est valable qu'à confinement nominal (H = 1, hypothèse publiée). Rien de surprenant : pas de PR.
+- Statut de l'unité : A-03c VALIDE.
+- Suite proposée : A-05f (en calcul, campagne 029), A-05g (SPARC à rr 1,0).
+
+## 2026-12-10 04:55 — [A-05f] Grand tokamak avec rr = 1,0 : campagne 029 poussée
+- Tenté : PROCESS installé (`bash scripts/setup.sh process`, OK) pour un test local ; campagne `029_grand_tokamak_rr10` (51 configurations) : continuation rr 0,6 → 0,8 → 1,0 depuis `p400` et `ref`, série puissance 500-1375 MWe, divertor 12/14 à 400, 900, 1200, 1350 MWe, série densité de 025 à rr 1,0. Test local de 4 configurations (`p400`, `p400_rr08`, `p400_rr10`, `r500`), toutes faisables.
+- Résultat (test local, à confirmer par le CSV de la campagne) : `p400` identique à 022 (R0 7,9261 m, coût 565,11) ; `p400_rr08` R0 8,0985 m ; `p400_rr10` R0 8,3061 m (+4,8 %), coût 603,61 (+6,8 %).
+- Conclusion : la campagne est bien formée ; rr 1,0 grossit la machine de référence d'environ 5 %, ordre de grandeur attendu (ITER : rr 0,6 → 1,0 baisse Pfus de 10,4 % à entrées égales).
+- Statut de l'unité : A-05f ATTENTE CALCUL (campagne 029). Nouvelle sous-unité A-05g (SPARC à rr 1,0, P2).
+- Suite proposée : analyser 029 (classements de verrous, coût minimal, prix du divertor et du piédestal à rr 1,0) ; A-05g ; A-04 (ARC).
