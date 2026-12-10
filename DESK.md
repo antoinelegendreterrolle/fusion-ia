@@ -71,7 +71,7 @@ Même démarche avec le scénario de référence ITER (Q = 10, 500 MW de fusion,
 #### A-03b · ITER : lire la géométrie et les profils publiés, refaire 012 · P2 · VALIDE (2026-12-10 : menée dans les reprises 2 à 4 de A-03 ; entrées toutes sourcées, écart expliqué terme par terme dans 026 et 027) · dépend de A-03
 Trouver (domaines accessibles ou à demander dans `docs/domaines_a_autoriser.md`) a, κ95, δ95, profils de densité et de température, Zeff et impuretés du scénario Q = 10 d'ITER ; les remplacer dans `iter_IN.DAT` ([à vérifier] → source) et relancer la série q95 (calage d'Ip = 15 MA) en campagne. Identifier aussi l'« impureté 6 » de `f_nd_impurity_electrons`. **Validé si** : Pfus et Q à ±15 % de 500 MW et 10 à Ip = 15 MA avec des entrées toutes sourcées, ou écart expliqué terme par terme avec ces entrées.
 
-#### A-03c · ITER : robustesse de la reproduction avec rr = 1,0 · P2 · ATTENTE CALCUL (campagne 028) · dépend de A-03
+#### A-03c · ITER : robustesse de la reproduction avec rr = 1,0 · P2 · EN COURS (2026-12-10 04:20, analyse de 028) · dépend de A-03
 Campagne 028 (16 configurations, base `iter_pub_IN.DAT`, toutes à `f_p_plasma_core_rad_reduction` 1,0) : extrêmes de lecture des profils de 027 (alphat 1,3-1,7, T_ped 2,9-3,5 keV, tbeta 2,0, ρ_ped 0,94, n_ped 9,0e19, alphan 0,10), q95 2,95-3,05, hfact ±5 %, Ti = Te, rr 0,9, rayon de cœur 0,6 ; nouvelles colonnes Palpha, Ploss, Prad_coeur_soustrait, Prad_bord, W_J (test local : `rr10` = 027 `ped_rr10`, `rr10_at17` Pfus 442,0 MW, Q 10,56). **Validé si** : toute la bande de lecture et de calage d'Ip reste dans ±15 % sur Pfus et Q (sinon : A-03 repasse A RELIRE, et on note quelle lecture sort de la tolérance).
 
 #### A-04 · Reproduire ARC en 0D · P3 · A FAIRE · dépend de A-02
