@@ -1,0 +1,54 @@
+47 configurations, 4 en parallèle (~90 s chacune sur 1 cœur pour le grand tokamak de référence)
+  p400: ok, faisable=True, 79.4 s, saturées=12
+  p400_rr08: ok, faisable=True, 11.7 s, saturées=12
+  p400_rr10: ok, faisable=True, 11.7 s, saturées=12
+  r500: ok, faisable=True, 17.2 s, saturées=12
+  r600: ok, faisable=True, 439.6 s, saturées=11
+  r700: ok, faisable=True, 410.9 s, saturées=11
+  r800: ok, faisable=True, 83.6 s, saturées=11
+  r900: ok, faisable=True, 45.7 s, saturées=11
+  r925: ok, faisable=True, 51.4 s, saturées=12
+  r950: ok, faisable=True, 159.6 s, saturées=11
+  r975: ok, faisable=True, 87.6 s, saturées=11
+  r1000: ok, faisable=True, 51.9 s, saturées=10
+  r1050: ok, faisable=True, 59.1 s, saturées=10
+  r1100: ok, faisable=True, 92.2 s, saturées=10
+  r1100_pd12: ok, faisable=True, 40.9 s, saturées=11
+  r1100_pd14: ok, faisable=True, 178.4 s, saturées=11
+  f1110: ok, faisable=True, 193.1 s, saturées=10
+  d12_1125: ok, faisable=True, 39.6 s, saturées=11
+  d14_1125: ok, faisable=True, 85.0 s, saturées=11
+  f1120: ok, faisable=True, 87.1 s, saturées=10
+  d12_1150: ok, faisable=True, 84.2 s, saturées=11
+  f1130: ok, faisable=True, 89.5 s, saturées=10
+  d14_1150: ok, faisable=True, 147.7 s, saturées=11
+  d12_1175: ok, faisable=True, 67.6 s, saturées=11
+  g1135: ok, faisable=True, 109.8 s, saturées=10
+  d14_1175: ok, faisable=True, 70.1 s, saturées=11
+  f1130_pd12: ok, faisable=True, 157.2 s, saturées=11
+  f1130_pd14: ok, faisable=True, 345.6 s, saturées=11
+  d12_1200: ok, faisable=True, 45.9 s, saturées=12
+  g1140: ok, faisable=False, 93.0 s, saturées=7
+  d14_1200: ok, faisable=True, 110.3 s, saturées=11
+  g1145: départ g1140 non faisable, démarrage à froid
+  g1145: ok, faisable=False, 8.9 s, saturées=0
+  d12_1225: ok, faisable=True, 71.1 s, saturées=10
+  d14_1225: ok, faisable=True, 100.9 s, saturées=11
+  g1150: départ g1145 non faisable, démarrage à froid
+  g1150: ok, faisable=False, 8.8 s, saturées=0
+  d12_1250: ok, faisable=True, 86.5 s, saturées=10
+  d14_1250: ok, faisable=True, 122.3 s, saturées=11
+  d14_1275: ok, faisable=True, 51.4 s, saturées=11
+  d12_1275: ok, faisable=True, 125.8 s, saturées=10
+  d12_1300: ok, faisable=False, 45.4 s, saturées=3
+  d14_1300: ok, faisable=True, 56.2 s, saturées=11
+  d12_1325: départ d12_1300 non faisable, démarrage à froid
+  d12_1325: ok, faisable=False, 8.5 s, saturées=0
+  d14_1325: ok, faisable=True, 71.6 s, saturées=11
+  d12_1350: départ d12_1325 non faisable, démarrage à froid
+  d12_1350: ok, faisable=False, 8.6 s, saturées=0
+  d14_1350: ok, faisable=True, 29.6 s, saturées=11
+  d14_1375: ok, faisable=True, 51.8 s, saturées=11
+  d14_1400: ok, faisable=False, 17.5 s, saturées=0
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/032_grand_tokamak_rr10_divertor_haute_puissance/resultats.csv
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/032_grand_tokamak_rr10_divertor_haute_puissance/verrous.md
