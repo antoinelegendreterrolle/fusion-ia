@@ -1,0 +1,11 @@
+8 configurations, 4 en parallèle (~90 s chacune sur 1 cœur pour le grand tokamak de référence)
+  q3_44_rr08: ok, faisable=True, 68.4 s, saturées=0
+  q3_4_rr06: ok, faisable=True, 68.5 s, saturées=0
+  q3_44_rr06: ok, faisable=True, 68.8 s, saturées=0
+  q3_44_rr10: ok, faisable=True, 68.9 s, saturées=0
+  q3_4_rr08: ok, faisable=True, 8.2 s, saturées=0
+  q3_4_rr10: ok, faisable=True, 8.3 s, saturées=0
+  q3_5_rr10: ok, faisable=True, 8.0 s, saturées=0
+  q3_3_rr10: ok, faisable=True, 8.1 s, saturées=0
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/031_sparc_rr10/resultats.csv
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/031_sparc_rr10/verrous.md
