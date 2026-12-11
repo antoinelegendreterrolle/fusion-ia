@@ -316,3 +316,10 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : les verrous et les seuils sont les mêmes, mais les conclusions chiffrées à haute puissance (coût minimal, prix du divertor) dépendent fortement de rr et doivent être relues avec 1,0. Pas de désaccord avec une publication (cas d'exemple PROCESS) : pas de PR. Reste provisoire (A-04 ARC, A-05g SPARC).
 - Statut de l'unité : A-05f VALIDE (analyse citée à `resultats.csv`/jsonl, script commité, provisoire) ; nouvelle sous-unité A-05f2 ATTENTE CALCUL (campagne 030). CIMETIÈRE (1 entrée), README complétés.
 - Suite proposée : analyser 030 ; A-05g (SPARC à rr 1,0) ; A-06 à relire avec rr 1,0 ; A-04 (ARC).
+
+## 2026-12-11 01:15 — [A-05g] SPARC : bilan de puissance publié reconstitué ; campagne 031 poussée
+- Tenté : A-05g (P2, dépendance A-03c VALIDE). Lecture de Creely 2020 sur cambridge.org (via doi.org ; tableaux 1 et 2 sont des images, lues) ; script `pistes/tokamak/campagnes/031_sparc_rr10/verif_bilan_sparc.py`. Campagne 031 (8 configurations, mode évaluation) écrite et poussée, non testée localement (PROCESS non installé ; seule la valeur d'un paramètre déjà présent dans `sparc_IN.DAT` change).
+- Résultat : la publication définit P_loss « sans rayonnement » (fraction retirée = 1, soit rr 1,0). Bilan : Palpha 28,02 + P_RF 11,1 + P_ohm 1,7 = 40,82 MW ; W_th 21,13 MJ (V elliptique 20,76 m³, non publié) ; W/τE 27,44 MW ; 13,4 MW retirés (12,0-14,8 pour V ±5 %) ; P_sep publié 28,96 MW (191 × R0/B0), cohérent avec W/τE à 6 % près. `fiches/sparc_0D.md` complétée.
+- Conclusion : comme pour ITER, le réglage cohérent avec la publication est rr 1,0 ; reste à voir si la reproduction A-02 (+5,6 % / +8,0 %) tient (031).
+- Statut de l'unité : A-05g ATTENTE CALCUL (campagne 031).
+- Suite proposée : analyser 030 et 031 ; si SPARC tient à rr 1,0, envisager de passer les bases à 1,0 (unité dédiée) ; A-04 (ARC).

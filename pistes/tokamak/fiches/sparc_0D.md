@@ -42,3 +42,6 @@ Critère du DESK : écart ≤ 15 % sur Pfus et sur Q → **satisfait** (+5,6 % e
 
 ## Conclusion (provisoire)
 Avec les paramètres publiés de SPARC, PROCESS v3.4.2 retrouve Pfus et Q à moins de 10 % au point de calage Ip ≈ 8,7 MA. La chaîne 0D reproduit donc correctement ce cas d'évaluation ; la sensibilité forte à Ip (Pfus ∝ Ip^≈3,6) et aux profils rappelle que l'accord dépend du calage. ITER (A-03) reste nécessaire pour valider le régime de la référence.
+
+## Bilan de puissance publié et fraction de rayonnement retirée (A-05g, 2026-12-11)
+Creely 2020 (§ 4, définition de τE) : « P_loss is the power lost through the separatrix via plasma transport (this term does not include radiated power) » : tout le rayonnement est retiré, ce qui correspond à `f_p_plasma_core_rad_reduction` = 1,0 ; `sparc_IN.DAT` a 0,6 (hérité de l'exemple PROCESS). Reconstitution (`campagnes/031_sparc_rr10/verif_bilan_sparc.py`, tableau 2 de [Creely 2020](https://doi.org/10.1017/S0022377820001257)) : Palpha 28,02 + P_RF 11,1 + P_ohm 1,7 = 40,82 MW ; W_th 21,13 MJ (volume elliptique 20,76 m³, non publié) ; W/τE 27,44 MW ; 13,4 MW retirés (12,0-14,8 MW pour V ±5 %) ; P_sep publié 191 × R0/B0 = 28,96 MW. La reproduction de A-02 est refaite avec rr 1,0 dans la campagne 031 (en calcul).
