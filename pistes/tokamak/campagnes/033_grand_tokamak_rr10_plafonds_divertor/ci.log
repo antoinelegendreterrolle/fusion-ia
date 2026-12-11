@@ -1,0 +1,109 @@
+78 configurations, 4 en parallèle (~90 s chacune sur 1 cœur pour le grand tokamak de référence)
+  p400: ok, faisable=True, 98.1 s, saturées=12
+  p400_rr08: ok, faisable=True, 15.2 s, saturées=12
+  p400_rr10: ok, faisable=True, 15.4 s, saturées=12
+  r500: ok, faisable=True, 22.9 s, saturées=12
+  r600: ok, faisable=True, 601.0 s, saturées=11
+  r700: ok, faisable=True, 570.2 s, saturées=11
+  r800: ok, faisable=True, 114.8 s, saturées=11
+  r900: ok, faisable=True, 63.0 s, saturées=11
+  r925: ok, faisable=True, 71.4 s, saturées=12
+  r950: ok, faisable=True, 218.8 s, saturées=11
+  r975: ok, faisable=True, 114.3 s, saturées=11
+  r1000: ok, faisable=True, 66.5 s, saturées=10
+  r1050: ok, faisable=True, 80.6 s, saturées=10
+  r1100: ok, faisable=True, 125.8 s, saturées=10
+  r1100_pd12: ok, faisable=True, 53.0 s, saturées=11
+  r1100_pd14: ok, faisable=True, 208.5 s, saturées=11
+  f1110: ok, faisable=True, 233.1 s, saturées=10
+  f1120: ok, faisable=True, 82.5 s, saturées=10
+  d12_1125: ok, faisable=True, 83.0 s, saturées=11
+  d14_1125: ok, faisable=True, 131.6 s, saturées=11
+  f1130: ok, faisable=True, 82.6 s, saturées=10
+  d12_1150: ok, faisable=True, 141.5 s, saturées=11
+  d14_1150: ok, faisable=True, 159.2 s, saturées=11
+  d12_1175: ok, faisable=True, 88.8 s, saturées=11
+  g1135: ok, faisable=True, 94.3 s, saturées=10
+  d14_1175: ok, faisable=True, 99.3 s, saturées=11
+  h1136: ok, faisable=True, 49.0 s, saturées=10
+  d12_1200: ok, faisable=True, 83.8 s, saturées=12
+  d14_1200: ok, faisable=True, 144.1 s, saturées=11
+  d14_1225: ok, faisable=True, 83.1 s, saturées=11
+  h1137: ok, faisable=True, 98.7 s, saturées=10
+  d12_1225: ok, faisable=True, 99.2 s, saturées=10
+  d14_1250: ok, faisable=True, 113.5 s, saturées=11
+  h1138: ok, faisable=True, 122.8 s, saturées=10
+  d12_1250: ok, faisable=True, 125.7 s, saturées=10
+  h1139: ok, faisable=False, 82.5 s, saturées=8
+  d14_1275: ok, faisable=True, 123.3 s, saturées=11
+  d12_1275: ok, faisable=True, 200.2 s, saturées=10
+  h1140: départ h1139 non faisable, démarrage à froid
+  h1140: ok, faisable=False, 14.1 s, saturées=0
+  d14_1300: ok, faisable=True, 92.9 s, saturées=11
+  e12_1280: ok, faisable=True, 164.9 s, saturées=10
+  e12_1285: ok, faisable=True, 113.9 s, saturées=10
+  d14_1325: ok, faisable=True, 297.3 s, saturées=11
+  d14_1350: ok, faisable=True, 43.8 s, saturées=11
+  e12_1290: ok, faisable=True, 112.1 s, saturées=10
+  e12_1295: ok, faisable=True, 53.9 s, saturées=10
+  d14_1375: ok, faisable=True, 90.4 s, saturées=11
+  e14_1380: ok, faisable=True, 35.0 s, saturées=11
+  e12_1300: ok, faisable=False, 47.5 s, saturées=5
+  e12_1305: départ e12_1300 non faisable, démarrage à froid
+  e12_1305: ok, faisable=False, 12.5 s, saturées=0
+  e14_1385: ok, faisable=True, 38.1 s, saturées=11
+  e12_1310: départ e12_1305 non faisable, démarrage à froid
+  e12_1310: ok, faisable=False, 11.9 s, saturées=0
+  e14_1390: ok, faisable=False, 233.9 s, saturées=7
+  e12_1315: départ e12_1310 non faisable, démarrage à froid
+  e14_1395: départ e14_1390 non faisable, démarrage à froid
+  e14_1395: ok, faisable=False, 12.2 s, saturées=0
+  e12_1315: ok, faisable=False, 12.5 s, saturées=0
+  e12_1320: départ e12_1315 non faisable, démarrage à froid
+  e14_1400: départ e14_1395 non faisable, démarrage à froid
+  e14_1400: ok, faisable=False, 12.2 s, saturées=0
+  e12_1320: ok, faisable=False, 12.5 s, saturées=0
+  e12_1325: départ e12_1320 non faisable, démarrage à froid
+  e14_1405: départ e14_1400 non faisable, démarrage à froid
+  e12_1325: ok, faisable=False, 12.2 s, saturées=0
+  e14_1405: ok, faisable=False, 12.2 s, saturées=0
+  e14_1410: départ e14_1405 non faisable, démarrage à froid
+  e14_1410: ok, faisable=False, 12.1 s, saturées=0
+  e14_1415: départ e14_1410 non faisable, démarrage à froid
+  e14_1415: ok, faisable=False, 12.1 s, saturées=0
+  e14_1420: départ e14_1415 non faisable, démarrage à froid
+  e14_1420: ok, faisable=False, 12.0 s, saturées=0
+  e14_1425: départ e14_1420 non faisable, démarrage à froid
+  e14_1425: ok, faisable=False, 12.0 s, saturées=0
+  e14_1430: départ e14_1425 non faisable, démarrage à froid
+  e14_1430: ok, faisable=False, 12.0 s, saturées=0
+  e14_1435: départ e14_1430 non faisable, démarrage à froid
+  e14_1435: ok, faisable=False, 12.1 s, saturées=0
+  e14_1440: départ e14_1435 non faisable, démarrage à froid
+  e14_1440: ok, faisable=False, 12.1 s, saturées=0
+  e14_1445: départ e14_1440 non faisable, démarrage à froid
+  e14_1445: ok, faisable=False, 12.0 s, saturées=0
+  e14_1450: départ e14_1445 non faisable, démarrage à froid
+  e14_1450: ok, faisable=False, 11.9 s, saturées=0
+  e14_1455: départ e14_1450 non faisable, démarrage à froid
+  e14_1455: ok, faisable=False, 12.0 s, saturées=0
+  e14_1460: départ e14_1455 non faisable, démarrage à froid
+  e14_1460: ok, faisable=False, 12.1 s, saturées=0
+  e14_1465: départ e14_1460 non faisable, démarrage à froid
+  e14_1465: ok, faisable=False, 12.1 s, saturées=0
+  e14_1470: départ e14_1465 non faisable, démarrage à froid
+  e14_1470: ok, faisable=False, 12.0 s, saturées=0
+  e14_1475: départ e14_1470 non faisable, démarrage à froid
+  e14_1475: ok, faisable=False, 12.1 s, saturées=0
+  e14_1480: départ e14_1475 non faisable, démarrage à froid
+  e14_1480: ok, faisable=False, 12.3 s, saturées=0
+  e14_1485: départ e14_1480 non faisable, démarrage à froid
+  e14_1485: ok, faisable=False, 12.1 s, saturées=0
+  e14_1490: départ e14_1485 non faisable, démarrage à froid
+  e14_1490: ok, faisable=False, 12.1 s, saturées=0
+  e14_1495: départ e14_1490 non faisable, démarrage à froid
+  e14_1495: ok, faisable=False, 12.0 s, saturées=0
+  e14_1500: départ e14_1495 non faisable, démarrage à froid
+  e14_1500: ok, faisable=False, 12.1 s, saturées=0
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/033_grand_tokamak_rr10_plafonds_divertor/resultats.csv
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/033_grand_tokamak_rr10_plafonds_divertor/verrous.md
