@@ -1,0 +1,301 @@
+{
+ "base": "references/large_tokamak_rr10_IN.DAT",
+ "description": "A-05i2 (provisoire). Question : en 037, h_c060 (borne de hfact 0,60, base rr 1,0, branche Pinj 200 MW) échoue (ifail 5) avec R0 bloqué à sa borne de 12 m, alors qu'à rr 0,6 (009) hfact 0,6 était faisable à R0 11,61 m. L'échec vient-il de la borne de R0 (outil) ou d'un vrai plancher de confinement ? Chaîne h_c identique à 037 jusqu'à h_c065 (contrôle 11,42853 m, coût 945,05), puis R0 ≤ 25 m et pas de 0,01 jusqu'à 0,60, puis 0,58, 0,55, 0,50 ; s_c060 = même pas de 0,05 que 037 mais R0 ≤ 25 m.",
+ "configs": [
+  {
+   "nom": "ref_rr06",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_p_plasma_core_rad_reduction": 0.6
+   }
+  },
+  {
+   "nom": "ref_rr08",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_p_plasma_core_rad_reduction": 0.8
+   },
+   "depart_de": "ref_rr06"
+  },
+  {
+   "nom": "ref_h",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "ref_rr08"
+  },
+  {
+   "nom": "h_c118",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.18,
+    "hfact": 1.17
+   },
+   "depart_de": "ref_h"
+  },
+  {
+   "nom": "h_c116",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.16,
+    "hfact": 1.15
+   },
+   "depart_de": "h_c118"
+  },
+  {
+   "nom": "h_c114",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.14,
+    "hfact": 1.13
+   },
+   "depart_de": "h_c116"
+  },
+  {
+   "nom": "h_c112",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.12,
+    "hfact": 1.11
+   },
+   "depart_de": "h_c114"
+  },
+  {
+   "nom": "h_c110",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.1,
+    "hfact": 1.09
+   },
+   "depart_de": "h_c112"
+  },
+  {
+   "nom": "h_c108",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.08,
+    "hfact": 1.07
+   },
+   "depart_de": "h_c110"
+  },
+  {
+   "nom": "h_c106",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.06,
+    "hfact": 1.05
+   },
+   "depart_de": "h_c108"
+  },
+  {
+   "nom": "h_c104",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.04,
+    "hfact": 1.03
+   },
+   "depart_de": "h_c106"
+  },
+  {
+   "nom": "h_c102",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.02,
+    "hfact": 1.01
+   },
+   "depart_de": "h_c104"
+  },
+  {
+   "nom": "h_c100",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.0,
+    "hfact": 0.99
+   },
+   "depart_de": "h_c102"
+  },
+  {
+   "nom": "h_c095",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.95,
+    "hfact": 0.93
+   },
+   "depart_de": "h_c100"
+  },
+  {
+   "nom": "h_c090",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.9,
+    "hfact": 0.88
+   },
+   "depart_de": "h_c095"
+  },
+  {
+   "nom": "h_c085",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.85,
+    "hfact": 0.83
+   },
+   "depart_de": "h_c090"
+  },
+  {
+   "nom": "h_c080",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.8,
+    "hfact": 0.78
+   },
+   "depart_de": "h_c085"
+  },
+  {
+   "nom": "h_c075",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.75,
+    "hfact": 0.73
+   },
+   "depart_de": "h_c080"
+  },
+  {
+   "nom": "h_c070",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.7,
+    "hfact": 0.68
+   },
+   "depart_de": "h_c075"
+  },
+  {
+   "nom": "h_c065",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.65,
+    "hfact": 0.63
+   },
+   "depart_de": "h_c070"
+  },
+  {
+   "nom": "r_c065",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.65,
+    "hfact": 0.63
+   },
+   "depart_de": "h_c065"
+  },
+  {
+   "nom": "r_c064",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.64,
+    "hfact": 0.63
+   },
+   "depart_de": "r_c065"
+  },
+  {
+   "nom": "r_c063",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.63,
+    "hfact": 0.62
+   },
+   "depart_de": "r_c064"
+  },
+  {
+   "nom": "r_c062",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.62,
+    "hfact": 0.61
+   },
+   "depart_de": "r_c063"
+  },
+  {
+   "nom": "r_c061",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.61,
+    "hfact": 0.6
+   },
+   "depart_de": "r_c062"
+  },
+  {
+   "nom": "r_c060",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.6,
+    "hfact": 0.59
+   },
+   "depart_de": "r_c061"
+  },
+  {
+   "nom": "r_c058",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.58,
+    "hfact": 0.57
+   },
+   "depart_de": "r_c060"
+  },
+  {
+   "nom": "r_c055",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.55,
+    "hfact": 0.54
+   },
+   "depart_de": "r_c058"
+  },
+  {
+   "nom": "r_c050",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.5,
+    "hfact": 0.49
+   },
+   "depart_de": "r_c055"
+  },
+  {
+   "nom": "s_c060",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.6,
+    "hfact": 0.58
+   },
+   "depart_de": "h_c065"
+  }
+ ]
+}
