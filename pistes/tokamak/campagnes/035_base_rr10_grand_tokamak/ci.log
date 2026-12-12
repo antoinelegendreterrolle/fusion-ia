@@ -1,0 +1,12 @@
+9 configurations, 4 en parallèle (~90 s chacune sur 1 cœur pour le grand tokamak de référence)
+  froid700: ok, faisable=False, 61.6 s, saturées=0
+  froid900: ok, faisable=False, 61.7 s, saturées=0
+  p400: ok, faisable=True, 112.4 s, saturées=11
+  ref: ok, faisable=True, 112.6 s, saturées=11
+  c500: ok, faisable=True, 30.6 s, saturées=11
+  c600: ok, faisable=True, 45.3 s, saturées=11
+  c700: ok, faisable=True, 34.4 s, saturées=11
+  c800: ok, faisable=True, 35.8 s, saturées=11
+  c900: ok, faisable=True, 146.4 s, saturées=11
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/035_base_rr10_grand_tokamak/resultats.csv
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/035_base_rr10_grand_tokamak/verrous.md
