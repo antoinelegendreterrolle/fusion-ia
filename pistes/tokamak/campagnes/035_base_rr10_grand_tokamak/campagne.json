@@ -1,0 +1,90 @@
+{
+ "base": "references/large_tokamak_rr10_IN.DAT",
+ "description": "A-05h (provisoire). Question : la nouvelle base references/large_tokamak_rr10_IN.DAT (copie de large_tokamak_IN.DAT, seule f_p_plasma_core_rad_reduction passe de 0,6 à 1,0) redonne-t-elle les points rr 1,0 obtenus par continuation en 029 ? Contrôles attendus (029) : ref_rr10 R0 8,30607 m / coût 603,607 ; p400_rr10 8,30607 / 603,607 ; r700 9,42053 / 403,571 ; r900 10,90774 / 420,668. Ici ref et p400 démarrent à froid de la nouvelle base, c500 à c900 par continuation depuis p400, froid700 et froid900 à froid (indépendance au chemin). À l'analyse : écarts relatifs de R0 et coût (accord attendu ≤ 0,1 % si l'optimum est unique) ; un démarrage à froid qui échoue ou trouve un autre optimum n'invalide pas la base (règle 4) mais doit être noté.",
+ "configs": [
+  {
+   "nom": "ref",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0
+   }
+  },
+  {
+   "nom": "p400",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 400
+   }
+  },
+  {
+   "nom": "c500",
+   "depart_de": "p400",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 500
+   }
+  },
+  {
+   "nom": "c600",
+   "depart_de": "c500",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 600
+   }
+  },
+  {
+   "nom": "c700",
+   "depart_de": "c600",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700
+   }
+  },
+  {
+   "nom": "c800",
+   "depart_de": "c700",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 800
+   }
+  },
+  {
+   "nom": "c900",
+   "depart_de": "c800",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 900
+   }
+  },
+  {
+   "nom": "froid700",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700
+   }
+  },
+  {
+   "nom": "froid900",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 900
+   }
+  }
+ ]
+}

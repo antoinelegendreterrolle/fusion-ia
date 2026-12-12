@@ -346,3 +346,10 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : (provisoire) le plafond à divertor 10 est établi à 1138 MWe (trois chemins, même contrainte cassée : fenêtre de Psep + τα/τE) ; à 12, plafond dans [1295, 1300[ ; à 14, l'arrêt à 1385 MWe est un coin (conducteur TF, durée de combustion), la fenêtre de Psep reste ouverte. Pas de désaccord avec une publication : pas de PR.
 - Statut de l'unité : A-05f4 VALIDE ; A-05f5 ATTENTE CALCUL (campagne 034).
 - Suite proposée : analyser 034 ; A-05h (bases à rr 1,0) ; A-04 (ARC) pour lever le provisoire ; relectures V-02, V-07 par une autre exécution.
+
+## 2026-12-12 01:05 — [A-05h] Bases à rr 1,0 écrites ; campagnes de contrôle 035 et 036 poussées
+- Tenté : création de `pistes/tokamak/references/large_tokamak_rr10_IN.DAT` et `sparc_rr10_IN.DAT` (copies, seule la ligne `f_p_plasma_core_rad_reduction` passe de 0,6 à 1,0, en-tête de traçabilité ; `diff` vérifié : 1 ligne changée + 3 lignes de commentaire). Campagne 035 (9 configurations : `ref`, `p400` à froid, chaîne `c500`-`c900`, `froid700`, `froid900`) et 036 (5 configurations SPARC : `base`, q95 3,44 / 3,4 / 3,3 / 3,5). Pas de test local (format identique aux campagnes 029 et 031, PROCESS non installé dans la session).
+- Résultat (chiffres, liens vers fichiers) : en attente. Valeurs attendues : 029 (`ref_rr10` R0 8,30607 m, coût 603,607 ; `r700` 9,42053 / 403,571 ; `r900` 10,90774 / 420,668) et 031 (`q3_44_rr10` Pfus 129,16 MW, Q 9,815, Ip 8,705 MA).
+- Conclusion : aucune encore. Les anciennes bases restent la référence des campagnes 001-034 jusqu'à l'analyse de 035/036.
+- Statut de l'unité : A-05h ATTENTE CALCUL (campagnes 035 et 036).
+- Suite proposée : analyser 034, 035, 036 ; si les contrôles tiennent, lister les conclusions de A-05 à relire (029-033 en donnent déjà la plupart à rr 1,0) et utiliser les nouvelles bases pour toute nouvelle campagne.
