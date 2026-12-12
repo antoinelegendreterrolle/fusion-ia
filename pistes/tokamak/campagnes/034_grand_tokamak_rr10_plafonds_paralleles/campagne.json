@@ -1,0 +1,670 @@
+{
+ "base": "references/large_tokamak_IN.DAT",
+ "description": "A-05f5 (provisoire). Question : les plafonds de puissance du grand tokamak à rr 1,0 à divertor 12 et 14 sont-ils réels ? En 033 : divertor 10 plafond 1138 MWe (h1139 ifail 5 près du point, τα/τE −0,1 %, Psep > PLH −0,027 %) ; divertor 12 dernier faisable e12_1295 (R0 14,1855 m), e12_1300 et d12_1300 (032) échouent loin du point ; divertor 14 dernier faisable e14_1385 (R0 13,7263 m, marge Psep > PLH 0,0661), e14_1390 diverge vers Pinj 111 MW (coin : 11 contraintes actives, 6 bornes atteintes dont c_tf_turn max et t_tf_superconductor_quench max). Chaînes de 033 refaites à l'identique (contrôles e12_1295 R0 14,1855 m, e14_1385 13,7263 m). Nouveaux pas EN PARALLÈLE (pas en chaîne, pour ne pas perdre les descendants d'un échec) : k12_1296 à k12_1300 depuis e12_1295 ; k14_1386 à k14_1390 depuis e14_1385. Divertor 14 : depuis e14_1385, à 1390 puis 1400 MWe, relâcher t_tf_superconductor_quench max (boundu(56) 200, q14), c_tf_turn max (boundu(60) 150 kA, c14) ou les deux (qc14). À l'analyse : plafond à 1 MWe près à divertor 12 ; à divertor 14, le coin vient-il des bornes du conducteur TF ou du solveur ; marge Psep > PLH.",
+ "configs": [
+  {
+   "nom": "p400",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 400
+   }
+  },
+  {
+   "nom": "p400_rr08",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 400,
+    "f_p_plasma_core_rad_reduction": 0.8
+   },
+   "depart_de": "p400"
+  },
+  {
+   "nom": "p400_rr10",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 400,
+    "f_p_plasma_core_rad_reduction": 1.0
+   },
+   "depart_de": "p400_rr08"
+  },
+  {
+   "nom": "r500",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 500,
+    "f_p_plasma_core_rad_reduction": 1.0
+   },
+   "depart_de": "p400_rr10"
+  },
+  {
+   "nom": "r600",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 600,
+    "f_p_plasma_core_rad_reduction": 1.0
+   },
+   "depart_de": "r500"
+  },
+  {
+   "nom": "r700",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "f_p_plasma_core_rad_reduction": 1.0
+   },
+   "depart_de": "r600"
+  },
+  {
+   "nom": "r800",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 800,
+    "f_p_plasma_core_rad_reduction": 1.0
+   },
+   "depart_de": "r700"
+  },
+  {
+   "nom": "r900",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 900,
+    "f_p_plasma_core_rad_reduction": 1.0
+   },
+   "depart_de": "r800"
+  },
+  {
+   "nom": "r925",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 925,
+    "f_p_plasma_core_rad_reduction": 1.0
+   },
+   "depart_de": "r900"
+  },
+  {
+   "nom": "r950",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 950,
+    "f_p_plasma_core_rad_reduction": 1.0
+   },
+   "depart_de": "r925"
+  },
+  {
+   "nom": "r975",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 975,
+    "f_p_plasma_core_rad_reduction": 1.0
+   },
+   "depart_de": "r950"
+  },
+  {
+   "nom": "r1000",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 1000,
+    "f_p_plasma_core_rad_reduction": 1.0
+   },
+   "depart_de": "r975"
+  },
+  {
+   "nom": "r1050",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 1050,
+    "f_p_plasma_core_rad_reduction": 1.0
+   },
+   "depart_de": "r1000"
+  },
+  {
+   "nom": "r1100",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 1100,
+    "f_p_plasma_core_rad_reduction": 1.0
+   },
+   "depart_de": "r1050"
+  },
+  {
+   "nom": "r1100_pd12",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 1100,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "p_div_bt_q_aspect_rmajor_max_mw": 12
+   },
+   "depart_de": "r1100"
+  },
+  {
+   "nom": "d12_1125",
+   "depart_de": "r1100_pd12",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 1125,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "p_div_bt_q_aspect_rmajor_max_mw": 12
+   }
+  },
+  {
+   "nom": "d12_1150",
+   "depart_de": "d12_1125",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 1150,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "p_div_bt_q_aspect_rmajor_max_mw": 12
+   }
+  },
+  {
+   "nom": "d12_1175",
+   "depart_de": "d12_1150",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 1175,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "p_div_bt_q_aspect_rmajor_max_mw": 12
+   }
+  },
+  {
+   "nom": "d12_1200",
+   "depart_de": "d12_1175",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 1200,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "p_div_bt_q_aspect_rmajor_max_mw": 12
+   }
+  },
+  {
+   "nom": "d12_1225",
+   "depart_de": "d12_1200",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 1225,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "p_div_bt_q_aspect_rmajor_max_mw": 12
+   }
+  },
+  {
+   "nom": "d12_1250",
+   "depart_de": "d12_1225",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 1250,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "p_div_bt_q_aspect_rmajor_max_mw": 12
+   }
+  },
+  {
+   "nom": "d12_1275",
+   "depart_de": "d12_1250",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 1275,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "p_div_bt_q_aspect_rmajor_max_mw": 12
+   }
+  },
+  {
+   "nom": "e12_1280",
+   "depart_de": "d12_1275",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 1280,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "p_div_bt_q_aspect_rmajor_max_mw": 12
+   }
+  },
+  {
+   "nom": "e12_1285",
+   "depart_de": "e12_1280",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 1285,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "p_div_bt_q_aspect_rmajor_max_mw": 12
+   }
+  },
+  {
+   "nom": "e12_1290",
+   "depart_de": "e12_1285",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 1290,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "p_div_bt_q_aspect_rmajor_max_mw": 12
+   }
+  },
+  {
+   "nom": "e12_1295",
+   "depart_de": "e12_1290",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 1295,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "p_div_bt_q_aspect_rmajor_max_mw": 12
+   }
+  },
+  {
+   "nom": "r1100_pd14",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 1100,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "p_div_bt_q_aspect_rmajor_max_mw": 14
+   },
+   "depart_de": "r1100"
+  },
+  {
+   "nom": "d14_1125",
+   "depart_de": "r1100_pd14",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 1125,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "p_div_bt_q_aspect_rmajor_max_mw": 14
+   }
+  },
+  {
+   "nom": "d14_1150",
+   "depart_de": "d14_1125",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 1150,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "p_div_bt_q_aspect_rmajor_max_mw": 14
+   }
+  },
+  {
+   "nom": "d14_1175",
+   "depart_de": "d14_1150",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 1175,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "p_div_bt_q_aspect_rmajor_max_mw": 14
+   }
+  },
+  {
+   "nom": "d14_1200",
+   "depart_de": "d14_1175",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 1200,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "p_div_bt_q_aspect_rmajor_max_mw": 14
+   }
+  },
+  {
+   "nom": "d14_1225",
+   "depart_de": "d14_1200",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 1225,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "p_div_bt_q_aspect_rmajor_max_mw": 14
+   }
+  },
+  {
+   "nom": "d14_1250",
+   "depart_de": "d14_1225",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 1250,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "p_div_bt_q_aspect_rmajor_max_mw": 14
+   }
+  },
+  {
+   "nom": "d14_1275",
+   "depart_de": "d14_1250",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 1275,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "p_div_bt_q_aspect_rmajor_max_mw": 14
+   }
+  },
+  {
+   "nom": "d14_1300",
+   "depart_de": "d14_1275",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 1300,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "p_div_bt_q_aspect_rmajor_max_mw": 14
+   }
+  },
+  {
+   "nom": "d14_1325",
+   "depart_de": "d14_1300",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 1325,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "p_div_bt_q_aspect_rmajor_max_mw": 14
+   }
+  },
+  {
+   "nom": "d14_1350",
+   "depart_de": "d14_1325",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 1350,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "p_div_bt_q_aspect_rmajor_max_mw": 14
+   }
+  },
+  {
+   "nom": "d14_1375",
+   "depart_de": "d14_1350",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 1375,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "p_div_bt_q_aspect_rmajor_max_mw": 14
+   }
+  },
+  {
+   "nom": "e14_1380",
+   "depart_de": "d14_1375",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 1380,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "p_div_bt_q_aspect_rmajor_max_mw": 14
+   }
+  },
+  {
+   "nom": "e14_1385",
+   "depart_de": "e14_1380",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 1385,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "p_div_bt_q_aspect_rmajor_max_mw": 14
+   }
+  },
+  {
+   "nom": "k12_1296",
+   "depart_de": "e12_1295",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 1296,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "p_div_bt_q_aspect_rmajor_max_mw": 12
+   }
+  },
+  {
+   "nom": "k12_1297",
+   "depart_de": "e12_1295",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 1297,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "p_div_bt_q_aspect_rmajor_max_mw": 12
+   }
+  },
+  {
+   "nom": "k12_1298",
+   "depart_de": "e12_1295",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 1298,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "p_div_bt_q_aspect_rmajor_max_mw": 12
+   }
+  },
+  {
+   "nom": "k12_1299",
+   "depart_de": "e12_1295",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 1299,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "p_div_bt_q_aspect_rmajor_max_mw": 12
+   }
+  },
+  {
+   "nom": "k12_1300",
+   "depart_de": "e12_1295",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 1300,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "p_div_bt_q_aspect_rmajor_max_mw": 12
+   }
+  },
+  {
+   "nom": "k14_1386",
+   "depart_de": "e14_1385",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 1386,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "p_div_bt_q_aspect_rmajor_max_mw": 14
+   }
+  },
+  {
+   "nom": "k14_1387",
+   "depart_de": "e14_1385",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 1387,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "p_div_bt_q_aspect_rmajor_max_mw": 14
+   }
+  },
+  {
+   "nom": "k14_1388",
+   "depart_de": "e14_1385",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 1388,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "p_div_bt_q_aspect_rmajor_max_mw": 14
+   }
+  },
+  {
+   "nom": "k14_1389",
+   "depart_de": "e14_1385",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 1389,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "p_div_bt_q_aspect_rmajor_max_mw": 14
+   }
+  },
+  {
+   "nom": "k14_1390",
+   "depart_de": "e14_1385",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 1390,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "p_div_bt_q_aspect_rmajor_max_mw": 14
+   }
+  },
+  {
+   "nom": "q14_1390",
+   "depart_de": "e14_1385",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 1390,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "p_div_bt_q_aspect_rmajor_max_mw": 14,
+    "boundu(56)": 200.0
+   }
+  },
+  {
+   "nom": "q14_1400",
+   "depart_de": "q14_1390",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 1400,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "p_div_bt_q_aspect_rmajor_max_mw": 14,
+    "boundu(56)": 200.0
+   }
+  },
+  {
+   "nom": "c14_1390",
+   "depart_de": "e14_1385",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 1390,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "p_div_bt_q_aspect_rmajor_max_mw": 14,
+    "boundu(60)": 150000.0
+   }
+  },
+  {
+   "nom": "c14_1400",
+   "depart_de": "c14_1390",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 1400,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "p_div_bt_q_aspect_rmajor_max_mw": 14,
+    "boundu(60)": 150000.0
+   }
+  },
+  {
+   "nom": "qc14_1390",
+   "depart_de": "e14_1385",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 1390,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "p_div_bt_q_aspect_rmajor_max_mw": 14,
+    "boundu(56)": 200.0,
+    "boundu(60)": 150000.0
+   }
+  },
+  {
+   "nom": "qc14_1400",
+   "depart_de": "qc14_1390",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 1400,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "p_div_bt_q_aspect_rmajor_max_mw": 14,
+    "boundu(56)": 200.0,
+    "boundu(60)": 150000.0
+   }
+  }
+ ]
+}

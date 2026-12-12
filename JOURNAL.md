@@ -339,3 +339,10 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : avec rr 1,0, la puissance maximale est commandée par la limite de divertor (environ +140 MWe par +2 de PsepBt/qAR) ; le divertor est le verrou de la haute puissance. Pas de désaccord avec une publication : pas de PR. Reste provisoire (A-04 ARC).
 - Statut de l'unité : A-05f3 VALIDE (provisoire) ; nouvelle A-05f4 ATTENTE CALCUL (campagne 033). CIMETIÈRE : 1 entrée. README complété.
 - Suite proposée : analyser 033 ; A-05h (bases à rr 1,0) ; A-04 (ARC) ; A-06.
+
+## 2026-12-12 00:20 — [A-05f4] Campagne 033 analysée : plafonds 1138 / 1295 / ≥ 1385 MWe selon la limite de divertor ; campagne 034 poussée
+- Tenté : analyse de la campagne 033 (78 configurations, 47 faisables) avec `tables_analyse.py` (lit aussi 032) ; conception de la campagne 034 (A-05f5, 56 configurations) avec des pas **parallèles** depuis le dernier point faisable.
+- Résultat (chiffres, liens vers fichiers) : contrôles identiques à 032 (`g1135` 14,76055 m, `d12_1275` 13,87291 m, `d14_1375` 13,63686 m). Divertor 10 : dernier faisable `h1138` (R0 14,8604 m, coût 615,81), `h1139` `ifail` 5 près du point (τα/τE −0,100 %, Psep > PLH −0,027 %) ; coût +5,03 % de 1135 à 1138 MWe. Divertor 12 : `e12_1295` (R0 14,1855 m, coût 478,34), `e12_1300` divergé (Pnet 1236,88). Divertor 14 : `e14_1385` (R0 13,7263 m, coût 463,12, marge Psep > PLH 0,0661), `e14_1390` divergé (Pinj 111,46 MW). 29 descendants d'échecs non informatifs. `pistes/tokamak/campagnes/033_grand_tokamak_rr10_plafonds_divertor/analyse.md`.
+- Conclusion : (provisoire) le plafond à divertor 10 est établi à 1138 MWe (trois chemins, même contrainte cassée : fenêtre de Psep + τα/τE) ; à 12, plafond dans [1295, 1300[ ; à 14, l'arrêt à 1385 MWe est un coin (conducteur TF, durée de combustion), la fenêtre de Psep reste ouverte. Pas de désaccord avec une publication : pas de PR.
+- Statut de l'unité : A-05f4 VALIDE ; A-05f5 ATTENTE CALCUL (campagne 034).
+- Suite proposée : analyser 034 ; A-05h (bases à rr 1,0) ; A-04 (ARC) pour lever le provisoire ; relectures V-02, V-07 par une autre exécution.
