@@ -1,0 +1,706 @@
+{
+ "base": "references/large_tokamak_rr10_IN.DAT",
+ "description": "A-05i (provisoire). Question : les conclusions de A-05 obtenues avec l'ancienne base (rr = f_p_plasma_core_rad_reduction 0,6) et non refaites en 029-034 tiennent-elles avec la nouvelle base references/large_tokamak_rr10_IN.DAT (rr 1,0) ? Contrôles : ref (à froid, attendu 035 : R0 8,34772 m, coût 535,52, Pinj 75 MW) ; ref_rr06 (à froid, rr 0,6, attendu = ref de 005-009 : 7,92606 m, 565,11, Pinj 200 MW) ; ref_h (continuation rr 0,6 → 0,8 → 1,0, attendu 029 ref_rr10 : 8,30607 m, 603,61, Pinj 200 MW). Les chaînes h_* partent de ref_h (même branche que les campagnes historiques), les chaînes l_* de ref (branche à faible Pinj). Séries : champ TF max 10-20 T (005), borne de hfact 1,25-1,5 (007) et 1,18-0,60 (009), q95 min 2,75-2,0 et limite de densité ×1,1-×2,0 (014), puissance 500-1000 MWe depuis ref (R0 5-25 m, plafond de fusion 8000 MW ; contrôle 029 r1000) et q95 2,5 à 1000 MWe depuis p975 (015). À l'analyse : mêmes contraintes actives et même classement ? écarts de R0 et de coût rr 1,0 vs rr 0,6 à branche égale ; plateau de B_pk (12,2 T en 005), plancher de hfact (0,6 faisable en 009), prix de q95 2,5 à 1000 MWe (015 : R0 −9,7 %, coût −11,9 %).",
+ "configs": [
+  {
+   "nom": "ref",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0
+   }
+  },
+  {
+   "nom": "ref_rr06",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_p_plasma_core_rad_reduction": 0.6
+   }
+  },
+  {
+   "nom": "ref_rr08",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_p_plasma_core_rad_reduction": 0.8
+   },
+   "depart_de": "ref_rr06"
+  },
+  {
+   "nom": "ref_h",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "ref_rr08"
+  },
+  {
+   "nom": "h_b15",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "b_tf_inboard_max": 15.0
+   },
+   "depart_de": "ref_h"
+  },
+  {
+   "nom": "h_b16",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "b_tf_inboard_max": 16.0
+   },
+   "depart_de": "h_b15"
+  },
+  {
+   "nom": "h_b17",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "b_tf_inboard_max": 17.0
+   },
+   "depart_de": "h_b16"
+  },
+  {
+   "nom": "h_b18",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "b_tf_inboard_max": 18.0
+   },
+   "depart_de": "h_b17"
+  },
+  {
+   "nom": "h_b20",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "b_tf_inboard_max": 20.0
+   },
+   "depart_de": "h_b18"
+  },
+  {
+   "nom": "l_b15",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "b_tf_inboard_max": 15.0
+   },
+   "depart_de": "ref"
+  },
+  {
+   "nom": "l_b16",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "b_tf_inboard_max": 16.0
+   },
+   "depart_de": "l_b15"
+  },
+  {
+   "nom": "l_b17",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "b_tf_inboard_max": 17.0
+   },
+   "depart_de": "l_b16"
+  },
+  {
+   "nom": "l_b18",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "b_tf_inboard_max": 18.0
+   },
+   "depart_de": "l_b17"
+  },
+  {
+   "nom": "l_b20",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "b_tf_inboard_max": 20.0
+   },
+   "depart_de": "l_b18"
+  },
+  {
+   "nom": "h_b12",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "b_tf_inboard_max": 12.0
+   },
+   "depart_de": "ref_h"
+  },
+  {
+   "nom": "h_b11_5",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "b_tf_inboard_max": 11.5
+   },
+   "depart_de": "h_b12"
+  },
+  {
+   "nom": "h_b11",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "b_tf_inboard_max": 11.0
+   },
+   "depart_de": "h_b11_5"
+  },
+  {
+   "nom": "h_b10_5",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "b_tf_inboard_max": 10.5
+   },
+   "depart_de": "h_b11"
+  },
+  {
+   "nom": "h_b10",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "b_tf_inboard_max": 10.0
+   },
+   "depart_de": "h_b10_5"
+  },
+  {
+   "nom": "h_hf1_25",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.25
+   },
+   "depart_de": "ref_h"
+  },
+  {
+   "nom": "h_hf1_3",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.3
+   },
+   "depart_de": "h_hf1_25"
+  },
+  {
+   "nom": "h_hf1_35",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.35
+   },
+   "depart_de": "h_hf1_3"
+  },
+  {
+   "nom": "h_hf1_4",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.4
+   },
+   "depart_de": "h_hf1_35"
+  },
+  {
+   "nom": "h_hf1_5",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.5
+   },
+   "depart_de": "h_hf1_4"
+  },
+  {
+   "nom": "l_hf1_25",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.25
+   },
+   "depart_de": "ref"
+  },
+  {
+   "nom": "l_hf1_3",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.3
+   },
+   "depart_de": "l_hf1_25"
+  },
+  {
+   "nom": "l_hf1_35",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.35
+   },
+   "depart_de": "l_hf1_3"
+  },
+  {
+   "nom": "l_hf1_4",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.4
+   },
+   "depart_de": "l_hf1_35"
+  },
+  {
+   "nom": "l_hf1_5",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.5
+   },
+   "depart_de": "l_hf1_4"
+  },
+  {
+   "nom": "h_c118",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.18,
+    "hfact": 1.17
+   },
+   "depart_de": "ref_h"
+  },
+  {
+   "nom": "h_c116",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.16,
+    "hfact": 1.15
+   },
+   "depart_de": "h_c118"
+  },
+  {
+   "nom": "h_c114",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.14,
+    "hfact": 1.13
+   },
+   "depart_de": "h_c116"
+  },
+  {
+   "nom": "h_c112",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.12,
+    "hfact": 1.11
+   },
+   "depart_de": "h_c114"
+  },
+  {
+   "nom": "h_c110",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.1,
+    "hfact": 1.09
+   },
+   "depart_de": "h_c112"
+  },
+  {
+   "nom": "h_c108",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.08,
+    "hfact": 1.07
+   },
+   "depart_de": "h_c110"
+  },
+  {
+   "nom": "h_c106",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.06,
+    "hfact": 1.05
+   },
+   "depart_de": "h_c108"
+  },
+  {
+   "nom": "h_c104",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.04,
+    "hfact": 1.03
+   },
+   "depart_de": "h_c106"
+  },
+  {
+   "nom": "h_c102",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.02,
+    "hfact": 1.01
+   },
+   "depart_de": "h_c104"
+  },
+  {
+   "nom": "h_c100",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.0,
+    "hfact": 0.99
+   },
+   "depart_de": "h_c102"
+  },
+  {
+   "nom": "h_c095",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.95,
+    "hfact": 0.93
+   },
+   "depart_de": "h_c100"
+  },
+  {
+   "nom": "h_c090",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.9,
+    "hfact": 0.88
+   },
+   "depart_de": "h_c095"
+  },
+  {
+   "nom": "h_c085",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.85,
+    "hfact": 0.83
+   },
+   "depart_de": "h_c090"
+  },
+  {
+   "nom": "h_c080",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.8,
+    "hfact": 0.78
+   },
+   "depart_de": "h_c085"
+  },
+  {
+   "nom": "h_c075",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.75,
+    "hfact": 0.73
+   },
+   "depart_de": "h_c080"
+  },
+  {
+   "nom": "h_c070",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.7,
+    "hfact": 0.68
+   },
+   "depart_de": "h_c075"
+  },
+  {
+   "nom": "h_c065",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.65,
+    "hfact": 0.63
+   },
+   "depart_de": "h_c070"
+  },
+  {
+   "nom": "h_c060",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.6,
+    "hfact": 0.58
+   },
+   "depart_de": "h_c065"
+  },
+  {
+   "nom": "h_q2_75",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundl(18)": 2.75
+   },
+   "depart_de": "ref_h"
+  },
+  {
+   "nom": "h_q2_5",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundl(18)": 2.5
+   },
+   "depart_de": "h_q2_75"
+  },
+  {
+   "nom": "h_q2_25",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundl(18)": 2.25
+   },
+   "depart_de": "h_q2_5"
+  },
+  {
+   "nom": "h_q2_0",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundl(18)": 2.0
+   },
+   "depart_de": "h_q2_25"
+  },
+  {
+   "nom": "h_dnh1_1",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 1.1
+   },
+   "depart_de": "ref_h"
+  },
+  {
+   "nom": "h_dnh1_2",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 1.2
+   },
+   "depart_de": "h_dnh1_1"
+  },
+  {
+   "nom": "h_dnh1_4",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 1.4
+   },
+   "depart_de": "h_dnh1_2"
+  },
+  {
+   "nom": "h_dnh1_6",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 1.6
+   },
+   "depart_de": "h_dnh1_4"
+  },
+  {
+   "nom": "h_dnh2_0",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 2.0
+   },
+   "depart_de": "h_dnh1_6"
+  },
+  {
+   "nom": "l_q2_75",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundl(18)": 2.75
+   },
+   "depart_de": "ref"
+  },
+  {
+   "nom": "l_q2_5",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundl(18)": 2.5
+   },
+   "depart_de": "l_q2_75"
+  },
+  {
+   "nom": "l_q2_25",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundl(18)": 2.25
+   },
+   "depart_de": "l_q2_5"
+  },
+  {
+   "nom": "l_q2_0",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundl(18)": 2.0
+   },
+   "depart_de": "l_q2_25"
+  },
+  {
+   "nom": "l_dnh1_1",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 1.1
+   },
+   "depart_de": "ref"
+  },
+  {
+   "nom": "l_dnh1_2",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 1.2
+   },
+   "depart_de": "l_dnh1_1"
+  },
+  {
+   "nom": "l_dnh1_4",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 1.4
+   },
+   "depart_de": "l_dnh1_2"
+  },
+  {
+   "nom": "l_dnh1_6",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 1.6
+   },
+   "depart_de": "l_dnh1_4"
+  },
+  {
+   "nom": "l_dnh2_0",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 2.0
+   },
+   "depart_de": "l_dnh1_6"
+  },
+  {
+   "nom": "p500",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_plant_electric_net_required_mw": 500,
+    "p_fusion_total_max_mw": 8000
+   },
+   "depart_de": "ref"
+  },
+  {
+   "nom": "p600",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_plant_electric_net_required_mw": 600,
+    "p_fusion_total_max_mw": 8000
+   },
+   "depart_de": "p500"
+  },
+  {
+   "nom": "p700",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_plant_electric_net_required_mw": 700,
+    "p_fusion_total_max_mw": 8000
+   },
+   "depart_de": "p600"
+  },
+  {
+   "nom": "p800",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_plant_electric_net_required_mw": 800,
+    "p_fusion_total_max_mw": 8000
+   },
+   "depart_de": "p700"
+  },
+  {
+   "nom": "p900",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_plant_electric_net_required_mw": 900,
+    "p_fusion_total_max_mw": 8000
+   },
+   "depart_de": "p800"
+  },
+  {
+   "nom": "p925",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_plant_electric_net_required_mw": 925,
+    "p_fusion_total_max_mw": 8000
+   },
+   "depart_de": "p900"
+  },
+  {
+   "nom": "p950",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_plant_electric_net_required_mw": 950,
+    "p_fusion_total_max_mw": 8000
+   },
+   "depart_de": "p925"
+  },
+  {
+   "nom": "p975",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_plant_electric_net_required_mw": 975,
+    "p_fusion_total_max_mw": 8000
+   },
+   "depart_de": "p950"
+  },
+  {
+   "nom": "p1000",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_plant_electric_net_required_mw": 1000,
+    "p_fusion_total_max_mw": 8000
+   },
+   "depart_de": "p975"
+  },
+  {
+   "nom": "p1000_q25",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_plant_electric_net_required_mw": 1000,
+    "p_fusion_total_max_mw": 8000,
+    "boundl(18)": 2.5
+   },
+   "depart_de": "p975"
+  }
+ ]
+}
