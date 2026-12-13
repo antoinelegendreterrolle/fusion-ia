@@ -1,0 +1,50 @@
+44 configurations, 4 en parallèle (~90 s chacune sur 1 cœur pour le grand tokamak de référence)
+  ref_rr06: ok, faisable=True, 89.9 s, saturées=12
+  ref_rr08: ok, faisable=True, 13.6 s, saturées=12
+  ref_h: ok, faisable=True, 13.5 s, saturées=12
+  h_c118: ok, faisable=True, 13.6 s, saturées=12
+  h_c116: ok, faisable=True, 13.5 s, saturées=12
+  h_c114: ok, faisable=True, 13.2 s, saturées=12
+  h_c112: ok, faisable=True, 13.5 s, saturées=12
+  h_c110: ok, faisable=True, 13.2 s, saturées=12
+  h_c108: ok, faisable=True, 13.2 s, saturées=12
+  h_c106: ok, faisable=True, 13.3 s, saturées=12
+  h_c104: ok, faisable=True, 13.5 s, saturées=12
+  h_c102: ok, faisable=True, 13.9 s, saturées=12
+  h_c100: ok, faisable=True, 14.0 s, saturées=12
+  h_c095: ok, faisable=True, 16.1 s, saturées=12
+  h_c090: ok, faisable=True, 15.6 s, saturées=12
+  h_c085: ok, faisable=True, 16.2 s, saturées=12
+  h_c080: ok, faisable=True, 16.0 s, saturées=12
+  h_c075: ok, faisable=True, 15.4 s, saturées=11
+  h_c070: ok, faisable=True, 103.4 s, saturées=11
+  h_c065: ok, faisable=True, 55.5 s, saturées=11
+  r_c065: ok, faisable=True, 36.3 s, saturées=11
+  r_c064: ok, faisable=True, 35.4 s, saturées=11
+  r_c063: ok, faisable=True, 33.5 s, saturées=11
+  r_c062: ok, faisable=True, 114.4 s, saturées=11
+  r_c061: ok, faisable=True, 44.9 s, saturées=11
+  r_c060: ok, faisable=True, 104.3 s, saturées=12
+  r_c058: ok, faisable=True, 63.1 s, saturées=10
+  r_c055: ok, faisable=True, 61.2 s, saturées=9
+  t_c054: ok, faisable=True, 50.1 s, saturées=9
+  t_c053: ok, faisable=True, 85.8 s, saturées=8
+  t_c052: ok, faisable=True, 115.0 s, saturées=8
+  t_c051: ok, faisable=True, 124.4 s, saturées=8
+  n_c050: ok, faisable=False, 16.2 s, saturées=8
+  v_c050: ok, faisable=False, 16.3 s, saturées=8
+  u_c0505: ok, faisable=True, 68.2 s, saturées=8
+  nd_c051: ok, faisable=True, 228.6 s, saturées=8
+  d_c050: ok, faisable=True, 225.1 s, saturées=8
+  u_c050: ok, faisable=False, 10.1 s, saturées=8
+  nd_c050: ok, faisable=True, 162.3 s, saturées=8
+  nd_c049: ok, faisable=True, 29.2 s, saturées=8
+  nd_c048: ok, faisable=False, 9.3 s, saturées=7
+  nd_c047: départ nd_c048 non faisable, démarrage à froid
+  nd_c047: ok, faisable=False, 8.7 s, saturées=0
+  nd_c046: départ nd_c047 non faisable, démarrage à froid
+  nd_c046: ok, faisable=False, 8.7 s, saturées=0
+  nd_c045: départ nd_c046 non faisable, démarrage à froid
+  nd_c045: ok, faisable=False, 8.8 s, saturées=0
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/040_hfact_plancher_bobines_rr10/resultats.csv
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/040_hfact_plancher_bobines_rr10/verrous.md
