@@ -1,0 +1,38 @@
+35 configurations, 4 en parallèle (~90 s chacune sur 1 cœur pour le grand tokamak de référence)
+  ref_rr06: ok, faisable=True, 67.0 s, saturées=12
+  ref_rr08: ok, faisable=True, 10.6 s, saturées=12
+  ref_h: ok, faisable=True, 10.5 s, saturées=12
+  h_c118: ok, faisable=True, 10.4 s, saturées=12
+  h_c116: ok, faisable=True, 10.4 s, saturées=12
+  h_c114: ok, faisable=True, 10.4 s, saturées=12
+  h_c112: ok, faisable=True, 10.4 s, saturées=12
+  h_c110: ok, faisable=True, 10.7 s, saturées=12
+  h_c108: ok, faisable=True, 10.8 s, saturées=12
+  h_c106: ok, faisable=True, 10.4 s, saturées=12
+  h_c104: ok, faisable=True, 10.4 s, saturées=12
+  h_c102: ok, faisable=True, 10.4 s, saturées=12
+  h_c100: ok, faisable=True, 10.5 s, saturées=12
+  h_c095: ok, faisable=True, 12.0 s, saturées=12
+  h_c090: ok, faisable=True, 11.9 s, saturées=12
+  h_c085: ok, faisable=True, 12.0 s, saturées=12
+  h_c080: ok, faisable=True, 12.1 s, saturées=12
+  h_c075: ok, faisable=True, 12.2 s, saturées=11
+  h_c070: ok, faisable=True, 78.5 s, saturées=11
+  h_c065: ok, faisable=True, 45.1 s, saturées=11
+  r_c065: ok, faisable=True, 28.8 s, saturées=11
+  r_c064: ok, faisable=True, 27.3 s, saturées=11
+  r_c063: ok, faisable=True, 27.5 s, saturées=11
+  r_c062: ok, faisable=True, 89.5 s, saturées=11
+  r_c061: ok, faisable=True, 33.9 s, saturées=11
+  r_c060: ok, faisable=True, 81.1 s, saturées=12
+  r_c058: ok, faisable=True, 49.2 s, saturées=10
+  r_c055: ok, faisable=True, 44.9 s, saturées=9
+  t_c054: ok, faisable=True, 62.1 s, saturées=9
+  p_c051: ok, faisable=True, 108.1 s, saturées=8
+  p_c053: ok, faisable=True, 109.3 s, saturées=8
+  t_c053: ok, faisable=True, 68.0 s, saturées=8
+  t_c052: ok, faisable=True, 90.4 s, saturées=8
+  t_c051: ok, faisable=True, 99.7 s, saturées=8
+  t_c050: ok, faisable=False, 8.4 s, saturées=8
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/039_hfact_plancher_rr10/resultats.csv
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/039_hfact_plancher_rr10/verrous.md
