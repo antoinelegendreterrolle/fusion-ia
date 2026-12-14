@@ -1,0 +1,152 @@
+{
+ "version_torax": "2.0.0",
+ "source_reference": "Citrin et al., arXiv 2406.06718v4, fig. 6 (courbes vectorielles extraites)",
+ "ecarts": {
+  "Ti": {
+   "nrmsd_vs_RAPTOR_pct": 1.304,
+   "RAPTOR_premier": 8.7857,
+   "RAPTOR_dernier": 0.1968,
+   "nrmsd_vs_TORAX2024_pct": 0.169,
+   "TORAX2024_premier": 8.6978,
+   "TORAX2024_dernier": 0.2538,
+   "TORAX200_premier": 8.6871,
+   "TORAX200_dernier": 0.2,
+   "nrmsd_TORAX2024_vs_RAPTOR_pct": 1.103
+  },
+  "Te": {
+   "nrmsd_vs_RAPTOR_pct": 0.143,
+   "RAPTOR_premier": 10.0362,
+   "RAPTOR_dernier": 0.1963,
+   "nrmsd_vs_TORAX2024_pct": 0.602,
+   "TORAX2024_premier": 10.103,
+   "TORAX2024_dernier": 0.2536,
+   "TORAX200_premier": 10.0505,
+   "TORAX200_dernier": 0.2,
+   "nrmsd_TORAX2024_vs_RAPTOR_pct": 0.713
+  },
+  "ne": {
+   "nrmsd_vs_RAPTOR_pct": 0.043,
+   "RAPTOR_premier": 0.8315,
+   "RAPTOR_dernier": 0.4999,
+   "nrmsd_vs_TORAX2024_pct": 0.03,
+   "TORAX2024_premier": 0.83,
+   "TORAX2024_dernier": 0.5016,
+   "TORAX200_premier": 0.8303,
+   "TORAX200_dernier": 0.5,
+   "nrmsd_TORAX2024_vs_RAPTOR_pct": 0.026
+  },
+  "ni": {
+   "nrmsd_vs_RAPTOR_pct": 0.258,
+   "RAPTOR_premier": 0.7391,
+   "RAPTOR_dernier": 0.4443,
+   "nrmsd_vs_TORAX2024_pct": 0.349,
+   "TORAX2024_premier": 0.7378,
+   "TORAX2024_dernier": 0.4459,
+   "TORAX200_premier": 0.7381,
+   "TORAX200_dernier": 0.4294,
+   "nrmsd_TORAX2024_vs_RAPTOR_pct": 0.026
+  },
+  "psi": {
+   "nrmsd_vs_RAPTOR_pct": 0.086,
+   "RAPTOR_premier": 0.6069,
+   "RAPTOR_dernier": 62.7434,
+   "nrmsd_vs_TORAX2024_pct": 0.346,
+   "TORAX2024_premier": 0.5962,
+   "TORAX2024_dernier": 62.0192,
+   "TORAX200_premier": 0.6219,
+   "TORAX200_dernier": 62.6945,
+   "nrmsd_TORAX2024_vs_RAPTOR_pct": 0.414
+  },
+  "q": {
+   "nrmsd_vs_RAPTOR_pct": 0.554,
+   "RAPTOR_premier": 1.3235,
+   "RAPTOR_dernier": 5.1068,
+   "nrmsd_vs_TORAX2024_pct": 0.35,
+   "TORAX2024_premier": 1.301,
+   "TORAX2024_dernier": 5.0993,
+   "TORAX200_premier": 1.3174,
+   "TORAX200_dernier": 5.1007,
+   "nrmsd_TORAX2024_vs_RAPTOR_pct": 0.702
+  },
+  "Pfus_i": {
+   "nrmsd_vs_RAPTOR_pct": 21.517,
+   "RAPTOR_premier": 0.0105,
+   "RAPTOR_dernier": -0.0,
+   "nrmsd_vs_TORAX2024_pct": 0.91,
+   "TORAX2024_premier": 0.012,
+   "TORAX2024_dernier": -0.0,
+   "TORAX200_premier": 0.0119,
+   "TORAX200_dernier": 0.0,
+   "nrmsd_TORAX2024_vs_RAPTOR_pct": 22.15
+  },
+  "Pfus_e": {
+   "nrmsd_vs_RAPTOR_pct": 13.802,
+   "RAPTOR_premier": 0.0524,
+   "RAPTOR_dernier": -0.0,
+   "nrmsd_vs_TORAX2024_pct": 0.275,
+   "TORAX2024_premier": 0.0478,
+   "TORAX2024_dernier": -0.0,
+   "TORAX200_premier": 0.0477,
+   "TORAX200_dernier": 0.0,
+   "nrmsd_TORAX2024_vs_RAPTOR_pct": 13.319
+  },
+  "Pohm": {
+   "nrmsd_vs_RAPTOR_pct": 10.723,
+   "RAPTOR_premier": 0.0019,
+   "RAPTOR_dernier": 0.0005,
+   "nrmsd_vs_TORAX2024_pct": 9.112,
+   "TORAX2024_premier": 0.0018,
+   "TORAX2024_dernier": 0.0007,
+   "TORAX200_premier": 0.0018,
+   "TORAX200_dernier": 0.0004,
+   "nrmsd_TORAX2024_vs_RAPTOR_pct": 2.383
+  },
+  "Te_moy_mailles": {
+   "nrmsd_vs_RAPTOR_pct": 1.459,
+   "RAPTOR_premier": 4.143,
+   "RAPTOR_dernier": 5.211,
+   "nrmsd_vs_TORAX2024_pct": 0.394,
+   "TORAX2024_premier": 4.0995,
+   "TORAX2024_dernier": 5.2358,
+   "TORAX200_premier": 4.1,
+   "TORAX200_dernier": 5.2087,
+   "nrmsd_TORAX2024_vs_RAPTOR_pct": 1.915
+  },
+  "Ti_moy_mailles": {
+   "nrmsd_vs_RAPTOR_pct": 1.181,
+   "RAPTOR_premier": 4.0822,
+   "RAPTOR_dernier": 4.7554,
+   "nrmsd_vs_TORAX2024_pct": 0.104,
+   "TORAX2024_premier": 4.0995,
+   "TORAX2024_dernier": 4.7132,
+   "TORAX200_premier": 4.1,
+   "TORAX200_dernier": 4.7048,
+   "nrmsd_TORAX2024_vs_RAPTOR_pct": 1.289
+  },
+  "ne_moy_ligne": {
+   "nrmsd_vs_RAPTOR_pct": 0.82,
+   "RAPTOR_premier": 0.7728,
+   "RAPTOR_dernier": 0.6518,
+   "nrmsd_vs_TORAX2024_pct": 0.096,
+   "TORAX2024_premier": 0.7999,
+   "TORAX2024_dernier": 0.6518,
+   "TORAX200_premier": 0.8016,
+   "TORAX200_dernier": 0.6519,
+   "nrmsd_TORAX2024_vs_RAPTOR_pct": 0.729
+  }
+ },
+ "scalaires_t10": {
+  "P_fusion": 28382553.55978435,
+  "P_ohmic_e": 2533894.734632678,
+  "P_alpha_total": 5676510.71195687,
+  "I_bootstrap": 1010295.5576830703,
+  "q95": 4.299867331204537,
+  "tau_E": 1.499498456993123,
+  "W_thermal_total": 87290326.79340439,
+  "T_e_volume_avg": 3.5485410212196467,
+  "T_i_volume_avg": 3.29645731586,
+  "n_e_line_avg": 6.519167439395878e+19,
+  "v_loop_lcfs": 0.40651138197628606,
+  "Q_fusion": 0.540271261119219
+ }
+}

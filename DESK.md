@@ -133,13 +133,16 @@ qualitatif de `docs/VERROUS.md` (accords et désaccords commentés).
 
 ### Couche 1,5D — TORAX
 
-#### A-10 · Reproduire un cas publié de TORAX · P2 · EN COURS (2026-12-14 04:20)
+#### A-10 · Reproduire un cas publié de TORAX · P2 · VALIDE (2026-12-14 : cas ITER L-mode de la fig. 6, profils à ≤ 1,5 % de RAPTOR ; `pistes/tokamak/torax/a10_iter_lmode/`)
 Le cas ITER hybrid de l'article TORAX (Citrin et al., arXiv 2406.06718), comparé à RAPTOR.
 Exemples fournis : `iterhybrid_rampup.py`, `iterhybrid_predictor_corrector.py`. NB : l'exemple
 de montée en courant tourne en 38 s ici, mais donne Q ≈ 0,14 en fin de simulation. C'est
 normal pour une montée en courant, mais ce n'est pas un scénario de performance : trouver le
 bon cas de référence.
 **Validé si** : profils et grandeurs globales comparés aux figures de l'article, script commité.
+**Fait (2026-12-14)** : le bon cas est l'ITER L-mode de la section V (fig. 6, config au tableau II), pas l'exemple de montée en courant. Courbes RAPTOR et TORAX 2024 lues comme vecteurs dans le PDF (NRMSD publiés retrouvés à 0,01 % près). TORAX 2.0.0 vs RAPTOR : Ti 1,304 %, Te 0,143 %, ne 0,043 %, ψ 0,086 %, q 0,554 %, traces ⟨T⟩ ≤ 1,46 % (`comparaison.json`). P_fus par espèce 14-22 % (comme TORAX 2024, partage α). Calcul : 12 s.
+- **A-10b** *(A FAIRE ; P3)* Deux écarts nouveaux de TORAX 2.0.0 face à TORAX 2024 sur le cas A-10 : P_ohm (NRMSD 9,1 %) et ni au bord (0,4294 contre 0,4459e20). Tester l'hypothèse d'une charge moyenne du néon dépendant de Te (Zimp fixe = 10 dans le tableau II) : relancer avec une impureté de charge fixe, si TORAX 2.0.0 le permet, et comparer.
+- **A-10c** *(A FAIRE ; P3)* Cas dynamique de la fig. 7 (300 s : montée 3 → 15 MA, plateau, descente ; 20 MW électrons modulés ; f_GW 0,5). Configuration non publiée : la reconstruire depuis le texte, extraire les courbes de la fig. 7 avec `extraire_fig6.py` adapté ; critère : NRMSD < 5 % sur ⟨Te⟩, ⟨Ti⟩ (valeur de l'article).
 
 #### A-11 · Passerelle PROCESS → TORAX · P2 · A FAIRE · dépend de A-02, A-10
 Script qui transforme un point de fonctionnement PROCESS (R0, a, κ, δ, B0, Ip, densité, chauffage)
