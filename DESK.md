@@ -167,7 +167,7 @@ Trouver une source primaire pour chaque mention **[à vérifier]** de `docs/ETAT
 `docs/VERROUS.md`, ou supprimer la mention.
 **Validé si** : plus aucun [à vérifier] dans ces fichiers, et chaque remplacement porte un lien.
 
-### V-02 · Relecture croisée de l'état de l'art · P2 · A RELIRE
+### V-02 · Relecture croisée de l'état de l'art · P2 · EN COURS (2026-12-14 02:20)
 Ouvrir chaque source de `docs/SOURCES.md` et vérifier le chiffre cité. Remplacer les sources secondaires.
 **Validé si** : une note « relu le … » en tête du fichier et la liste des corrections dans le journal.
 
