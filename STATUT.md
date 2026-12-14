@@ -1,6 +1,6 @@
 # Statut du projet
 
-Mis à jour : 2026-12-14 00:50
+Mis à jour : 2026-12-14 03:05
 
 ## Où on en est
 - La chaîne fonctionne de bout en bout : 41 campagnes PROCESS calculées sur GitHub Actions et analysées ; aucune en calcul.
@@ -9,9 +9,10 @@ Mis à jour : 2026-12-14 00:50
 - **Plafond de puissance fixé par le divertor** : **1138 MWe** avec la limite de base (10), **1296 MWe** avec 12, **1387 MWe** avec 14.
 - **Confinement dégradé** (campagnes 038-041) : la machine de 400 MWe reste faisable jusqu'à **H = 0,42** (R0 18,9 m, ×2,28 ; coût ×3,60) si on relâche les bornes des bobines (solénoïde ≥ 0,20 m, 150 kA par spire TF). Le coût monte de façon régulière, de 4 à 6 % par centième de H. Aucune limite plasma n'arrête la descente : ce sont les bobines qui arrêtent, la dernière fois la protection au quench (100 s, 10 kV).
 - **Densité** : une limite à 0,65 n_GW coûte R0 +33,5 % et coût +63,3 % au réglage 1,0.
+- **État de l'art relu (V-02, 2026-12-14)** : 13 corrections (NIF à 12 ignitions, 7 modules d'ITER sur 9, stratégie fusion de l'UE présentée en décembre, TAE pas encore cotée) ; 8 chiffres non relus faute d'accès à leur site.
 
 ## Suite prévue
 - Reproduire ARC (A-04) pour lever le « provisoire » ; puis A-06, le « prix » de chaque verrou.
 - Divertor 14 avec 150 kA par spire : où se ferme la fenêtre de Psep (A-05f6) ?
 - Comprendre l'écart de τE sur SPARC (A-05g2).
-- Premier cas TORAX publié (A-10) ; relectures de la veille (V-02, V-07).
+- Premier cas TORAX publié (A-10) ; relecture de la veille V-07 ; sites à autoriser listés dans `docs/domaines_a_autoriser.md`.

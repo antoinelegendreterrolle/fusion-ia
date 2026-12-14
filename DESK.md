@@ -167,9 +167,12 @@ Trouver une source primaire pour chaque mention **[à vérifier]** de `docs/ETAT
 `docs/VERROUS.md`, ou supprimer la mention.
 **Validé si** : plus aucun [à vérifier] dans ces fichiers, et chaque remplacement porte un lien.
 
-### V-02 · Relecture croisée de l'état de l'art · P2 · EN COURS (2026-12-14 02:20)
+### V-02 · Relecture croisée de l'état de l'art · P2 · VALIDE (2026-12-14 : 13 corrections, 8 chiffres « non relu » faute d'accès au domaine ; tableau en fin de `docs/SOURCES.md`)
 Ouvrir chaque source de `docs/SOURCES.md` et vérifier le chiffre cité. Remplacer les sources secondaires.
 **Validé si** : une note « relu le … » en tête du fichier et la liste des corrections dans le journal.
+
+### V-02b · Chiffres de l'état de l'art non relus (domaines bloqués) · P3 · A FAIRE · dépend de V-02
+8 mentions *non relu* dans `docs/ETAT_DE_L_ART.md` (PRL NIF, BEST IAEA, DeepMind/TORAX, Proxima 2031, Helion 2028, FIA 57/52/52 %, EUROfusion, et la contradiction 1006 s / 1066 s pour EAST). Domaines listés dans `docs/domaines_a_autoriser.md` : chercher une source ouverte équivalente, sinon attendre l'autorisation. Relire aussi les ajouts de V-02 (exécution différente).
 
 ### V-03 · Fiche verrou : tritium · P2 · A FAIRE
 TBR requis, inventaire de démarrage, modèles ouverts, au moins 2 cas de référence reproductibles
