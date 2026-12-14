@@ -133,7 +133,7 @@ qualitatif de `docs/VERROUS.md` (accords et désaccords commentés).
 
 ### Couche 1,5D — TORAX
 
-#### A-10 · Reproduire un cas publié de TORAX · P2 · A FAIRE
+#### A-10 · Reproduire un cas publié de TORAX · P2 · EN COURS (2026-12-14 04:20)
 Le cas ITER hybrid de l'article TORAX (Citrin et al., arXiv 2406.06718), comparé à RAPTOR.
 Exemples fournis : `iterhybrid_rampup.py`, `iterhybrid_predictor_corrector.py`. NB : l'exemple
 de montée en courant tourne en 38 s ici, mais donne Q ≈ 0,14 en fin de simulation. C'est
