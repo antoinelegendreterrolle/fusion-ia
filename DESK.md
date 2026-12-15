@@ -144,13 +144,16 @@ bon cas de référence.
 - **A-10b** *(A FAIRE ; P3)* Deux écarts nouveaux de TORAX 2.0.0 face à TORAX 2024 sur le cas A-10 : P_ohm (NRMSD 9,1 %) et ni au bord (0,4294 contre 0,4459e20). Tester l'hypothèse d'une charge moyenne du néon dépendant de Te (Zimp fixe = 10 dans le tableau II) : relancer avec une impureté de charge fixe, si TORAX 2.0.0 le permet, et comparer.
 - **A-10c** *(A FAIRE ; P3)* Cas dynamique de la fig. 7 (300 s : montée 3 → 15 MA, plateau, descente ; 20 MW électrons modulés ; f_GW 0,5). Configuration non publiée : la reconstruire depuis le texte, extraire les courbes de la fig. 7 avec `extraire_fig6.py` adapté ; critère : NRMSD < 5 % sur ⟨Te⟩, ⟨Ti⟩ (valeur de l'article).
 
-#### A-11 · Passerelle PROCESS → TORAX · P2 · EN COURS (2026-12-15 00:20) · dépend de A-02, A-10
+#### A-11 · Passerelle PROCESS → TORAX · P2 · VALIDE (2026-12-15 : passerelle tournée sur SPARC et la référence, écarts analysés, provisoire ; `pistes/tokamak/torax/a11_passerelle/`) · dépend de A-02, A-10
 Script qui transforme un point de fonctionnement PROCESS (R0, a, κ, δ, B0, Ip, densité, chauffage)
 en configuration TORAX, puis compare le Q prédit en 0D et en 1,5D. Les écarts disent quelles
 hypothèses 0D sont fragiles.
 **Validé si** : la passerelle tourne sur SPARC et sur la référence, avec une analyse des écarts.
+**Fait (2026-12-15, provisoire)** : `passerelle.py` (QLKNN, géométrie CHEASE ITER hybride remise à l'échelle, densité prescrite, piédestal tiré du profil PROCESS). Grand tokamak `ref` : Pfus 1034 MW (moyenne, 800 – 1253) contre 1625 (−36,4 %), H98 0,879 contre H = 1,2 supposé ; oscillation de ~15 s avec q_min 0,37. SPARC `q3_44` : sans piédestal dans PROCESS, T à ρ 0,9 = 1,29 keV → Pfus 1,78 MW, H98 0,285 ; avec T_top 5 keV, Pfus 30,1 MW, H98 0,797 (`tableau.md`). Hypothèses 0D fragiles : le piédestal et H. Pas de désaccord établi avec Rodriguez-Fernandez 2020 (entrées EPED non reproduites) : voir A-11c.
+- **A-11b** *(A FAIRE ; P2)* Oscillation du grand tokamak dans la passerelle (Pfus 800 – 1253 MW, période ~15 s, q_min 0,37) : activer le modèle de dents de scie de TORAX 2.0.0 (`mhd.sawtooth`), vérifier l'état stationnaire, et refaire la comparaison de `grand_tokamak_ref.json`. Vérifier aussi le défaut PROCESS `f_nd_plasma_pedestal_greenwald` (0,85 supposé). Critère : ΔW/W < 1 % sur les 10 % finaux, ou oscillation expliquée.
+- **A-11c** *(A FAIRE ; P2)* SPARC avec les entrées de Rodriguez-Fernandez et al. 2020 (doi:10.1017/S0022377820001075 ; version OSTI 1705066) : densité de piédestal ~3e20 m⁻³ (fig. 6b), piédestal EPED (lire la pression de haut de piédestal sur la fig. 6a, en vecteurs comme en A-10), profils ν_Te 2,7, ν_ne 1,3 (tableau 3). La passerelle avec QLKNN retrouve-t-elle Q ≈ 9 (TRANSP/TGLF) ? Si l'écart dépasse 30 % une fois les entrées alignées : PR `[À VÉRIFIER PAR ANTOINE]`.
 
-#### A-12 · Marge L–H de SPARC · P3 · A FAIRE · dépend de A-11
+#### A-12 · Marge L–H de SPARC · P3 · A FAIRE · dépend de A-11, A-11c
 Des travaux de l'EPFL (arXiv 2605.00624) prédisent 26 MW minimum pour SPARC contre 25 MW prévus.
 Explorer avec TORAX la sensibilité du scénario SPARC à cette marge.
 
