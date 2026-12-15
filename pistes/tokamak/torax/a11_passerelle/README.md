@@ -49,7 +49,7 @@ Sensibilité SPARC au haut du piédestal (ρ 0,9) : T_top 3 / 4 / 5 keV → Pfus
    [version OSTI](https://www.osti.gov/pages/servlets/purl/1705066), § 3.1.4 et tableau 3)
    obtiennent Q = 9,0 et H98 = 1,0 avec TGLF, un piédestal **EPED** et une densité de
    piédestal ~3e20 m⁻³ (fig. 6b), au lieu de 1,97e20 ici. La passerelle ne reproduit donc pas
-   encore leurs entrées (A-11c).
+   encore leurs entrées (A-11c). **Suite (A-11c, 2026-12-15)** : avec les entrées de l'article (densité et piédestal de la fig. 3b, ICRF 11 MW, composition, dents de scie), Q 11,10 contre 9,0 (+22,7 %) : voir `../a11c_sparc_rf2020/`.
 2. **Grand tokamak : H = 1,2 n'est pas retrouvé.** Avec le piédestal PROCESS (5,5 keV à
    ρ 0,94), QLKNN donne H98 0,88 en moyenne (0,77 – 0,96) ; Pfus −36 %, Q −36 %. L'hypothèse
    de confinement de toute la cartographie A-05 (`hfact` 1,2) est au-dessus de ce que prédit
