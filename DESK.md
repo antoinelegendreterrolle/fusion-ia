@@ -144,7 +144,7 @@ bon cas de référence.
 - **A-10b** *(A FAIRE ; P3)* Deux écarts nouveaux de TORAX 2.0.0 face à TORAX 2024 sur le cas A-10 : P_ohm (NRMSD 9,1 %) et ni au bord (0,4294 contre 0,4459e20). Tester l'hypothèse d'une charge moyenne du néon dépendant de Te (Zimp fixe = 10 dans le tableau II) : relancer avec une impureté de charge fixe, si TORAX 2.0.0 le permet, et comparer.
 - **A-10c** *(A FAIRE ; P3)* Cas dynamique de la fig. 7 (300 s : montée 3 → 15 MA, plateau, descente ; 20 MW électrons modulés ; f_GW 0,5). Configuration non publiée : la reconstruire depuis le texte, extraire les courbes de la fig. 7 avec `extraire_fig6.py` adapté ; critère : NRMSD < 5 % sur ⟨Te⟩, ⟨Ti⟩ (valeur de l'article).
 
-#### A-11 · Passerelle PROCESS → TORAX · P2 · A FAIRE · dépend de A-02, A-10
+#### A-11 · Passerelle PROCESS → TORAX · P2 · EN COURS (2026-12-15 00:20) · dépend de A-02, A-10
 Script qui transforme un point de fonctionnement PROCESS (R0, a, κ, δ, B0, Ip, densité, chauffage)
 en configuration TORAX, puis compare le Q prédit en 0D et en 1,5D. Les écarts disent quelles
 hypothèses 0D sont fragiles.
