@@ -33,7 +33,7 @@ PISTE = os.path.join(RACINE, 'pistes', 'tokamak')
 IMPURETES = {6: 'O', 13: 'Xe', 14: 'W'}
 
 # Valeurs par défaut PROCESS v3.4.2 utilisées quand la base ne les donne pas.
-# [à vérifier] dans physics_variables.py de PROCESS v3.4.2 (non installé dans cette session).
+# Vérifié (A-11b, 2026-12-15) : process/data_structure/physics_variables.py de PROCESS v3.4.2, l. 754.
 DEFAUTS_PROCESS = {'f_nd_plasma_pedestal_greenwald': 0.85}
 
 

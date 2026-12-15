@@ -19,7 +19,7 @@ question.md ──► campagne.json ──► campagne.py (sans LLM) ──► r
 | Couche | Outil | Version | Temps mesuré ici (2 cœurs) |
 |---|---|---|---|
 | 0D, code système | PROCESS (UKAEA, Python, licence MIT) | v3.4.2 | 20 à 90 s par configuration |
-| 1,5D, transport | TORAX (Google DeepMind, JAX) | 2.0.0 | 38 s pour l'exemple de montée en courant ITER (80 s simulées) ; 12 s pour le cas de vérification A-10 (10 s simulées, `torax/a10_iter_lmode/`) ; 15-50 s par point pour la passerelle PROCESS → TORAX avec QLKNN (A-11, `torax/a11_passerelle/`, provisoire) |
+| 1,5D, transport | TORAX (Google DeepMind, JAX) | 2.0.0 | 38 s pour l'exemple de montée en courant ITER (80 s simulées) ; 12 s pour le cas de vérification A-10 (10 s simulées, `torax/a10_iter_lmode/`) ; 15-50 s par point pour la passerelle PROCESS → TORAX avec QLKNN (A-11, `torax/a11_passerelle/`, provisoire) ; 16-30 s pour 100 s simulées avec dents de scie (A-11b, `torax/a11b_grand_tokamak_scie/`) |
 | Équilibre libre | TokaMaker / FreeGS | à installer (A-11) | — |
 | Neutronique, tritium | OpenMC | à installer (A-20) | — |
 

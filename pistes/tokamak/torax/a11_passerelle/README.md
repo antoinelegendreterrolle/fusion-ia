@@ -58,7 +58,7 @@ Sensibilité SPARC au haut du piédestal (ρ 0,9) : T_top 3 / 4 / 5 keV → Pfus
    1253 MW, période ~15 s, avec q_min ≈ 0,37 (aucun modèle de dents de scie). PROCESS suppose
    q0 = 1. Sans modèle de dents de scie, le profil de courant se creuse sous q = 1 ; le cœur
    est aussi plus piqué que chez PROCESS (Te0 33,2 contre 29,4 keV à l'instant final). À
-   traiter avant toute conclusion chiffrée (A-11b).
+   traiter avant toute conclusion chiffrée (A-11b). **Suite (A-11b, 2026-12-15)** : l'oscillation vient du xénon à fraction fixe (sans Xe : stationnaire) ; avec dents de scie, Pfus ÷2,4 à composition égale, et effondrement radiatif avec le xénon de PROCESS : voir `../a11b_grand_tokamak_scie/`.
 4. Géométrie : volumes à −4,0 % (grand tokamak) et +6,1 % (SPARC) de PROCESS, du fait de la
    forme d'ITER hybride ; écart secondaire face aux points 1 à 3.
 5. Rayonnement : TORAX 244,6 MW contre 231,5 MW (PROCESS) pour le grand tokamak, 13,95 contre
@@ -73,5 +73,6 @@ Sensibilité SPARC au haut du piédestal (ρ 0,9) : T_top 3 / 4 / 5 keV → Pfus
 - τE et H98 de TORAX sont calculés avec la définition de TORAX (puissance de chauffage nette
   des puits) ; elle peut différer de celle de PROCESS (Ploss) : comparer surtout Pfus, W, ⟨Te⟩.
 - Défaut PROCESS `f_nd_plasma_pedestal_greenwald` = 0,85 utilisé pour la densité de piédestal
-  du grand tokamak : **[à vérifier]** dans PROCESS v3.4.2.
+  du grand tokamak : vérifié dans le source de PROCESS v3.4.2 (A-11b,
+  [physics_variables.py](https://github.com/ukaea/PROCESS/blob/v3.4.2/process/data_structure/physics_variables.py), l. 754).
 - QLKNN n'a pas été validé seul sur un cas publié dans ce projet (A-10 : transport constant).
