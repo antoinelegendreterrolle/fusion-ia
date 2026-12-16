@@ -168,7 +168,7 @@ Reprendre l'épaisseur et la composition des couvertures d'un point PROCESS, cal
 OpenMC (vérifier d'abord que l'installation par pip fonctionne ; sinon BLOQUE), et comparer à la
 valeur supposée par PROCESS.
 Note V-03 (2026-12-16) : pas de paquet `openmc` sur PyPI (404) ; conda-forge (api.anaconda.org)
-refusé par le proxy. Premier cas de contrôle conseillé : BABY (TBR calculé 8,33e-4), voir la fiche.
+refusé par le proxy. Premier cas de contrôle conseillé : BABY (TBR calculé 4,71e-4 pour ClLiF, fig. 3c ; corrigé à la relecture de V-03), voir la fiche.
 PROCESS ne calcule pas de TBR dans nos bases (aucune variable `tbr` dans les résultats).
 
 ---
@@ -187,7 +187,7 @@ Ouvrir chaque source de `docs/SOURCES.md` et vérifier le chiffre cité. Remplac
 ### V-02b · Chiffres de l'état de l'art non relus (domaines bloqués) · P3 · A FAIRE · dépend de V-02
 8 mentions *non relu* dans `docs/ETAT_DE_L_ART.md` (PRL NIF, BEST IAEA, DeepMind/TORAX, Proxima 2031, Helion 2028, FIA 57/52/52 %, EUROfusion, et la contradiction 1006 s / 1066 s pour EAST). Domaines listés dans `docs/domaines_a_autoriser.md` : chercher une source ouverte équivalente, sinon attendre l'autorisation. Relire aussi les ajouts de V-02 (exécution différente).
 
-### V-03 · Fiche verrou : tritium · P2 · EN COURS (2026-12-16 02:20, relecture ; fiche écrite le 2026-12-16 : `docs/fiches/verrou_tritium.md` ; 3 cas de référence BABY, ARC, MANTA)
+### V-03 · Fiche verrou : tritium · P2 · VALIDE (2026-12-16 : relue par une exécution différente, 6 corrections dont le TBR calculé de BABY 4,71e-4 et non 8,33e-4 ; liste au § 7 de `docs/fiches/verrou_tritium.md`)
 TBR requis, inventaire de démarrage, modèles ouverts, au moins 2 cas de référence reproductibles
 (géométrie, matériaux, TBR publié). Elle prépare A-20.
 
@@ -222,6 +222,10 @@ TBR requis ≈ 1,01-1,11, inventaire de démarrage ≈ 0,30-1,14 kg). Il faut d'
 paramètres du modèle dans l'article complet (iopscience). Validé si l'écart est < 10 % sur
 chaque scénario, script commité. Permettrait ensuite de brancher la fraction brûlée et
 l'injection de gaz des points PROCESS.
+Note relecture V-03 (2026-12-16) : les 8 scénarios du tableau 6 (TBR requis 1,012-1,113,
+inventaire 0,30-1,14 kg ; disponibilité 70/90 %, traitement 4/1 h, doublement 1/2 ans, TBE 2/10 %,
+f_DIR 0,3) sont recopiés au § 2 et § 7 de la fiche ; lus via l'outil de résumé d'iopscience, à
+confirmer sur le PDF avant d'en faire une cible chiffrée.
 
 ### T-01 · Reproduire une famille de solutions de Landreman · P3 · A FAIRE · dépend de V-10
 Vérification symbolique de (∇×B)×B − ∇p = 0 et ∇·B = 0 (sympy), puis section de Poincaré.
