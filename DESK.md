@@ -167,6 +167,9 @@ Explorer avec TORAX la sensibilité du scénario SPARC à cette marge.
 Reprendre l'épaisseur et la composition des couvertures d'un point PROCESS, calculer le TBR avec
 OpenMC (vérifier d'abord que l'installation par pip fonctionne ; sinon BLOQUE), et comparer à la
 valeur supposée par PROCESS.
+Note V-03 (2026-12-16) : pas de paquet `openmc` sur PyPI (404) ; conda-forge (api.anaconda.org)
+refusé par le proxy. Premier cas de contrôle conseillé : BABY (TBR calculé 8,33e-4), voir la fiche.
+PROCESS ne calcule pas de TBR dans nos bases (aucune variable `tbr` dans les résultats).
 
 ---
 
@@ -184,7 +187,7 @@ Ouvrir chaque source de `docs/SOURCES.md` et vérifier le chiffre cité. Remplac
 ### V-02b · Chiffres de l'état de l'art non relus (domaines bloqués) · P3 · A FAIRE · dépend de V-02
 8 mentions *non relu* dans `docs/ETAT_DE_L_ART.md` (PRL NIF, BEST IAEA, DeepMind/TORAX, Proxima 2031, Helion 2028, FIA 57/52/52 %, EUROfusion, et la contradiction 1006 s / 1066 s pour EAST). Domaines listés dans `docs/domaines_a_autoriser.md` : chercher une source ouverte équivalente, sinon attendre l'autorisation. Relire aussi les ajouts de V-02 (exécution différente).
 
-### V-03 · Fiche verrou : tritium · P2 · EN COURS (2026-12-16 01:20)
+### V-03 · Fiche verrou : tritium · P2 · A RELIRE (fiche écrite le 2026-12-16 : `docs/fiches/verrou_tritium.md` ; 3 cas de référence BABY, ARC, MANTA)
 TBR requis, inventaire de démarrage, modèles ouverts, au moins 2 cas de référence reproductibles
 (géométrie, matériaux, TBR publié). Elle prépare A-20.
 
@@ -211,6 +214,14 @@ réduit, puis `evaluate.py geometrical ... --update-best`. **Validé si** : scor
 ---
 
 ## Théorie vérifiable
+
+### T-02 · Modèle de cycle du tritium à compartiments en Python · P3 · A FAIRE · dépend de V-03
+Réécrire en Python un modèle de cycle du combustible (compartiments, temps de séjour) dans
+l'esprit de Abdou 2021 / Meschini 2023 et reproduire le tableau 6 de Meschini 2023 (ARC :
+TBR requis ≈ 1,01-1,11, inventaire de démarrage ≈ 0,30-1,14 kg). Il faut d'abord lire les
+paramètres du modèle dans l'article complet (iopscience). Validé si l'écart est < 10 % sur
+chaque scénario, script commité. Permettrait ensuite de brancher la fraction brûlée et
+l'injection de gaz des points PROCESS.
 
 ### T-01 · Reproduire une famille de solutions de Landreman · P3 · A FAIRE · dépend de V-10
 Vérification symbolique de (∇×B)×B − ∇p = 0 et ∇·B = 0 (sympy), puis section de Poincaré.

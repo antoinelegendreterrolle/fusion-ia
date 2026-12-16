@@ -1,0 +1,5 @@
+Q(D-T) = 17.5893 MeV
+1 GW de fusion   :  56.07 kg/an à pleine puissance,  153.5 g/jour
+ARC, 525 MW      :  29.44 kg/an à pleine puissance,   80.6 g/jour
+ITER, 500 MW     :  28.04 kg/an à pleine puissance,   76.8 g/jour
+réacteur 3 GW    : 168.22 kg/an à pleine puissance,  460.6 g/jour

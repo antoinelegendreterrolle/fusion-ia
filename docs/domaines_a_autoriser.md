@@ -20,3 +20,9 @@ europa.eu
 www.engineeringnews.co.za
 www.worldnewsresearch.com
 conferences.iaea.org
+
+Ajouts du 16/12/2026 (V-03, fiche tritium) :
+| iris.polito.it | https://iris.polito.it/retrieve/handle/11583/2995586/774335 | PDF ouvert de Meschini et al. 2023 (cycle du tritium ARC/STEP) ; contourné par iopscience.iop.org (lecture résumée seulement) |
+| ui.adsabs.harvard.edu | https://ui.adsabs.harvard.edu/abs/2021NucFu..61a3001A | résumé d'Abdou et al. 2021 ; contourné par iopscience.iop.org |
+| api.anaconda.org | https://api.anaconda.org/package/conda-forge/openmc | vérifier la disponibilité d'OpenMC sur conda-forge (OpenMC absent de PyPI) pour A-20 |
+| openmc-fusion-benchmarks.readthedocs.io | https://openmc-fusion-benchmarks.readthedocs.io/en/latest/ | liste des benchmarks OpenMC de neutronique fusion (cas de TBR mesurés) |
