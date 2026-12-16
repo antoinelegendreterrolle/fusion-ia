@@ -184,7 +184,7 @@ Ouvrir chaque source de `docs/SOURCES.md` et vérifier le chiffre cité. Remplac
 ### V-02b · Chiffres de l'état de l'art non relus (domaines bloqués) · P3 · A FAIRE · dépend de V-02
 8 mentions *non relu* dans `docs/ETAT_DE_L_ART.md` (PRL NIF, BEST IAEA, DeepMind/TORAX, Proxima 2031, Helion 2028, FIA 57/52/52 %, EUROfusion, et la contradiction 1006 s / 1066 s pour EAST). Domaines listés dans `docs/domaines_a_autoriser.md` : chercher une source ouverte équivalente, sinon attendre l'autorisation. Relire aussi les ajouts de V-02 (exécution différente).
 
-### V-03 · Fiche verrou : tritium · P2 · A FAIRE
+### V-03 · Fiche verrou : tritium · P2 · EN COURS (2026-12-16 01:20)
 TBR requis, inventaire de démarrage, modèles ouverts, au moins 2 cas de référence reproductibles
 (géométrie, matériaux, TBR publié). Elle prépare A-20.
 
