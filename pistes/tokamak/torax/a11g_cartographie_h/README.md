@@ -40,3 +40,8 @@ A-05i (campagne 037) ? Et le Te0 de PROCESS y devient-il compatible avec les den
 A-11f, passer de 0,33 à 0,74 ne change la fusion que de −6 %, donc ≈ −1 à −2 % ici. Géométrie ITER
 hybride remise à l'échelle ; QLKNN ; densité prescrite ; grand tokamak = cas d'exemple PROCESS, pas
 une machine publiée. Chaîne 0D non validée sur ARC : **provisoire**.
+
+**Mise à jour (A-11h, 2026-12-16).** Le point 3 (« cohérence vers H ≈ 0,735, R0 +28 %, coût +62 % ») est
+remplacé : la campagne 042 montre que `h_c075` est un optimum local moins bon ; sur la bonne branche
+(Pinj 75 MW), l'écart nul est extrapolé à H ≈ 0,767, R0 +23,7 %, coût +43,9 %
+(`../a11h_coherence/README.md`, `../../campagnes/042_hfact_coherence_torax/analyse.md`).
