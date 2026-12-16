@@ -1,0 +1,298 @@
+{
+ "base": "references/large_tokamak_rr10_IN.DAT",
+ "description": "A-11h (provisoire). Question : la passerelle TORAX (A-11g, dents de scie, rayonnement piloté) donne une fusion supérieure à PROCESS au point 400 MWe de hfact 0,70 (h_c070 de 037 : +19,8 %) et inférieure à 0,75 (h_c075 : -8,3 %), entre lesquels PROCESS change de branche (Pinj 75 -> 199 MW, R0 10,9098 -> 10,5876 m). Où se fait le changement de branche, et quels R0 et coût entre 0,70 et 0,75 au pas de 0,01, sur chacune des deux branches ? Chaîne de contrôle identique à 037 jusqu'à h_c070 (attendu au bit près : h_c075 R0 10,58759 m, h_c070 10,90975 m) ; d_c074..d_c070 descendent depuis h_c075 (branche Pinj 200 MW), m_c071..m_c075 montent depuis h_c070 (branche Pinj 75 MW). Base large_tokamak_rr10_IN.DAT, R0 <= 12 m.",
+ "configs": [
+  {
+   "nom": "ref",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0
+   }
+  },
+  {
+   "nom": "ref_rr06",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_p_plasma_core_rad_reduction": 0.6
+   }
+  },
+  {
+   "nom": "ref_rr08",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_p_plasma_core_rad_reduction": 0.8
+   },
+   "depart_de": "ref_rr06"
+  },
+  {
+   "nom": "ref_h",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "ref_rr08"
+  },
+  {
+   "nom": "h_c118",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.18,
+    "hfact": 1.17
+   },
+   "depart_de": "ref_h"
+  },
+  {
+   "nom": "h_c116",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.16,
+    "hfact": 1.15
+   },
+   "depart_de": "h_c118"
+  },
+  {
+   "nom": "h_c114",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.14,
+    "hfact": 1.13
+   },
+   "depart_de": "h_c116"
+  },
+  {
+   "nom": "h_c112",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.12,
+    "hfact": 1.11
+   },
+   "depart_de": "h_c114"
+  },
+  {
+   "nom": "h_c110",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.1,
+    "hfact": 1.09
+   },
+   "depart_de": "h_c112"
+  },
+  {
+   "nom": "h_c108",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.08,
+    "hfact": 1.07
+   },
+   "depart_de": "h_c110"
+  },
+  {
+   "nom": "h_c106",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.06,
+    "hfact": 1.05
+   },
+   "depart_de": "h_c108"
+  },
+  {
+   "nom": "h_c104",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.04,
+    "hfact": 1.03
+   },
+   "depart_de": "h_c106"
+  },
+  {
+   "nom": "h_c102",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.02,
+    "hfact": 1.01
+   },
+   "depart_de": "h_c104"
+  },
+  {
+   "nom": "h_c100",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.0,
+    "hfact": 0.99
+   },
+   "depart_de": "h_c102"
+  },
+  {
+   "nom": "h_c095",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.95,
+    "hfact": 0.93
+   },
+   "depart_de": "h_c100"
+  },
+  {
+   "nom": "h_c090",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.9,
+    "hfact": 0.88
+   },
+   "depart_de": "h_c095"
+  },
+  {
+   "nom": "h_c085",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.85,
+    "hfact": 0.83
+   },
+   "depart_de": "h_c090"
+  },
+  {
+   "nom": "h_c080",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.8,
+    "hfact": 0.78
+   },
+   "depart_de": "h_c085"
+  },
+  {
+   "nom": "h_c075",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.75,
+    "hfact": 0.73
+   },
+   "depart_de": "h_c080"
+  },
+  {
+   "nom": "h_c070",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.7,
+    "hfact": 0.68
+   },
+   "depart_de": "h_c075"
+  },
+  {
+   "nom": "d_c074",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.74,
+    "hfact": 0.73
+   },
+   "depart_de": "h_c075"
+  },
+  {
+   "nom": "d_c073",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.73,
+    "hfact": 0.72
+   },
+   "depart_de": "d_c074"
+  },
+  {
+   "nom": "d_c072",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.72,
+    "hfact": 0.71
+   },
+   "depart_de": "d_c073"
+  },
+  {
+   "nom": "d_c071",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.71,
+    "hfact": 0.7
+   },
+   "depart_de": "d_c072"
+  },
+  {
+   "nom": "d_c070",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.7,
+    "hfact": 0.69
+   },
+   "depart_de": "d_c071"
+  },
+  {
+   "nom": "m_c071",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.71,
+    "hfact": 0.7
+   },
+   "depart_de": "h_c070"
+  },
+  {
+   "nom": "m_c072",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.72,
+    "hfact": 0.71
+   },
+   "depart_de": "m_c071"
+  },
+  {
+   "nom": "m_c073",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.73,
+    "hfact": 0.72
+   },
+   "depart_de": "m_c072"
+  },
+  {
+   "nom": "m_c074",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.74,
+    "hfact": 0.73
+   },
+   "depart_de": "m_c073"
+  },
+  {
+   "nom": "m_c075",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.75,
+    "hfact": 0.74
+   },
+   "depart_de": "m_c074"
+  }
+ ]
+}
