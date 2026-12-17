@@ -1,0 +1,89 @@
+{
+ "n0": 4.241,
+ "n_vol_nu133": 3.188,
+ "n_vol_rho_circulaire": 3.104,
+ "n_ligne_profil": 3.427,
+ "cas": [
+  {
+   "cas": "m_scie_p11",
+   "n_vol": "nu133",
+   "P_net": 24.0,
+   "P_LH_DT": 32.17,
+   "ratio": 0.746,
+   "ratio_paroi_metal": 0.888
+  },
+  {
+   "cas": "m_scie_p11",
+   "n_vol": "rho_circ",
+   "P_net": 24.0,
+   "P_LH_DT": 31.55,
+   "ratio": 0.761,
+   "ratio_paroi_metal": 0.906
+  },
+  {
+   "cas": "m_scie_p25",
+   "n_vol": "nu133",
+   "P_net": 38.67,
+   "P_LH_DT": 32.17,
+   "ratio": 1.202,
+   "ratio_paroi_metal": 1.431
+  },
+  {
+   "cas": "m_scie_p25",
+   "n_vol": "rho_circ",
+   "P_net": 38.67,
+   "P_LH_DT": 31.55,
+   "ratio": 1.226,
+   "ratio_paroi_metal": 1.459
+  },
+  {
+   "cas": "m_scie_ttop12_p11",
+   "n_vol": "nu133",
+   "P_net": 5.49,
+   "P_LH_DT": 32.17,
+   "ratio": 0.171,
+   "ratio_paroi_metal": 0.203
+  },
+  {
+   "cas": "m_scie_ttop12_p11",
+   "n_vol": "rho_circ",
+   "P_net": 5.49,
+   "P_LH_DT": 31.55,
+   "ratio": 0.174,
+   "ratio_paroi_metal": 0.207
+  },
+  {
+   "cas": "m_scie_ttop12_p25",
+   "n_vol": "nu133",
+   "P_net": 20.5,
+   "P_LH_DT": 32.17,
+   "ratio": 0.637,
+   "ratio_paroi_metal": 0.759
+  },
+  {
+   "cas": "m_scie_ttop12_p25",
+   "n_vol": "rho_circ",
+   "P_net": 20.5,
+   "P_LH_DT": 31.55,
+   "ratio": 0.65,
+   "ratio_paroi_metal": 0.773
+  },
+  {
+   "cas": "m_scie_ttop23_p25",
+   "n_vol": "nu133",
+   "P_net": 25.91,
+   "P_LH_DT": 32.17,
+   "ratio": 0.805,
+   "ratio_paroi_metal": 0.959
+  },
+  {
+   "cas": "m_scie_ttop23_p25",
+   "n_vol": "rho_circ",
+   "P_net": 25.91,
+   "P_LH_DT": 31.55,
+   "ratio": 0.821,
+   "ratio_paroi_metal": 0.977
+  }
+ ],
+ "Creely2020_P_sep_28_96_ratio_nu133": 0.9
+}
