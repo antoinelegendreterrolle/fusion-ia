@@ -159,7 +159,7 @@ hypothèses 0D sont fragiles.
 - **A-11d** *(A FAIRE ; P3)* Géométrie SPARC dans la passerelle : avec la forme d'ITER hybride remise à l'échelle, q95 4,0-4,1 contre ≈ 3,4 publié et f_bootstrap 0,18-0,20 contre 0,12 (A-11c). Chercher un équilibre SPARC ouvert (EQDSK ; κ_sep 1,97, δ_sep 0,54 au tableau 1 de Rodriguez-Fernandez 2020) utilisable par TORAX 2.0.0 (`geometry` eqdsk), refaire `scie` et mesurer ce que la forme change à Q.
 - **A-11e** *(A FAIRE ; P3)* Sensibilité au piédestal : TORAX + QLKNN divise Q par 5,9 entre T_ped EPED et T_ped/2, TRANSP + TGLF par 3,0 (fig. 6c). Extraire les profils dégradés de la fig. 6(d), les comparer à `scie_ttop23` / `scie_ttop12`, et vérifier la définition de Q de l'article (Pfus/P_ICRF donne −24 % au lieu de −39 % à 1/2). Si l'écart à 1/2 reste > 30 % avec les mêmes définitions : PR `[À VÉRIFIER PAR ANTOINE]`.
 
-#### A-12 · Marge L–H de SPARC · P3 · A FAIRE · dépend de A-11, A-11c
+#### A-12 · Marge L–H de SPARC · P3 · EN COURS (2026-12-17 01:20) · dépend de A-11, A-11c
 Des travaux de l'EPFL (arXiv 2605.00624) prédisent 26 MW minimum pour SPARC contre 25 MW prévus.
 Explorer avec TORAX la sensibilité du scénario SPARC à cette marge.
 
