@@ -27,11 +27,11 @@ Autorisés le 16/12/2026 (V-03, fiche tritium) :
 | api.anaconda.org | https://api.anaconda.org/package/conda-forge/openmc | vérifier la disponibilité d'OpenMC sur conda-forge (OpenMC absent de PyPI) pour A-20 |
 | openmc-fusion-benchmarks.readthedocs.io | https://openmc-fusion-benchmarks.readthedocs.io/en/latest/ | liste des benchmarks OpenMC de neutronique fusion (cas de TBR mesurés) |
 
-Bloqués le 17/12/2026 (V-07, relecture de la veille de décembre) :
+Autorisés le 17/12/2026 (V-07, relecture de la veille de décembre) :
 | www.sec.gov | https://www.sec.gov/Archives/edgar/data/0002074850/000110465926128458/tm2629417d1_ex99-3.htm | source primaire des résultats T3 2026 de General Fusion (dépôt 6-K) ; aucune alternative ouverte autorisée trouvée |
 | menafn.com | https://menafn.com/1111971799/General-Fusion-Reports-Third-Quarter-2026-Results | copie du communiqué GlobeNewswire déjà citée dans ETAT_DE_L_ART.md |
 | www.financialcontent.com | https://www.financialcontent.com/article/gnwcq-2026-11-16-general-fusion-reports-third-quarter-2026-results | autre copie du même communiqué |
 
-Bloqués le 17/12/2026 (A-12c, lecture de Hughes 2025) :
+Autorisés le 17/12/2026 (A-12c, lecture de Hughes 2025) :
 | api.crossref.org | https://api.crossref.org/works/10.1088/1741-4326/adc3a9 | métadonnées DOI (licence, auteurs) ; contourné par la page HTML d'iopscience |
 | iopscience.iop.org (PDF, `curl`) | https://iopscience.iop.org/article/10.1088/1741-4326/adc3a9/pdf | PDF en accès ouvert de Hughes et al. 2025 (équations et figures en image) ; seule la page HTML est lisible via l'outil de lecture web |
