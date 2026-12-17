@@ -1,6 +1,6 @@
 # Statut du projet
 
-Mis à jour : 2026-12-17 01:40
+Mis à jour : 2026-12-17 02:35
 
 ## Où on en est
 - **Couche 0D (PROCESS)** : 43 campagnes calculées sur GitHub Actions et analysées, aucune en attente. SPARC et ITER sont reproduits avec le réglage de rayonnement 1,0 (ITER : Pfus +3,9 %, Q −0,7 % ; SPARC : Pfus −7,7 %, Q −10,8 %, tolérance 15 %). ARC n'est pas encore reproduit : les conclusions 0D restent **provisoires**.
@@ -11,7 +11,7 @@ Mis à jour : 2026-12-17 01:40
 - **Tritium** (fiche V-03, validée) : 56 kg de tritium brûlés par an et par GW de fusion, pour un stock mondial d'environ 20 kg ; TBR requis ≈ 1,01-1,82 ; PROCESS ne calcule pas de TBR dans nos bases.
 
 ## Suite prévue
-- Relecture de la veille de décembre (V-07).
+- Veille de janvier 2027 (V-07) à la 1re exécution du mois ; la veille de décembre est relue et validée (1 correction, General Fusion T3 non relu : sec.gov bloqué).
 - A-12c (lire Hughes 2025 sur la marge L–H de SPARC) puis A-12b (accès en L-mode avec TORAX).
 - A-11e (piédestal) et A-11d (vraie géométrie SPARC).
 - A-05i7 : refaire la cartographie de `hfact`, q95 et densité sur la branche à 75 MW de chauffage.

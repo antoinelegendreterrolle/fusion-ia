@@ -109,7 +109,7 @@ Points scientifiques récents :
   Tokamak Energy (partenaire aimants du programme britannique STEP), First Light Fusion,
   Inertia Enterprises (450 M$ en février 2026, [ANS](https://www.ans.org/news/article-7765/fusion-roundup-helion-sets-temperature-record-inertia-raises-450m)).
 
-### Veille de décembre 2026 (V-07, 2026-12-01 ; sources secondaires, relecture requise)
+### Veille de décembre 2026 (V-07, écrite le 2026-12-01, relue le 2026-12-17)
 
 Faits issus d'une recherche web, puis relus le 2026-12-04 par lecture directe des pages ANS (Nuclear Newswire) :
 - IAEA : quatrième édition du *World Fusion Outlook* (128 pages), disponible lors de la 3e réunion du
@@ -118,8 +118,13 @@ Faits issus d'une recherche web, puis relus le 2026-12-04 par lecture directe de
   (en service, en construction ou prévues) 134 en 2022 → 174 en 2026 ; 4,5 Md$ de financement nouveau
   de juillet 2025 à juillet 2026 ; environ 22 Md$ de capital privé engagé
   ([ANS](https://www.ans.org/news/article-8577/iaea-publishes-2026-world-fusion-outlook/)).
-- DOE : 8,5 M$ pour 28 projets INFUSE (exercice 2026) ([DOE](https://www.energy.gov/node/4861034)).
-- Thea Energy et le MIT : test d'aimants de stellarator au PSFC (6 novembre) ; UK : STEP lance ses
+- DOE : 8,5 M$ pour 28 projets INFUSE (exercice 2026 ; 17 menés par des laboratoires nationaux, 11 par des universités ; annonce du 2/11/2026) ([DOE](https://www.energy.gov/node/4861034)).
+- Thea Energy et le MIT : *annonce* (6 novembre 2026) d'une collaboration pour tester au PSFC, à champ et
+  force nominaux, une bobine encerclante du stellarator Eos (Eos visé en fonctionnement d'ici 2030) ;
+  aucun résultat de test publié à cette date (*corrigé à la relecture du 2026-12-17 : la première version
+  disait « test » et citait l'article STEP, qui n'en parle pas* ;
+  [ANS](https://www.ans.org/news/article-8563/thea-energy-mit-collaborate-on-testing-stellarator-magnet-technology/)).
+- UK : STEP lance ses
   premiers grands achats (jusqu'à 115 M£ de contrats de deux ans sur cinq domaines : couverture
   fertile, cycle du combustible, contrôle-commande, installations d'essai, ingénierie système) ; First Light
   Fusion collabore avec le Central Laser Facility sur la physique de l'allumage rapide (article ANS du
@@ -127,7 +132,7 @@ Faits issus d'une recherche web, puis relus le 2026-12-04 par lecture directe de
 - Allemagne : programme « Milestone » de l'agence SPRIND pour le compte du BMFTR, 500 M€ jusqu'en 2029
   (jusqu'à 2,5 Md€ ensuite), paiements par jalons, dernier jalon = rapport de conception technique
   d'une centrale de démonstration (14 octobre 2026 : [ANS](https://www.ans.org/news/2026-10-14/article-8485/germany-launches-its-own-fusion-milestone-program/)).
-- General Fusion : résultats du T3 2026 publiés ([MENAFN](https://menafn.com/1111971799/General-Fusion-Reports-Third-Quarter-2026-Results)).
+- General Fusion : résultats du T3 2026 publiés le 16/11/2026 ([MENAFN](https://menafn.com/1111971799/General-Fusion-Reports-Third-Quarter-2026-Results)) ; *non relu : menafn.com, sec.gov et financialcontent.com bloqués depuis la session*. Selon les seuls résultats de recherche, LM26 aurait atteint 1 keV d'électrons par compression lente **[à vérifier]** ; ne pas citer avant relecture de la source primaire (dépôt 6-K sur sec.gov).
 - Rien trouvé de nouveau ce mois-ci sur SPARC, ITER, NIF, Helion *(corrigé par V-02 le 2026-12-14 : la 12e ignition de NIF
   date du 18/10/2026 et le 7e module d'ITER a été annoncé le 1/12/2026 ; voir plus haut)*.
 - *(Ajout V-02, 2026-12-14)* UE : la Commission a présenté la première stratégie fusion de l'UE, « European Union
