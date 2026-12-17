@@ -1,0 +1,146 @@
+{
+ "tableau1": [
+  {
+   "P_in": 8.3,
+   "n_vol": 1.0,
+   "P_net": 7.3,
+   "P_rad": 1.5,
+   "ratio": 0.56,
+   "P_LH_implicite": 13.04,
+   "P_LH_martin_DT_S61": 14.01,
+   "ecart_pct": -6.9,
+   "S_equivalente": 56.9
+  },
+  {
+   "P_in": 8.3,
+   "n_vol": 2.1,
+   "P_net": 2.9,
+   "P_rad": 6.9,
+   "ratio": 0.13,
+   "P_LH_implicite": 22.31,
+   "P_LH_martin_DT_S61": 23.84,
+   "ecart_pct": -6.4,
+   "S_equivalente": 57.2
+  },
+  {
+   "P_in": 8.3,
+   "n_vol": 2.1,
+   "P_net": 5.1,
+   "P_rad": 5.8,
+   "ratio": 0.21,
+   "P_LH_implicite": 24.29,
+   "P_LH_martin_DT_S61": 23.84,
+   "ecart_pct": 1.9,
+   "S_equivalente": 62.6
+  },
+  {
+   "P_in": 18.3,
+   "n_vol": 1.0,
+   "P_net": 17.5,
+   "P_rad": 1.8,
+   "ratio": 1.31,
+   "P_LH_implicite": 13.36,
+   "P_LH_martin_DT_S61": 14.01,
+   "ecart_pct": -4.6,
+   "S_equivalente": 58.4
+  },
+  {
+   "P_in": 18.3,
+   "n_vol": 1.4,
+   "P_net": 16.7,
+   "P_rad": 2.8,
+   "ratio": 0.99,
+   "P_LH_implicite": 16.87,
+   "P_LH_martin_DT_S61": 17.83,
+   "ecart_pct": -5.4,
+   "S_equivalente": 57.9
+  },
+  {
+   "P_in": 18.3,
+   "n_vol": 1.4,
+   "P_net": 17.1,
+   "P_rad": 2.9,
+   "ratio": 0.99,
+   "P_LH_implicite": 17.27,
+   "P_LH_martin_DT_S61": 17.83,
+   "ecart_pct": -3.1,
+   "S_equivalente": 59.3
+  },
+  {
+   "P_in": 18.3,
+   "n_vol": 2.2,
+   "P_net": 13.0,
+   "P_rad": 7.7,
+   "ratio": 0.54,
+   "P_LH_implicite": 24.07,
+   "P_LH_martin_DT_S61": 24.65,
+   "ecart_pct": -2.3,
+   "S_equivalente": 59.8
+  },
+  {
+   "P_in": 18.3,
+   "n_vol": 2.2,
+   "P_net": 15.5,
+   "P_rad": 6.4,
+   "ratio": 0.65,
+   "P_LH_implicite": 23.85,
+   "P_LH_martin_DT_S61": 24.65,
+   "ecart_pct": -3.3,
+   "S_equivalente": 59.2
+  }
+ ],
+ "ecart_moyen_ratio_ge_0_5_pct": -4.3,
+ "S_equivalente_moyenne": 58.6,
+ "a12": [
+  {
+   "cas": "m_scie_p11",
+   "P_ICRF": 11.0,
+   "P_net": 24.0,
+   "n_ligne": 3.443,
+   "P_LH_DT_ligne": 33.99,
+   "P_net_sur_P_LH": 0.706,
+   "P_net_sur_P_LH_paroi_metal_moins16pc": 0.841
+  },
+  {
+   "cas": "m_scie_p25",
+   "P_ICRF": 25.0,
+   "P_net": 38.67,
+   "n_ligne": 3.443,
+   "P_LH_DT_ligne": 33.99,
+   "P_net_sur_P_LH": 1.138,
+   "P_net_sur_P_LH_paroi_metal_moins16pc": 1.355
+  },
+  {
+   "cas": "m_scie_ttop12_p11",
+   "P_ICRF": 11.0,
+   "P_net": 5.49,
+   "n_ligne": 3.443,
+   "P_LH_DT_ligne": 33.99,
+   "P_net_sur_P_LH": 0.162,
+   "P_net_sur_P_LH_paroi_metal_moins16pc": 0.192
+  },
+  {
+   "cas": "m_scie_ttop12_p25",
+   "P_ICRF": 25.0,
+   "P_net": 20.5,
+   "n_ligne": 3.443,
+   "P_LH_DT_ligne": 33.99,
+   "P_net_sur_P_LH": 0.603,
+   "P_net_sur_P_LH_paroi_metal_moins16pc": 0.718
+  },
+  {
+   "cas": "m_scie_ttop23_p25",
+   "P_ICRF": 25.0,
+   "P_net": 25.91,
+   "n_ligne": 3.443,
+   "P_LH_DT_ligne": 33.99,
+   "P_net_sur_P_LH": 0.762,
+   "P_net_sur_P_LH_paroi_metal_moins16pc": 0.908
+  }
+ ],
+ "n_PRD_deduite_1e20": 3.17,
+ "P_LH_DT_n_PRD": 32.01,
+ "P_LH_DT_n_thmin": 22.19,
+ "P_net_TORAX_A12_sur_P_LH_DT_n_PRD": 0.75,
+ "P_net_Creely2020_sur_P_LH_DT_n_PRD": 0.905
+}
