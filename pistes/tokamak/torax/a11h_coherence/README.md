@@ -5,18 +5,20 @@ celle de PROCESS entre `hfact` 0,70 et 0,75, mais en interpolant à travers un c
 PROCESS. La campagne 042 affine l'échelle ; où est le point de cohérence, quels R0 et coût ?
 
 **Scripts.**
-- `cas_h.py` : copie de `../a11g_cartographie_h/cas_h.py` ; campagne par défaut 042, f_imp = fraction
+- `cas_h.py` : copie de `../a11g_cartographie_h/cas_h.py` ; campagne par défaut 042 (`--campagne 043_hfact_branche_basse` pour 043), f_imp = fraction
   rayonnée PROCESS − 0,203 (au lieu de − 0,283) pour que la fraction rayonnée TORAX égale celle de PROCESS.
   4 calculs locaux de 100 s simulées (≈ 17 s chacun) → `*_scie_cf*_t100.json`.
-- `tableau.py` → `tableau.md`.
+- `tableau.py` → `tableau.md` (points de 042 et 043).
 
 **Résultats** (`tableau.md`, `../../campagnes/042_hfact_coherence_torax/analyse.md`).
 - Fractions rayonnées TORAX / PROCESS à 0,3-0,8 % près en relatif (0,543-0,548 contre 0,546-0,550 sur la branche basse).
 - Écart de fusion TORAX / PROCESS sur la branche Pinj 75 MW : +19,1 % (0,70), +10,0 % (0,73), +4,6 % (0,75) ;
   sur la solution Pinj 200 MW `h_c075` : −8,8 %.
 - La branche Pinj 75 MW est le meilleur optimum à 0,75 (coût −9,1 %) : le point de cohérence est sur elle,
-  extrapolé à H ≈ 0,767 → R0 ≈ 10,33 m (+23,7 %), coût ≈ 771 m$/kWh 1990 (+43,9 %). À confirmer
-  avec la campagne 043 (branche basse de 0,76 à 0,85) et 1-2 calculs TORAX.
+  extrapolé à H ≈ 0,767 → R0 ≈ 10,33 m (+23,7 %), coût ≈ 771 m$/kWh 1990 (+43,9 %).
+- **Campagne 043** (2026-12-17) : 3 calculs de plus sur la branche basse (`m_c077` −0,3 %, `m_c078` −2,6 %,
+  `m_c080` −6,9 %) → écart nul interpolé à **H ≈ 0,769**, R0 ≈ 10,33 m (+23,7 %), coût ≈ 770,6 (+43,9 %) :
+  extrapolation confirmée (`../../campagnes/043_hfact_branche_basse/analyse.md`).
 
 **Limites.** Mêmes que A-11g (géométrie ITER hybride remise à l'échelle, QLKNN, densité prescrite,
 cas d'exemple PROCESS, chaîne 0D non validée sur ARC) : **provisoire**.
