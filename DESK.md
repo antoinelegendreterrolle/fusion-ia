@@ -159,9 +159,12 @@ hypothèses 0D sont fragiles.
 - **A-11d** *(A FAIRE ; P3)* Géométrie SPARC dans la passerelle : avec la forme d'ITER hybride remise à l'échelle, q95 4,0-4,1 contre ≈ 3,4 publié et f_bootstrap 0,18-0,20 contre 0,12 (A-11c). Chercher un équilibre SPARC ouvert (EQDSK ; κ_sep 1,97, δ_sep 0,54 au tableau 1 de Rodriguez-Fernandez 2020) utilisable par TORAX 2.0.0 (`geometry` eqdsk), refaire `scie` et mesurer ce que la forme change à Q.
 - **A-11e** *(A FAIRE ; P3)* Sensibilité au piédestal : TORAX + QLKNN divise Q par 5,9 entre T_ped EPED et T_ped/2, TRANSP + TGLF par 3,0 (fig. 6c). Extraire les profils dégradés de la fig. 6(d), les comparer à `scie_ttop23` / `scie_ttop12`, et vérifier la définition de Q de l'article (Pfus/P_ICRF donne −24 % au lieu de −39 % à 1/2). Si l'écart à 1/2 reste > 30 % avec les mêmes définitions : PR `[À VÉRIFIER PAR ANTOINE]`.
 
-#### A-12 · Marge L–H de SPARC · P3 · EN COURS (2026-12-17 01:20) · dépend de A-11, A-11c
+#### A-12 · Marge L–H de SPARC · P3 · VALIDE (2026-12-17 : seuils EPFL reproduits à ≤ 1,3 %, P_sep TORAX sur 5 cas, provisoire ; `pistes/tokamak/torax/a12_marge_lh/`) · dépend de A-11, A-11c
 Des travaux de l'EPFL (arXiv 2605.00624) prédisent 26 MW minimum pour SPARC contre 25 MW prévus.
 Explorer avec TORAX la sensibilité du scénario SPARC à cette marge.
+**Fait (2026-12-17, provisoire)** : éq. (10)-(11) recodées (`seuils_epfl.py`) : SPARC P_min 25,68 MW (−1,2 %), n_min 2,580e20 (−0,8 %) ; ITER 42,95 MW (−0,1 %). Cas A-11c (dents de scie) avec P_ICRF changé (`cas_marge.py`, `tableau.md`) : au nominal (11 MW) **P_sep 24,0 MW = 0,856 × P_LH EPFL à n_e(ρ 0,95)** (28,05 MW), 0,935 × P_min, mais P_loss / Martin DT = 1,125 ; avec le P_sep publié par Creely 2020 (28,96 MW) : 1,03 / 1,13. À 25 MW : P_sep 38,7 MW (1,38), Q 5,28. Piédestal T_ped × 1/2 à 25 MW : 20,5 MW (0,73) ; × 2/3 : 25,9 MW (1,01 × P_min). Rayonnement ≈ 13-14 MW quasi constant (37-39 % de P_loss).
+- **A-12b** *(A FAIRE ; P3)* Accès à la H-mode de SPARC en L-mode : TORAX sans piédestal (condition au bord L-mode, QLKNN jusqu'au bord ou χ imposé au bord), densité abaissée vers n_min (2,58e20 au bord), P_ICRF 15-25 MW ; mesurer P_sep et le comparer à P_min EPFL (25,68 MW) et à Martin DT. Question : 25 MW suffisent-ils à franchir le seuil avant que l'alpha ne prenne le relais ? Au plus 5 calculs locaux.
+- **A-12c** *(A FAIRE ; P3)* Lire Hughes et al., Nucl. Fusion 65 (2025) 052001 (doi:10.1088/1741-4326/adc3a9), cité par arXiv 2605.00624 pour la marge L–H de SPARC : quelle définition de puissance (P_loss ou P_sep), quel seuil et quelle marge publiés ? Comparer à `a12_marge_lh/tableau.md` (P_sep TORAX 24,0 MW contre 28,96 MW de Creely 2020 au nominal) et expliquer l'écart de bilan (P_alpha −6 %, P_rad +6 %).
 
 ### Zooms
 
