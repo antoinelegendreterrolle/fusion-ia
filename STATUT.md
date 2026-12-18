@@ -1,9 +1,9 @@
 # Statut du projet
 
-Mis à jour : 2026-12-18 01:55
+Mis à jour : 2026-12-18 02:25
 
 ## Où on en est
-- **Couche 0D (PROCESS)** : 44 campagnes calculées (la 45e est en calcul) sur GitHub Actions et analysées. SPARC et ITER sont reproduits avec le réglage de rayonnement 1,0 (ITER : Pfus +3,9 %, Q −0,7 % ; SPARC : Pfus −7,7 %, Q −10,8 %, tolérance 15 %). ARC n'est pas encore reproduit : les conclusions 0D restent **provisoires**.
+- **Couche 0D (PROCESS)** : 44 campagnes calculées et analysées sur GitHub Actions (045 et 046 en calcul). SPARC et ITER sont reproduits avec le réglage de rayonnement 1,0 (ITER : Pfus +3,9 %, Q −0,7 % ; SPARC : Pfus −7,7 %, Q −10,8 %, tolérance 15 %). **ARC (A-04)** : base écrite depuis la publication (Sorbom 2015 : cible Pfus 525 MW, Q 13,6 avec H98 = 1,8), campagne 046 en calcul ; le modèle d'aimant de PROCESS plante à 9,2 T avec tous ses supraconducteurs réels, d'où un conducteur fictif sans effet sur le plasma. Tant qu'ARC n'est pas reproduit, les conclusions 0D restent **provisoires**.
 - **Couche 1,5D (TORAX 2.0.0)** : cas publié ITER L-mode reproduit à ≤ 1,5 % (A-10). SPARC avec QLKNN et les entrées publiées (A-11c, provisoire) : Q 11,1 contre 9,0 pour TRANSP + TGLF (+23 %).
 - **Machine de 400 MWe cohérente entre 0D et 1,5D** (A-11g, A-11h, provisoire) : au point 0D (H = 1,2 supposé, R0 8,35 m), TORAX avec dents de scie ne donne que 463 MW de fusion contre 1625. En baissant le confinement supposé par PROCESS, l'écart s'annule à **H ≈ 0,769 (confirmé par un calcul direct à 0,77 : −0,3 %) : R0 ≈ 10,3 m (+24 %), coût ≈ +44 %** (campagne 043). L'ancienne estimation (+28 %, +62 %) passait par un optimum local de PROCESS plus cher ; la campagne 044 montre que la branche la moins chère (Pinj 75 MW) l'est de 10-11 % sur toute la plage H 0,75-1,2.
 - **Verrous de la machine de 400 MWe (0D, provisoire, campagne 044)** : contre la référence la moins chère, densité ×2 : R0 −16,0 %, coût −12,2 % ; confinement H 1,5 : R0 −8,4 %, coût −11,3 % ; q95 2,5 : coût −6,2 % (q95 2,0 n'apporte que −3,1 % car l'optimiseur, qui minimise R0, passe sur la branche chère). Champ crête TF en plateau à 12,2 T ; confinement dégradé faisable jusqu'à H = 0,42 (R0 18,9 m, coût ×3,60). Plafond de puissance fixé par le divertor : 1138 / 1296 / 1387 MWe (limite 10 / 12 / 14).
@@ -13,7 +13,7 @@ Mis à jour : 2026-12-18 01:55
 
 ## Suite prévue
 - A-12b : accès en L-mode à ⟨n⟩ ≈ 2e20 avec TORAX, critère de Hughes 2025 (P_net face à Martin DT à densité volumique).
-- A-04 (ARC) pour lever le « provisoire » 0D ; T-02 (cycle du tritium).
+- Analyser 046 (ARC) : caler Ip sur 7,8 MA, comparer Pfus et Q à ±15 % ; si validé, le « provisoire » 0D est levé. T-02 (cycle du tritium).
 - Analyser 045 (A-05e / A-05i8) ; si l'optimisation du coût converge, refaire avec elle les leviers densité et q95.
 - A-11e (piédestal) et A-11d (vraie géométrie SPARC).
 - Veille de janvier 2027 (V-07) à la 1re exécution du mois.
