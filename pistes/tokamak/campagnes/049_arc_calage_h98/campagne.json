@@ -1,0 +1,150 @@
+{
+ "base": "references/arc_IN.DAT",
+ "description": "A-04b (suite de 047). En 047, Ip cale sur 7,8 MA (q95 5,6) donne Pfus 418 MW (-20,4 %) et Q 11,27 (-17,1 %) avec H98 1,8 publie ; H98 2,0 donne 490 MW et <T> 13,8 keV. Question : quel H98 redonne Pfus 525 MW et <T> 14 keV a Ip 7,8 MA, et Q y est-il dans +-15 % de 13,6 ? Trois lectures de la geometrie publiee (kappa 1,84 separatrice ; kappa 1,84 = kappa95 ; delta 0,6), et He 3 %. Controle : a_h1_80 doit redonner q95_5_6 de 047 au bit pres. Base references/arc_IN.DAT (conducteur TF ARTIFICIEL, sans effet sur le plasma : 047 pub_fcu05).",
+ "configs": [
+  {
+   "nom": "a_h1_80",
+   "params": {
+    "q95": 5.6,
+    "hfact": 1.8
+   }
+  },
+  {
+   "nom": "a_h1_85",
+   "params": {
+    "q95": 5.6,
+    "hfact": 1.85
+   }
+  },
+  {
+   "nom": "a_h1_90",
+   "params": {
+    "q95": 5.6,
+    "hfact": 1.9
+   }
+  },
+  {
+   "nom": "a_h1_95",
+   "params": {
+    "q95": 5.6,
+    "hfact": 1.95
+   }
+  },
+  {
+   "nom": "a_h2_00",
+   "params": {
+    "q95": 5.6,
+    "hfact": 2.0
+   }
+  },
+  {
+   "nom": "a_h2_05",
+   "params": {
+    "q95": 5.6,
+    "hfact": 2.05
+   }
+  },
+  {
+   "nom": "a_h2_10",
+   "params": {
+    "q95": 5.6,
+    "hfact": 2.1
+   }
+  },
+  {
+   "nom": "a_h2_20",
+   "params": {
+    "q95": 5.6,
+    "hfact": 2.2
+   }
+  },
+  {
+   "nom": "k_h1_80",
+   "params": {
+    "kappa": 2.06,
+    "q95": 6.645,
+    "hfact": 1.8
+   }
+  },
+  {
+   "nom": "k_h1_90",
+   "params": {
+    "kappa": 2.06,
+    "q95": 6.645,
+    "hfact": 1.9
+   }
+  },
+  {
+   "nom": "k_h2_00",
+   "params": {
+    "kappa": 2.06,
+    "q95": 6.645,
+    "hfact": 2.0
+   }
+  },
+  {
+   "nom": "k_h2_10",
+   "params": {
+    "kappa": 2.06,
+    "q95": 6.645,
+    "hfact": 2.1
+   }
+  },
+  {
+   "nom": "t_h1_80",
+   "params": {
+    "triang": 0.6,
+    "q95": 6.04,
+    "hfact": 1.8
+   }
+  },
+  {
+   "nom": "t_h1_90",
+   "params": {
+    "triang": 0.6,
+    "q95": 6.04,
+    "hfact": 1.9
+   }
+  },
+  {
+   "nom": "t_h2_00",
+   "params": {
+    "triang": 0.6,
+    "q95": 6.04,
+    "hfact": 2.0
+   }
+  },
+  {
+   "nom": "t_h2_10",
+   "params": {
+    "triang": 0.6,
+    "q95": 6.04,
+    "hfact": 2.1
+   }
+  },
+  {
+   "nom": "he3_h1_80",
+   "params": {
+    "q95": 5.6,
+    "hfact": 1.8,
+    "f_nd_alpha_thermal_electron": 0.03
+   }
+  },
+  {
+   "nom": "he3_h1_90",
+   "params": {
+    "q95": 5.6,
+    "hfact": 1.9,
+    "f_nd_alpha_thermal_electron": 0.03
+   }
+  },
+  {
+   "nom": "he3_h2_00",
+   "params": {
+    "q95": 5.6,
+    "hfact": 2.0,
+    "f_nd_alpha_thermal_electron": 0.03
+   }
+  }
+ ]
+}
