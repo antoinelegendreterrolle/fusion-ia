@@ -1,0 +1,35 @@
+32 configurations, 4 en parallèle (~90 s chacune sur 1 cœur pour le grand tokamak de référence)
+  pub: code_1, faisable=False, 9.1 s, saturées=0
+  pub_nb3sn_iter: code_1, faisable=False, 9.3 s, saturées=0
+  pub_cu: code_1, faisable=False, 9.4 s, saturées=0
+  q95_6_5: code_1, faisable=False, 7.7 s, saturées=0
+  q95_7_0: code_1, faisable=False, 8.0 s, saturées=0
+  q95_6_8: code_1, faisable=False, 8.3 s, saturées=0
+  q95_7_4: code_1, faisable=False, 8.0 s, saturées=0
+  q95_7_6: code_1, faisable=False, 7.7 s, saturées=0
+  q95_8_0: code_1, faisable=False, 7.7 s, saturées=0
+  tri03_ip78: code_1, faisable=False, 7.7 s, saturées=0
+  tri03: code_1, faisable=False, 8.3 s, saturées=0
+  tri05: code_1, faisable=False, 8.0 s, saturées=0
+  tri05_ip78: code_1, faisable=False, 7.9 s, saturées=0
+  tri06_ip78: code_1, faisable=False, 7.8 s, saturées=0
+  tri06: code_1, faisable=False, 8.4 s, saturées=0
+  h98_1_6: code_1, faisable=False, 8.6 s, saturées=0
+  h98_2_0: code_1, faisable=False, 8.6 s, saturées=0
+  h89_2_8: code_1, faisable=False, 8.4 s, saturées=0
+  alphan_0_35: code_1, faisable=False, 7.9 s, saturées=0
+  alphat_0_86: code_1, faisable=False, 7.7 s, saturées=0
+  alphat_1_1: code_1, faisable=False, 8.0 s, saturées=0
+  alphan_0_3: code_1, faisable=False, 7.8 s, saturées=0
+  he_0_08: code_1, faisable=False, 7.8 s, saturées=0
+  he_0_03: code_1, faisable=False, 8.2 s, saturées=0
+  sans_o: code_1, faisable=False, 7.7 s, saturées=0
+  pub_bc45: code_1, faisable=False, 73.2 s, saturées=0
+  rr_0_6: code_1, faisable=False, 8.0 s, saturées=0
+  sync_0_4: code_1, faisable=False, 8.1 s, saturées=0
+  sync_0_8: code_1, faisable=False, 7.8 s, saturées=0
+  gcd_0_25: code_1, faisable=False, 7.7 s, saturées=0
+  chauf_10: code_1, faisable=False, 7.4 s, saturées=0
+  gcd_0_40: code_1, faisable=False, 7.6 s, saturées=0
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/046_arc_eval/resultats.csv
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/046_arc_eval/verrous.md
