@@ -1,0 +1,67 @@
+{
+ "entrees": {
+  "rho_top": 0.94,
+  "T_top_keV": 1.2945583761124342,
+  "n_top_m3": 2.8691980688001735e+20,
+  "n_bord_m3": 8.387971320985122e+19,
+  "T_bord_keV": 0.25289489503380835,
+  "nGW_m3": 8.528691026361803e+20,
+  "especes_ne": {
+   "He4": 0.1,
+   "O": 0.0055,
+   "W": 1.5e-05
+  },
+  "piedestal_process": false,
+  "T0_process_keV": 15.631161047058784,
+  "n0_process_m3": 4.743439303660131e+20,
+  "variante": "scie",
+  "T_e_top_keV": 4.2867767319758565,
+  "T_i_top_keV": 4.286779639013042,
+  "P_ICRF_MW": 25.0,
+  "composition": {
+   "main_ion": {
+    "D": 0.5,
+    "T": 0.5
+   },
+   "impurity": {
+    "impurity_mode": "n_e_ratios",
+    "species": {
+     "He3": 0.05,
+     "O": 0.00616,
+     "W": 1.5e-05
+    }
+   }
+  },
+  "mode": "L",
+  "facteur_densite": 0.6900878293601005,
+  "n_vol_vise_m3": 2.2000000000000003e+20,
+  "rho_qlknn_max": 0.9,
+  "chi_bord_m2s": 1.0
+ },
+ "erreur_torax": "SimError.NO_ERROR",
+ "duree_calcul_s": 27.25553297996521,
+ "Pfus_MW": 3.236293879708688,
+ "Palpha_MW": 0.6472587759417375,
+ "Pohm_MW": 5.948913730373517,
+ "Prad_total_MW": 7.421992730615681,
+ "P_loss_MW": 31.596172506315256,
+ "P_net_MW": 24.174179775699574,
+ "ne_vol_m3": 2.197485980521666e+20,
+ "ne_ligne_m3": 2.375815761997742e+20,
+ "S_sep_m2": 61.3738163773841,
+ "S_source": "/profiles/g0",
+ "Te_vol_keV": 2.610541578857207,
+ "Ti_vol_keV": 2.649448194955784,
+ "Te0_keV": 5.24072316752876,
+ "H98": 0.2898721946277441,
+ "tauE_s": 0.20423871540601873,
+ "W_J": 6453500.902030723,
+ "q95": 3.8371231934280976,
+ "variation_W_dernier_10pc": 7.7428031137861e-05,
+ "t_final_s": 6.0,
+ "P_LH_Martin_DT_nvol_MW": 24.63257995122771,
+ "P_net_sur_Martin_DT": 0.981390492736215,
+ "P_net_sur_Martin_DT_paroi_metal": 1.1683220151621607,
+ "P_min_EPFL_MW": 25.682426882944533,
+ "P_net_sur_P_min_EPFL": 0.9412731859757938
+}
