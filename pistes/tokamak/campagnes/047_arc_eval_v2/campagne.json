@@ -1,0 +1,351 @@
+{
+ "base": "references/arc_IN.DAT",
+ "description": "A-04 (2e essai, base corrigee : la campagne 046 a echoue entierement sur bcritsc = 60 T hors plage). Question : PROCESS v3.4.2 en mode evaluation, alimente par les parametres publies d'ARC (Sorbom 2015, arXiv:1409.3540, tableau 1 : R0 3,3 m, a 1,13 m, kappa 1,84, B0 9,2 T, <n> 1,3e20, n0 1,8e20, T0/<T> 27/14, H98 1,8, q95 7,2, 100 % non inductif, Pext 38,6 MW), retrouve-t-il Pfus 525 MW et Q = 13,6 (ecart <= 15 %) ? Test local de la base : Pfus 188,7 MW, Ip 6,04 MA, <Te> 8,0 keV : la campagne cherche d'ou vient l'ecart. Controles : Ip 7,8 MA, fBS 0,63, tauE 0,64 s, betaN 2,59, <T> 14 keV. Variantes : aimant (sans effet attendu), depart chaud (autre racine), calage de Ip par q95, kappa lu comme kappa95, et sensibilites (H, profils, He/O, rr, synchrotron, gamma_CD, chauffage, triangularite) a q95 7,2 et a q95 5,6. Base references/arc_IN.DAT (conducteur TF ARTIFICIEL, voir l'en-tete).",
+ "configs": [
+  {
+   "nom": "pub",
+   "params": {}
+  },
+  {
+   "nom": "pub_fcu05",
+   "params": {
+    "f_a_tf_turn_cable_copper": 0.5
+   }
+  },
+  {
+   "nom": "pub_te20",
+   "params": {
+    "temp_plasma_electron_vol_avg_kev": 20.0
+   }
+  },
+  {
+   "nom": "pub_te27",
+   "params": {
+    "temp_plasma_electron_vol_avg_kev": 27.0
+   }
+  },
+  {
+   "nom": "q95_5_0",
+   "params": {
+    "q95": 5.0
+   }
+  },
+  {
+   "nom": "q95_5_2",
+   "params": {
+    "q95": 5.2
+   }
+  },
+  {
+   "nom": "q95_5_4",
+   "params": {
+    "q95": 5.4
+   }
+  },
+  {
+   "nom": "q95_5_6",
+   "params": {
+    "q95": 5.6
+   }
+  },
+  {
+   "nom": "q95_5_8",
+   "params": {
+    "q95": 5.8
+   }
+  },
+  {
+   "nom": "q95_6_0",
+   "params": {
+    "q95": 6.0
+   }
+  },
+  {
+   "nom": "q95_6_5",
+   "params": {
+    "q95": 6.5
+   }
+  },
+  {
+   "nom": "q95_7_0",
+   "params": {
+    "q95": 7.0
+   }
+  },
+  {
+   "nom": "q95_7_6",
+   "params": {
+    "q95": 7.6
+   }
+  },
+  {
+   "nom": "k95_184",
+   "params": {
+    "kappa": 2.06
+   }
+  },
+  {
+   "nom": "k95_184_q",
+   "params": {
+    "kappa": 2.06,
+    "q95": 6.4
+   }
+  },
+  {
+   "nom": "h98_1_6",
+   "params": {
+    "hfact": 1.6
+   }
+  },
+  {
+   "nom": "h98_2_0",
+   "params": {
+    "hfact": 2.0
+   }
+  },
+  {
+   "nom": "h89_2_8",
+   "params": {
+    "i_confinement_time": 6,
+    "hfact": 2.8
+   }
+  },
+  {
+   "nom": "alphan_0_3",
+   "params": {
+    "alphan": 0.3
+   }
+  },
+  {
+   "nom": "alphan_0_35",
+   "params": {
+    "alphan": 0.35
+   }
+  },
+  {
+   "nom": "alphat_0_86",
+   "params": {
+    "alphat": 0.86
+   }
+  },
+  {
+   "nom": "alphat_1_1",
+   "params": {
+    "alphat": 1.1
+   }
+  },
+  {
+   "nom": "he_0_03",
+   "params": {
+    "f_nd_alpha_thermal_electron": 0.03
+   }
+  },
+  {
+   "nom": "he_0_08",
+   "params": {
+    "f_nd_alpha_thermal_electron": 0.08
+   }
+  },
+  {
+   "nom": "sans_o",
+   "params": {
+    "f_nd_impurity_electrons(6)": 0.0
+   }
+  },
+  {
+   "nom": "rr_0_6",
+   "params": {
+    "f_p_plasma_core_rad_reduction": 0.6
+   }
+  },
+  {
+   "nom": "sync_0_4",
+   "params": {
+    "f_sync_reflect": 0.4
+   }
+  },
+  {
+   "nom": "sync_0_8",
+   "params": {
+    "f_sync_reflect": 0.8
+   }
+  },
+  {
+   "nom": "gcd_0_25",
+   "params": {
+    "eta_cd_norm_ecrh": 0.25
+   }
+  },
+  {
+   "nom": "gcd_0_40",
+   "params": {
+    "eta_cd_norm_ecrh": 0.4
+   }
+  },
+  {
+   "nom": "chauf_10",
+   "params": {
+    "p_hcd_primary_extra_heat_mw": 10.0
+   }
+  },
+  {
+   "nom": "tri03",
+   "params": {
+    "triang": 0.3
+   }
+  },
+  {
+   "nom": "tri05",
+   "params": {
+    "triang": 0.5
+   }
+  },
+  {
+   "nom": "tri06",
+   "params": {
+    "triang": 0.6
+   }
+  },
+  {
+   "nom": "ip_h98_1_6",
+   "params": {
+    "q95": 5.6,
+    "hfact": 1.6
+   }
+  },
+  {
+   "nom": "ip_h98_2_0",
+   "params": {
+    "q95": 5.6,
+    "hfact": 2.0
+   }
+  },
+  {
+   "nom": "ip_h89_2_8",
+   "params": {
+    "q95": 5.6,
+    "i_confinement_time": 6,
+    "hfact": 2.8
+   }
+  },
+  {
+   "nom": "ip_alphan_0_3",
+   "params": {
+    "q95": 5.6,
+    "alphan": 0.3
+   }
+  },
+  {
+   "nom": "ip_alphan_0_35",
+   "params": {
+    "q95": 5.6,
+    "alphan": 0.35
+   }
+  },
+  {
+   "nom": "ip_alphat_0_86",
+   "params": {
+    "q95": 5.6,
+    "alphat": 0.86
+   }
+  },
+  {
+   "nom": "ip_alphat_1_1",
+   "params": {
+    "q95": 5.6,
+    "alphat": 1.1
+   }
+  },
+  {
+   "nom": "ip_he_0_03",
+   "params": {
+    "q95": 5.6,
+    "f_nd_alpha_thermal_electron": 0.03
+   }
+  },
+  {
+   "nom": "ip_he_0_08",
+   "params": {
+    "q95": 5.6,
+    "f_nd_alpha_thermal_electron": 0.08
+   }
+  },
+  {
+   "nom": "ip_sans_o",
+   "params": {
+    "q95": 5.6,
+    "f_nd_impurity_electrons(6)": 0.0
+   }
+  },
+  {
+   "nom": "ip_rr_0_6",
+   "params": {
+    "q95": 5.6,
+    "f_p_plasma_core_rad_reduction": 0.6
+   }
+  },
+  {
+   "nom": "ip_sync_0_4",
+   "params": {
+    "q95": 5.6,
+    "f_sync_reflect": 0.4
+   }
+  },
+  {
+   "nom": "ip_sync_0_8",
+   "params": {
+    "q95": 5.6,
+    "f_sync_reflect": 0.8
+   }
+  },
+  {
+   "nom": "ip_gcd_0_25",
+   "params": {
+    "q95": 5.6,
+    "eta_cd_norm_ecrh": 0.25
+   }
+  },
+  {
+   "nom": "ip_gcd_0_40",
+   "params": {
+    "q95": 5.6,
+    "eta_cd_norm_ecrh": 0.4
+   }
+  },
+  {
+   "nom": "ip_chauf_10",
+   "params": {
+    "q95": 5.6,
+    "p_hcd_primary_extra_heat_mw": 10.0
+   }
+  },
+  {
+   "nom": "ip_tri03",
+   "params": {
+    "q95": 5.6,
+    "triang": 0.3
+   }
+  },
+  {
+   "nom": "ip_tri05",
+   "params": {
+    "q95": 5.6,
+    "triang": 0.5
+   }
+  },
+  {
+   "nom": "ip_tri06",
+   "params": {
+    "q95": 5.6,
+    "triang": 0.6
+   }
+  },
+  {
+   "nom": "ip_te20",
+   "params": {
+    "q95": 5.6,
+    "temp_plasma_electron_vol_avg_kev": 20.0
+   }
+  }
+ ]
+}
