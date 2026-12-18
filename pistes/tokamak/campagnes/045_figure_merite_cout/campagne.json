@@ -1,0 +1,234 @@
+{
+ "base": "references/large_tokamak_rr10_IN.DAT",
+ "description": "A-05e et A-05i8 (provisoire). Question : PROCESS peut-il minimiser le coût au lieu de R0 sur la machine de 400 MWe (large_tokamak_rr10_IN.DAT, i_figure_merit = 1) ? Test local du 2026-12-18 : avec i_figure_merit = 6 (coût de l'électricité, coe/100 dans process/core/solver/objectives.py v3.4.2), départ ref : ifail 2 après 200 itérations (889,7 s ; R0 9,8037 m, coe 397,90, PsepBt/qAR violée) ; démarrage à froid : contrainte 60 = NaN. On teste : (1) bascule directe en figure 6 et 7 (coût d'investissement, défaut de PROCESS) depuis ref (branche Pinj 75 MW) et ref_h (Pinj 200 MW) ; (2) epsvmc 1e-6 à 1e-4 ; (3) continuation sur la borne haute de R0 (8,5 -> 12 m) en figure 6 et 7 ; (4) coût lu le long d'un R0 imposé (figure R0, boundl(3) 8,5 -> 10,5 m), en sachant que l'optimiseur ne choisit alors plus rien d'autre que R0. Si une méthode converge (ifail 1), elle servira à refaire les leviers densité et q95 de 044 (A-05i8). Contrôles : ref R0 8,347724027 m et coe 535,52 (044), ref_h coe 603,61.",
+ "configs": [
+  {
+   "nom": "ref",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0
+   }
+  },
+  {
+   "nom": "ref_rr06",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_p_plasma_core_rad_reduction": 0.6
+   }
+  },
+  {
+   "nom": "ref_rr08",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_p_plasma_core_rad_reduction": 0.8
+   },
+   "depart_de": "ref_rr06"
+  },
+  {
+   "nom": "ref_h",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0
+   },
+   "depart_de": "ref_rr08"
+  },
+  {
+   "nom": "c6",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "i_figure_merit": 6
+   },
+   "depart_de": "ref"
+  },
+  {
+   "nom": "c7",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "i_figure_merit": 7
+   },
+   "depart_de": "ref"
+  },
+  {
+   "nom": "c6_h",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "i_figure_merit": 6
+   },
+   "depart_de": "ref_h"
+  },
+  {
+   "nom": "c7_h",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "i_figure_merit": 7
+   },
+   "depart_de": "ref_h"
+  },
+  {
+   "nom": "c6_eps6",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "epsvmc": 1e-06,
+    "i_figure_merit": 6
+   },
+   "depart_de": "ref"
+  },
+  {
+   "nom": "c6_eps5",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "epsvmc": 1e-05,
+    "i_figure_merit": 6
+   },
+   "depart_de": "ref"
+  },
+  {
+   "nom": "c6_eps4",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "epsvmc": 0.0001,
+    "i_figure_merit": 6
+   },
+   "depart_de": "ref"
+  },
+  {
+   "nom": "c6_r085",
+   "params": {
+    "boundu(3)": 8.5,
+    "boundl(3)": 5.0,
+    "i_figure_merit": 6
+   },
+   "depart_de": "ref"
+  },
+  {
+   "nom": "c6_r090",
+   "params": {
+    "boundu(3)": 9.0,
+    "boundl(3)": 5.0,
+    "i_figure_merit": 6
+   },
+   "depart_de": "c6_r085"
+  },
+  {
+   "nom": "c6_r095",
+   "params": {
+    "boundu(3)": 9.5,
+    "boundl(3)": 5.0,
+    "i_figure_merit": 6
+   },
+   "depart_de": "c6_r090"
+  },
+  {
+   "nom": "c6_r100",
+   "params": {
+    "boundu(3)": 10.0,
+    "boundl(3)": 5.0,
+    "i_figure_merit": 6
+   },
+   "depart_de": "c6_r095"
+  },
+  {
+   "nom": "c6_r110",
+   "params": {
+    "boundu(3)": 11.0,
+    "boundl(3)": 5.0,
+    "i_figure_merit": 6
+   },
+   "depart_de": "c6_r100"
+  },
+  {
+   "nom": "c6_r120",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "i_figure_merit": 6
+   },
+   "depart_de": "c6_r110"
+  },
+  {
+   "nom": "c7_r085",
+   "params": {
+    "boundu(3)": 8.5,
+    "boundl(3)": 5.0,
+    "i_figure_merit": 7
+   },
+   "depart_de": "ref"
+  },
+  {
+   "nom": "c7_r090",
+   "params": {
+    "boundu(3)": 9.0,
+    "boundl(3)": 5.0,
+    "i_figure_merit": 7
+   },
+   "depart_de": "c7_r085"
+  },
+  {
+   "nom": "c7_r095",
+   "params": {
+    "boundu(3)": 9.5,
+    "boundl(3)": 5.0,
+    "i_figure_merit": 7
+   },
+   "depart_de": "c7_r090"
+  },
+  {
+   "nom": "c7_r100",
+   "params": {
+    "boundu(3)": 10.0,
+    "boundl(3)": 5.0,
+    "i_figure_merit": 7
+   },
+   "depart_de": "c7_r095"
+  },
+  {
+   "nom": "r_min085",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 8.5
+   },
+   "depart_de": "ref"
+  },
+  {
+   "nom": "r_min090",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 9.0
+   },
+   "depart_de": "r_min085"
+  },
+  {
+   "nom": "r_min095",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 9.5
+   },
+   "depart_de": "r_min090"
+  },
+  {
+   "nom": "r_min100",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 10.0
+   },
+   "depart_de": "r_min095"
+  },
+  {
+   "nom": "r_min105",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 10.5
+   },
+   "depart_de": "r_min100"
+  }
+ ]
+}
