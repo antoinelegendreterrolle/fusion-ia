@@ -1,6 +1,6 @@
 # Statut du projet
 
-Mis à jour : 2026-12-19 03:40
+Mis à jour : 2026-12-19 04:50
 
 ## Où on en est
 - **Couche 0D (PROCESS)** : 49 campagnes revenues de GitHub Actions. SPARC, ITER et maintenant ARC sont validés (A-02 à A-04) : ITER Pfus +3,9 %, Q −0,7 % ; SPARC Pfus −7,7 %, Q −10,8 % (tolérance 15 %) ; ARC par écart expliqué terme par terme. Les conclusions 0D restent marquées **provisoires** tant qu'Antoine n'a pas statué (règle 3, PR #1).
@@ -11,6 +11,7 @@ Mis à jour : 2026-12-19 03:40
 - **Tritium** (fiche V-03, validée) : 56 kg brûlés par an et par GW de fusion, pour un stock mondial d'environ 20 kg ; TBR requis ≈ 1,01-1,82.
 
 ## Suite prévue
+- Campagne 050 en calcul (A-05a5) : champ crête TF désormais lu dans PROCESS ; le plateau de champ (≈ 11,0 T sur la base actuelle d'après un test local) tient-il quand on libère le conducteur puis l'épaisseur minimale du bobinage TF ?
 - A-04d : pourquoi la fraction de bootstrap d'ARC est trop grande dans PROCESS (β total avec α rapides ?) ; c'est aussi ce qui abaisse Pinj.
 - A-05i10 : combiner densité et q95 en coût d'investissement ; A-12d : transition L–H dynamique de SPARC ; T-02.
 - Avis d'Antoine attendu : PR #1, et levée possible de la mention « provisoire » maintenant que SPARC, ITER et ARC sont validés.
