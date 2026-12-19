@@ -1,0 +1,27 @@
+1) he3_h1_80 Pfus 464.57 MW = lecture a a H98 1.927 (+7.0% sur 1,8)
+2) Pfus/betaN^2 publie : 78.3 MW
+   a_h1_80    Pfus  418.04  betaN 2.668  Pfus/betaN^2  58.7  V 138.06
+   a_h2_10    Pfus  524.00  betaN 3.207  Pfus/betaN^2  51.0  V 138.06
+   he3_h1_80  Pfus  464.57  betaN 2.770  Pfus/betaN^2  60.6  V 138.06
+   k_h1_80    Pfus  435.48  betaN 2.556  Pfus/betaN^2  66.6  V 152.05
+   t_h1_80    Pfus  422.81  betaN 2.645  Pfus/betaN^2  60.4  V 140.56
+3) Contraintes violees (marge < 0), par configuration :
+   a_h1_80    ifail 1.0  [('ineq_con035', -9.273), ('ineq_con068', -0.682), ('ineq_con031', -0.493), ('ineq_con032', -0.15)]
+   a_h1_85    ifail 1.0  [('ineq_con035', -9.273), ('ineq_con068', -0.693), ('ineq_con031', -0.493), ('ineq_con032', -0.15), ('ineq_con062', -0.052)]
+   a_h1_90    ifail 1.0  [('ineq_con035', -9.273), ('ineq_con068', -0.701), ('ineq_con031', -0.493), ('ineq_con032', -0.15), ('ineq_con062', -0.111)]
+   a_h1_95    ifail 1.0  [('ineq_con035', -9.273), ('ineq_con068', -0.709), ('ineq_con031', -0.493), ('ineq_con062', -0.164), ('ineq_con032', -0.15)]
+   a_h2_00    ifail 1.0  [('ineq_con035', -9.273), ('ineq_con068', -0.714), ('ineq_con031', -0.493), ('ineq_con062', -0.212), ('ineq_con032', -0.15)]
+   a_h2_05    ifail 1.0  [('ineq_con035', -9.273), ('ineq_con068', -0.718), ('ineq_con031', -0.493), ('ineq_con062', -0.256), ('ineq_con032', -0.15)]
+   a_h2_10    ifail 1.0  [('ineq_con035', -9.273), ('ineq_con068', -0.72), ('ineq_con031', -0.493), ('ineq_con062', -0.296), ('ineq_con032', -0.15)]
+   a_h2_20    ifail 1.0  [('ineq_con035', -9.273), ('ineq_con068', -0.72), ('ineq_con031', -0.493), ('ineq_con062', -0.366), ('ineq_con032', -0.15), ('ineq_con008', -0.002)]
+   he3_h1_80  ifail 1.0  [('ineq_con035', -9.273), ('ineq_con068', -0.805), ('ineq_con031', -0.493), ('ineq_con062', -0.426), ('ineq_con032', -0.15)]
+   he3_h1_90  ifail 1.0  [('ineq_con035', -9.273), ('ineq_con068', -0.835), ('ineq_con062', -0.495), ('ineq_con031', -0.493), ('ineq_con032', -0.15)]
+   he3_h2_00  ifail 1.0  [('ineq_con035', -9.273), ('ineq_con068', -0.857), ('ineq_con062', -0.552), ('ineq_con031', -0.493), ('ineq_con032', -0.15)]
+   k_h1_80    ifail 1.0  [('ineq_con035', -9.273), ('ineq_con031', -0.493), ('ineq_con068', -0.336), ('ineq_con032', -0.15), ('ineq_con062', -0.048)]
+   k_h1_90    ifail 1.0  [('ineq_con035', -9.273), ('ineq_con031', -0.493), ('ineq_con068', -0.352), ('ineq_con062', -0.167), ('ineq_con032', -0.15)]
+   k_h2_00    ifail 1.0  [('ineq_con035', -9.273), ('ineq_con031', -0.493), ('ineq_con068', -0.364), ('ineq_con062', -0.263), ('ineq_con032', -0.15)]
+   k_h2_10    ifail 1.0  [('ineq_con035', -9.273), ('ineq_con031', -0.493), ('ineq_con068', -0.37), ('ineq_con062', -0.343), ('ineq_con032', -0.15)]
+   t_h1_80    ifail 1.0  [('ineq_con035', -9.273), ('ineq_con068', -0.538), ('ineq_con031', -0.493), ('ineq_con032', -0.15), ('ineq_con062', -0.007)]
+   t_h1_90    ifail 1.0  [('ineq_con035', -9.273), ('ineq_con068', -0.555), ('ineq_con031', -0.493), ('ineq_con032', -0.15), ('ineq_con062', -0.129)]
+   t_h2_00    ifail 1.0  [('ineq_con035', -9.273), ('ineq_con068', -0.566), ('ineq_con031', -0.493), ('ineq_con062', -0.229), ('ineq_con032', -0.15)]
+   t_h2_10    ifail 1.0  [('ineq_con035', -9.273), ('ineq_con068', -0.571), ('ineq_con031', -0.493), ('ineq_con062', -0.311), ('ineq_con032', -0.15)]

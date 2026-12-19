@@ -107,3 +107,10 @@ Ip 8,415 MA (+7,9 %) : ce n'est pas le point publié.
   `[À VÉRIFIER PAR ANTOINE]`** (règle 9), sans conclusion physique tant qu'Antoine ne l'a pas relu.
 - A-04 n'est donc pas VALIDE. Suite : campagne 049 (calage de H98 à Ip 7,8 MA pour les deux lectures de
   κ, et δ 0,6 avec Ip recalé), et question à Antoine sur la définition du τE publié (PR).
+
+## 8. Correction (relecture A-04, 2026-12-19 03:15)
+Le terme de H98 « non isolé » au § 4 est chiffré dans `../../calculs/a04_relecture/README.md` : IPB98(y,2)
+de PROCESS se retrouve à 0,11 % près avec la densité moyenne ligne et κ_a ; le H98 publié 1,8 correspond à
+P_loss = Pα + Pext (143 MW) sans rayonnement soustrait (H98 requis 1,82-1,83 au point publié, et non 1,68 :
+W = 3⟨n⟩⟨T⟩V sous-estimait W). PROCESS soustrait 22 MW de rayonnement de cœur (×1,053 sur H98) et n'injecte
+que 28,3 MW à 14 keV (×1,055) : d'où H98 ≈ 2,02.

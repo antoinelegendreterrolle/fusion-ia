@@ -86,6 +86,14 @@ GRANDEURS = {
     "p_plasma_inner_rad_mw": "Prad_coeur_soustrait_MW",
     "p_plasma_outer_rad_mw": "Prad_bord_MW",
     "e_plasma_thermal_total": "W_J",
+    # ajoutées le 2026-12-19 (A-05a5, champ crête TF) ; noms lus dans PROCESS v3.4.2
+    # (contrainte 25 = b_tf_inboard_peak_with_ripple <= b_tf_inboard_max,
+    # core/solver/constraints.py ; variables dans data_structure/tfcoil_variables.py)
+    "b_tf_inboard_peak_with_ripple": "B_pk_T",
+    "b_tf_inboard_peak_symmetric": "B_pk_sym_T",
+    "dr_tf_wp_with_insulation": "dr_tf_wp_m",
+    "c_tf_turn": "c_tf_turn_A",
+    "dx_tf_turn_steel": "dx_tf_turn_steel_m",
 }
 
 LIGNE_MFILE = re.compile(r"^(?P<desc>.*?)\s+\((?P<var>[^)]+?)\)_*\s+(?P<val>\S+)")

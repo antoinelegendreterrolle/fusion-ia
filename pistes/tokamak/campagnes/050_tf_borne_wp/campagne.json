@@ -1,0 +1,271 @@
+{
+ "base": "references/large_tokamak_rr10_IN.DAT",
+ "description": "A-05a5 (Nb3Sn, base rr 1,0, R0 libre 5-12 m). Le plateau de champ crête TF (005 : B_pk ≈ 12,2 T, dérivé de la marge de la contrainte 25) tient-il quand on relâche les bornes du conducteur (c_tf_turn max 90 kA → 120-200 kA ; dx_tf_turn_steel min 8 → 4 mm) puis la borne qui prenait le relais en 010, dr_tf_wp_with_insulation min (boundl(140) 0,40 → 0,35 / 0,30 / 0,25 / 0,20 m) ? Quelle contrainte ou borne arrête ensuite, et le plafond de champ (14 ou 16 T) redevient-il actif ? Nouvelles colonnes lues dans le MFILE : B_pk_T (b_tf_inboard_peak_with_ripple, celui de la contrainte 25), B_pk_sym_T, dr_tf_wp_m, c_tf_turn_A, dx_tf_turn_steel_m. Contrôle `ref` = base inchangée (A-05h : R0 8,34772 m). Continuation par petits pas ; `t30_dir` = départ parallèle. Réponse provisoire (règle 3).",
+ "configs": [
+  {
+   "nom": "ref",
+   "params": {}
+  },
+  {
+   "nom": "r14",
+   "depart_de": "ref",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 14.0
+   }
+  },
+  {
+   "nom": "r15",
+   "depart_de": "r14",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 15.0
+   }
+  },
+  {
+   "nom": "r20",
+   "depart_de": "r15",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0
+   }
+  },
+  {
+   "nom": "i120",
+   "depart_de": "r20",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 120000.0
+   }
+  },
+  {
+   "nom": "i150",
+   "depart_de": "i120",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 150000.0
+   }
+  },
+  {
+   "nom": "i200",
+   "depart_de": "i150",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0
+   }
+  },
+  {
+   "nom": "e6",
+   "depart_de": "r20",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundl(58)": 0.006
+   }
+  },
+  {
+   "nom": "e4",
+   "depart_de": "e6",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundl(58)": 0.004
+   }
+  },
+  {
+   "nom": "ie_6",
+   "depart_de": "i120",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 120000.0,
+    "boundl(58)": 0.006
+   }
+  },
+  {
+   "nom": "ie_4",
+   "depart_de": "ie_6",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 120000.0,
+    "boundl(58)": 0.004
+   }
+  },
+  {
+   "nom": "w35",
+   "depart_de": "r20",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundl(140)": 0.35
+   }
+  },
+  {
+   "nom": "w30",
+   "depart_de": "w35",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundl(140)": 0.3
+   }
+  },
+  {
+   "nom": "iw35",
+   "depart_de": "i200",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(140)": 0.35
+   }
+  },
+  {
+   "nom": "iw30",
+   "depart_de": "iw35",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(140)": 0.3
+   }
+  },
+  {
+   "nom": "iew35",
+   "depart_de": "ie_4",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 120000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.35
+   }
+  },
+  {
+   "nom": "iew30",
+   "depart_de": "iew35",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 120000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.3
+   }
+  },
+  {
+   "nom": "t35",
+   "depart_de": "i200",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.35
+   }
+  },
+  {
+   "nom": "t30",
+   "depart_de": "t35",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.3
+   }
+  },
+  {
+   "nom": "t25",
+   "depart_de": "t30",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.25
+   }
+  },
+  {
+   "nom": "t20",
+   "depart_de": "t25",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2
+   }
+  },
+  {
+   "nom": "t30_p14",
+   "depart_de": "t30",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 14.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.3
+   }
+  },
+  {
+   "nom": "t30_p16",
+   "depart_de": "t30",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 16.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.3
+   }
+  },
+  {
+   "nom": "t20_p14",
+   "depart_de": "t20",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 14.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2
+   }
+  },
+  {
+   "nom": "t30_dir",
+   "depart_de": "r20",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.3
+   }
+  }
+ ]
+}

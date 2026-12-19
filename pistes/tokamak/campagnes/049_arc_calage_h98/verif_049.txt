@@ -1,0 +1,34 @@
+1) Controle a_h1_80 vs 047/q95_5_6 :
+   colonnes differentes : aucune
+2) Cible Pfus 525.0 MW, Q 13.601, <T> 14 keV, betaN 2,59, fBS 0,63
+   lecture a :
+     H 1.80 Pfus  418.04 (-20.4%) Q  11.27 (-17.1%) Te  12.37 betaN 2.668 Pinj  37.08 fBS 0.645
+     H 1.85 Pfus  436.74 (-16.8%) Q  12.45 ( -8.5%) Te  12.74 betaN 2.759 Pinj  35.08 fBS 0.664
+     H 1.90 Pfus  455.05 (-13.3%) Q  13.75 ( +1.1%) Te  13.11 betaN 2.850 Pinj  33.10 fBS 0.683
+     H 1.95 Pfus  472.96 ( -9.9%) Q  15.19 (+11.7%) Te  13.47 betaN 2.940 Pinj  31.13 fBS 0.702
+     H 2.00 Pfus  490.43 ( -6.6%) Q  16.81 (+23.6%) Te  13.83 betaN 3.029 Pinj  29.17 fBS 0.721
+     H 2.05 Pfus  507.45 ( -3.3%) Q  18.63 (+37.0%) Te  14.19 betaN 3.118 Pinj  27.24 fBS 0.739
+     H 2.10 Pfus  524.00 ( -0.2%) Q  20.69 (+52.1%) Te  14.54 betaN 3.207 Pinj  25.33 fBS 0.758
+     H 2.20 Pfus  555.68 ( +5.8%) Q  25.76 (+89.4%) Te  15.23 betaN 3.381 Pinj  21.57 fBS 0.794
+     -> Pfus = 525 MW a H98 = 2.103 : Q 20.85 (+53.3%), Te 14.56 keV, betaN 3.212 (+24.0%), Pinj 25.21 MW
+     -> fenetre Pfus et Q a +-15 % : H98 de 1.876 a 1.964
+   lecture k :
+     H 1.80 Pfus  435.48 (-17.1%) Q  15.23 (+12.0%) Te  11.93 betaN 2.556 Pinj  28.60 fBS 0.727
+     H 1.90 Pfus  475.66 ( -9.4%) Q  19.77 (+45.4%) Te  12.65 betaN 2.731 Pinj  24.06 fBS 0.771
+     H 2.00 Pfus  514.21 ( -2.1%) Q  26.24 (+93.0%) Te  13.35 betaN 2.904 Pinj  19.59 fBS 0.813
+     H 2.10 Pfus  550.90 ( +4.9%) Q  36.20 (+166.1%) Te  14.03 betaN 3.075 Pinj  15.22 fBS 0.855
+     -> Pfus = 525 MW a H98 = 2.029 : Q 29.17 (+114.5%), Te 13.55 keV, betaN 2.954 (+14.1%), Pinj 18.31 MW
+     -> fenetre Pfus et Q a +-15 % : H98 de 1.827 a 1.809  (VIDE)
+   lecture t :
+     H 1.80 Pfus  422.81 (-19.5%) Q  12.16 (-10.6%) Te  12.32 betaN 2.645 Pinj  34.76 fBS 0.669
+     H 1.90 Pfus  460.36 (-12.3%) Q  15.04 (+10.6%) Te  13.05 betaN 2.825 Pinj  30.61 fBS 0.708
+     H 2.00 Pfus  496.27 ( -5.5%) Q  18.70 (+37.5%) Te  13.77 betaN 3.002 Pinj  26.53 fBS 0.747
+     H 2.10 Pfus  530.36 ( +1.0%) Q  23.53 (+73.0%) Te  14.47 betaN 3.178 Pinj  22.54 fBS 0.785
+     -> Pfus = 525 MW a H98 = 2.084 : Q 22.77 (+67.4%), Te 14.36 keV, betaN 3.150 (+21.6%), Pinj 23.17 MW
+     -> fenetre Pfus et Q a +-15 % : H98 de 1.862 a 1.916
+   lecture he3 :
+     H 1.80 Pfus  464.57 (-11.5%) Q  13.04 ( -4.1%) Te  12.51 betaN 2.770 Pinj  35.61 fBS 0.659
+     H 1.90 Pfus  506.30 ( -3.6%) Q  16.11 (+18.4%) Te  13.28 betaN 2.965 Pinj  31.43 fBS 0.699
+     H 2.00 Pfus  546.15 ( +4.0%) Q  19.99 (+47.0%) Te  14.03 betaN 3.158 Pinj  27.32 fBS 0.739
+     -> Pfus = 525 MW a H98 = 1.947 : Q 17.93 (+31.8%), Te 13.63 keV, betaN 3.056 (+18.0%), Pinj 29.50 MW
+     -> fenetre Pfus et Q a +-15 % : H98 de <= 1.80 a 1.885

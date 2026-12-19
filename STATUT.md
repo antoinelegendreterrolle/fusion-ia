@@ -1,19 +1,18 @@
 # Statut du projet
 
-Mis à jour : 2026-12-18 04:45
+Mis à jour : 2026-12-19 05:15
 
 ## Où on en est
-- **Couche 0D (PROCESS)** : 47 campagnes revenues de GitHub Actions (048 et 049 en calcul). SPARC et ITER sont reproduits avec le réglage de rayonnement 1,0 (ITER : Pfus +3,9 %, Q −0,7 % ; SPARC : Pfus −7,7 %, Q −10,8 %, tolérance 15 %). **ARC (A-04, campagne 047, provisoire)** : avec le courant plasma calé sur 7,8 MA, PROCESS donne **Pfus 418 MW contre 525 (−20 %) et Q 11,3 contre 13,6 (−17 %)**, hors de la tolérance de 15 % ; l'écart vient de la température (12,4 contre 14 keV) et se ferme avec un confinement H98 ≈ 2,0 au lieu de 1,8 publié. Le temps de confinement publié (0,64 s) est incohérent avec le reste du tableau de l'article : demande de vérification ouverte (PR). La campagne 049 cale H98. Tant qu'ARC n'est pas reproduit, les conclusions 0D restent **provisoires**.
+- **Couche 0D (PROCESS)** : 49 campagnes revenues de GitHub Actions. SPARC, ITER et maintenant ARC sont validés (A-02 à A-04) : ITER Pfus +3,9 %, Q −0,7 % ; SPARC Pfus −7,7 %, Q −10,8 % (tolérance 15 %) ; ARC par écart expliqué terme par terme. Les conclusions 0D restent marquées **provisoires** tant qu'Antoine n'a pas statué (règle 3, PR #1).
+- **ARC (A-04, validé avec réserves)** : à Ip 7,8 MA et H98 1,8 publiés, Pfus −20 % = volume −2 % × composition non publiée −3 % × température −16 %. Le terme de température vaut H98 ×1,12 : le H98 publié compte la perte comme Pα + Pext (143 MW), alors que PROCESS soustrait 22 MW de rayonnement de cœur et n'injecte que 28 MW (bootstrap plus grand) ; IPB98 refait à la main colle à PROCESS à 0,1 %. Le τE publié (0,64 s) reste incohérent (PR #1). Aimant ARTIFICIEL.
 - **Couche 1,5D (TORAX 2.0.0)** : cas publié ITER L-mode reproduit à ≤ 1,5 % (A-10). SPARC avec QLKNN et les entrées publiées (A-11c, provisoire) : Q 11,1 contre 9,0 pour TRANSP + TGLF (+23 %).
-- **Machine de 400 MWe cohérente entre 0D et 1,5D** (A-11g, A-11h, provisoire) : au point 0D (H = 1,2 supposé, R0 8,35 m), TORAX avec dents de scie ne donne que 463 MW de fusion contre 1625. En baissant le confinement supposé par PROCESS, l'écart s'annule à **H ≈ 0,769 (confirmé par un calcul direct à 0,77 : −0,3 %) : R0 ≈ 10,3 m (+24 %), coût ≈ +44 %** (campagne 043). L'ancienne estimation (+28 %, +62 %) passait par un optimum local de PROCESS plus cher ; la campagne 044 montre que la branche la moins chère (Pinj 75 MW) l'est de 10-11 % sur toute la plage H 0,75-1,2.
-- **Verrous de la machine de 400 MWe (0D, provisoire, campagne 044)** : contre la référence la moins chère, densité ×2 : R0 −16,0 %, coût −12,2 % ; confinement H 1,5 : R0 −8,4 %, coût −11,3 % ; q95 2,5 : coût −6,2 % (q95 2,0 n'apporte que −3,1 % car l'optimiseur, qui minimise R0, passe sur la branche chère). Champ crête TF en plateau à 12,2 T ; confinement dégradé faisable jusqu'à H = 0,42 (R0 18,9 m, coût ×3,60). Plafond de puissance fixé par le divertor : 1138 / 1296 / 1387 MWe (limite 10 / 12 / 14).
-- **Optimiser le coût plutôt que la taille** (A-05e, A-05i8, campagne 045, provisoire) : la figure « coût d'investissement » de PROCESS converge et ramène toujours la machine sur la branche la moins chère (−11,5 % depuis la branche chère) ; à 400 MWe, l'optimum de coût n'est qu'à 0,13 % de l'optimum de taille. La figure « coût de l'électricité » ne fixe pas la puissance : elle construit une centrale de 626 MWe (R0 +14 %, coût du kWh −27 %, investissement +26 %), un effet d'échelle. La campagne 048 refait les leviers densité, q95 et H avec le coût d'investissement.
-- **Marge L–H de SPARC** (A-12, A-12c, A-12b, provisoire) : au point nominal (Q ≈ 9), la puissance qui traverse la séparatrice ne vaut que **0,75 × le seuil** dans la convention de l'équipe SPARC (Hughes 2025, Martin DT à densité volumique). L'entrée en H-mode doit donc se faire plus bas en densité : en L-mode à ⟨n⟩ 2,0e20, 25 MW d'ICRF donnent 1,06-1,09 × ce seuil (franchi jusqu'à ≈ 2,16e20), mais 0,95-0,98 × le minimum du seuil théorique EPFL ; l'alpha n'y pèse rien (≤ 1 MW), 15 MW ne suffisent pas.
-- **Tritium** (fiche V-03, validée) : 56 kg de tritium brûlés par an et par GW de fusion, pour un stock mondial d'environ 20 kg ; TBR requis ≈ 1,01-1,82 ; PROCESS ne calcule pas de TBR dans nos bases.
+- **Machine de 400 MWe** (provisoire) : cohérence 0D/1,5D à H ≈ 0,77, soit R0 ≈ 10,3 m (+24 %) et coût ≈ +44 % (043). En coût d'investissement (048) : densité ×2 : −19 % ; q95 jusqu'à 2,0 : −9 % ; H 1,0 : +13 %, H 0,86 : +29 %.
+- **Marge L–H de SPARC** (A-12, provisoire) : au point nominal, Psep ≈ 0,75 × le seuil ; en L-mode à ⟨n⟩ 2,0e20, 25 MW d'ICRF franchissent ce seuil (1,06-1,09 ×).
+- **Tritium** (fiche V-03, validée) : 56 kg brûlés par an et par GW de fusion, pour un stock mondial d'environ 20 kg ; TBR requis ≈ 1,01-1,82.
 
 ## Suite prévue
-- Analyser 049 (ARC) : quel H98 redonne 525 MW et 14 keV à Ip 7,8 MA, et Q y tient-il ? Attendre l'avis d'Antoine sur la PR ARC.
-- Analyser 048 (leviers densité, q95, H en coût d'investissement) : les sauts de branche de 044 disparaissent-ils ?
-- A-12d : transition L–H dynamique de SPARC ; T-02 (cycle du tritium).
-- A-11e (piédestal) et A-11d (vraie géométrie SPARC).
+- Campagne 050 en calcul (A-05a5) : champ crête TF désormais lu dans PROCESS ; le plateau de champ (≈ 11,0 T sur la base actuelle d'après un test local) tient-il quand on libère le conducteur puis l'épaisseur minimale du bobinage TF ?
+- A-04d : pourquoi la fraction de bootstrap d'ARC est trop grande dans PROCESS. Piste écartée : PROCESS utilise bien le β thermique (lecture du code) ; reste à chiffrer la loi de Wilson au point publié.
+- A-05i10 : combiner densité et q95 en coût d'investissement ; A-12d : transition L–H dynamique de SPARC ; T-02.
+- Avis d'Antoine attendu : PR #1, et levée possible de la mention « provisoire » maintenant que SPARC, ITER et ARC sont validés.
 - Veille de janvier 2027 (V-07) à la 1re exécution du mois.
