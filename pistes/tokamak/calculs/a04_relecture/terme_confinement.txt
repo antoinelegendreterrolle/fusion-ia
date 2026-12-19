@@ -1,0 +1,38 @@
+1) tau98 de PROCESS (tauE/H) contre IPB98(y,2) a la main
+   n_ligne/n_vol (alphan 0,38) = 1.1378 ; M moyen (He 5 %, O 0,18 %) = 2.606
+   n ligne  M 2,5   k_a=V/(2pi2Ra2)  ecart -0.11% .. -0.11%
+   n ligne  M 2.61  k_a=V/(2pi2Ra2)  ecart +0.68% .. +0.68%
+   n ligne  M 2.61  k95 1,643        ecart -1.52% .. +1.16%
+   n ligne  M 2,5   k95 1,643        ecart -2.29% .. +0.37%
+   n vol    M 2.61  k 1,84           ecart -4.03% .. +3.48%
+   n vol    M 2.61  k_a=V/(2pi2Ra2)  ecart -4.51% .. -4.51%
+   n vol    M 2,5   k 1,84           ecart -4.78% .. +2.67%
+   n vol    M 2,5   k_a=V/(2pi2Ra2)  ecart -5.26% .. -5.26%
+   n vol    M 2.61  k95 1,643        ecart -6.59% .. -4.05%
+   n vol    M 2,5   k95 1,643        ecart -7.33% .. -4.81%
+   n ligne  M 2,5   k 1,84           ecart +0.40% .. +8.25%
+   n ligne  M 2.61  k 1,84           ecart +1.19% .. +9.11%
+   -> retenu : n ligne, M 2,5, k_a=V/(2pi2Ra2) (ecart max 0.11%)
+
+2) Bilan de puissance de PROCESS (049, Ip 7,77 MA), MW
+   nom        H     <Te>  Palpha  Pinj  Prad_coeur_soustrait  Ploss   tauE   W/MJ
+   a_h1_80   1.80  12.37   84.06  37.08        17.46           99.79  1.195  119.22
+   a_h2_00   2.00  13.83   98.61  29.17        21.52          101.72  1.310  133.25
+   a_h2_05   2.05  14.19  102.03  27.24        22.62          101.95  1.341  136.68
+   a_h2_10   2.10  14.54  105.36  25.33        23.74          102.09  1.372  140.08
+   PROCESS interpole a <Te> 14 keV : H98 2.024, Ploss 101.83, W 134.89 MJ, Pinj 28.25, Prad soustrait 22.04, Palpha 100.24
+   controle : H requis par la formule a la main avec ces valeurs = 2.026
+
+3) H98 necessaire au point publie (Ip 7,8 MA, <n> 1,3e20, <T> 14 keV)
+   P_heat du texte 125 MW                                  P  125.0 MW : H98 = 1.904 (W 137,8, V 141) ; 1.895 (W 134,9, V 138,06)
+   Palpha + Pext = 104.5 + 38,6                            P  143.1 MW : H98 = 1.826 (W 137,8, V 141) ; 1.817 (W 134,9, V 138,06)
+   Palpha + Pext - Prad soustrait comme PROCESS (22,3 MW)  P  121.0 MW : H98 = 1.923 (W 137,8, V 141) ; 1.914 (W 134,9, V 138,06)
+   Ploss de PROCESS a 14 keV (101.8)                       P  101.8 MW : H98 = 2.029 (W 137,8, V 141) ; 2.019 (W 134,9, V 138,06)
+
+4) Decomposition de H98 PROCESS a 14 keV / H98 publie 1,8
+   (a) point publie lui-meme (W 137,8, P_heat 125)      : H98 1.904 = 1,8 x 1.058
+   (b) W, V et Ip de PROCESS, meme P 125 MW              : H98 1.901 (x 0.999)
+   (c) P de PROCESS (101.8 MW au lieu de 125)        : H98 2.024 (x 1.064 ; (P/125)^-0,31 = 1.066)
+   produit : 1,8 x 1.058 x 0.999 x 1.064 = 2.024
+   deficit de puissance de PROCESS a 14 keV par rapport a 125 MW : -23.2 MW, dont
+     Pinj 28.25 au lieu de 38,6 : -10.3 MW ; Palpha (x0,95 depose ?) 100.24 au lieu de 104.5 : -4.2 MW ; rayonnement soustrait : -22.0 MW ; le texte (125 MW) = 500/5 + 25 n'inclut ni P_IC 13,6 ni rayonnement
