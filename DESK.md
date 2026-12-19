@@ -20,6 +20,14 @@ La campagne `002_test_ci` est poussée avec le dépôt. Vérifier que le workflo
 `001/p400` est inférieur à 0,1 %. Sinon, l'environnement GitHub donne des résultats
 différents du serveur de création : à comprendre avant toute autre campagne.
 
+### S-02 · Vue 3D du tokamak dans le tableau de bord · P2 · EN COURS (2026-12-19, demande d'Antoine)
+Ajouter au tableau de bord GitHub Pages une page `tokamak.html` : maquette 3D cliquable d'un tokamak, où
+chaque composant montre ce que le projet a établi, les verrous restants et ses unités du DESK. Texte rédigé
+dans `pistes/tokamak/composants.json` (tenu par l'agent) ; statuts des unités et couleur de chaque composant
+calculés par `scripts/tableau_de_bord.py` à partir du DESK, à chaque génération.
+**Validé si** : la page est générée sans erreur par le workflow, chaque unité citée dans le JSON existe dans
+le DESK (contrôle du script), et la page publiée s'affiche et réagit aux clics (relecture d'Antoine).
+
 ---
 
 ## Piste A — Tokamak numérique (principale)
