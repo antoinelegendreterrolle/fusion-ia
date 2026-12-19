@@ -115,3 +115,10 @@ le confinement, qu'il faut expliquer terme par terme.
 Ce qui est acquis (provisoire) : avec les entrées publiées et un choix d'impuretés compatible avec
 Zeff ≈ 1,2, PROCESS donne ARC à −20 % sur Pfus et −17 % sur Q (047), et l'incertitude des entrées non
 publiées (He, δ) suffit à couvrir l'écart. A-04 passe à `A FAIRE`, dépendante de A-04c.
+
+## 7. Correction (A-04c, 2026-12-19 02:40)
+La comparaison Pfus/βN² du § 6 est faussée par la définition : le `betaN` de PROCESS inclut 14,0-17,1 %
+de pression non thermique (α rapides), alors que le βN publié (2,59) est thermique. Avec le βN thermique,
+la physique de PROCESS au point publié (⟨n⟩ 1,3e20, ⟨T⟩ 14 keV, V 141 m³) donne Pfus 508,7 MW (−3,1 %) et
+Pfus/βN_th² 76,6 MW contre 78,3 : il n'y a pas de déficit de fusion par unité de pression. L'écart de
+`a_h1_80` vient pour −16,1 % de ⟨Te⟩ (12,37 au lieu de 14 keV). Voir `../../calculs/a04c_arc_pfus_beta/README.md`.
