@@ -1,0 +1,9 @@
+Hypothese : tauE publie = <p>V / P_heat (facteur 3/2 de W = 3/2 <p>V omis)
+betaT du tableau (1,9 %) : betaT 1.900 %, <p> 640 kPa, <p>V 90.2 MJ, W = 3/2 <p>V 135.3 MJ
+   P_alpha + P_LH + P_IC   143.6 MW : W/P = 0.942 s ; <p>V/P = 0.628 s (publie 0.64 s)
+   P_alpha + P_LH          130.0 MW : W/P = 1.041 s ; <p>V/P = 0.694 s (publie 0.64 s)
+betaT deduit de betaN 2,59 : betaT 1.943 %, <p> 654 kPa, <p>V 92.3 MJ, W = 3/2 <p>V 138.4 MJ
+   P_alpha + P_LH + P_IC   143.6 MW : W/P = 0.964 s ; <p>V/P = 0.643 s (publie 0.64 s)
+   P_alpha + P_LH          130.0 MW : W/P = 1.065 s ; <p>V/P = 0.710 s (publie 0.64 s)
+ITER89-P a 143,6 MW : tau89 = 0.342 s ; H89 2,8 -> tauE = 0.959 s ; H89(0,64 s) = 1.87
+Gain G = betaN H / q95^2 : G89 = 0.140 (publie 0,14) ; G98 = 0.090 (publie 0,08) ; H98 qui donne G98 0,08 : 1.60
