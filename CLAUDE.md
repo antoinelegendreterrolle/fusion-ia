@@ -81,6 +81,12 @@ dépôt est ta seule mémoire.
       (VALIDE, A RELIRE, ATTENTE CALCUL, EN COURS, A FAIRE, BLOQUE, ABANDONNE, REFUTE).
     - Ne modifie pas `scripts/tableau_de_bord.py` ni le workflow de publication sans une
       unité dédiée.
+    - **Vue 3D** (`tokamak.html` du tableau de bord, unité S-02) : ses textes viennent de
+      `pistes/tokamak/composants.json`. Quand une unité change un acquis ou un verrou d'un composant
+      (ou en ajoute un), mets à jour ce fichier dans la même exécution, avec la source de chaque
+      phrase, et rattache toute nouvelle unité à un composant (ou à `hors_maquette`). N'y écris pas
+      de statut : ils sont recalculés depuis le DESK. Les avertissements `!` du script signalent
+      une unité inconnue ou une unité ouverte rattachée à aucun composant.
 
 ## Format d'une entrée de JOURNAL.md
 ```

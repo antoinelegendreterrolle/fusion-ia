@@ -6,6 +6,7 @@ Sources lues :
   JOURNAL.md   dernières exécutions
   pistes/tokamak/campagnes/*/   état des campagnes et contraintes saturées
   docs/domaines_a_autoriser.md  actions en attente côté Antoine
+  pistes/tokamak/composants.json  textes de la vue 3D (site/tokamak.html, unité S-02)
   --prs FICHIER  (facultatif) JSON de `gh pr list` pour les PR à relire
 
 Usage : python -I scripts/tableau_de_bord.py --sortie site [--prs prs.json]
@@ -228,6 +229,53 @@ def domaines_en_attente(chemin: Path) -> int:
         return 0
     return sum(1 for l in chemin.read_text(encoding="utf-8").splitlines()
                if l.startswith("|") and not l.startswith("| Domaine") and not re.match(r"^\|\s*-", l))
+
+
+# --------------------------------------------------------------------------- vue 3D (S-02)
+def statuts_par_id(desk: list[dict]) -> dict[str, dict]:
+    res = {}
+    for g in desk:
+        for u in g["unites"]:
+            res[u["id"]] = {"titre": u["titre"], "statut": u["statut"], "av": avancement_unite(u)}
+            for s in u["sous"]:
+                res[s["id"]] = {"titre": s["titre"], "statut": s["statut"], "av": POIDS[s["statut"]]}
+    return res
+
+
+def construire_tokamak(desk, statut, campagnes, genere_le) -> tuple[str, list[str]]:
+    """Page 3D : textes de composants.json + statuts recalculés depuis le DESK.
+    Renvoie (html, avertissements). Le gabarit est scripts/gabarit_tokamak.html."""
+    donnees = json.loads((RACINE / "pistes" / "tokamak" / "composants.json").read_text(encoding="utf-8"))
+    ids = statuts_par_id(desk)
+    avert = []
+    cites = set(donnees.get("hors_maquette", {}))  # unités volontairement hors maquette
+    for c in donnees["composants"]:
+        unites = []
+        for uid in c.get("unites", []):
+            cites.add(uid)
+            if uid not in ids:
+                avert.append(f"composants.json : unité {uid} ({c['id']}) absente du DESK")
+                continue
+            u = ids[uid]
+            unites.append({"id": uid, "titre": u["titre"], "statut": u["statut"],
+                           "libelle": LIBELLE[u["statut"]], "av": u["av"]})
+        c["unites"] = unites
+        c["nv"] = sum(1 for u in unites if u["statut"] in ("valide", "clos"))
+        c["pct"] = round(100 * sum(u["av"] for u in unites) / len(unites)) if unites else 0
+        c["st"] = "no" if not any(u["av"] > 0 for u in unites) else ("ok" if c["pct"] >= 60 else "wip")
+    oublies = [i for i in ids if re.match(r"[AV]-\d", i) and i not in cites
+               and ids[i]["statut"] not in ("valide", "clos")]
+    if oublies:
+        avert.append("unités ouvertes du DESK rattachées à aucun composant : " + ", ".join(sorted(oublies)))
+    donnees.update({
+        "nb_campagnes": sum(1 for c in campagnes if c["etat"] in ("analysee", "aanalyser")),
+        "suite_html": md_bloc(statut.get("suite", "")) if statut.get("suite") else "",
+        "maj_statut": statut.get("maj", ""), "maj_json": donnees.get("mis_a_jour", ""),
+        "genere_le": genere_le,
+    })
+    js = json.dumps(donnees, ensure_ascii=False).replace("</", "<\\/")
+    gabarit = (RACINE / "scripts" / "gabarit_tokamak.html").read_text(encoding="utf-8")
+    return gabarit.replace("/*DONNEES*/null", js, 1), avert
 
 
 # --------------------------------------------------------------------------- HTML
@@ -524,7 +572,7 @@ footer {{ color: var(--ink-2); font-size: 12px; margin-top: 24px; }}
 <header>
   <h1>fusion-ia</h1>
   <p>Comprendre les verrous de la fusion en simulant un tokamak par couches, avec des agents IA aux heures creuses.
-     · <a href="{depot}">dépôt GitHub</a></p>
+     · <a href="{depot}">dépôt GitHub</a> · <a href="tokamak.html"><b>vue 3D du tokamak</b></a></p>
 </header>
 
 <div class="tuiles">
@@ -627,6 +675,15 @@ def main() -> None:
     args.sortie.mkdir(parents=True, exist_ok=True)
     (args.sortie / "index.html").write_text(page, encoding="utf-8")
     print(f"→ {args.sortie / 'index.html'} ({len(page) // 1024} Ko)")
+    try:
+        vue, avert = construire_tokamak(desk, statut, campagnes, maintenant.strftime("%d/%m/%Y à %H:%M"))
+    except (OSError, json.JSONDecodeError, KeyError) as err:  # la vue 3D ne doit jamais bloquer le tableau de bord
+        print(f"! vue 3D non générée : {err}")
+    else:
+        (args.sortie / "tokamak.html").write_text(vue, encoding="utf-8")
+        print(f"→ {args.sortie / 'tokamak.html'} ({len(vue) // 1024} Ko)")
+        for a in avert:
+            print(f"! {a}")
 
 
 if __name__ == "__main__":

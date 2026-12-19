@@ -587,3 +587,10 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : (provisoire) le bootstrap trop grand d'ARC (fBS déduit 0,74-0,86 contre 0,63, 049) n'est pas un artefact de définition de β. Ordre de grandeur à vérifier : Wilson au βN thermique publié donnerait ≈ 0,7. Entrée au CIMETIÈRE.
 - Statut de l'unité : A-04d A FAIRE (reprise 1 notée ; reste le chiffrage, budget de l'exécution épuisé).
 - Suite proposée : A-04d reprise 2 : calcul à la main de la loi de Wilson (fonction statique `bootstrap_fraction_wilson` de PROCESS) aux entrées de `a_h1_80` et au point publié, script commité ; puis analyse de 050 (A-05a5).
+
+## 2026-12-19 23:50 — [S-02] Vue 3D du tokamak ajoutée au tableau de bord
+- Tenté : à la demande d'Antoine, page `tokamak.html` générée avec le tableau de bord : maquette 3D cliquable (plasma, bobines TF, solénoïde, bobines PF, injection, divertor, chauffage, couverture, chambre à vide, cryostat, diagnostics, centrale). Textes dans `pistes/tokamak/composants.json` ; statuts recalculés depuis le DESK par `construire_tokamak()` (`scripts/tableau_de_bord.py`), gabarit `scripts/gabarit_tokamak.html`.
+- Résultat (chiffres, liens vers fichiers) : génération locale OK (`index.html` 53 Ko, `tokamak.html` 41 Ko), aucune unité inconnue ; contrôle « unités ouvertes non rattachées » : A-05 rattachée à « centrale », V-02b et V-10 déclarées `hors_maquette`. Affichage vérifié dans Chromium (bureau 1280 px, téléphone 400 px).
+- Conclusion : la vue suit le DESK à chaque génération du tableau de bord (push sur `main`, fin de calcul, chaque matin) ; ses textes suivent `composants.json`, tenu par l'agent (règle 13 complétée).
+- Statut de l'unité : S-02 A RELIRE (page publiée à relire par Antoine).
+- Suite proposée : relecture d'Antoine ; analyser 050 (A-05a5) puis mettre à jour le composant « bobines TF ».
