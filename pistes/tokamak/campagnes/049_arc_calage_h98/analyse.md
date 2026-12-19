@@ -76,3 +76,42 @@ tableau 1 (volume et fBS), ce qui confirme que κ 1,84 publié est un κ de sép
   attendant la réponse d'Antoine sur la PR #1.
 - Question ouverte (nouvelle unité A-04c) : isoler le terme de Pfus/β (profils αn/αT, Ti/Te, β des α
   rapides, définition de βN) qui porte l'écart de β de +14 à +24 % à Pfus égal.
+
+## 6. Relecture (2026-12-19 01:30, exécution différente de l'analyse) — A-04
+
+Contrôles : `verif_049.py` relancé, sortie identique octet pour octet à `verif_049.txt`. Interpolations
+refaites à la main (Pfus 525 MW à H98 2,103 : entre `a_h2_10` 524,00 et `a_h2_20` 555,68 ; bornes de
+fenêtre 1,876 et 1,964 ; He 3 % jusqu'à 1,885 ; lecture κ95 vide) : justes. fBS déduits (0,645, 0,758,
+0,727) justes. Script de relecture `relu_049.py`, sortie `relu_049.txt`.
+
+**Une correction.** § 3 : « He 3 % vaut le même gain que H98 +5 % » est imprécis. `he3_h1_80`
+(464,57 MW) se place entre `a_h1_90` (455,05) et `a_h1_95` (472,96), soit H98 **1,927 (+7,0 %)** par
+interpolation (`relu_049.txt`).
+
+**Une réserve que l'analyse ne mentionnait pas.** La base est en mode évaluation
+(`i_process_run_mode = -2`, `references/arc_IN.DAT` l. 1) : seules les égalités sont résolues, les
+inégalités sont seulement évaluées. `faisable = True` veut dire ici `ifail` = 1, pas « toutes les
+contraintes tenues ». Sur les 19 points, 4 contraintes sont violées partout (`ineq_con035` quench TF
+−9,273, `ineq_con031` et `ineq_con032` contraintes mécaniques TF −0,493 et −0,15 : aimant ARTIFICIEL,
+sans effet sur Pfus et Q), plus deux contraintes physiques : PsepBt/qAR (`ineq_con068`, −0,34 à −0,86)
+et τα/τE ≥ 5 (`ineq_con062`, borne `f_t_alpha_energy_confinement_min` 5 de la base). Point utile pour le
+jugement : **τα/τE est satisfaite à He 5 % et H98 1,8 (`a_h1_80`), violée à He 3 % (`he3_h1_80` −0,426,
+la pire valeur des 19 points)**. Le calage « He 3 % » est donc moins cohérent avec l'hypothèse de
+confinement des cendres de la base que le choix He 5 % initial (`relu_049.txt`, § 3).
+
+**Mesure de l'écart de β** (pour A-04c) : Pfus/βN² vaut 78,3 MW au tableau 1 (525 / 2,59²), et 51,0 à
+66,6 MW dans PROCESS (`a_h2_10` 51,0, `a_h1_80` 58,7, `he3_h1_80` 60,6, `t_h1_80` 60,4, `k_h1_80` 66,6 avec
+V +10 %) : à β égal, PROCESS produit 15 à 35 % de fusion de moins que l'article. C'est cet écart, et non
+le confinement, qu'il faut expliquer terme par terme.
+
+**Jugement sur A-04 : non validée.**
+1. Précédent A-03 (DESK, reprise 1) : un point dans la tolérance obtenu en déplaçant une entrée non lue
+   dont l'effet est plus grand que l'écart n'a pas été accepté comme reproduction ; ITER n'a été validé
+   qu'avec des entrées toutes sourcées. He 5 % → 3 % déplace Pfus de +11,1 % (`a_h1_80` → `he3_h1_80`),
+   autant que l'écart restant : même situation.
+2. He 3 % est en plus pénalisé par τα/τE (ci-dessus) ; H98 1,90-1,96 contredit une entrée publiée (1,8).
+3. L'autre voie du critère (« écart expliqué terme par terme ») n'est pas remplie : le terme qui porte
+   Pfus/βN² n'est pas isolé (A-04c).
+Ce qui est acquis (provisoire) : avec les entrées publiées et un choix d'impuretés compatible avec
+Zeff ≈ 1,2, PROCESS donne ARC à −20 % sur Pfus et −17 % sur Q (047), et l'incertitude des entrées non
+publiées (He, δ) suffit à couvrir l'écart. A-04 passe à `A FAIRE`, dépendante de A-04c.
