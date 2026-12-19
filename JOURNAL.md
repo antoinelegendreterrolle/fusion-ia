@@ -580,3 +580,10 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : aucune conclusion physique encore. Remarque : sur la base rr 1,0, le plateau de champ crête est à 11,04 T (005, ancienne base : 12,21 T, dérivé de la marge) ; à confirmer par 050.
 - Statut de l'unité : A-05a5 ATTENTE CALCUL (campagne 050).
 - Suite proposée : analyser 050 (B_pk et contrainte qui arrête dans chaque série) ; A-04d ; A-05i10.
+
+## 2026-12-19 05:15 — [A-04d] Le bootstrap d'ARC dans PROCESS utilise bien le β thermique : hypothèse réfutée
+- Tenté : lecture du code de PROCESS v3.4.2 (installé pour A-05a5) : choix du modèle de bootstrap de `arc_IN.DAT`, β passé à la loi, ordre de calcul des α rapides.
+- Résultat (chiffres, liens vers fichiers) : `pistes/tokamak/calculs/a04d_bootstrap/README.md`. `i_bootstrap_current` 3 = loi de Wilson, qui reçoit `beta_thermal_poloidal_vol_avg` = (β total − β α − β faisceaux) × (B/Bp)² ; le β des α est calculé après le bootstrap dans `Physics.run()`, mais `Caller.call_models` réévalue jusqu'à idempotence, donc la valeur est cohérente à la solution. Aucun chiffre nouveau calculé.
+- Conclusion : (provisoire) le bootstrap trop grand d'ARC (fBS déduit 0,74-0,86 contre 0,63, 049) n'est pas un artefact de définition de β. Ordre de grandeur à vérifier : Wilson au βN thermique publié donnerait ≈ 0,7. Entrée au CIMETIÈRE.
+- Statut de l'unité : A-04d A FAIRE (reprise 1 notée ; reste le chiffrage, budget de l'exécution épuisé).
+- Suite proposée : A-04d reprise 2 : calcul à la main de la loi de Wilson (fonction statique `bootstrap_fraction_wilson` de PROCESS) aux entrées de `a_h1_80` et au point publié, script commité ; puis analyse de 050 (A-05a5).
