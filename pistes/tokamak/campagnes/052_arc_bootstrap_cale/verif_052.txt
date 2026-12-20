@@ -1,0 +1,67 @@
+Cible : Pfus 525 MW, Q 13,601, Pinj 38,6 MW, fBS 0,63, betaN 2,59, <T> 14 keV
+
+1. Controle ctl_h1_80 contre 049/a_h1_80 (colonnes communes, ecart relatif max) :
+   33 colonnes, ecart numerique max 0.00e+00
+   faisables : 19 / 19
+
+2. Toutes les configurations (ecarts a la cible) :
+   aj_h1_80     H 1.80 Pfus   438.51 (-16.5 %) Q  9.724 (-28.5 %) Pinj  45.10 (+16.8 %) fBS 0.5680 (-9.8 %) betaN 2.768 Te 12.78 alphaj 2.7900 dans+-15% False
+   aj_h1_85     H 1.85 Pfus   457.83 (-12.8 %) Q 10.571 (-22.3 %) Pinj  43.31 (+12.2 %) fBS 0.5852 (-7.1 %) betaN 2.863 Te 13.16 alphaj 2.7900 dans+-15% False
+   aj_h1_90     H 1.90 Pfus   476.71 (-9.2 %) Q 11.478 (-15.6 %) Pinj  41.53 (+7.6 %) fBS 0.6023 (-4.4 %) betaN 2.959 Te 13.55 alphaj 2.7900 dans+-15% False
+   aj_h1_95     H 1.95 Pfus   495.15 (-5.7 %) Q 12.451 (-8.5 %) Pinj  39.77 (+3.0 %) fBS 0.6192 (-1.7 %) betaN 3.054 Te 13.93 alphaj 2.7900 dans+-15% True
+   aj_h2_00     H 2.00 Pfus   513.11 (-2.3 %) Q 13.496 (-0.8 %) Pinj  38.02 (-1.5 %) fBS 0.6360 (+0.9 %) betaN 3.148 Te 14.31 alphaj 2.7900 dans+-15% True
+   aj_h2_05     H 2.05 Pfus   530.58 (+1.1 %) Q 14.621 (+7.5 %) Pinj  36.29 (-6.0 %) fBS 0.6526 (+3.6 %) betaN 3.242 Te 14.68 alphaj 2.7900 dans+-15% True
+   aj_h2_10     H 2.10 Pfus   547.55 (+4.3 %) Q 15.837 (+16.4 %) Pinj  34.57 (-10.4 %) fBS 0.6690 (+6.2 %) betaN 3.336 Te 15.05 alphaj 2.7900 dans+-15% False
+   aj_h2_15     H 2.15 Pfus   564.00 (+7.4 %) Q 17.153 (+26.1 %) Pinj  32.88 (-14.8 %) fBS 0.6853 (+8.8 %) betaN 3.428 Te 15.42 alphaj 2.7900 dans+-15% False
+   ctl_h1_80    H 1.80 Pfus   418.04 (-20.4 %) Q 11.273 (-17.1 %) Pinj  37.08 (-3.9 %) fBS 0.6450 (+2.4 %) betaN 2.668 Te 12.37 alphaj 1.0000 dans+-15% False
+   he3aj_h1_80  H 1.80 Pfus   486.56 (-7.3 %) Q 11.096 (-18.4 %) Pinj  43.85 (+13.6 %) fBS 0.5800 (-7.9 %) betaN 2.872 Te 12.91 alphaj 2.7900 dans+-15% False
+   he3aj_h1_90  H 1.90 Pfus   529.47 (+0.9 %) Q 13.196 (-3.0 %) Pinj  40.12 (+3.9 %) fBS 0.6158 (-2.3 %) betaN 3.076 Te 13.71 alphaj 2.7900 dans+-15% True
+   sau_h1_80    H 1.80 Pfus   287.32 (-45.3 %) Q 54.127 (+298.0 %) Pinj   5.31 (-86.2 %) fBS 0.9500 (+50.8 %) betaN 2.066 Te 9.89 alphaj 1.0000 dans+-15% False
+   sau_h1_90    H 1.90 Pfus   347.59 (-33.8 %) Q 65.481 (+381.4 %) Pinj   5.31 (-86.2 %) fBS 0.9500 (+50.8 %) betaN 2.338 Te 11.02 alphaj 1.0000 dans+-15% False
+   sau_h2_00    H 2.00 Pfus   403.59 (-23.1 %) Q 76.031 (+459.0 %) Pinj   5.31 (-86.2 %) fBS 0.9500 (+50.8 %) betaN 2.599 Te 12.09 alphaj 1.0000 dans+-15% False
+   sau_h2_10    H 2.10 Pfus   455.34 (-13.3 %) Q 85.778 (+530.7 %) Pinj   5.31 (-86.2 %) fBS 0.9500 (+50.8 %) betaN 2.851 Te 13.11 alphaj 1.0000 dans+-15% False
+   wes_h1_80    H 1.80 Pfus   445.03 (-15.2 %) Q  9.298 (-31.6 %) Pinj  47.86 (+24.0 %) fBS 0.5415 (-14.1 %) betaN 2.800 Te 12.91 alphaj 3.6059 dans+-15% False
+   wes_h1_90    H 1.90 Pfus   483.58 (-7.9 %) Q 10.880 (-20.0 %) Pinj  44.45 (+15.1 %) fBS 0.5743 (-8.8 %) betaN 2.994 Te 13.69 alphaj 3.6059 dans+-15% False
+   wes_h2_00    H 2.00 Pfus   520.28 (-0.9 %) Q 12.664 (-6.9 %) Pinj  41.08 (+6.4 %) fBS 0.6066 (-3.7 %) betaN 3.187 Te 14.46 alphaj 3.6059 dans+-15% True
+   wes_h2_10    H 2.10 Pfus   554.96 (+5.7 %) Q 14.689 (+8.0 %) Pinj  37.78 (-2.1 %) fBS 0.6383 (+1.3 %) betaN 3.377 Te 15.21 alphaj 3.6059 dans+-15% True
+
+3. Interpolation lineaire en H98 au point Pfus = 525 MW :
+   aj     H98 2.034 : Q 14.262 (+4.9 %), Pinj 36.84 (-4.6 %), fBS 0.6473 (+2.7 %) betaN 3.212 (+24.0 %), Te 14.56 (+4.0 %)
+   wes    H98 2.014 : Q 12.940 (-4.9 %), Pinj 40.63 (+5.3 %), fBS 0.6109 (-3.0 %) betaN 3.212 (+24.0 %), Te 14.56 (+4.0 %)
+   he3aj  H98 1.890 : Q 12.978 (-4.6 %), Pinj 40.51 (+4.9 %), fBS 0.6121 (-2.8 %) betaN 3.055 (+18.0 %), Te 13.63 (-2.7 %)
+   sau    Pfus 525 MW non atteint sur la plage calculee (max 455.34 MW)
+   049/a  H98 2.103 : Q 20.847 (+53.3 %), Pinj 25.21 (-34.7 %),  betaN 3.212 (+24.0 %), Te 14.56 (+4.0 %)
+
+4. Fenetre H98 ou Pfus et Q sont tous deux a +-15 % (bornes par interpolation lineaire) :
+   aj     1.904 - 2.091 (plage calculee 1.80-2.15)
+   wes    1.939 - 2.100 (plage calculee 1.80-2.10)
+   he3aj  1.823 - 1.900 (plage calculee 1.80-1.90)
+   sau    vide (plage calculee 1.80-2.10)
+   049/a  1.876 - 1.964 (plage calculee 1.80-2.20)
+
+5. Effet du bootstrap a H98 egal (1,80) :
+   ctl_h1_80  fBS 0.6450 Pinj 37.08 Pfus 418.04 (+0.0 % vs ctl) Q 11.273
+   aj_h1_80   fBS 0.5680 Pinj 45.10 Pfus 438.51 (+4.9 % vs ctl) Q 9.724
+   wes_h1_80  fBS 0.5415 Pinj 47.86 Pfus 445.03 (+6.5 % vs ctl) Q 9.298
+   sau_h1_80  fBS 0.9500 Pinj 5.31 Pfus 287.32 (-31.3 % vs ctl) Q 54.127
+
+6. Contraintes violees signalees (identiques au controle ?) :
+   aj_h1_80     TF quench hotspot current density upper limit | (PₛₑₚBₜ / q₉₅AR₀) upper limit | TF coil case stress upper limit | TF coil conduit stress upper limit
+   aj_h1_85     TF quench hotspot current density upper limit | Alpha to energy confinement ratio (τ α/τₑ) lower limit | (PₛₑₚBₜ / q₉₅AR₀) upper limit | TF coil case stress upper limit | TF coil conduit stress upper limit
+   aj_h1_90     TF quench hotspot current density upper limit | Alpha to energy confinement ratio (τ α/τₑ) lower limit | (PₛₑₚBₜ / q₉₅AR₀) upper limit | TF coil case stress upper limit | TF coil conduit stress upper limit
+   aj_h1_95     TF quench hotspot current density upper limit | Alpha to energy confinement ratio (τ α/τₑ) lower limit | (PₛₑₚBₜ / q₉₅AR₀) upper limit | TF coil case stress upper limit | TF coil conduit stress upper limit
+   aj_h2_00     TF quench hotspot current density upper limit | Alpha to energy confinement ratio (τ α/τₑ) lower limit | (PₛₑₚBₜ / q₉₅AR₀) upper limit | TF coil case stress upper limit | TF coil conduit stress upper limit
+   aj_h2_05     TF quench hotspot current density upper limit | Alpha to energy confinement ratio (τ α/τₑ) lower limit | (PₛₑₚBₜ / q₉₅AR₀) upper limit | TF coil case stress upper limit | TF coil conduit stress upper limit
+   aj_h2_10     TF quench hotspot current density upper limit | Alpha to energy confinement ratio (τ α/τₑ) lower limit | (PₛₑₚBₜ / q₉₅AR₀) upper limit | TF coil case stress upper limit | TF coil conduit stress upper limit
+   aj_h2_15     Neutron wall load upper limit | TF quench hotspot current density upper limit | Alpha to energy confinement ratio (τ α/τₑ) lower limit | (PₛₑₚBₜ / q₉₅AR₀) upper limit | TF coil case stress upper limit | TF coil conduit stress upper limit
+   ctl_h1_80    TF quench hotspot current density upper limit | (PₛₑₚBₜ / q₉₅AR₀) upper limit | TF coil case stress upper limit | TF coil conduit stress upper limit
+   he3aj_h1_80  TF quench hotspot current density upper limit | Alpha to energy confinement ratio (τ α/τₑ) lower limit | (PₛₑₚBₜ / q₉₅AR₀) upper limit | TF coil case stress upper limit | TF coil conduit stress upper limit
+   he3aj_h1_90  TF quench hotspot current density upper limit | Alpha to energy confinement ratio (τ α/τₑ) lower limit | (PₛₑₚBₜ / q₉₅AR₀) upper limit | TF coil case stress upper limit | TF coil conduit stress upper limit
+   sau_h1_80    TF quench hotspot current density upper limit | Alpha to energy confinement ratio (τ α/τₑ) lower limit | TF coil case stress upper limit | TF coil conduit stress upper limit
+   sau_h1_90    TF quench hotspot current density upper limit | Alpha to energy confinement ratio (τ α/τₑ) lower limit | TF coil case stress upper limit | TF coil conduit stress upper limit
+   sau_h2_00    TF quench hotspot current density upper limit | Alpha to energy confinement ratio (τ α/τₑ) lower limit | (PₛₑₚBₜ / q₉₅AR₀) upper limit | TF coil case stress upper limit | TF coil conduit stress upper limit
+   sau_h2_10    TF quench hotspot current density upper limit | Alpha to energy confinement ratio (τ α/τₑ) lower limit | (PₛₑₚBₜ / q₉₅AR₀) upper limit | TF coil case stress upper limit | TF coil conduit stress upper limit
+   wes_h1_80    TF quench hotspot current density upper limit | (PₛₑₚBₜ / q₉₅AR₀) upper limit | TF coil case stress upper limit | TF coil conduit stress upper limit
+   wes_h1_90    TF quench hotspot current density upper limit | Alpha to energy confinement ratio (τ α/τₑ) lower limit | (PₛₑₚBₜ / q₉₅AR₀) upper limit | TF coil case stress upper limit | TF coil conduit stress upper limit
+   wes_h2_00    TF quench hotspot current density upper limit | Alpha to energy confinement ratio (τ α/τₑ) lower limit | (PₛₑₚBₜ / q₉₅AR₀) upper limit | TF coil case stress upper limit | TF coil conduit stress upper limit
+   wes_h2_10    TF quench hotspot current density upper limit | Alpha to energy confinement ratio (τ α/τₑ) lower limit | (PₛₑₚBₜ / q₉₅AR₀) upper limit | TF coil case stress upper limit | TF coil conduit stress upper limit

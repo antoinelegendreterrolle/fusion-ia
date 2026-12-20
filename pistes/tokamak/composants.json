@@ -47,6 +47,10 @@
     {
      "texte": "Machine de 400 MWe : cohérence 0D/1,5D à H ≈ 0,77, soit R0 ≈ 10,3 m (+24 %) et coût ≈ +44 %.",
      "source": "A-11h, campagne 043"
+    },
+    {
+     "texte": "ARC : avec le profil de courant de Wesson calculé par PROCESS (alphaj 3,61), Pfus 525 MW et Q 12,9 (−4,9 % sur 13,6) ensemble ; l'écart de Q venait du bootstrap (alphaj 1,0 par défaut).",
+     "source": "A-04e, campagnes/052_arc_bootstrap_cale/analyse.md"
     }
    ],
    "verrous": [
@@ -55,8 +59,8 @@
      "source": "campagne 048"
     },
     {
-     "texte": "Bootstrap d'ARC trop fort dans PROCESS : la loi de Wilson avec le profil de courant par défaut (alphaj 1,0) donne fBS 0,739 au β thermique publié (+17 % sur 0,63) ; il faudrait alphaj ≈ 2,8.",
-     "source": "A-04d, calculs/a04d_bootstrap/wilson.txt"
+     "texte": "ARC : pour 525 MW, PROCESS demande βN 3,21 (+24 % sur 2,59 publié) et H98 2,01-2,03 (publié 1,8), même avec un bootstrap calé.",
+     "source": "A-04e, campagnes/052_arc_bootstrap_cale/analyse.md"
     },
     {
      "texte": "τE de PROCESS 14 % au-dessus du τE publié de SPARC à P_loss presque égal.",
@@ -76,6 +80,7 @@
     "A-04c",
     "A-04d",
     "A-04e",
+    "A-04f",
     "A-05b",
     "A-05g",
     "A-05g2",
@@ -304,8 +309,8 @@
      "source": "A-12d"
     },
     {
-     "texte": "ARC : PROCESS n'injecte que 28 MW contre 38,6 publiés (bootstrap trop grand).",
-     "source": "A-04d"
+     "texte": "ARC : l'injection revient à 36,8-40,6 MW (publié 38,6) avec un bootstrap calé, mais la base garde le profil de courant par défaut (25,2 MW à 525 MW) : à basculer.",
+     "source": "A-04e, campagnes/052_arc_bootstrap_cale/analyse.md ; A-04f"
     }
    ],
    "unites": [

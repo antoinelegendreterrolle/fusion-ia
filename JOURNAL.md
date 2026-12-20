@@ -622,3 +622,17 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : (provisoire) aucune limite TF ne commande seule ; même toutes relâchées, le champ crête reste à 11,3 T : la taille est fixée par le plasma (H, q95, densité, divertor) et le solénoïde central. Cohérent avec 005/010/050 : pas de PR.
 - Statut de l'unité : A-05a6 VALIDE (provisoire). Nouvelle unité A-05a7. CIMETIÈRE : relâcher c33 seule. `composants.json` (bobines TF) mis à jour.
 - Suite proposée : A-04e (bootstrap d'ARC calé) ; A-05a7 (solénoïde central et q95 depuis `tout_130`) ; A-05i10.
+
+## 2026-12-20 03:20 — [A-04e] ARC : calage de Pfus 525 MW avec un bootstrap calé (campagne 052, écrite et analysée)
+- Tenté : `campagnes_a_analyser.sh` vide ; pas la première exécution du mois. A-04e prise (A FAIRE, dépend de A-04d VALIDE). PROCESS v3.4.2 installé (`scripts/setup.sh process`, OK) pour lire le code : avec `i_plasma_current` 4 et `ind_plasma_internal_norm` saisi (0,9), `alphaj` ne change que le bootstrap (Wilson) ; `i_alphaj` 1 donne l'alphaj de Wesson (q*/q0 − 1). Colonnes `fBS` et `alphaj` ajoutées à `campagne.py`. Campagne 052 (19 configurations : contrôle, alphaj 2,79 × 8 H98, Wesson × 4, Sauter × 4, He 3 % + alphaj 2,79 × 2), test local de 5 configurations (`test_local.md`), puis analyse dans la même exécution (GitHub Actions l'a rendue en quelques minutes) ; `verif_052.py`.
+- Résultat (chiffres, liens vers fichiers) : 19/19 faisables ; contrôle = `049/a_h1_80` à 0 près. À Pfus 525 MW (interpolé) : alphaj 2,79 → H98 2,034, Q 14,26 (+4,9 %), Pinj 36,84 MW, fBS 0,647 ; Wesson (alphaj 3,606) → H98 2,014, Q 12,94 (−4,9 %), Pinj 40,63 MW, fBS 0,611 ; 049 (alphaj 1,0) : Q 20,85 (+53,3 %). βN 3,212 et ⟨Te⟩ 14,56 keV identiques dans les trois. Sauter : plafond fBS 0,95, Q 54-86. `pistes/tokamak/campagnes/052_arc_bootstrap_cale/analyse.md`, `verif_052.txt`.
+- Conclusion : (provisoire) l'écart de Q d'ARC venait du profil de courant par défaut ; l'alphaj de Wesson, choix de modèle sans calage, redonne Pfus et Q ensemble à ±5 %. Restent H98 ≈ 2,0 et βN +24 % pour 525 MW (A-04c). Attendu après A-04d : pas de PR.
+- Statut de l'unité : A-04e VALIDE (provisoire). Nouvelle unité A-04f (base ARC à `i_alphaj` 1). CIMETIÈRE : Sauter avec profils paraboliques. `composants.json` (plasma, chauffage) mis à jour.
+- Suite proposée : A-04f ; analyser 053 (A-05a7).
+
+## 2026-12-20 03:45 — [A-05a7] Campagne 053 : solénoïde central puis q95 depuis 051/tout_130
+- Tenté : unité prise pendant l'attente de 052. Noms PROCESS v3.4.2 lus dans `core/solver/constraints.py` : c72 Tresca du CS (`stress_shear_cs_peak` ≤ `stress_cs_steel_max`, 7,5e8 Pa dans la base), c60 marge en température du CS (`temp_cs_superconductor_margin_min` 1,5 K). Campagne 053 (`pistes/tokamak/campagnes/053_cs_q95_depuis_tout130/`, `generer.py`, 24 configurations) : départ = solution de `051/tout_130` ; chaînes Tresca ×1,1-1,5, marge 1,35-0,75 K, les deux, puis `boundl(18)` 2,9 → 2,5 seul et avec le CS relâché, départ parallèle. Test local de 5 configurations.
+- Résultat (chiffres, liens vers fichiers) : `test_local.md` : 5/5 faisables ; `ctl` R0 8,162017 m (051 : 8,162054, −4,6e-4 %). Indices : Tresca +10 % → R0 8,088746 m (−0,90 %), B_pk 11,479 T ; marge 1,35 K seule : aucun pas ; q95 ≥ 2,9 → R0 8,125563 m, B_pk 11,021 T.
+- Conclusion : aucune conclusion (test de forme seulement).
+- Statut de l'unité : A-05a7 ATTENTE CALCUL (campagne 053).
+- Suite proposée : analyser 053 (B_pk, R0, coût, relais ; la marge du CS seule bouge-t-elle plus loin dans la chaîne ?).
