@@ -615,3 +615,10 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : (provisoire) le bootstrap trop fort d'ARC vient surtout du profil de courant par défaut de la base (alphaj 1,0, non publié) dans la loi de Wilson, et pour 3,7 % du β thermique plus haut à 525 MW. Rien de surprenant (choix de modèle de la base) : pas de PR. La méthode du fBS publié n'est pas relue [à vérifier].
 - Statut de l'unité : A-04d VALIDE (calcul reproductible, provisoire). Nouvelle unité A-04e (recalage avec bootstrap calé). `composants.json` (plasma) mis à jour. CIMETIÈRE : rien de nouveau.
 - Suite proposée : analyser 051 (A-05a6) ; A-04e ; A-05i10.
+
+## 2026-12-20 02:55 — [A-05a6] Campagne 051 analysée : la bobine TF ne commande pas la taille du grand tokamak Nb3Sn
+- Tenté : `campagnes_a_analyser.sh` → 051 à analyser. Analyse des 27 configurations calculées par GitHub Actions ; script `verif_051.py` (sortie `verif_051.txt`). Rien installé.
+- Résultat (chiffres, liens vers fichiers) : 27/27 faisables ; contrôle `t20` = 050 à 2e-6 % ; `tout_130_dir` = `tout_130` à +0,0029 %. Boîtier (c31) +10 % : R0 −0,538 %, coût −1,790 %, puis c32 (conduit) prend le relais et R0 ne bouge plus. Courant critique (c33) : −0,012 %, relais immédiat par la marge en température TF (c36). Décharge (c34) / point chaud (c35) à +30 % : −0,188 % / −0,278 % (−0,452 % ensemble). Les quatre à +30 % : R0 8,1621 m (−1,113 %), coût −3,166 %, B_pk 11,335 T (max 11,338 T). Tresca et marge en température du solénoïde central saturées dans 27/27. `pistes/tokamak/campagnes/051_tf_limites_bobine/analyse.md`.
+- Conclusion : (provisoire) aucune limite TF ne commande seule ; même toutes relâchées, le champ crête reste à 11,3 T : la taille est fixée par le plasma (H, q95, densité, divertor) et le solénoïde central. Cohérent avec 005/010/050 : pas de PR.
+- Statut de l'unité : A-05a6 VALIDE (provisoire). Nouvelle unité A-05a7. CIMETIÈRE : relâcher c33 seule. `composants.json` (bobines TF) mis à jour.
+- Suite proposée : A-04e (bootstrap d'ARC calé) ; A-05a7 (solénoïde central et q95 depuis `tout_130`) ; A-05i10.

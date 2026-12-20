@@ -111,6 +111,10 @@
     {
      "texte": "Plateau confirmé sur la base à rayonnement 1,0 : en libérant courant, acier et épaisseur du bobinage, le champ crête passe de 11,04 à 11,26 T et R0 ne baisse que de 1,08 % (coût +1,43 %) ; le plafond de 14 T n'est jamais atteint (provisoire).",
      "source": "A-05a5, campagne 050 (analyse.md)"
+    },
+    {
+     "texte": "Limites de la bobine relâchées une à une : le boîtier est le levier le plus fort (+10 % : R0 −0,54 %, coût −1,79 %) avant que l'acier du conduit ne prenne le relais ; le courant critique est un faux levier (la marge en température prend le relais) ; les quatre à +30 % ne rendent que R0 −1,11 % et coût −3,17 % (provisoire).",
+     "source": "A-05a6, campagne 051 (analyse.md)"
     }
    ],
    "verrous": [
@@ -119,8 +123,8 @@
      "source": "A-05a2, A-04"
     },
     {
-     "texte": "Une fois les bornes levées, quatre limites de la bobine saturent ensemble (courant critique, tension de décharge, point chaud, contrainte du boîtier) : laquelle commande ?",
-     "source": "A-05a6, campagne 050"
+     "texte": "Le champ crête Nb3Sn reste à 11,3 T même en relâchant de 30 % les quatre limites de la bobine : la taille est fixée par le plasma (H, q95, densité, divertor) et le solénoïde central. Faut-il relâcher le solénoïde et q95 pour que le champ monte ?",
+     "source": "A-05a7, campagne 051 (analyse.md)"
     },
     {
      "texte": "Protection au quench (100 s, 10 kV de décharge) : coin infranchissable sous H 0,42.",
@@ -133,6 +137,7 @@
     "A-05a4",
     "A-05a5",
     "A-05a6",
+    "A-05a7",
     "A-05i5",
     "A-05i6"
    ]
