@@ -55,8 +55,8 @@
      "source": "campagne 048"
     },
     {
-     "texte": "Bootstrap d'ARC trop fort dans PROCESS (fBS 0,74-0,86 contre 0,63 publié).",
-     "source": "A-04d"
+     "texte": "Bootstrap d'ARC trop fort dans PROCESS : la loi de Wilson avec le profil de courant par défaut (alphaj 1,0) donne fBS 0,739 au β thermique publié (+17 % sur 0,63) ; il faudrait alphaj ≈ 2,8.",
+     "source": "A-04d, calculs/a04d_bootstrap/wilson.txt"
     },
     {
      "texte": "τE de PROCESS 14 % au-dessus du τE publié de SPARC à P_loss presque égal.",
@@ -75,6 +75,7 @@
     "A-04b",
     "A-04c",
     "A-04d",
+    "A-04e",
     "A-05b",
     "A-05g",
     "A-05g2",

@@ -601,3 +601,17 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : provisoire — le plateau de champ Nb3Sn est fixé par les limites d'ingénierie de la bobine, pas par les bornes ni par le plafond de champ. La valeur 12,2 T de 005 était sur l'ancienne base. Pas de surprise (cohérent avec 010) : pas de PR.
 - Statut de l'unité : A-05a5 VALIDE (provisoire). `composants.json` (bobines TF) mis à jour.
 - Suite proposée : A-05a6 (nouvelle) — relâcher une à une les limites c31/c33/c34/c35 depuis t20.
+
+## 2026-12-20 01:50 — [A-05a6] Campagne 051 : limites de bobine TF relâchées une à une depuis 050/t20
+- Tenté : `campagnes_a_analyser.sh` vide ; pas la première exécution du mois. A-05a6 prise (sous-unité de A-05, P1). PROCESS v3.4.2 installé (`scripts/setup.sh process`, OK) pour lire les noms : c31 `sig_tf_case_max` (750 MPa, base), c33 `f_j_tf_wp_critical_max` (0,7, défaut), c34 `v_tf_coil_dump_quench_max_kv` (10 kV, base), c35 `j_tf_wp_quench_heat_max` calculé avec `temp_tf_conductor_quench_max` (150 K, défaut) et le temps de décharge (variable 56). Campagne 051 (`pistes/tokamak/campagnes/051_tf_limites_bobine/`, `generer.py`, 27 configurations) : départ = solution de `050/t20`, chaque limite +5/10/20/30 % en chaîne, c34+c35, les quatre, départ parallèle, plafond 14 T. Test local de 5 configurations.
+- Résultat (chiffres, liens vers fichiers) : `test_local.md` : 5/5 faisables ; contrôle `t20` R0 8,253959 m = 050 à 1e-8 près. Indices à +5 % : boîtier R0 8,228135 m (−0,31 %), B_pk 11,303 T ; c33 : c36 (marge de température) sature ; c34 et c35 : −0,04 et −0,06 %.
+- Conclusion : aucune conclusion (test de forme seulement).
+- Statut de l'unité : A-05a6 ATTENTE CALCUL (campagne 051).
+- Suite proposée : analyser 051 (B_pk, R0, coût, contrainte qui prend le relais : c32 conduit, c36 marge).
+
+## 2026-12-20 02:35 — [A-04d] Bootstrap d'ARC : l'écart de fBS est chiffré (loi de Wilson et profil de courant par défaut ×1,172, β plus haut ×1,037)
+- Tenté : calcul à la main avec les fonctions statiques de PROCESS v3.4.2 (`pistes/tokamak/calculs/a04d_bootstrap/wilson.py`, sortie `wilson.txt`) aux 19 points de 049, au point publié, et sensibilité aux indices de profil. Aucune simulation.
+- Résultat (chiffres, liens vers fichiers) : Wilson à la main = fBS déduit de Pinj (049) à +0,95/+1,14 %. Au β thermique publié (βN 2,59) : fBS 0,7386 (+17,2 % sur 0,63). À 525 MW (`a_h2_10`) : 0,7660 = 0,63 × 1,172 × 1,037 (βp thermique 1,8242 contre 1,7588). Sensibilité : alphaj 1,0 → 2,0 : −9,4 % ; alphaj 2,79 redonne 0,63. README complété (reprise 2).
+- Conclusion : (provisoire) le bootstrap trop fort d'ARC vient surtout du profil de courant par défaut de la base (alphaj 1,0, non publié) dans la loi de Wilson, et pour 3,7 % du β thermique plus haut à 525 MW. Rien de surprenant (choix de modèle de la base) : pas de PR. La méthode du fBS publié n'est pas relue [à vérifier].
+- Statut de l'unité : A-04d VALIDE (calcul reproductible, provisoire). Nouvelle unité A-04e (recalage avec bootstrap calé). `composants.json` (plasma) mis à jour. CIMETIÈRE : rien de nouveau.
+- Suite proposée : analyser 051 (A-05a6) ; A-04e ; A-05i10.
