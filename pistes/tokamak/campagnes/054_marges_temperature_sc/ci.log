@@ -1,0 +1,28 @@
+25 configurations, 4 en parallèle (~90 s chacune sur 1 cœur pour le grand tokamak de référence)
+  q25: ok, faisable=True, 78.0 s, saturées=12
+  ctl: ok, faisable=True, 78.2 s, saturées=11
+  t150: ok, faisable=True, 166.9 s, saturées=11
+  cs_135: ok, faisable=True, 86.8 s, saturées=11
+  qb_135: ok, faisable=True, 28.2 s, saturées=12
+  tb_135: ok, faisable=True, 144.8 s, saturées=11
+  qb_075_dir: ok, faisable=True, 47.4 s, saturées=12
+  mb_075_dir: ok, faisable=True, 125.7 s, saturées=11
+  mb_135: ok, faisable=True, 244.1 s, saturées=11
+  tf_135: ok, faisable=True, 697.7 s, saturées=11
+  tf_120: ok, faisable=True, 78.0 s, saturées=11
+  qb_120: ok, faisable=True, 47.4 s, saturées=12
+  tb_120: ok, faisable=True, 172.2 s, saturées=11
+  mb_120: ok, faisable=True, 178.4 s, saturées=11
+  cs_120: ok, faisable=True, 220.8 s, saturées=11
+  tf_105: ok, faisable=True, 147.5 s, saturées=11
+  tb_105: ok, faisable=True, 159.3 s, saturées=11
+  qb_105: ok, faisable=True, 21.0 s, saturées=12
+  cs_105: ok, faisable=True, 210.9 s, saturées=11
+  mb_105: ok, faisable=True, 694.9 s, saturées=11
+  tf_075: ok, faisable=True, 92.4 s, saturées=11
+  mb_075: ok, faisable=True, 125.3 s, saturées=11
+  qb_075: ok, faisable=True, 48.2 s, saturées=12
+  cs_075: ok, faisable=True, 200.1 s, saturées=11
+  tb_075: ok, faisable=True, 224.2 s, saturées=11
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/054_marges_temperature_sc/resultats.csv
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/054_marges_temperature_sc/verrous.md
