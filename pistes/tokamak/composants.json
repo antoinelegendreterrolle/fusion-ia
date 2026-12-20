@@ -120,6 +120,10 @@
     {
      "texte": "Limites de la bobine relâchées une à une : le boîtier est le levier le plus fort (+10 % : R0 −0,54 %, coût −1,79 %) avant que l'acier du conduit ne prenne le relais ; le courant critique est un faux levier (la marge en température prend le relais) ; les quatre à +30 % ne rendent que R0 −1,11 % et coût −3,17 % (provisoire).",
      "source": "A-05a6, campagne 051 (analyse.md)"
+    },
+    {
+     "texte": "Solénoïde central et q95 relâchés depuis la bobine TF relâchée : le champ crête ne monte pas vers 14 T (au plus 12,0 T) et baisse même quand q95 baisse ; R0 −6,8 % au mieux (Tresca du solénoïde ×1,5 et q95 2,5), mais sur une branche à 200 MW d'injection, coût +2,6 % (provisoire).",
+     "source": "A-05a7, campagne 053 (analyse.md)"
     }
    ],
    "verrous": [
@@ -128,8 +132,8 @@
      "source": "A-05a2, A-04"
     },
     {
-     "texte": "Le champ crête Nb3Sn reste à 11,3 T même en relâchant de 30 % les quatre limites de la bobine : la taille est fixée par le plasma (H, q95, densité, divertor) et le solénoïde central. Faut-il relâcher le solénoïde et q95 pour que le champ monte ?",
-     "source": "A-05a7, campagne 051 (analyse.md)"
+     "texte": "Reste à tester les marges en température des supraconducteurs (TF et solénoïde, 1,5 K, saturées partout) : la base les fixe ensemble par `tmargmin`, ce qui a rendu inopérante la chaîne « marge du solénoïde » de 053. Si le champ crête reste sous 12 T, la ligne « champ TF » sera close pour le Nb3Sn.",
+     "source": "A-05a8, campagne 053 (analyse.md)"
     },
     {
      "texte": "Protection au quench (100 s, 10 kV de décharge) : coin infranchissable sous H 0,42.",
@@ -144,7 +148,8 @@
     "A-05a6",
     "A-05a7",
     "A-05i5",
-    "A-05i6"
+    "A-05i6",
+    "A-05a8"
    ]
   },
   {
@@ -159,19 +164,29 @@
     {
      "texte": "Prix de cette borne aux autres points : −0,16 % au plus.",
      "source": "A-05i5, campagne 041"
+    },
+    {
+     "texte": "Relâcher la limite de Tresca du solénoïde (×1,1 à ×1,5) rend R0 −0,90 % à −2,47 % (coût −1,05 % à ×1,5) ; la limite reste active à chaque pas : le solénoïde s'épaissit (0,51 → 0,61 m) avec moins d'acier (provisoire).",
+     "source": "A-05a7, campagne 053 (analyse.md)"
     }
    ],
    "verrous": [
     {
      "texte": "Même coin de quench que les bobines TF sous H 0,42 (épaisseur à 0,2025 m, près de sa borne).",
      "source": "A-05i6"
+    },
+    {
+     "texte": "Effet de la marge en température du solénoïde (1,5 K) non encore mesuré : la valeur saisie dans 053 était écrasée par `tmargmin` de la base.",
+     "source": "A-05a8, campagne 053 (analyse.md)"
     }
    ],
    "unites": [
     "A-05i3",
     "A-05i4",
     "A-05i5",
-    "A-05i6"
+    "A-05i6",
+    "A-05a7",
+    "A-05a8"
    ]
   },
   {

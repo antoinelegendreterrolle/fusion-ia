@@ -636,3 +636,10 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : aucune conclusion (test de forme seulement).
 - Statut de l'unité : A-05a7 ATTENTE CALCUL (campagne 053).
 - Suite proposée : analyser 053 (B_pk, R0, coût, relais ; la marge du CS seule bouge-t-elle plus loin dans la chaîne ?).
+
+## 2026-12-20 04:40 — [A-05a7] Campagne 053 analysée : le champ crête Nb3Sn ne monte pas vers 14 T ; la marge du CS n'a pas été testée
+- Tenté : `campagnes_a_analyser.sh` → 053 à analyser. Analyse des 24 configurations calculées par GitHub Actions ; script `verif_053.py` (sortie `verif_053.txt`). Lecture de PROCESS v3.4.2 (`ext/PROCESS` cloné, rien installé) pour expliquer la chaîne `c60_*` immobile.
+- Résultat (chiffres, liens vers fichiers) : 24/24 faisables ; `ctl` = 051/tout_130 à −0,00046 % ; `csq2_5_dir` = `csq2_5` à +0,0213 %. B_pk max 11,995 T (`csq2_7`), marge du plafond 20 T ≥ 0,400. Tresca ×1,5 : R0 −2,472 %, coût −1,049 %, B_pk 11,738 T. q95 2,5 : −4,620 % seul, −6,756 % avec Tresca (`csq2_5` 7,6106 m), sur la branche Pinj 200 MW (Ip 20,3 MA, coût +2,6 %) ; sur la branche de départ, baisser q95 fait baisser B_pk (`q2_7` 10,385 T). `c60_*` = `ctl` à 1e-6 % : `tmargmin = 1.5` de la base écrase `temp_cs_superconductor_margin_min` (`core/init.py`). `pistes/tokamak/campagnes/053_cs_q95_depuis_tout130/analyse.md`.
+- Conclusion : (provisoire) le plateau de champ ~11-12 T tient aussi avec le solénoïde et q95 relâchés ; les gains de R0 viennent du plasma et de la Tresca du CS. Les marges en température (TF et CS) n'ont jamais été relâchées. Pas de surprise physique : pas de PR. CIMETIÈRE : saisie de la marge du CS écrasée par `tmargmin`.
+- Statut de l'unité : A-05a7 VALIDE (provisoire). Nouvelle unité A-05a8. `composants.json` (TF, CS) mis à jour.
+- Suite proposée : A-05a8 (marges en température saisies avec `tmargmin = 0`) ; A-04f ; A-05i10.
