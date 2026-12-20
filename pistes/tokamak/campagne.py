@@ -94,6 +94,9 @@ GRANDEURS = {
     "dr_tf_wp_with_insulation": "dr_tf_wp_m",
     "c_tf_turn": "c_tf_turn_A",
     "dx_tf_turn_steel": "dx_tf_turn_steel_m",
+    # ajoutées le 2026-12-20 (A-04e, bootstrap d'ARC) ; noms lus dans le MFILE v3.4.2
+    "f_c_plasma_bootstrap": "fBS",
+    "alphaj": "alphaj",
 }
 
 LIGNE_MFILE = re.compile(r"^(?P<desc>.*?)\s+\((?P<var>[^)]+?)\)_*\s+(?P<val>\S+)")
