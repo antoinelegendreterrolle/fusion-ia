@@ -643,3 +643,10 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : (provisoire) le plateau de champ ~11-12 T tient aussi avec le solénoïde et q95 relâchés ; les gains de R0 viennent du plasma et de la Tresca du CS. Les marges en température (TF et CS) n'ont jamais été relâchées. Pas de surprise physique : pas de PR. CIMETIÈRE : saisie de la marge du CS écrasée par `tmargmin`.
 - Statut de l'unité : A-05a7 VALIDE (provisoire). Nouvelle unité A-05a8. `composants.json` (TF, CS) mis à jour.
 - Suite proposée : A-05a8 (marges en température saisies avec `tmargmin = 0`) ; A-04f ; A-05i10.
+
+## 2026-12-20 05:10 — [A-05a8] Campagne 054 : marges en température des supraconducteurs saisies séparément
+- Tenté : unité créée par l'analyse de 053 et prise dans la même exécution (A-05a7 terminée). Lecture de PROCESS v3.4.2 : c36 (`temp_tf_superconductor_margin_min`) et c60 (`temp_cs_superconductor_margin_min`) ; `tmargmin` > 1e-4 les écrase (`core/init.py`) ; disponibilité fixe (`i_plant_availability` 0), donc les marges ne jouent que par c36/c60. Campagne 054 (`pistes/tokamak/campagnes/054_marges_temperature_sc/`, `generer.py`, 25 configurations) avec `tmargmin = 0`. PROCESS installé (`scripts/setup.sh process`, OK) ; test local de 4 configurations.
+- Résultat (chiffres, liens vers fichiers) : `test_local.md` : 4/4 faisables ; `ctl` 8,162016 m (053 : 8,162017), `t150` 7,960095 m (053/cs_150 : 7,960237, −0,0018 %) ; `cs_135` R0 8,154780 m (−0,089 %), B_pk 11,348 T ; `tf_135` −0,006 % (422 s).
+- Conclusion : aucune conclusion (test de forme) ; le basculement `tmargmin` est neutre et rend la marge du CS effective.
+- Statut de l'unité : A-05a8 ATTENTE CALCUL (campagne 054).
+- Suite proposée : analyser 054 (B_pk dépasse-t-il 12 T ? sinon clore la ligne « champ TF » Nb3Sn) ; A-04f ; A-05i10.
