@@ -1,0 +1,447 @@
+{
+ "base": "references/large_tokamak_rr10_IN.DAT",
+ "description": "A-05a7 (Nb3Sn, base rr 1,0, depuis 051/tout_130 : les quatre limites de bobine TF a +30 %, R0 8,1621 m, B_pk 11,335 T, plafond 20 T). En 051, deux contraintes du solenoide central sont saturees partout : c72 Tresca (stress_cs_steel_max 750 MPa) et c60 marge en temperature du CS (1,5 K) ; q95 est sur sa borne 3,0. Question : en relachant le CS (Tresca x1,1-1,5 ; marge 1,35-0,75 K), puis q95 min 3,0 -> 2,5, le champ crete TF monte-t-il vers 14 T, et combien de R0 cela rend-il ? Si non, la ligne << champ TF >> est close pour le Nb3Sn sur cette base. Chaines de continuation ; q95 seul et q95 avec CS relache ; depart parallele csq2_5_dir. Controle : ctl = 051/tout_130. Reponse provisoire.",
+ "configs": [
+  {
+   "nom": "ctl",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "sig_tf_case_max": 975000000.0,
+    "f_j_tf_wp_critical_max": 0.9099999999999999,
+    "v_tf_coil_dump_quench_max_kv": 13.0,
+    "temp_tf_conductor_quench_max": 195.0,
+    "b_plasma_toroidal_on_axis": 4.92229966992192,
+    "rmajor": 8.162053857298218,
+    "temp_plasma_electron_vol_avg_kev": 13.780036185960833,
+    "beta_total_vol_avg": 0.039480139013974756,
+    "nd_plasma_electrons_vol_avg": 7.665479264552326e+19,
+    "hfact": 1.1999999999864033,
+    "dr_cs": 0.5078487733078382,
+    "q95": 3.0000000001027614,
+    "dr_bore": 2.4816832262654582,
+    "f_c_plasma_non_inductive": 0.328010678289357,
+    "t_tf_superconductor_quench": 7.43412662099676,
+    "dr_tf_nose_case": 0.24990970444350977,
+    "dx_tf_turn_steel": 0.004412976679785949,
+    "f_a_tf_turn_cable_copper": 0.8405127564260264,
+    "c_tf_turn": 136055.8235956257,
+    "f_nd_alpha_thermal_electron": 0.075921198345965,
+    "f_a_cs_turn_steel": 0.7739472680146731,
+    "f_nd_impurity_electrons(13)": 0.0006491151726032829,
+    "dr_tf_wp_with_insulation": 0.2854221351480101
+   }
+  },
+  {
+   "nom": "c72_110",
+   "depart_de": "ctl",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "sig_tf_case_max": 975000000.0,
+    "f_j_tf_wp_critical_max": 0.9099999999999999,
+    "v_tf_coil_dump_quench_max_kv": 13.0,
+    "temp_tf_conductor_quench_max": 195.0,
+    "stress_cs_steel_max": 825000000.0000001
+   }
+  },
+  {
+   "nom": "c72_120",
+   "depart_de": "c72_110",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "sig_tf_case_max": 975000000.0,
+    "f_j_tf_wp_critical_max": 0.9099999999999999,
+    "v_tf_coil_dump_quench_max_kv": 13.0,
+    "temp_tf_conductor_quench_max": 195.0,
+    "stress_cs_steel_max": 900000000.0
+   }
+  },
+  {
+   "nom": "c72_130",
+   "depart_de": "c72_120",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "sig_tf_case_max": 975000000.0,
+    "f_j_tf_wp_critical_max": 0.9099999999999999,
+    "v_tf_coil_dump_quench_max_kv": 13.0,
+    "temp_tf_conductor_quench_max": 195.0,
+    "stress_cs_steel_max": 975000000.0
+   }
+  },
+  {
+   "nom": "c72_150",
+   "depart_de": "c72_130",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "sig_tf_case_max": 975000000.0,
+    "f_j_tf_wp_critical_max": 0.9099999999999999,
+    "v_tf_coil_dump_quench_max_kv": 13.0,
+    "temp_tf_conductor_quench_max": 195.0,
+    "stress_cs_steel_max": 1125000000.0
+   }
+  },
+  {
+   "nom": "c60_110",
+   "depart_de": "ctl",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "sig_tf_case_max": 975000000.0,
+    "f_j_tf_wp_critical_max": 0.9099999999999999,
+    "v_tf_coil_dump_quench_max_kv": 13.0,
+    "temp_tf_conductor_quench_max": 195.0,
+    "temp_cs_superconductor_margin_min": 1.35
+   }
+  },
+  {
+   "nom": "c60_120",
+   "depart_de": "c60_110",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "sig_tf_case_max": 975000000.0,
+    "f_j_tf_wp_critical_max": 0.9099999999999999,
+    "v_tf_coil_dump_quench_max_kv": 13.0,
+    "temp_tf_conductor_quench_max": 195.0,
+    "temp_cs_superconductor_margin_min": 1.2
+   }
+  },
+  {
+   "nom": "c60_130",
+   "depart_de": "c60_120",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "sig_tf_case_max": 975000000.0,
+    "f_j_tf_wp_critical_max": 0.9099999999999999,
+    "v_tf_coil_dump_quench_max_kv": 13.0,
+    "temp_tf_conductor_quench_max": 195.0,
+    "temp_cs_superconductor_margin_min": 1.05
+   }
+  },
+  {
+   "nom": "c60_150",
+   "depart_de": "c60_130",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "sig_tf_case_max": 975000000.0,
+    "f_j_tf_wp_critical_max": 0.9099999999999999,
+    "v_tf_coil_dump_quench_max_kv": 13.0,
+    "temp_tf_conductor_quench_max": 195.0,
+    "temp_cs_superconductor_margin_min": 0.75
+   }
+  },
+  {
+   "nom": "cs_110",
+   "depart_de": "ctl",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "sig_tf_case_max": 975000000.0,
+    "f_j_tf_wp_critical_max": 0.9099999999999999,
+    "v_tf_coil_dump_quench_max_kv": 13.0,
+    "temp_tf_conductor_quench_max": 195.0,
+    "stress_cs_steel_max": 825000000.0000001,
+    "temp_cs_superconductor_margin_min": 1.35
+   }
+  },
+  {
+   "nom": "cs_120",
+   "depart_de": "cs_110",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "sig_tf_case_max": 975000000.0,
+    "f_j_tf_wp_critical_max": 0.9099999999999999,
+    "v_tf_coil_dump_quench_max_kv": 13.0,
+    "temp_tf_conductor_quench_max": 195.0,
+    "stress_cs_steel_max": 900000000.0,
+    "temp_cs_superconductor_margin_min": 1.2
+   }
+  },
+  {
+   "nom": "cs_130",
+   "depart_de": "cs_120",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "sig_tf_case_max": 975000000.0,
+    "f_j_tf_wp_critical_max": 0.9099999999999999,
+    "v_tf_coil_dump_quench_max_kv": 13.0,
+    "temp_tf_conductor_quench_max": 195.0,
+    "stress_cs_steel_max": 975000000.0,
+    "temp_cs_superconductor_margin_min": 1.05
+   }
+  },
+  {
+   "nom": "cs_150",
+   "depart_de": "cs_130",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "sig_tf_case_max": 975000000.0,
+    "f_j_tf_wp_critical_max": 0.9099999999999999,
+    "v_tf_coil_dump_quench_max_kv": 13.0,
+    "temp_tf_conductor_quench_max": 195.0,
+    "stress_cs_steel_max": 1125000000.0,
+    "temp_cs_superconductor_margin_min": 0.75
+   }
+  },
+  {
+   "nom": "q2_9",
+   "depart_de": "ctl",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "sig_tf_case_max": 975000000.0,
+    "f_j_tf_wp_critical_max": 0.9099999999999999,
+    "v_tf_coil_dump_quench_max_kv": 13.0,
+    "temp_tf_conductor_quench_max": 195.0,
+    "boundl(18)": 2.9
+   }
+  },
+  {
+   "nom": "q2_8",
+   "depart_de": "q2_9",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "sig_tf_case_max": 975000000.0,
+    "f_j_tf_wp_critical_max": 0.9099999999999999,
+    "v_tf_coil_dump_quench_max_kv": 13.0,
+    "temp_tf_conductor_quench_max": 195.0,
+    "boundl(18)": 2.8
+   }
+  },
+  {
+   "nom": "q2_7",
+   "depart_de": "q2_8",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "sig_tf_case_max": 975000000.0,
+    "f_j_tf_wp_critical_max": 0.9099999999999999,
+    "v_tf_coil_dump_quench_max_kv": 13.0,
+    "temp_tf_conductor_quench_max": 195.0,
+    "boundl(18)": 2.7
+   }
+  },
+  {
+   "nom": "q2_6",
+   "depart_de": "q2_7",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "sig_tf_case_max": 975000000.0,
+    "f_j_tf_wp_critical_max": 0.9099999999999999,
+    "v_tf_coil_dump_quench_max_kv": 13.0,
+    "temp_tf_conductor_quench_max": 195.0,
+    "boundl(18)": 2.6
+   }
+  },
+  {
+   "nom": "q2_5",
+   "depart_de": "q2_6",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "sig_tf_case_max": 975000000.0,
+    "f_j_tf_wp_critical_max": 0.9099999999999999,
+    "v_tf_coil_dump_quench_max_kv": 13.0,
+    "temp_tf_conductor_quench_max": 195.0,
+    "boundl(18)": 2.5
+   }
+  },
+  {
+   "nom": "csq2_9",
+   "depart_de": "cs_150",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "sig_tf_case_max": 975000000.0,
+    "f_j_tf_wp_critical_max": 0.9099999999999999,
+    "v_tf_coil_dump_quench_max_kv": 13.0,
+    "temp_tf_conductor_quench_max": 195.0,
+    "stress_cs_steel_max": 1125000000.0,
+    "temp_cs_superconductor_margin_min": 0.75,
+    "boundl(18)": 2.9
+   }
+  },
+  {
+   "nom": "csq2_8",
+   "depart_de": "csq2_9",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "sig_tf_case_max": 975000000.0,
+    "f_j_tf_wp_critical_max": 0.9099999999999999,
+    "v_tf_coil_dump_quench_max_kv": 13.0,
+    "temp_tf_conductor_quench_max": 195.0,
+    "stress_cs_steel_max": 1125000000.0,
+    "temp_cs_superconductor_margin_min": 0.75,
+    "boundl(18)": 2.8
+   }
+  },
+  {
+   "nom": "csq2_7",
+   "depart_de": "csq2_8",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "sig_tf_case_max": 975000000.0,
+    "f_j_tf_wp_critical_max": 0.9099999999999999,
+    "v_tf_coil_dump_quench_max_kv": 13.0,
+    "temp_tf_conductor_quench_max": 195.0,
+    "stress_cs_steel_max": 1125000000.0,
+    "temp_cs_superconductor_margin_min": 0.75,
+    "boundl(18)": 2.7
+   }
+  },
+  {
+   "nom": "csq2_6",
+   "depart_de": "csq2_7",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "sig_tf_case_max": 975000000.0,
+    "f_j_tf_wp_critical_max": 0.9099999999999999,
+    "v_tf_coil_dump_quench_max_kv": 13.0,
+    "temp_tf_conductor_quench_max": 195.0,
+    "stress_cs_steel_max": 1125000000.0,
+    "temp_cs_superconductor_margin_min": 0.75,
+    "boundl(18)": 2.6
+   }
+  },
+  {
+   "nom": "csq2_5",
+   "depart_de": "csq2_6",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "sig_tf_case_max": 975000000.0,
+    "f_j_tf_wp_critical_max": 0.9099999999999999,
+    "v_tf_coil_dump_quench_max_kv": 13.0,
+    "temp_tf_conductor_quench_max": 195.0,
+    "stress_cs_steel_max": 1125000000.0,
+    "temp_cs_superconductor_margin_min": 0.75,
+    "boundl(18)": 2.5
+   }
+  },
+  {
+   "nom": "csq2_5_dir",
+   "depart_de": "ctl",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "sig_tf_case_max": 975000000.0,
+    "f_j_tf_wp_critical_max": 0.9099999999999999,
+    "v_tf_coil_dump_quench_max_kv": 13.0,
+    "temp_tf_conductor_quench_max": 195.0,
+    "stress_cs_steel_max": 1125000000.0,
+    "temp_cs_superconductor_margin_min": 0.75,
+    "boundl(18)": 2.5
+   }
+  }
+ ]
+}
