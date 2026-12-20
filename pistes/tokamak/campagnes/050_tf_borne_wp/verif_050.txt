@@ -1,0 +1,36 @@
+faisables : 25 / 25
+ref R0 8.347284 m ; écart vs A-05h (8,34772) -0.0052 %
+config | R0 | dR0 vs r20 % | B0 | B_pk | B_pk_sym | marge c25 | dr_tf_wp | c_tf_turn kA | acier mm | coût | dcoût vs r20 % | bornes
+ref | 8.3473 | +0.04 | 4.812 | 11.058 | 10.694 | 0.2102 | 0.4824 | 90.0 | 8.00 | 535.45 | +0.11 | hfact (max) | q95 (min) | dx_tf_turn_steel (min) | c_tf_turn (max)
+r14 | 8.3437 | +0.00 | 4.814 | 11.037 | 10.675 | 0.2116 | 0.4811 | 90.0 | 8.00 | 534.87 | +0.00 | hfact (max) | q95 (min) | dx_tf_turn_steel (min) | c_tf_turn (max)
+r15 | 8.3437 | +0.00 | 4.814 | 11.037 | 10.675 | 0.2642 | 0.4811 | 90.0 | 8.00 | 534.87 | +0.00 | hfact (max) | q95 (min) | dx_tf_turn_steel (min) | c_tf_turn (max)
+r20 | 8.3437 | +0.00 | 4.814 | 11.037 | 10.675 | 0.4481 | 0.4811 | 90.0 | 8.00 | 534.87 | +0.00 | hfact (max) | q95 (min) | dx_tf_turn_steel (min) | c_tf_turn (max)
+e6 | 8.3130 | -0.37 | 4.826 | 11.069 | 10.721 | 0.4466 | 0.4203 | 90.0 | 6.00 | 534.78 | -0.02 | hfact (max) | q95 (min) | dx_tf_turn_steel (min) | c_tf_turn (max)
+e4 | 8.3028 | -0.49 | 4.830 | 11.077 | 10.736 | 0.4462 | 0.4000 | 90.0 | 5.28 | 534.78 | -0.02 | hfact (max) | q95 (min) | c_tf_turn (max) | dr_tf_wp_with_insulation (min)
+i120 | 8.3075 | -0.43 | 4.852 | 11.131 | 10.782 | 0.4435 | 0.4168 | 120.0 | 8.00 | 535.86 | +0.19 | hfact (max) | q95 (min) | dx_tf_turn_steel (min) | c_tf_turn (max)
+i150 | 8.2999 | -0.53 | 4.864 | 11.156 | 10.812 | 0.4422 | 0.4000 | 131.2 | 8.00 | 536.76 | +0.35 | hfact (max) | q95 (min) | dx_tf_turn_steel (min) | dr_tf_wp_with_insulation (min)
+i200 | 8.2998 | -0.53 | 4.864 | 11.156 | 10.812 | 0.4422 | 0.4000 | 131.2 | 8.00 | 536.75 | +0.35 | hfact (max) | q95 (min) | dx_tf_turn_steel (min) | dr_tf_wp_with_insulation (min)
+ie_6 | 8.2993 | -0.53 | 4.855 | 11.136 | 10.793 | 0.4432 | 0.4000 | 120.0 | 7.32 | 535.91 | +0.19 | hfact (max) | q95 (min) | c_tf_turn (max) | dr_tf_wp_with_insulation (min)
+ie_4 | 8.2993 | -0.53 | 4.855 | 11.136 | 10.793 | 0.4432 | 0.4000 | 120.0 | 7.32 | 535.90 | +0.19 | hfact (max) | q95 (min) | c_tf_turn (max) | dr_tf_wp_with_insulation (min)
+w35 | 8.3437 | +0.00 | 4.814 | 11.037 | 10.675 | 0.4481 | 0.4811 | 90.0 | 8.00 | 534.87 | +0.00 | hfact (max) | q95 (min) | dx_tf_turn_steel (min) | c_tf_turn (max)
+w30 | 8.3437 | +0.00 | 4.814 | 11.037 | 10.675 | 0.4481 | 0.4811 | 90.0 | 8.00 | 534.87 | -0.00 | hfact (max) | q95 (min) | dx_tf_turn_steel (min) | c_tf_turn (max)
+iw35 | 8.2854 | -0.70 | 4.908 | 11.246 | 10.919 | 0.4377 | 0.3500 | 179.7 | 8.00 | 542.23 | +1.38 | hfact (max) | q95 (min) | dx_tf_turn_steel (min) | dr_tf_wp_with_insulation (min)
+iw30 | 8.2846 | -0.71 | 4.924 | 11.276 | 10.956 | 0.4362 | 0.3359 | 200.0 | 8.00 | 544.94 | +1.88 | hfact (max) | q95 (min) | dx_tf_turn_steel (min) | c_tf_turn (max)
+iew35 | 8.2752 | -0.82 | 4.865 | 11.155 | 10.830 | 0.4423 | 0.3500 | 120.0 | 5.16 | 536.14 | +0.24 | hfact (max) | q95 (min) | c_tf_turn (max) | dr_tf_wp_with_insulation (min)
+iew30 | 8.2633 | -0.96 | 4.870 | 11.161 | 10.847 | 0.4419 | 0.3254 | 120.0 | 4.00 | 536.33 | +0.27 | hfact (max) | q95 (min) | dx_tf_turn_steel (min) | c_tf_turn (max)
+t35 | 8.2752 | -0.82 | 4.865 | 11.156 | 10.831 | 0.4422 | 0.3500 | 120.7 | 5.20 | 536.19 | +0.25 | hfact (max) | q95 (min) | dr_tf_wp_with_insulation (min)
+t30 | 8.2551 | -1.06 | 4.897 | 11.216 | 10.913 | 0.4392 | 0.3000 | 150.1 | 4.00 | 539.31 | +0.83 | hfact (max) | q95 (min) | dx_tf_turn_steel (min) | dr_tf_wp_with_insulation (min)
+t30_dir | 8.2554 | -1.06 | 4.897 | 11.219 | 10.915 | 0.4391 | 0.3000 | 150.3 | 4.00 | 539.37 | +0.84 | hfact (max) | q95 (min) | dx_tf_turn_steel (min) | dr_tf_wp_with_insulation (min)
+t25 | 8.2540 | -1.08 | 4.918 | 11.256 | 10.960 | 0.4372 | 0.2845 | 176.5 | 4.00 | 542.53 | +1.43 | hfact (max) | q95 (min) | dx_tf_turn_steel (min)
+t20 | 8.2540 | -1.08 | 4.918 | 11.256 | 10.960 | 0.4372 | 0.2845 | 176.5 | 4.00 | 542.53 | +1.43 | hfact (max) | q95 (min) | dx_tf_turn_steel (min)
+t30_p14 | 8.2550 | -1.06 | 4.897 | 11.215 | 10.912 | 0.1989 | 0.3000 | 150.1 | 4.00 | 539.29 | +0.83 | hfact (max) | q95 (min) | dx_tf_turn_steel (min) | dr_tf_wp_with_insulation (min)
+t30_p16 | 8.2550 | -1.06 | 4.897 | 11.215 | 10.912 | 0.2990 | 0.3000 | 150.1 | 4.00 | 539.29 | +0.83 | hfact (max) | q95 (min) | dx_tf_turn_steel (min) | dr_tf_wp_with_insulation (min)
+t20_p14 | 8.2540 | -1.08 | 4.918 | 11.256 | 10.960 | 0.1960 | 0.2845 | 176.5 | 4.00 | 542.53 | +1.43 | hfact (max) | q95 (min) | dx_tf_turn_steel (min)
+mêmes contraintes actives partout : True
+t20_p14 vs t20 : dR0 1.38e-07 %
+t30_p16 vs t30_p14 : dR0 -3.39e-10 %
+t30_dir vs t30 : dR0 +0.0032 %
+t20 vs r20 : dB_pk +1.98 %, dB0 +2.17 %, dPfus +3.09 %
+contrôle B_pk = 20*(1-marge25) pour t20 : 11.255908703969444
+r20 marges > 1e-3 : [('ineq_con027', 0.0511), ('ineq_con032', 0.1339), ('ineq_con036', 0.2021), ('ineq_con026', 0.2585), ('ineq_con081', 0.3013), ('ineq_con024', 0.3273), ('ineq_con025', 0.4481), ('ineq_con009', 0.4584), ('ineq_con008', 0.5328), ('ineq_con065', 0.6103), ('ineq_con030', 0.6246), ('ineq_con015', 0.7662)]
+t20 marges > 1e-3 : [('ineq_con027', 0.0474), ('ineq_con032', 0.0678), ('ineq_con036', 0.1072), ('ineq_con026', 0.2597), ('ineq_con081', 0.3013), ('ineq_con024', 0.3296), ('ineq_con065', 0.4101), ('ineq_con025', 0.4372), ('ineq_con009', 0.4417), ('ineq_con008', 0.5079), ('ineq_con030', 0.6245), ('ineq_con015', 0.6813)]

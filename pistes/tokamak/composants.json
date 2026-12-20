@@ -1,6 +1,6 @@
 {
  "_lisez_moi": "Texte de la vue 3D du tableau de bord (unité S-02). Tenu par l'agent : quand une unité change un acquis ou un verrou d'un composant, mettre à jour ce fichier dans la même exécution. Les statuts des unités et la couleur des composants sont calculés depuis DESK.md par scripts/tableau_de_bord.py : ne pas les écrire ici. Chaque acquis ou verrou porte sa source (unité, campagne ou fichier).",
- "mis_a_jour": "2026-12-19",
+ "mis_a_jour": "2026-12-20",
  "chiffres_cles": [
   {
    "valeur": "3 / 3",
@@ -106,6 +106,10 @@
     {
      "texte": "Sur la base à rayonnement 1,0, 11,06 T de champ crête suffisent sur la branche à 75 MW d'injection.",
      "source": "A-05i, campagne 037"
+    },
+    {
+     "texte": "Plateau confirmé sur la base à rayonnement 1,0 : en libérant courant, acier et épaisseur du bobinage, le champ crête passe de 11,04 à 11,26 T et R0 ne baisse que de 1,08 % (coût +1,43 %) ; le plafond de 14 T n'est jamais atteint (provisoire).",
+     "source": "A-05a5, campagne 050 (analyse.md)"
     }
    ],
    "verrous": [
@@ -114,8 +118,8 @@
      "source": "A-05a2, A-04"
     },
     {
-     "texte": "Le plateau tient-il en libérant l'épaisseur du bobinage ? Campagne 050 revenue, pas encore analysée.",
-     "source": "A-05a5"
+     "texte": "Une fois les bornes levées, quatre limites de la bobine saturent ensemble (courant critique, tension de décharge, point chaud, contrainte du boîtier) : laquelle commande ?",
+     "source": "A-05a6, campagne 050"
     },
     {
      "texte": "Protection au quench (100 s, 10 kV de décharge) : coin infranchissable sous H 0,42.",
@@ -127,6 +131,7 @@
     "A-05a2",
     "A-05a4",
     "A-05a5",
+    "A-05a6",
     "A-05i5",
     "A-05i6"
    ]

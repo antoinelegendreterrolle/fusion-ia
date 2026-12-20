@@ -594,3 +594,10 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : la vue suit le DESK à chaque génération du tableau de bord (push sur `main`, fin de calcul, chaque matin) ; ses textes suivent `composants.json`, tenu par l'agent (règle 13 complétée).
 - Statut de l'unité : S-02 A RELIRE (page publiée à relire par Antoine).
 - Suite proposée : relecture d'Antoine ; analyser 050 (A-05a5) puis mettre à jour le composant « bobines TF ».
+
+## 2026-12-20 00:45 — [A-05a5] Campagne 050 : le plateau de champ TF Nb3Sn tient (11,0-11,3 T), les limites de bobine arrêtent
+- Tenté : analyse de la campagne 050 (25 configurations calculées par GitHub Actions) ; script de vérification `verif_050.py` (sortie `verif_050.txt`).
+- Résultat (chiffres, liens vers fichiers) : 25/25 faisables ; `ref` 8,347284 m (−0,0052 % vs A-05h). B_pk 11,037 T à r20, au plus 11,276 T (iw30) ; marge de la contrainte 25 ≥ 0,196 même avec plafond 14 T (t20_p14 = t20 à 1,4e-7 % de R0). `dr_tf_wp_with_insulation` relâché seul : aucun effet (w30 = r20). Tout relâché (t20) : R0 8,2540 m (−1,08 %), coût +1,43 % ; t25 = t20, `dr_tf_wp` 0,2845 m et `c_tf_turn` 176,5 kA libres, restent l'acier 4 mm et les 11 contraintes saturées (dont c31, c33, c34, c35). t30_dir retombe sur t30 à +0,0032 %. `pistes/tokamak/campagnes/050_tf_borne_wp/analyse.md`.
+- Conclusion : provisoire — le plateau de champ Nb3Sn est fixé par les limites d'ingénierie de la bobine, pas par les bornes ni par le plafond de champ. La valeur 12,2 T de 005 était sur l'ancienne base. Pas de surprise (cohérent avec 010) : pas de PR.
+- Statut de l'unité : A-05a5 VALIDE (provisoire). `composants.json` (bobines TF) mis à jour.
+- Suite proposée : A-05a6 (nouvelle) — relâcher une à une les limites c31/c33/c34/c35 depuis t20.
