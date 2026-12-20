@@ -1,0 +1,396 @@
+{
+ "base": "references/large_tokamak_rr10_IN.DAT",
+ "description": "A-05a6 (Nb3Sn, base rr 1,0, R0 libre 5-12 m, bornes de t20 de 050 : 200 kA, acier 4 mm, wp 0,20 m, plafond 20 T). Au bout de 050, quatre contraintes TF sont saturées : c31 contrainte du boîtier (sig_tf_case_max 750 MPa), c33 courant critique (f_j_tf_wp_critical_max 0,7), c34 tension de décharge (v_tf_coil_dump_quench_max_kv 10 kV), c35 point chaud (temp_tf_conductor_quench_max 150 K). Laquelle commande le plateau de champ crête (B_pk 11,26 T) et R0 ? Chaque limite relâchée seule de +5/10/20/30 % (chaînes de continuation), puis c34+c35 ensemble (couplées par le temps de décharge), puis les quatre. Lire B_pk_T, R0, coût, et la contrainte qui prend le relais. Contrôle `t20` = 050/t20 (R0 8,25396 m). `tout_130_dir` = départ parallèle ; `tout_130_p14` = plafond 14 T remis. Réponse provisoire.",
+ "configs": [
+  {
+   "nom": "t20",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "b_plasma_toroidal_on_axis": 4.918028643382974,
+    "rmajor": 8.25395880390212,
+    "temp_plasma_electron_vol_avg_kev": 13.90892165428999,
+    "beta_total_vol_avg": 0.03943866210626173,
+    "nd_plasma_electrons_vol_avg": 7.573549635414085e+19,
+    "hfact": 1.1999999999458248,
+    "dr_cs": 0.5072539910639009,
+    "q95": 3.0000000006769176,
+    "dr_bore": 2.4857812791312366,
+    "f_c_plasma_non_inductive": 0.32778589055107105,
+    "t_tf_superconductor_quench": 7.6966435972632175,
+    "dr_tf_nose_case": 0.3076921189026555,
+    "dx_tf_turn_steel": 0.004000000302062668,
+    "f_a_tf_turn_cable_copper": 0.8563315198232935,
+    "c_tf_turn": 176471.28301051928,
+    "f_nd_alpha_thermal_electron": 0.07698178661385158,
+    "f_a_cs_turn_steel": 0.7745716459733228,
+    "f_nd_impurity_electrons(13)": 0.0006523066368507639,
+    "dr_tf_wp_with_insulation": 0.28446690941851116
+   }
+  },
+  {
+   "nom": "c31_105",
+   "depart_de": "t20",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "sig_tf_case_max": 787500000.0
+   }
+  },
+  {
+   "nom": "c31_110",
+   "depart_de": "c31_105",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "sig_tf_case_max": 825000000.0000001
+   }
+  },
+  {
+   "nom": "c31_120",
+   "depart_de": "c31_110",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "sig_tf_case_max": 900000000.0
+   }
+  },
+  {
+   "nom": "c31_130",
+   "depart_de": "c31_120",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "sig_tf_case_max": 975000000.0
+   }
+  },
+  {
+   "nom": "c33_105",
+   "depart_de": "t20",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "f_j_tf_wp_critical_max": 0.735
+   }
+  },
+  {
+   "nom": "c33_110",
+   "depart_de": "c33_105",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "f_j_tf_wp_critical_max": 0.77
+   }
+  },
+  {
+   "nom": "c33_120",
+   "depart_de": "c33_110",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "f_j_tf_wp_critical_max": 0.84
+   }
+  },
+  {
+   "nom": "c33_130",
+   "depart_de": "c33_120",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "f_j_tf_wp_critical_max": 0.9099999999999999
+   }
+  },
+  {
+   "nom": "c34_105",
+   "depart_de": "t20",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "v_tf_coil_dump_quench_max_kv": 10.5
+   }
+  },
+  {
+   "nom": "c34_110",
+   "depart_de": "c34_105",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "v_tf_coil_dump_quench_max_kv": 11.0
+   }
+  },
+  {
+   "nom": "c34_120",
+   "depart_de": "c34_110",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "v_tf_coil_dump_quench_max_kv": 12.0
+   }
+  },
+  {
+   "nom": "c34_130",
+   "depart_de": "c34_120",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "v_tf_coil_dump_quench_max_kv": 13.0
+   }
+  },
+  {
+   "nom": "c35_105",
+   "depart_de": "t20",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "temp_tf_conductor_quench_max": 157.5
+   }
+  },
+  {
+   "nom": "c35_110",
+   "depart_de": "c35_105",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "temp_tf_conductor_quench_max": 165.0
+   }
+  },
+  {
+   "nom": "c35_120",
+   "depart_de": "c35_110",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "temp_tf_conductor_quench_max": 180.0
+   }
+  },
+  {
+   "nom": "c35_130",
+   "depart_de": "c35_120",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "temp_tf_conductor_quench_max": 195.0
+   }
+  },
+  {
+   "nom": "c3435_105",
+   "depart_de": "t20",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "v_tf_coil_dump_quench_max_kv": 10.5,
+    "temp_tf_conductor_quench_max": 157.5
+   }
+  },
+  {
+   "nom": "c3435_110",
+   "depart_de": "c3435_105",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "v_tf_coil_dump_quench_max_kv": 11.0,
+    "temp_tf_conductor_quench_max": 165.0
+   }
+  },
+  {
+   "nom": "c3435_120",
+   "depart_de": "c3435_110",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "v_tf_coil_dump_quench_max_kv": 12.0,
+    "temp_tf_conductor_quench_max": 180.0
+   }
+  },
+  {
+   "nom": "c3435_130",
+   "depart_de": "c3435_120",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "v_tf_coil_dump_quench_max_kv": 13.0,
+    "temp_tf_conductor_quench_max": 195.0
+   }
+  },
+  {
+   "nom": "tout_105",
+   "depart_de": "t20",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "sig_tf_case_max": 787500000.0,
+    "f_j_tf_wp_critical_max": 0.735,
+    "v_tf_coil_dump_quench_max_kv": 10.5,
+    "temp_tf_conductor_quench_max": 157.5
+   }
+  },
+  {
+   "nom": "tout_110",
+   "depart_de": "tout_105",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "sig_tf_case_max": 825000000.0000001,
+    "f_j_tf_wp_critical_max": 0.77,
+    "v_tf_coil_dump_quench_max_kv": 11.0,
+    "temp_tf_conductor_quench_max": 165.0
+   }
+  },
+  {
+   "nom": "tout_120",
+   "depart_de": "tout_110",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "sig_tf_case_max": 900000000.0,
+    "f_j_tf_wp_critical_max": 0.84,
+    "v_tf_coil_dump_quench_max_kv": 12.0,
+    "temp_tf_conductor_quench_max": 180.0
+   }
+  },
+  {
+   "nom": "tout_130",
+   "depart_de": "tout_120",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "sig_tf_case_max": 975000000.0,
+    "f_j_tf_wp_critical_max": 0.9099999999999999,
+    "v_tf_coil_dump_quench_max_kv": 13.0,
+    "temp_tf_conductor_quench_max": 195.0
+   }
+  },
+  {
+   "nom": "tout_130_dir",
+   "depart_de": "t20",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 20.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "sig_tf_case_max": 975000000.0,
+    "f_j_tf_wp_critical_max": 0.9099999999999999,
+    "v_tf_coil_dump_quench_max_kv": 13.0,
+    "temp_tf_conductor_quench_max": 195.0
+   }
+  },
+  {
+   "nom": "tout_130_p14",
+   "depart_de": "tout_130",
+   "params": {
+    "boundl(3)": 5.0,
+    "boundu(3)": 12.0,
+    "b_tf_inboard_max": 14.0,
+    "boundu(60)": 200000.0,
+    "boundl(58)": 0.004,
+    "boundl(140)": 0.2,
+    "sig_tf_case_max": 975000000.0,
+    "f_j_tf_wp_critical_max": 0.9099999999999999,
+    "v_tf_coil_dump_quench_max_kv": 13.0,
+    "temp_tf_conductor_quench_max": 195.0
+   }
+  }
+ ]
+}
