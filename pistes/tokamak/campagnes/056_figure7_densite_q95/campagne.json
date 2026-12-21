@@ -1,0 +1,573 @@
+{
+ "base": "references/large_tokamak_rr10_IN.DAT",
+ "description": "A-05i10 (provisoire). Base large_tokamak_rr10, figure de mérite 7 (coût d'investissement), R0 5-12 m, Pnet 400 MWe. Question : les leviers densité (x2,0 : capex -19,20 % vs c7 en 048) et q95 minimal (2,0 : -9,02 %, palier dès 2,30) s'additionnent-ils ? Chaîne a_ : densité x2,0 fixe, q95 2,9 -> 2,0 depuis p7_dn2_00 ; chaîne b_ : q95 2,30 fixe, densité x1,1 -> x2,0 depuis f7_q2_30 ; départs parallèles d_. Addition stricte attendue : capex 10552,59 x 0,808 x 0,910 = 7759 environ. Le palier de q95 (bobine TF à ses dimensions minimales en 048 : dr_tf_wp_with_insulation, dr_tf_nose_case, c_tf_turn min) reste-t-il à 2,30 à densité x2,0 ? Lecture « encombrement TF » : boundl(140) 0,40 -> 0,30 -> 0,20 m puis c_tf_turn min 65 -> 40 kA (w_), et q95 1,9 ; contrôle w_c7_w20 (effet attendu nul).",
+ "configs": [
+  {
+   "nom": "ref",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0
+   }
+  },
+  {
+   "nom": "c7",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "i_figure_merit": 7
+   },
+   "depart_de": "ref"
+  },
+  {
+   "nom": "p7_dn2_00",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 2.0,
+    "i_figure_merit": 7
+   },
+   "depart_de": "c7"
+  },
+  {
+   "nom": "f7_q2_90",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundl(18)": 2.9,
+    "i_figure_merit": 7
+   },
+   "depart_de": "c7"
+  },
+  {
+   "nom": "f7_q2_80",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundl(18)": 2.8,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_q2_90"
+  },
+  {
+   "nom": "f7_q2_70",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundl(18)": 2.7,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_q2_80"
+  },
+  {
+   "nom": "f7_q2_60",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundl(18)": 2.6,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_q2_70"
+  },
+  {
+   "nom": "f7_q2_50",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundl(18)": 2.5,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_q2_60"
+  },
+  {
+   "nom": "f7_q2_45",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundl(18)": 2.45,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_q2_50"
+  },
+  {
+   "nom": "f7_q2_40",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundl(18)": 2.4,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_q2_45"
+  },
+  {
+   "nom": "f7_q2_35",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundl(18)": 2.35,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_q2_40"
+  },
+  {
+   "nom": "f7_q2_30",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundl(18)": 2.3,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_q2_35"
+  },
+  {
+   "nom": "a_q2_90",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 2.0,
+    "boundl(18)": 2.9,
+    "i_figure_merit": 7
+   },
+   "depart_de": "p7_dn2_00"
+  },
+  {
+   "nom": "a_q2_80",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 2.0,
+    "boundl(18)": 2.8,
+    "i_figure_merit": 7
+   },
+   "depart_de": "a_q2_90"
+  },
+  {
+   "nom": "a_q2_70",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 2.0,
+    "boundl(18)": 2.7,
+    "i_figure_merit": 7
+   },
+   "depart_de": "a_q2_80"
+  },
+  {
+   "nom": "a_q2_60",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 2.0,
+    "boundl(18)": 2.6,
+    "i_figure_merit": 7
+   },
+   "depart_de": "a_q2_70"
+  },
+  {
+   "nom": "a_q2_50",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 2.0,
+    "boundl(18)": 2.5,
+    "i_figure_merit": 7
+   },
+   "depart_de": "a_q2_60"
+  },
+  {
+   "nom": "a_q2_40",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 2.0,
+    "boundl(18)": 2.4,
+    "i_figure_merit": 7
+   },
+   "depart_de": "a_q2_50"
+  },
+  {
+   "nom": "a_q2_30",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 2.0,
+    "boundl(18)": 2.3,
+    "i_figure_merit": 7
+   },
+   "depart_de": "a_q2_40"
+  },
+  {
+   "nom": "a_q2_20",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 2.0,
+    "boundl(18)": 2.2,
+    "i_figure_merit": 7
+   },
+   "depart_de": "a_q2_30"
+  },
+  {
+   "nom": "a_q2_10",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 2.0,
+    "boundl(18)": 2.1,
+    "i_figure_merit": 7
+   },
+   "depart_de": "a_q2_20"
+  },
+  {
+   "nom": "a_q2_00",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 2.0,
+    "boundl(18)": 2.0,
+    "i_figure_merit": 7
+   },
+   "depart_de": "a_q2_10"
+  },
+  {
+   "nom": "b_dn1_10",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 1.1,
+    "boundl(18)": 2.3,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_q2_30"
+  },
+  {
+   "nom": "b_dn1_20",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 1.2,
+    "boundl(18)": 2.3,
+    "i_figure_merit": 7
+   },
+   "depart_de": "b_dn1_10"
+  },
+  {
+   "nom": "b_dn1_30",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 1.3,
+    "boundl(18)": 2.3,
+    "i_figure_merit": 7
+   },
+   "depart_de": "b_dn1_20"
+  },
+  {
+   "nom": "b_dn1_40",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 1.4,
+    "boundl(18)": 2.3,
+    "i_figure_merit": 7
+   },
+   "depart_de": "b_dn1_30"
+  },
+  {
+   "nom": "b_dn1_50",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 1.5,
+    "boundl(18)": 2.3,
+    "i_figure_merit": 7
+   },
+   "depart_de": "b_dn1_40"
+  },
+  {
+   "nom": "b_dn1_60",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 1.6,
+    "boundl(18)": 2.3,
+    "i_figure_merit": 7
+   },
+   "depart_de": "b_dn1_50"
+  },
+  {
+   "nom": "b_dn1_70",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 1.7,
+    "boundl(18)": 2.3,
+    "i_figure_merit": 7
+   },
+   "depart_de": "b_dn1_60"
+  },
+  {
+   "nom": "b_dn1_80",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 1.8,
+    "boundl(18)": 2.3,
+    "i_figure_merit": 7
+   },
+   "depart_de": "b_dn1_70"
+  },
+  {
+   "nom": "b_dn1_90",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 1.9,
+    "boundl(18)": 2.3,
+    "i_figure_merit": 7
+   },
+   "depart_de": "b_dn1_80"
+  },
+  {
+   "nom": "b_dn2_00",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 2.0,
+    "boundl(18)": 2.3,
+    "i_figure_merit": 7
+   },
+   "depart_de": "b_dn1_90"
+  },
+  {
+   "nom": "d_c7_dn2_q2_30",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 2.0,
+    "boundl(18)": 2.3,
+    "i_figure_merit": 7
+   },
+   "depart_de": "c7"
+  },
+  {
+   "nom": "d_c7_dn2_q2_00",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 2.0,
+    "boundl(18)": 2.0,
+    "i_figure_merit": 7
+   },
+   "depart_de": "c7"
+  },
+  {
+   "nom": "d_dn2_q2_30",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 2.0,
+    "boundl(18)": 2.3,
+    "i_figure_merit": 7
+   },
+   "depart_de": "p7_dn2_00"
+  },
+  {
+   "nom": "d_dn2_q2_00",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 2.0,
+    "boundl(18)": 2.0,
+    "i_figure_merit": 7
+   },
+   "depart_de": "p7_dn2_00"
+  },
+  {
+   "nom": "d_q2_00",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundl(18)": 2.0,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_q2_30"
+  },
+  {
+   "nom": "w_q2_30_w30",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundl(18)": 2.3,
+    "boundl(140)": 0.3,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_q2_30"
+  },
+  {
+   "nom": "w_q2_30_w20",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundl(18)": 2.3,
+    "boundl(140)": 0.2,
+    "i_figure_merit": 7
+   },
+   "depart_de": "w_q2_30_w30"
+  },
+  {
+   "nom": "w_q2_30_w20c40",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundl(18)": 2.3,
+    "boundl(140)": 0.2,
+    "boundl(60)": 40000.0,
+    "i_figure_merit": 7
+   },
+   "depart_de": "w_q2_30_w20"
+  },
+  {
+   "nom": "w_q2_00_w30",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundl(18)": 2.0,
+    "boundl(140)": 0.3,
+    "i_figure_merit": 7
+   },
+   "depart_de": "d_q2_00"
+  },
+  {
+   "nom": "w_q2_00_w20",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundl(18)": 2.0,
+    "boundl(140)": 0.2,
+    "i_figure_merit": 7
+   },
+   "depart_de": "w_q2_00_w30"
+  },
+  {
+   "nom": "w_q2_00_w20c40",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundl(18)": 2.0,
+    "boundl(140)": 0.2,
+    "boundl(60)": 40000.0,
+    "i_figure_merit": 7
+   },
+   "depart_de": "w_q2_00_w20"
+  },
+  {
+   "nom": "w_aq2_30_w30",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 2.0,
+    "boundl(18)": 2.3,
+    "boundl(140)": 0.3,
+    "i_figure_merit": 7
+   },
+   "depart_de": "a_q2_30"
+  },
+  {
+   "nom": "w_aq2_30_w20",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 2.0,
+    "boundl(18)": 2.3,
+    "boundl(140)": 0.2,
+    "i_figure_merit": 7
+   },
+   "depart_de": "w_aq2_30_w30"
+  },
+  {
+   "nom": "w_aq2_30_w20c40",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 2.0,
+    "boundl(18)": 2.3,
+    "boundl(140)": 0.2,
+    "boundl(60)": 40000.0,
+    "i_figure_merit": 7
+   },
+   "depart_de": "w_aq2_30_w20"
+  },
+  {
+   "nom": "w_aq2_00_w30",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 2.0,
+    "boundl(18)": 2.0,
+    "boundl(140)": 0.3,
+    "i_figure_merit": 7
+   },
+   "depart_de": "a_q2_00"
+  },
+  {
+   "nom": "w_aq2_00_w20",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 2.0,
+    "boundl(18)": 2.0,
+    "boundl(140)": 0.2,
+    "i_figure_merit": 7
+   },
+   "depart_de": "w_aq2_00_w30"
+  },
+  {
+   "nom": "w_aq2_00_w20c40",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 2.0,
+    "boundl(18)": 2.0,
+    "boundl(140)": 0.2,
+    "boundl(60)": 40000.0,
+    "i_figure_merit": 7
+   },
+   "depart_de": "w_aq2_00_w20"
+  },
+  {
+   "nom": "w_q1_90_w20c40",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundl(18)": 1.9,
+    "boundl(140)": 0.2,
+    "boundl(60)": 40000.0,
+    "i_figure_merit": 7
+   },
+   "depart_de": "w_q2_00_w20c40"
+  },
+  {
+   "nom": "w_aq1_90_w20c40",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 2.0,
+    "boundl(18)": 1.9,
+    "boundl(140)": 0.2,
+    "boundl(60)": 40000.0,
+    "i_figure_merit": 7
+   },
+   "depart_de": "w_aq2_00_w20c40"
+  },
+  {
+   "nom": "w_c7_w20",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundl(140)": 0.2,
+    "i_figure_merit": 7
+   },
+   "depart_de": "c7"
+  }
+ ]
+}

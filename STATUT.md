@@ -1,6 +1,6 @@
 # Statut du projet
 
-Mis à jour : 2026-12-21 01:45
+Mis à jour : 2026-12-21 02:45
 
 ## Où on en est
 - **Couche 0D (PROCESS)** : 55 campagnes revenues de GitHub Actions. SPARC, ITER et ARC sont validés (A-02 à A-04) : ITER Pfus +3,9 %, Q −0,7 % ; SPARC Pfus −7,7 %, Q −10,8 % (tolérance 15 %) ; ARC par écart expliqué terme par terme. Les conclusions 0D restent marquées **provisoires** tant qu'Antoine n'a pas statué (règle 3, PR #1).
@@ -12,7 +12,8 @@ Mis à jour : 2026-12-21 01:45
 
 ## Suite prévue
 - A-04g : refaire à la main la décomposition du H98 d'ARC et le βN thermique sur la base Wesson.
-- A-05i10 (densité et q95 combinés en coût) ; A-05i6 (coin de la protection au quench sous H 0,42).
+- Campagne 056 en calcul (A-05i10) : les gains de la densité ×2 et de q95 2,0 en coût s'additionnent-ils, et la taille minimale de la bobine TF arrête-t-elle le levier q95 ? Analyse à l'exécution suivante.
+- A-05i6 (coin de la protection au quench sous H 0,42).
 - A-12d (transition L–H dynamique de SPARC) ; T-02 (cycle du tritium).
 - Avis d'Antoine attendu : PR #1, levée possible de la mention « provisoire », relecture de la vue 3D (S-02).
 - Veille de janvier 2027 (V-07) à la 1re exécution du mois.

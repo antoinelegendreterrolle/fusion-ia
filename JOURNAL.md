@@ -671,3 +671,10 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : réponse oui (provisoire) : H98 et βN de PROCESS sont les seuls écarts > 5 % ; βN s'explique par les α rapides (A-04c ; βN thermique estimé +2,8 à +6,6 %), H98 par la relecture d'A-04 (à recalculer sur cette base). `arc_wes_IN.DAT` devient la base ARC. Rien de surprenant : pas de PR. Fiche `fiches/arc_0D.md` et `composants.json` mis à jour.
 - Statut de l'unité : A-04f VALIDE (provisoire).
 - Suite proposée : A-04g (P3, nouvelle) : refaire la décomposition du H98 et le βN thermique sur la base Wesson, à la main.
+
+## 2026-12-21 02:40 — [A-05i10] Campagne 056 : densité et q95 combinés en figure de mérite 7
+- Tenté : `campagnes_a_analyser.sh` vide ; pas la première exécution du mois (V-07 de décembre faite). Unité A-05 (P1) la plus prioritaire, sous-unité ouverte A-05i10 (suite proposée par les trois dernières entrées). Campagne 056 (`pistes/tokamak/campagnes/056_figure7_densite_q95/`, `generer.py`, 52 configurations) : contrôles de 048 (`c7`, `p7_dn2_00`, chaîne q95 jusqu'à `f7_q2_30`), chaîne `a_` (densité ×2,0, q95 2,9 → 2,0), chaîne `b_` (q95 2,30, densité ×1,1 → ×2,0), départs parallèles `d_`, chaînes `w_` (`boundl(140)` 0,40 → 0,30 → 0,20 m puis `boundl(60)` 65 → 40 kA, q95 1,9), contrôle `w_c7_w20`. PROCESS installé (`scripts/setup.sh process`, OK) ; test local de 4 configurations.
+- Résultat (chiffres, liens vers fichiers) : `test_local.md` : 4/4 faisables ; `ref` et `c7` = 048 au bit près (R0 8,343870498706094 m) ; `w_c7_w20` R0 −0,0011 % (contrôle attendu nul) ; `d_c7_dn2_q2_30` converge en 80,8 s.
+- Conclusion : aucune (test de forme) ; campagne bien formée.
+- Statut de l'unité : A-05i10 ATTENTE CALCUL (campagne 056).
+- Suite proposée : analyser 056 (additivité des gains, position du palier de q95 à densité ×2,0, effet de la borne du bobinage TF) ; A-04g ; A-05i6.
