@@ -699,3 +699,10 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : (provisoire) les leviers ne s'additionnent pas : à densité ×2 la limite de β (`beta_norm_max` 3,0) prend le relais de la bobine TF et arrête le levier q95 (−2,23 % au lieu de −9,02 %). Comportement déjà vu en figure R0 (014) : pas de surprise, pas de PR. CIMETIÈRE complété ; `composants.json` (pf, fuel, plasma) mis à jour.
 - Statut de l'unité : A-05i10 VALIDE (provisoire). Nouvelle unité A-05i11 (levier βN à densité ×2).
 - Suite proposée : A-05i11 (campagne) ; A-05g4 ; A-05g3 ; A-05i6.
+
+## 2026-12-21 15:00 — [A-02c] PR #2 fusionnée par Antoine ; A-02 maintenu VALIDE avec réserve ; nouvelle unité A-02c
+- Tenté : à la demande d'Antoine, fusion de la PR #2 (A-05g2, fiche SPARC et relecture de Creely 2020). Antoine maintient A-02 VALIDE et demande de traiter les nouveaux questionnements (impacts et informations).
+- Résultat (chiffres, liens vers fichiers) : relecture (`calculs/a05g2_sparc_tau_e/README.md`, section Relecture, `relecture_creely.py`) : IPB98 en densité ligne (Creely 2020, éq. 4.1), T volumique (fig. 4), ν_ni 1,33 publié contre 1,53 dans la base ; H98 implicite 0,959. Estimations de départ, profils paraboliques : τ98 ×0,976 et fusion ×0,82 (⟨σv⟩ ∝ T², [à vérifier]) en passant de αn 0,53 à 0,33.
+- Conclusion : l'accord de A-02 (Pfus −7,7 %) repose sur un piquage de densité plus fort que celui publié ; la réserve est notée dans le titre de A-02. Rien de nouveau n'est conclu physiquement.
+- Statut de l'unité : A-02 VALIDE (réserve) ; A-05g2 VALIDE (PR #2 fusionnée) ; A-02c A FAIRE (P2) ; A-05g4 : prémisse corrigée.
+- Suite proposée : A-02c : campagne courte de 031 avec αn 0,33, puis portée pour ITER, ARC, grand tokamak et critère de reproduction.
