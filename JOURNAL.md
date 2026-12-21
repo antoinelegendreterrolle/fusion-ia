@@ -657,3 +657,10 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : (provisoire) les marges en température ne commandent ni R0 ni le champ crête ; B_pk reste sous 12 T, la ligne « champ TF » est close pour le Nb3Sn sur cette base (050-054). Résultat attendu, pas de PR.
 - Statut de l'unité : A-05a8 VALIDE (provisoire). CIMETIÈRE : abaisser les marges en température. `composants.json` (bobines TF, solénoïde) mis à jour.
 - Suite proposée : A-04f (base ARC à `i_alphaj` 1) ; A-05i10 ; A-05i6.
+
+## 2026-12-21 00:55 — [A-04f] Base ARC au profil de courant de Wesson : campagne 055 écrite
+- Tenté : A-04f prise après l'analyse de 054 (A-FAIRE P3, dépend de A-04e VALIDE). Nouvelle base `pistes/tokamak/references/arc_wes_IN.DAT` (= `arc_IN.DAT` + `i_alphaj = 1`, `arc_IN.DAT` inchangé). Campagne 055 (`pistes/tokamak/campagnes/055_arc_wesson_base/`, 21 configurations) : point de la base, contrôle de 047, série H98 de 049 (quatre lectures). PROCESS installé (`scripts/setup.sh process`, OK en 46 s) ; test local de 4 configurations.
+- Résultat (chiffres, liens vers fichiers) : `test_local.md` : 4/4 faisables ; `q95_5_6` = `052/wes_h1_80` (Pfus 445,0271 MW, Q 9,2980) et `a_h2_00` = `052/wes_h2_00` (Pfus 520,2751 MW, Q 12,6641) à l'identique.
+- Conclusion : aucune (test de forme) ; la base est bien formée.
+- Statut de l'unité : A-04f ATTENTE CALCUL (campagne 055).
+- Suite proposée : analyser 055 (H98 à Pfus 525 MW et Q pour chaque lecture) puis mettre à jour les fiches et A-04 ; A-05i10.

@@ -1,0 +1,160 @@
+{
+ "base": "references/arc_wes_IN.DAT",
+ "description": "A-04f (suite de 052, A-04e). La base ARC passe au profil de courant de Wesson (i_alphaj 1, alphaj calcule par PROCESS ; choix de modele et non calage) : references/arc_wes_IN.DAT, arc_IN.DAT inchange. On refait le controle de 047 (q95_5_6, Ip 7,77 MA) et la serie H98 de 049 sur ses quatre lectures (a : kappa 1,84 separatrice ; k : kappa = kappa95 ; t : delta 0,6 ; he3 : He 3 %). Question : a Pfus 525 MW, quels H98, Q, Pinj, fBS et betaN pour chaque lecture ? H98 ~ 2,0 et betaN +24 % sont-ils les seuls ecarts restants a la publication (Sorbom 2015 : H98 1,8, Q 13,6, Pext 38,6 MW, fBS 0,63, betaN 2,59) ? Controles : q95_5_6 et a_h1_80/1_90/2_00/2_10 doivent redonner 052/wes_h1_80/1_90/2_00/2_10. Reponse provisoire.",
+ "configs": [
+  {
+   "nom": "pub_q7_2",
+   "params": {}
+  },
+  {
+   "nom": "q95_5_6",
+   "params": {
+    "q95": 5.6
+   }
+  },
+  {
+   "nom": "a_h1_80",
+   "params": {
+    "q95": 5.6,
+    "hfact": 1.8
+   }
+  },
+  {
+   "nom": "a_h1_85",
+   "params": {
+    "q95": 5.6,
+    "hfact": 1.85
+   }
+  },
+  {
+   "nom": "a_h1_90",
+   "params": {
+    "q95": 5.6,
+    "hfact": 1.9
+   }
+  },
+  {
+   "nom": "a_h1_95",
+   "params": {
+    "q95": 5.6,
+    "hfact": 1.95
+   }
+  },
+  {
+   "nom": "a_h2_00",
+   "params": {
+    "q95": 5.6,
+    "hfact": 2.0
+   }
+  },
+  {
+   "nom": "a_h2_05",
+   "params": {
+    "q95": 5.6,
+    "hfact": 2.05
+   }
+  },
+  {
+   "nom": "a_h2_10",
+   "params": {
+    "q95": 5.6,
+    "hfact": 2.1
+   }
+  },
+  {
+   "nom": "a_h2_20",
+   "params": {
+    "q95": 5.6,
+    "hfact": 2.2
+   }
+  },
+  {
+   "nom": "k_h1_80",
+   "params": {
+    "kappa": 2.06,
+    "q95": 6.645,
+    "hfact": 1.8
+   }
+  },
+  {
+   "nom": "k_h1_90",
+   "params": {
+    "kappa": 2.06,
+    "q95": 6.645,
+    "hfact": 1.9
+   }
+  },
+  {
+   "nom": "k_h2_00",
+   "params": {
+    "kappa": 2.06,
+    "q95": 6.645,
+    "hfact": 2.0
+   }
+  },
+  {
+   "nom": "k_h2_10",
+   "params": {
+    "kappa": 2.06,
+    "q95": 6.645,
+    "hfact": 2.1
+   }
+  },
+  {
+   "nom": "t_h1_80",
+   "params": {
+    "triang": 0.6,
+    "q95": 6.04,
+    "hfact": 1.8
+   }
+  },
+  {
+   "nom": "t_h1_90",
+   "params": {
+    "triang": 0.6,
+    "q95": 6.04,
+    "hfact": 1.9
+   }
+  },
+  {
+   "nom": "t_h2_00",
+   "params": {
+    "triang": 0.6,
+    "q95": 6.04,
+    "hfact": 2.0
+   }
+  },
+  {
+   "nom": "t_h2_10",
+   "params": {
+    "triang": 0.6,
+    "q95": 6.04,
+    "hfact": 2.1
+   }
+  },
+  {
+   "nom": "he3_h1_80",
+   "params": {
+    "q95": 5.6,
+    "hfact": 1.8,
+    "f_nd_alpha_thermal_electron": 0.03
+   }
+  },
+  {
+   "nom": "he3_h1_90",
+   "params": {
+    "q95": 5.6,
+    "hfact": 1.9,
+    "f_nd_alpha_thermal_electron": 0.03
+   }
+  },
+  {
+   "nom": "he3_h2_00",
+   "params": {
+    "q95": 5.6,
+    "hfact": 2.0,
+    "f_nd_alpha_thermal_electron": 0.03
+   }
+  }
+ ]
+}

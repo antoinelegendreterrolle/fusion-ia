@@ -1,6 +1,6 @@
 # Statut du projet
 
-Mis à jour : 2026-12-21 00:45
+Mis à jour : 2026-12-21 01:00
 
 ## Où on en est
 - **Couche 0D (PROCESS)** : 54 campagnes revenues de GitHub Actions. SPARC, ITER et ARC sont validés (A-02 à A-04) : ITER Pfus +3,9 %, Q −0,7 % ; SPARC Pfus −7,7 %, Q −10,8 % (tolérance 15 %) ; ARC par écart expliqué terme par terme. Les conclusions 0D restent marquées **provisoires** tant qu'Antoine n'a pas statué (règle 3, PR #1).
@@ -11,7 +11,7 @@ Mis à jour : 2026-12-21 00:45
 - **Tritium** (fiche V-03, validée) : 56 kg brûlés par an et par GW de fusion, pour un stock mondial d'environ 20 kg ; TBR requis ≈ 1,01-1,82.
 
 ## Suite prévue
-- A-04f : passer la base ARC sur le profil de courant de Wesson et refaire le contrôle et la série H98.
+- Analyser la campagne 055 (A-04f) : base ARC au profil de courant de Wesson (`arc_wes_IN.DAT`), H98, Q et βN à Pfus 525 MW sur les quatre lectures de la géométrie.
 - A-05i10 (densité et q95 combinés en coût) ; A-05i6 (coin de la protection au quench sous H 0,42).
 - A-12d (transition L–H dynamique de SPARC) ; T-02 (cycle du tritium).
 - Avis d'Antoine attendu : PR #1, levée possible de la mention « provisoire », relecture de la vue 3D (S-02).
