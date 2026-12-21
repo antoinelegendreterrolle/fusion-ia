@@ -77,6 +77,10 @@
     {
      "texte": "Piédestal : TORAX + QLKNN divise Q par 5,9 entre T_ped EPED et T_ped/2 (TRANSP + TGLF : 3,0).",
      "source": "A-11e"
+    },
+    {
+     "texte": "À densité ×2, la limite de β (beta_norm_max 3,0) arrête le levier q95 : combien vaut un βN plus haut ?",
+     "source": "A-05i11 (campagne 056)"
     }
    ],
    "unites": [
@@ -104,7 +108,8 @@
     "A-11d",
     "A-11e",
     "A-11f",
-    "A-11h"
+    "A-11h",
+    "A-05i11"
    ]
   },
   {
@@ -218,15 +223,15 @@
      "source": "A-05i9, campagne 048"
     },
     {
+     "texte": "Densité ×2 et q95 2,0 ensemble : capex −21,0 % (pas −26,5 %) ; q95 s'arrête à 2,74, bloqué par la limite de β. À densité nominale, lever l'encombrement TF porte q95 2,0 à −10,9 %.",
+     "source": "A-05i10, campagne 056"
+    },
+    {
      "texte": "ARC : le q95 7,2 publié sort de l'équilibre ACCOME (profils construits pour q95 ≈ 6) ; caler Ip est justifié.",
      "source": "A-04, PR #1"
     }
    ],
    "verrous": [
-    {
-     "texte": "Les gains de densité et de q95 s'additionnent-ils ?",
-     "source": "A-05i10"
-    },
     {
      "texte": "Géométrie de SPARC dans la passerelle : q95 4,0-4,1 contre ≈ 3,4 publié.",
      "source": "A-11d"
@@ -248,6 +253,10 @@
     {
      "texte": "Relâcher la limite de densité ×2 : R0 −15,6 % ; coût d'investissement −19,2 %.",
      "source": "A-05i (037), A-05i9 (048)"
+    },
+    {
+     "texte": "Combinée à q95 bas, la densité ×2 sature la limite de β : −21,0 % de capex au mieux.",
+     "source": "A-05i10, campagne 056"
     },
     {
      "texte": "Plancher de faisabilité à ×0,84 de la limite de densité.",
@@ -273,7 +282,8 @@
     "A-05c6",
     "A-05c7",
     "A-05c8",
-    "A-05c9"
+    "A-05c9",
+    "A-05i10"
    ]
   },
   {
