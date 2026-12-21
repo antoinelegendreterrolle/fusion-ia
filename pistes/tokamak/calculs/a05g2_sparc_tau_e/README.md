@@ -56,3 +56,23 @@ portent ces écarts ?
   hypothèses égales est soumis à Antoine (PR `[À VÉRIFIER PAR ANTOINE]`). Il ne change pas le verdict de
   tolérance de A-02 (Pfus −7,7 %, Q −10,8 %).
 - ITER (τE −7 %, 027) n'est pas traité ici.
+
+## Relecture (2026-12-21, PR #2) — ce que dit le texte de Creely 2020
+Texte de l'article (accès libre, [Cambridge](https://doi.org/10.1017/S0022377820001257)), § 4 et tableau 2 ;
+calcul `relecture_creely.py` (sortie `relecture_creely.txt`).
+- **Densité dans IPB98** : l'éq. (4.1) précise « n_e,19 is the **line-averaged** electron density », P_loss
+  « does not include radiated power », κ_a = surface/(πa²). L'article annonce donc la même convention que PROCESS.
+- **Température** : la légende de la fig. 4 (POPCON) dit « Temperature and density are the **volume-averaged**
+  values ». Le 7,3 keV du tableau 2 est donc, d'après le texte, une moyenne **volumique**, pas pondérée en densité :
+  la lecture « pondérée » du point 2 ci-dessus est contredite par l'article.
+- **Profils publiés** (tableau 2) : ν_Te = 2,5 (pic/moyenne volumique, comme αT 1,5 de la base) mais
+  **ν_ni = 1,33**, alors que la base a αn 0,53 (ν 1,53). Formes non publiées : profils paraboliques supposés.
+- Avec ν_ni 1,33 : n_ligne/n_vol = 1,1206 (base : 1,1880). H98 implicite du point publié, densité ligne :
+  **0,959 à P = P_sep publié** (28,96 MW) ; H98 = 1 exactement pour P_loss = 30,75 MW. L'écart au H98 = 1 publié
+  tombe de −8,7 % à −4,1 %, dont l'essentiel venait du piquage de densité de la base, pas d'une convention.
+- Lue comme volumique, ⟨T⟩ 7,3 keV donne W = 25,25 MJ (ν_ni 1,33, V de PROCESS) et W/τE = 32,79 MW, contre
+  28,96 MW de P_sep : écart de +13 %, à mettre sur le compte des formes de profils non publiées **[hypothèse]**.
+- **Conséquence pour A-02** : PROCESS est bien 14 % plus froid en moyenne volumique (6,25 contre 7,3 keV) et
+  retrouve Pfus −7,7 % avec une densité plus piquée (ν 1,53 contre 1,33). La compensation existe toujours, mais
+  ses termes sont le piquage de densité et la température, pas une convention de densité. Test direct : A-05g4
+  avec ν_ni 1,33 et ν_Te 2,5 publiés.
