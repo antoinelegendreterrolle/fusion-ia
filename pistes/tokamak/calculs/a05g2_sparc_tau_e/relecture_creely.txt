@@ -1,0 +1,15 @@
+P_sep publie 28.96 MW ; Palpha + P_RF + P_ohm = 40.80 MW
+
+nu_ni 1,33 publie (alpha_n 0,33) : n_ligne/n_vol = 1.1206, <nT>/(<n><T>) = 1.1749
+   P = P_sep publie    28.96 MW : H98 (n ligne) = 0.959 ; H98 (n vol) = 1.005
+   P = W_vol/tau_E     32.79 MW : H98 (n ligne) = 1.045 ; H98 (n vol) = 1.095
+   P = W_pond/tau_E    27.91 MW : H98 (n ligne) = 0.935 ; H98 (n vol) = 0.980
+   W si 7,3 keV volumique : 25.25 MJ -> W/tau_E 32.79 MW ; si pondere : 21.49 MJ -> 27.91 MW
+   P_loss qui donne H98 = 1,000 avec n ligne : 30.75 MW
+
+base PROCESS (alpha_n 0,53) : n_ligne/n_vol = 1.1880, <nT>/(<n><T>) = 1.2624
+   P = P_sep publie    28.96 MW : H98 (n ligne) = 0.937 ; H98 (n vol) = 1.005
+   P = W_vol/tau_E     35.23 MW : H98 (n ligne) = 1.072 ; H98 (n vol) = 1.151
+   P = W_pond/tau_E    27.91 MW : H98 (n ligne) = 0.913 ; H98 (n vol) = 0.980
+   W si 7,3 keV volumique : 27.13 MJ -> W/tau_E 35.23 MW ; si pondere : 21.49 MJ -> 27.91 MW
+   P_loss qui donne H98 = 1,000 avec n ligne : 31.84 MW

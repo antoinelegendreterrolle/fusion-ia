@@ -49,6 +49,11 @@ Creely 2020 (§ 4, définition de τE) : « P_loss is the power lost through the
 **Résultat de 031 (2026-12-11, `campagnes/031_sparc_rr10/analyse.md`)** : avec rr 1,0 au point de calage (Ip 8,705 MA), Pfus 129,16 MW (−7,7 % vs 140) et Q 9,815 (−10,8 % vs 11) : la reproduction reste dans la tolérance de 15 %, avec un écart de signe inversé. Ploss PROCESS 26,86 MW (W/τE reconstitué 27,44), rayonnement retiré 11,07 MW. Écarts restants : τE 0,879 s (+14,2 %) et ⟨Te⟩ 6,25 keV (publié 7,3) → A-05g2. À q95 3,5 (Ip 8,556 MA), Q sort de la tolérance (−18,0 %).
 
 ## τE et ⟨Te⟩ : décomposition à la main (A-05g2, 2026-12-21, provisoire, à vérifier par Antoine)
+> **Relecture du 2026-12-21 (texte de Creely 2020)** : l'article écrit la loi IPB98 avec la densité **moyenne
+> ligne** (éq. 4.1) et donne T et n en **moyennes volumiques** (légende de la fig. 4) ; le tableau 2 publie
+> ν_ni = 1,33 (base : 1,53) et ν_Te = 2,5. Avec ces valeurs, H98 implicite = **0,959** (P_sep publié) au lieu de
+> 0,913, et la lecture « 7,3 keV pondérés » ci-dessous est contredite par le texte. Détails : section « Relecture »
+> de `calculs/a05g2_sparc_tau_e/README.md`, `relecture_creely.py`. Les puces suivantes restent comme trace.
 Calcul `calculs/a05g2_sparc_tau_e/decomposition.py` (sortie `decomposition.txt`, README) sur les 8 points de 031 ; point publié :
 [Creely 2020](https://doi.org/10.1017/S0022377820001257), tableaux 1-2.
 - **⟨Te⟩** : `Te_keV` de PROCESS (6,252 keV) est une moyenne volumique. Avec les profils de la base (αn 0,53, αT 1,5),
