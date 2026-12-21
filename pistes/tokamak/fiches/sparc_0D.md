@@ -47,3 +47,19 @@ Avec les paramètres publiés de SPARC, PROCESS v3.4.2 retrouve Pfus et Q à moi
 Creely 2020 (§ 4, définition de τE) : « P_loss is the power lost through the separatrix via plasma transport (this term does not include radiated power) » : tout le rayonnement est retiré, ce qui correspond à `f_p_plasma_core_rad_reduction` = 1,0 ; `sparc_IN.DAT` a 0,6 (hérité de l'exemple PROCESS). Reconstitution (`campagnes/031_sparc_rr10/verif_bilan_sparc.py`, tableau 2 de [Creely 2020](https://doi.org/10.1017/S0022377820001257)) : Palpha 28,02 + P_RF 11,1 + P_ohm 1,7 = 40,82 MW ; W_th 21,13 MJ (volume elliptique 20,76 m³, non publié) ; W/τE 27,44 MW ; 13,4 MW retirés (12,0-14,8 MW pour V ±5 %) ; P_sep publié 191 × R0/B0 = 28,96 MW. La reproduction de A-02 est refaite avec rr 1,0 dans la campagne 031 (en calcul).
 
 **Résultat de 031 (2026-12-11, `campagnes/031_sparc_rr10/analyse.md`)** : avec rr 1,0 au point de calage (Ip 8,705 MA), Pfus 129,16 MW (−7,7 % vs 140) et Q 9,815 (−10,8 % vs 11) : la reproduction reste dans la tolérance de 15 %, avec un écart de signe inversé. Ploss PROCESS 26,86 MW (W/τE reconstitué 27,44), rayonnement retiré 11,07 MW. Écarts restants : τE 0,879 s (+14,2 %) et ⟨Te⟩ 6,25 keV (publié 7,3) → A-05g2. À q95 3,5 (Ip 8,556 MA), Q sort de la tolérance (−18,0 %).
+
+## τE et ⟨Te⟩ : décomposition à la main (A-05g2, 2026-12-21, provisoire, à vérifier par Antoine)
+Calcul `calculs/a05g2_sparc_tau_e/decomposition.py` (sortie `decomposition.txt`, README) sur les 8 points de 031 ; point publié :
+[Creely 2020](https://doi.org/10.1017/S0022377820001257), tableaux 1-2.
+- **⟨Te⟩** : `Te_keV` de PROCESS (6,252 keV) est une moyenne volumique. Avec les profils de la base (αn 0,53, αT 1,5),
+  la température pondérée en densité vaut 7,893 keV, **+8,1 %** sur 7,3. Le 7,3 keV publié se lit le mieux comme
+  pondéré : W publié 21,49 MJ (V de PROCESS), W/τE 27,91 MW, à −3,6 % du P_sep publié 28,96 MW (lu comme volumique :
+  35,24 MW, +22 %). W PROCESS 23,610 MJ = 21,49 × 1,0812 (température) × 1,0159 (ions).
+- **τE** : IPB98(y,2) à la main = τ98 de PROCESS à −0,110 % (densité moyenne ligne, M 2,5, κ_a = V/(2π²Ra²)).
+  τE PROCESS / publié = 1,1416 = Ip 1,0006 × κ_a 1,0135 × P_loss 1,0269 × **1/H98 implicite 1,0950** (résidu 1,0011).
+  Le τE publié équivaut à **H98 0,913** en densité ligne (convention d'IPB98), **0,980-1,005** en densité volumique :
+  il est cohérent avec le H98 = 1 publié si la densité volumique a été entrée dans la loi **[hypothèse]**.
+- **Conséquence** : à 7,3 keV pondérés, les profils et le volume de PROCESS donnent Pfus 108,31 MW (−22,6 %) ;
+  117,77 MW (−15,9 %) si tous les ions publiés étaient D-T. L'accord de A-02 (Pfus −7,7 %) vient de ce que PROCESS
+  tourne 8,1 % plus chaud grâce à un τ98 9,5 % plus long : **deux écarts qui se compensent**. Suites : A-05g4 (profils),
+  A-05g3 (ITER).
