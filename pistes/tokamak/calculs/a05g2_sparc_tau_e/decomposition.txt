@@ -1,0 +1,64 @@
+1) Pression et fusion : modele a la main contre PROCESS (031, 8 points)
+   composition (q3_44_rr10, Zeff 1.4628) : Z_W 48.7, n_DT/ne 0.8353, ni/ne 0.9008 -> ni 2.792e20 (publie 2,7e20)
+   nom              Te     W P     W m   ecart  Pfus P  Pfus m   ecart
+   q3_3_rr10     6.818  25.745  25.745  -0.00%  155.19  155.07  -0.08%
+   q3_44_rr06    6.659  25.144  25.144  -0.00%  147.77  147.66  -0.08%
+   q3_44_rr08    6.467  24.419  24.419  -0.00%  138.92  138.81  -0.07%
+   q3_44_rr10    6.252  23.610  23.610  -0.00%  129.16  129.07  -0.07%
+   q3_4_rr06     6.807  25.704  25.704  -0.00%  154.68  154.56  -0.08%
+   q3_4_rr08     6.619  24.993  24.993  -0.00%  145.92  145.81  -0.08%
+   q3_4_rr10     6.409  24.201  24.201  -0.00%  136.28  136.17  -0.07%
+   q3_5_rr10     6.025  22.751  22.751  -0.00%  118.99  118.91  -0.07%
+
+2) Definitions de <T> et de W
+   profils de la base : <nT>/(<n><T>) = (1+an)(1+aT)/(1+an+aT) = 1.2624
+   PROCESS : <Te> volumique 6.252 keV ; <Te> ponderee en densite <nT>/<n> = 7.893 keV (+8.1% sur 7,3)
+   W publie reconstruit au V de PROCESS (21.12 m3) :
+     si 7,3 keV est ponderee en densite (W = 1,5 (ne+ni) <T> V) : 21.49 MJ -> W/tau_E 27.91 MW (P_sep publie 28.96)
+     si 7,3 keV est volumique avec les profils de la base       : 27.13 MJ -> W/tau_E 35.24 MW
+   chauffage publie Palpha + P_RF + P_ohm = 40.66 MW
+   W PROCESS 23.610 MJ = W publie (pondere) x 1.0985, decompose en :
+     temperature ponderee 7.893/7,3 = 1.0812 ; ions (1+0.9008)/(1+2,7/3,1) = 1.0159 ; produit 1.0985 (residu 1.0000)
+   <Te> volumique PROCESS qui donne <Te>_n = 7,3 keV : 5.783 keV
+
+3) tau98 de PROCESS (tau_E/H) contre IPB98(y,2) a la main
+   n ligne  M moyen  k_a publie 1,75  ecart -0.091% .. -0.091%
+   n ligne  M 2,5    k_a=V/(2pi2Ra2)  ecart -0.110% .. -0.110%
+   n ligne  M moyen  k95              ecart +0.306% .. +0.306%
+   n vol    M 2,5    k 1,97           ecart +0.727% .. +0.727%
+   n ligne  M 2,5    k95              ecart -1.048% .. -1.048%
+   n ligne  M moyen  k_a=V/(2pi2Ra2)  ecart +1.257% .. +1.257%
+   n ligne  M 2,5    k_a publie 1,75  ecart -1.440% .. -1.440%
+   n vol    M moyen  k 1,97           ecart +2.105% .. +2.105%
+   -> retenu : ('n ligne', 'M 2,5', 'k_a=V/(2pi2Ra2)') (ecart -0.110%), la variante d'ARC (049, 055 : -0,11 % constant) ;
+      ici la masse et le volume sont fixes sur les 8 points : la variante (n ligne, M moyen, kappa_a 1,75) (-0.091%) n'est pas separable, mais elle ne marche pas pour ARC (kappa_a 1,75 est propre a SPARC)
+   n_ligne/n_vol (an 0,53) = 1.1880 ; M moyen (q3_44_rr10) = 2.6854
+   kappa_a de PROCESS = V/(2 pi^2 R a^2) = 1.7803 (publie 1,75)
+
+4) H98 implicite du point publie et decomposition de tau_E PROCESS / tau_E publie
+   P = W_pond/tau_E   (27.91 MW) n ligne  M 2,5    kappa_a 1,75 : tau98 0.8432 s -> H98 implicite 0.9132
+   P = W_pond/tau_E   (27.91 MW) n ligne  M moyen  kappa_a 1,75 : tau98 0.8547 s -> H98 implicite 0.9009
+   P = W_pond/tau_E   (27.91 MW) n vol    M 2,5    kappa_a 1,75 : tau98 0.7857 s -> H98 implicite 0.9800
+   P = W_pond/tau_E   (27.91 MW) n vol    M moyen  kappa_a 1,75 : tau98 0.7964 s -> H98 implicite 0.9668
+   P = P_sep publie   (28.96 MW) n ligne  M 2,5    kappa_a 1,75 : tau98 0.8220 s -> H98 implicite 0.9368
+   P = P_sep publie   (28.96 MW) n ligne  M moyen  kappa_a 1,75 : tau98 0.8332 s -> H98 implicite 0.9241
+   P = P_sep publie   (28.96 MW) n vol    M 2,5    kappa_a 1,75 : tau98 0.7659 s -> H98 implicite 1.0053
+   P = P_sep publie   (28.96 MW) n vol    M moyen  kappa_a 1,75 : tau98 0.7764 s -> H98 implicite 0.9918
+   tau98 a la main, entrees PROCESS : 0.8781 s (PROCESS 0.8790)
+   tau98 a la main, entrees publiees (n ligne, M 2,5 comme PROCESS) : 0.8432 s ; H98 implicite 0.9132
+     Ip (8,705/8,7)^0,93              x 1.0006
+     kappa_a (1.7803/1,75)^0,78       x 1.0135
+     P_loss (26.86/27.91)^-0,69       x 1.0269
+     1/H98 implicite du point publie  x 1.0950
+   produit 1.1403 ; tau_E PROCESS / tau_E publie = 1.1416 (residu 1.0011, = ecart main/PROCESS)
+   tau_E publie x 1/H98 et P_loss PROCESS : 0,77 / 0.9132 = 0.8432 s
+
+5) Coherence interne du point publie : W/tau_E contre le chauffage
+   W pondere     21.49 MJ : W/tau_E  27.91 MW ; P_sep publie 28.96 ; rayonnement implicite  12.74 MW
+   W volumique   27.13 MJ : W/tau_E  35.24 MW ; P_sep publie 28.96 ; rayonnement implicite   5.42 MW
+   PROCESS : chauffage 39.14 MW, rayonnement soustrait 11.07, Prad total 13.96, P_loss 26.86 MW
+
+6) Fusion a la temperature ponderee publiee (7,3 keV), au V et aux profils de PROCESS
+   composition PROCESS (He 6 %, O 0,55 %, W)                  : Pfus 108.31 MW (-22.6% sur 140), W 21.84 MJ
+   borne : tous les ions publies sont D-T (n_DT/ne = 2,7/3,1) : Pfus 117.77 MW (-15.9% sur 140), W 21.49 MJ
+   au <Te> de PROCESS (6.252 keV), n_DT/ne 2,7/3,1 : Pfus 140.33 MW ; composition PROCESS 129.16 MW

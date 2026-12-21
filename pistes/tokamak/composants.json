@@ -71,8 +71,8 @@
      "source": "A-04g, calculs/a04g_h98_wesson/README.md"
     },
     {
-     "texte": "τE de PROCESS 14 % au-dessus du τE publié de SPARC à P_loss presque égal.",
-     "source": "A-05g2"
+     "texte": "SPARC : τE PROCESS +14 % sur le publié, dont +9,5 % parce que le τE publié équivaut à H98 0,91 avec la densité moyenne ligne d'IPB98 (≈ 1,0 avec la densité volumique) ; ⟨Te⟩ −14 % est une différence de définition (+8,1 % en température pondérée). L'accord de Pfus (−7,7 %) se fait par compensation (provisoire).",
+     "source": "A-05g2, calculs/a05g2_sparc_tau_e/README.md"
     },
     {
      "texte": "Piédestal : TORAX + QLKNN divise Q par 5,9 entre T_ped EPED et T_ped/2 (TRANSP + TGLF : 3,0).",
@@ -93,6 +93,8 @@
     "A-05b",
     "A-05g",
     "A-05g2",
+    "A-05g3",
+    "A-05g4",
     "A-10",
     "A-10b",
     "A-10c",
