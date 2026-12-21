@@ -1,6 +1,6 @@
 {
  "_lisez_moi": "Texte de la vue 3D du tableau de bord (unité S-02). Tenu par l'agent : quand une unité change un acquis ou un verrou d'un composant, mettre à jour ce fichier dans la même exécution. Les statuts des unités et la couleur des composants sont calculés depuis DESK.md par scripts/tableau_de_bord.py : ne pas les écrire ici. Chaque acquis ou verrou porte sa source (unité, campagne ou fichier).",
- "mis_a_jour": "2026-12-20",
+ "mis_a_jour": "2026-12-21",
  "chiffres_cles": [
   {
    "valeur": "3 / 3",
@@ -124,6 +124,10 @@
     {
      "texte": "Solénoïde central et q95 relâchés depuis la bobine TF relâchée : le champ crête ne monte pas vers 14 T (au plus 12,0 T) et baisse même quand q95 baisse ; R0 −6,8 % au mieux (Tresca du solénoïde ×1,5 et q95 2,5), mais sur une branche à 200 MW d'injection, coût +2,6 % (provisoire).",
      "source": "A-05a7, campagne 053 (analyse.md)"
+    },
+    {
+     "texte": "Marges en température des supraconducteurs abaissées de 1,5 à 0,75 K : R0 −0,15 à −0,62 % selon la branche, champ crête au plus 11,8 T. Sur les campagnes 050-054, aucune limite de bobine, de solénoïde, de q95 ou de marge ne fait monter le champ vers 14 T : la ligne « champ TF » est close pour le Nb3Sn sur cette base (provisoire).",
+     "source": "A-05a8, campagne 054 (analyse.md)"
     }
    ],
    "verrous": [
@@ -132,8 +136,8 @@
      "source": "A-05a2, A-04"
     },
     {
-     "texte": "Reste à tester les marges en température des supraconducteurs (TF et solénoïde, 1,5 K, saturées partout) : la base les fixe ensemble par `tmargmin`, ce qui a rendu inopérante la chaîne « marge du solénoïde » de 053. Si le champ crête reste sous 12 T, la ligne « champ TF » sera close pour le Nb3Sn.",
-     "source": "A-05a8, campagne 053 (analyse.md)"
+     "texte": "Pour aller au-delà de 12 T de champ crête, il faudrait un autre supraconducteur (REBCO), que la formulation PROCESS actuelle ne fait pas tourner.",
+     "source": "A-05a2 ; A-05a8, campagne 054 (analyse.md)"
     },
     {
      "texte": "Protection au quench (100 s, 10 kV de décharge) : coin infranchissable sous H 0,42.",
@@ -168,16 +172,16 @@
     {
      "texte": "Relâcher la limite de Tresca du solénoïde (×1,1 à ×1,5) rend R0 −0,90 % à −2,47 % (coût −1,05 % à ×1,5) ; la limite reste active à chaque pas : le solénoïde s'épaissit (0,51 → 0,61 m) avec moins d'acier (provisoire).",
      "source": "A-05a7, campagne 053 (analyse.md)"
+    },
+    {
+     "texte": "La marge en température du solénoïde ne rapporte presque rien : active jusqu'à 1,34 K seulement, puis relayée par sa limite de Tresca et sa densité de courant ; R0 −0,095 % au plus sur la branche de référence (provisoire).",
+     "source": "A-05a8, campagne 054 (analyse.md)"
     }
    ],
    "verrous": [
     {
      "texte": "Même coin de quench que les bobines TF sous H 0,42 (épaisseur à 0,2025 m, près de sa borne).",
      "source": "A-05i6"
-    },
-    {
-     "texte": "Effet de la marge en température du solénoïde (1,5 K) non encore mesuré : la valeur saisie dans 053 était écrasée par `tmargmin` de la base.",
-     "source": "A-05a8, campagne 053 (analyse.md)"
     }
    ],
    "unites": [

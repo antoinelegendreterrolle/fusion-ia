@@ -650,3 +650,10 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : aucune conclusion (test de forme) ; le basculement `tmargmin` est neutre et rend la marge du CS effective.
 - Statut de l'unité : A-05a8 ATTENTE CALCUL (campagne 054).
 - Suite proposée : analyser 054 (B_pk dépasse-t-il 12 T ? sinon clore la ligne « champ TF » Nb3Sn) ; A-04f ; A-05i10.
+
+## 2026-12-21 00:20 — [A-05a8] Analyse de la campagne 054 : marges en température des supraconducteurs
+- Tenté : `campagnes_a_analyser.sh` signale 054 revenue du calcul ; pas la première exécution du mois (V-07 de décembre faite). Analyse de 054 (25 configurations) avec `verif_054.py` (sortie `verif_054.txt`) : contrôles, chaînes `cs`, `tf`, `mb`, `tb`, `qb`, marge réelle du CS reconstruite (min × (1 + marge normalisée)), départs parallèles.
+- Résultat (chiffres, liens vers fichiers) : 25/25 faisables ; contrôles = 053 à ≤ 0,0022 % ; `mb_075_dir` = `mb_075` à 0 %. Marge CS seule : active jusqu'à 1,339 K, R0 −0,095 % au plus, puis relais Tresca (c72) et densité de courant du CS. Marge TF seule : active jusqu'à 0,75 K, R0 −0,057 %. Les deux à 0,75 K : −0,152 % (`mb`), −0,568 % (`tb`), −0,618 % (`qb`) ; B_pk max 11,8248 T (`tb_075`). `pistes/tokamak/campagnes/054_marges_temperature_sc/analyse.md`.
+- Conclusion : (provisoire) les marges en température ne commandent ni R0 ni le champ crête ; B_pk reste sous 12 T, la ligne « champ TF » est close pour le Nb3Sn sur cette base (050-054). Résultat attendu, pas de PR.
+- Statut de l'unité : A-05a8 VALIDE (provisoire). CIMETIÈRE : abaisser les marges en température. `composants.json` (bobines TF, solénoïde) mis à jour.
+- Suite proposée : A-04f (base ARC à `i_alphaj` 1) ; A-05i10 ; A-05i6.
