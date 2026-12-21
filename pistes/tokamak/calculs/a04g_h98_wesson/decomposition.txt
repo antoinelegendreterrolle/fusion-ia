@@ -1,0 +1,40 @@
+1) Controle d'IPB98(y,2) a la main sur 055 (tau98 = tauE/H de PROCESS)
+   21 points : ecart -0.112% .. -0.112%
+
+2) Base Wesson a <Te> 14 keV (interpolation lineaire a_h1_90 / a_h1_95)
+   PROCESS : H98 1.9403, Pfus 498.55 MW, <Te> 14.000 keV, W 134.89 MJ, V 138.06 m3, <ne> 1.3000e20, Ip 7.770 MA
+   P_loss 116.67 MW = Palpha 100.25 + Pinj 43.09 - Prad soustrait 22.04 (+ Pohm, - alpha perdus ; reste -4.62)
+   x 1.0130 definition (P = Palpha + Pext publies = 143.1 MW : H98 requis 1.8234 au lieu de 1,8)
+   x 1.0532 rayonnement de coeur soustrait (143.1 -> 121.0 MW)
+   x 1.0114 chauffage (121.0 -> 116.7 MW ; (P ratio)^-0,31 = 1.0114)
+   produit 1,8 x ... = 1.9424 ; H98 PROCESS 1.9403 ; residu H98 PROCESS / produit = 0.9989
+   (relecture d'A-04, 049 : 1,009 x 1,053 x 1,055 = 1,121 ; produit 2,018 ; H98 2,024 ; residu 1,003)
+
+   Controle : meme calcul sur 049 a <Te> 14 keV (a_h2_00 / a_h2_05)
+   PROCESS : H98 2.0238, Pfus 498.54 MW, <Te> 14.000 keV, W 134.89 MJ, V 138.06 m3, <ne> 1.3000e20, Ip 7.770 MA
+   P_loss 101.83 MW = Palpha 100.24 + Pinj 28.25 - Prad soustrait 22.04 (+ Pohm, - alpha perdus ; reste -4.62)
+   x 1.0130 definition (P = Palpha + Pext publies = 143.1 MW : H98 requis 1.8234 au lieu de 1,8)
+   x 1.0532 rayonnement de coeur soustrait (143.1 -> 121.0 MW)
+   x 1.0550 chauffage (121.0 -> 101.8 MW ; (P ratio)^-0,31 = 1.0550)
+   produit 1,8 x ... = 2.0261 ; H98 PROCESS 2.0238 ; residu H98 PROCESS / produit = 0.9989
+
+3) Base Wesson a Pfus 525 MW (interpolation lineaire a_h2_00 / a_h2_05)
+   PROCESS : H98 2.0134, Pfus 525.00 MW, <Te> 14.560 keV, W 140.29 MJ, V 138.06 m3, <ne> 1.3000e20, Ip 7.770 MA
+   P_loss 117.51 MW = Palpha 105.56 + Pinj 40.64 - Prad soustrait 23.82 (+ Pohm, - alpha perdus ; reste -4.86)
+   x 1.0536 definition (P = Palpha + Pext publies = 143.1 MW : H98 requis 1.8964 au lieu de 1,8)
+   x 1.0581 rayonnement de coeur soustrait (143.1 -> 119.2 MW)
+   x 1.0045 chauffage (119.2 -> 117.5 MW ; (P ratio)^-0,31 = 1.0045)
+   produit 1,8 x ... = 2.0157 ; H98 PROCESS 2.0134 ; residu H98 PROCESS / produit = 0.9989
+   le facteur definition se separe en 1.0130 (definition, comme au 2) x 1.0400 (W 140.29 / 134.89 MJ : <Te> 14.56 au lieu de 14 keV pour 525 MW a V 138,06 m3, He 5 %, A-04c)
+
+4) betaN thermique (methode A-04c : betaN x beta_thermique_modele / beta_total PROCESS)
+   nom        H     Te     Pfus    W PROCESS  W modele  betaN   betaN_th  part non thermique
+   a_h1_80   1.80 12.907  445.03    124.36    124.36  2.800  2.386   14.8 %
+   a_h1_90   1.90 13.689  483.58    131.89    131.89  2.994  2.530   15.5 %
+   a_h1_95   1.95 14.075  502.17    135.61    135.61  3.090  2.602   15.8 %
+   a_h2_00   2.00 14.459  520.28    139.31    139.31  3.187  2.673   16.1 %
+   a_h2_05   2.05 14.838  537.88    142.97    142.97  3.282  2.743   16.4 %
+   a_h2_10   2.10 15.214  554.96    146.59    146.59  3.377  2.812   16.7 %
+   a_h2_20   2.20 15.953  587.57    153.70    153.70  3.565  2.949   17.3 %
+   a Pfus 525 MW (interpolation) : betaN 3.212 (+24.0%), betaN thermique 2.691 (+3.9% sur 2,59)
+   (055/analyse.md estimait 2,66-2,76 ; A-04c : 525 MW a V 141 m3 demandent 2,640)

@@ -678,3 +678,10 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : aucune (test de forme) ; campagne bien formée.
 - Statut de l'unité : A-05i10 ATTENTE CALCUL (campagne 056).
 - Suite proposée : analyser 056 (additivité des gains, position du palier de q95 à densité ×2,0, effet de la borne du bobinage TF) ; A-04g ; A-05i6.
+
+## 2026-12-21 03:10 — [A-04g] Décomposition du H98 d'ARC et βN thermique sur la base Wesson
+- Tenté : A-04g prise après la mise en calcul de 056 (A-05i10 en ATTENTE CALCUL ; A-04g P3, dépend de A-04f VALIDE). Calcul à la main `pistes/tokamak/calculs/a04g_h98_wesson/decomposition.py` (sortie `decomposition.txt`) : formules de `a04_relecture/terme_confinement.py` et `a04c_arc_pfus_beta/bilan.py` appliquées aux points de 055, contrôle sur 049. (Unité passée directement de A FAIRE à VALIDE dans le même commit, sans commit intermédiaire EN COURS.)
+- Résultat (chiffres, liens vers fichiers) : IPB98(y,2) à la main = τ98 de PROCESS à −0,112 % (21 points). Contrôle 049 à ⟨Te⟩ 14 keV : résidu 0,9989 (le 1,009 de la relecture venait d'Ip 7,8 au lieu de 7,77 MA). Wesson à ⟨Te⟩ 14 keV : H98 1,9403 = 1,8 × 1,0130 × 1,0532 × 1,0114, résidu 0,9989. À Pfus 525 MW : H98 2,0134 = 1,8 × 1,0130 × 1,0400 (W 140,29 MJ, ⟨Te⟩ 14,56 keV) × 1,0581 × 1,0045, résidu 0,9989. βN thermique à 525 MW 2,691 (+3,9 %) contre βN PROCESS 3,212. `calculs/a04g_h98_wesson/README.md`.
+- Conclusion : (provisoire) le résidu reste ≈ 1 ; avec Wesson, le terme « moins de chauffage » disparaît (×1,055 → ×1,011) ; le H98 calé d'ARC s'explique par la convention de P_loss (rayonnement de cœur soustrait) et la température demandée à volume et composition de la base. Pas de surprise : pas de PR. Fiche `fiches/arc_0D.md` et `composants.json` mis à jour.
+- Statut de l'unité : A-04g VALIDE (provisoire).
+- Suite proposée : analyser 056 (A-05i10) ; A-05i6 ; A-05g2 (τE de SPARC +14 %, même méthode de décomposition à la main).

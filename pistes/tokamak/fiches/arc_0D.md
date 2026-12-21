@@ -35,8 +35,10 @@ Pfus 525 MW interpolé en H98 (`campagnes/055_arc_wesson_base/analyse.md`, `veri
 | he3 : He 3 % | 1,873 | 11,94 (−12,2 %) | 44,09 (+14,2 %) | 0,5777 (−8,3 %) | 3,055 (+18,0 %) | 138,1 (−2,1 %) |
 
 Seuls H98 (+6,5 à +11,9 %) et le βN de PROCESS dépassent 5 % d'écart. βN : PROCESS compte 14-17 % de pression
-d'α rapides, le βN publié est thermique (A-04c) ; βN thermique estimé 2,66-2,76 (+2,8 à +6,6 %). H98 : voir la
-question 2 ci-dessous ; décomposition à refaire sur cette base (A-04g).
+d'α rapides, le βN publié est thermique (A-04c) ; βN thermique estimé 2,66-2,76 (+2,8 à +6,6 %). Recalculé (A-04g, `calculs/a04g_h98_wesson/decomposition.txt`) : βN thermique 2,691 à 525 MW (+3,9 %). H98 : à
+525 MW, 2,0134 = 1,8 × 1,013 (convention de P) × 1,040 (⟨Te⟩ 14,56 keV pour 525 MW à V 138,06 m³) × 1,058 (rayonnement de
+cœur soustrait de P_loss) × 1,0045 (chauffage), résidu 0,9989 ; le terme « moins de chauffage » (×1,055 sur la base
+alphaj 1,0) disparaît avec Wesson.
 
 ## Ce qu'Antoine est invité à vérifier (avec les réponses proposées)
 1. **Le τE publié (0,64 s) est-il incohérent avec le reste du tableau 1 ?** Oui, et l'explication la plus

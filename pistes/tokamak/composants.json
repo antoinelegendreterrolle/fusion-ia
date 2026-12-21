@@ -67,6 +67,10 @@
      "source": "A-04f, campagnes/055_arc_wesson_base/analyse.md ; A-04c"
     },
     {
+     "texte": "ARC, base Wesson : l'excès de H98 (2,01 contre 1,8) s'explique sans terme de confinement : rayonnement de cœur soustrait de P_loss (×1,058), convention de puissance (×1,013), température plus haute à volume et composition de la base (×1,040) ; résidu 0,999. βN thermique 2,69 (+3,9 %).",
+     "source": "A-04g, calculs/a04g_h98_wesson/README.md"
+    },
+    {
      "texte": "τE de PROCESS 14 % au-dessus du τE publié de SPARC à P_loss presque égal.",
      "source": "A-05g2"
     },
