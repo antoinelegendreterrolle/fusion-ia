@@ -1,0 +1,74 @@
+Cible : Pfus 525 MW, Q 13,601, Pinj 38,6 MW, fBS 0,63, betaN 2,59, <T> 14 keV, V 141 m3
+faisables : 21 / 21
+
+1. Controles contre 052/wes_* (colonnes communes, ecart relatif max) :
+   q95_5_6  vs 052/wes_h1_80 : 40 colonnes, ecart max 0.00e+00, texte different []
+   a_h1_80  vs 052/wes_h1_80 : 40 colonnes, ecart max 0.00e+00, texte different []
+   a_h1_90  vs 052/wes_h1_90 : 40 colonnes, ecart max 0.00e+00, texte different []
+   a_h2_00  vs 052/wes_h2_00 : 40 colonnes, ecart max 0.00e+00, texte different []
+   a_h2_10  vs 052/wes_h2_10 : 40 colonnes, ecart max 0.00e+00, texte different []
+
+2. Toutes les configurations :
+   a_h1_80    H 1.80 Ip 7.770 V 138.06 Pfus  445.03 (-15.2 %) Q  9.298 (-31.6 %) Pinj 47.86 (+24.0 %) fBS 0.5415 (-14.1 %) bN 2.800 (+8.1 %) Te 12.91 alphaj 3.6059 ok15 False
+   a_h1_85    H 1.85 Ip 7.770 V 138.06 Pfus  464.52 (-11.5 %) Q 10.066 (-26.0 %) Pinj 46.15 (+19.6 %) fBS 0.5579 (-11.4 %) bN 2.897 (+11.9 %) Te 13.30 alphaj 3.6059 ok15 False
+   a_h1_90    H 1.90 Ip 7.770 V 138.06 Pfus  483.58 (-7.9 %) Q 10.880 (-20.0 %) Pinj 44.45 (+15.1 %) fBS 0.5743 (-8.8 %) bN 2.994 (+15.6 %) Te 13.69 alphaj 3.6059 ok15 False
+   a_h1_95    H 1.95 Ip 7.770 V 138.06 Pfus  502.17 (-4.3 %) Q 11.745 (-13.6 %) Pinj 42.76 (+10.8 %) fBS 0.5905 (-6.3 %) bN 3.090 (+19.3 %) Te 14.08 alphaj 3.6059 ok15 True
+   a_h2_00    H 2.00 Ip 7.770 V 138.06 Pfus  520.28 (-0.9 %) Q 12.664 (-6.9 %) Pinj 41.08 (+6.4 %) fBS 0.6066 (-3.7 %) bN 3.187 (+23.0 %) Te 14.46 alphaj 3.6059 ok15 True
+   a_h2_05    H 2.05 Ip 7.770 V 138.06 Pfus  537.88 (+2.5 %) Q 13.643 (+0.3 %) Pinj 39.42 (+2.1 %) fBS 0.6225 (-1.2 %) bN 3.282 (+26.7 %) Te 14.84 alphaj 3.6059 ok15 True
+   a_h2_10    H 2.10 Ip 7.770 V 138.06 Pfus  554.96 (+5.7 %) Q 14.689 (+8.0 %) Pinj 37.78 (-2.1 %) fBS 0.6383 (+1.3 %) bN 3.377 (+30.4 %) Te 15.21 alphaj 3.6059 ok15 True
+   a_h2_20    H 2.20 Ip 7.770 V 138.06 Pfus  587.57 (+11.9 %) Q 17.005 (+25.0 %) Pinj 34.55 (-10.5 %) fBS 0.6692 (+6.2 %) bN 3.565 (+37.6 %) Te 15.95 alphaj 3.6059 ok15 False
+   he3_h1_80  H 1.80 Ip 7.770 V 138.06 Pfus  493.55 (-6.0 %) Q 10.572 (-22.3 %) Pinj 46.69 (+20.9 %) fBS 0.5528 (-12.3 %) bN 2.904 (+12.1 %) Te 13.04 alphaj 3.6059 ok15 False
+   he3_h1_90  H 1.90 Ip 7.770 V 138.06 Pfus  536.80 (+2.2 %) Q 12.449 (-8.5 %) Pinj 43.12 (+11.7 %) fBS 0.5870 (-6.8 %) bN 3.112 (+20.2 %) Te 13.85 alphaj 3.6059 ok15 True
+   he3_h2_00  H 2.00 Ip 7.770 V 138.06 Pfus  577.92 (+10.1 %) Q 14.592 (+7.3 %) Pinj 39.61 (+2.6 %) fBS 0.6207 (-1.5 %) bN 3.319 (+28.1 %) Te 14.65 alphaj 3.6059 ok15 True
+   k_h1_80    H 1.80 Ip 7.795 V 152.05 Pfus  475.28 (-9.5 %) Q 11.293 (-17.0 %) Pinj 42.09 (+9.0 %) fBS 0.5982 (-5.0 %) bN 2.729 (+5.4 %) Te 12.64 alphaj 4.4654 ok15 False
+   k_h1_90    H 1.90 Ip 7.795 V 152.05 Pfus  517.81 (-1.4 %) Q 13.535 (-0.5 %) Pinj 38.26 (-0.9 %) fBS 0.6349 (+0.8 %) bN 2.921 (+12.8 %) Te 13.41 alphaj 4.4654 ok15 True
+   k_h2_00    H 2.00 Ip 7.795 V 152.05 Pfus  558.36 (+6.4 %) Q 16.192 (+19.0 %) Pinj 34.48 (-10.7 %) fBS 0.6710 (+6.5 %) bN 3.111 (+20.1 %) Te 14.18 alphaj 4.4654 ok15 False
+   k_h2_10    H 2.10 Ip 7.795 V 152.05 Pfus  596.73 (+13.7 %) Q 19.384 (+42.5 %) Pinj 30.78 (-20.2 %) fBS 0.7064 (+12.1 %) bN 3.298 (+27.3 %) Te 14.92 alphaj 4.4654 ok15 False
+   pub_q7_2   H 1.80 Ip 6.043 V 138.06 Pfus  223.06 (-57.5 %) Q  6.445 (-52.6 %) Pinj 34.61 (-10.3 %) fBS 0.5740 (-8.9 %) bN 2.295 (-11.4 %) Te 8.68 alphaj 4.9219 ok15 False
+   q95_5_6    H 1.80 Ip 7.770 V 138.06 Pfus  445.03 (-15.2 %) Q  9.298 (-31.6 %) Pinj 47.86 (+24.0 %) fBS 0.5415 (-14.1 %) bN 2.800 (+8.1 %) Te 12.91 alphaj 3.6059 ok15 False
+   t_h1_80    H 1.80 Ip 7.802 V 140.56 Pfus  453.49 (-13.6 %) Q  9.728 (-28.5 %) Pinj 46.62 (+20.8 %) fBS 0.5553 (-11.9 %) bN 2.791 (+7.8 %) Te 12.91 alphaj 3.9678 ok15 False
+   t_h1_90    H 1.90 Ip 7.802 V 140.56 Pfus  492.80 (-6.1 %) Q 11.435 (-15.9 %) Pinj 43.09 (+11.6 %) fBS 0.5890 (-6.5 %) bN 2.985 (+15.3 %) Te 13.70 alphaj 3.9678 ok15 False
+   t_h2_00    H 2.00 Ip 7.802 V 140.56 Pfus  530.20 (+1.0 %) Q 13.380 (-1.6 %) Pinj 39.63 (+2.7 %) fBS 0.6221 (-1.3 %) bN 3.177 (+22.7 %) Te 14.47 alphaj 3.9678 ok15 True
+   t_h2_10    H 2.10 Ip 7.802 V 140.56 Pfus  565.55 (+7.7 %) Q 15.613 (+14.8 %) Pinj 36.22 (-6.2 %) fBS 0.6546 (+3.9 %) bN 3.367 (+30.0 %) Te 15.23 alphaj 3.9678 ok15 True
+
+3. Interpolation lineaire en H98 au point Pfus = 525 MW :
+   a    entre a_h2_00 et a_h2_05 : H98 2.013 (+11.9 %), Q 12.93 (-5.0 %), Pinj_MW 40.64 (+5.3 %), fBS 0.6108 (-3.0 %), betaN 3.212 (+24.0 %), Te_keV 14.56 (+4.0 %), alphaj 3.606, V_m3 138.1 (-2.1 %), Ip_MA 7.77
+   k    entre k_h1_90 et k_h2_00 : H98 1.918 (+6.5 %), Q 14.01 (+3.0 %), Pinj_MW 37.59 (-2.6 %), fBS 0.6413 (+1.8 %), betaN 2.954 (+14.1 %), Te_keV 13.55 (-3.2 %), alphaj 4.465, V_m3 152.1 (+7.8 %), Ip_MA 7.795
+   t    entre t_h1_90 et t_h2_00 : H98 1.986 (+10.3 %), Q 13.11 (-3.6 %), Pinj_MW 40.11 (+3.9 %), fBS 0.6175 (-2.0 %), betaN 3.151 (+21.6 %), Te_keV 14.36 (+2.6 %), alphaj 3.968, V_m3 140.6 (-0.3 %), Ip_MA 7.802
+   he3  entre he3_h1_80 et he3_h1_90 : H98 1.873 (+4.0 %), Q 11.94 (-12.2 %), Pinj_MW 44.09 (+14.2 %), fBS 0.5777 (-8.3 %), betaN 3.055 (+18.0 %), Te_keV 13.63 (-2.7 %), alphaj 3.606, V_m3 138.1 (-2.1 %), Ip_MA 7.77
+
+4. Fenetre H98 ou Pfus et Q sont a +-15 % (interpolation lineaire, pas 0,001) :
+   a    : 1.939 - 2.141 (plage calculee 1.80-2.20)
+   k    : 1.812 - 1.979 (plage calculee 1.80-2.10)
+   t    : 1.906 - 2.100 (plage calculee 1.80-2.10)
+   he3  : 1.853 - 2.000 (plage calculee 1.80-2.00)
+
+5. Effet de Wesson par lecture, a H98 egal (055 contre 049, alphaj 1,0 par defaut) :
+   a_h1_80    Pfus 418.04 -> 445.03 (+6.5 %), Q 11.273 -> 9.298, Pinj 37.08 -> 47.86, V 138.06 -> 138.06
+   a_h1_85    Pfus 436.74 -> 464.52 (+6.4 %), Q 12.449 -> 10.066, Pinj 35.08 -> 46.15, V 138.06 -> 138.06
+   a_h1_90    Pfus 455.05 -> 483.58 (+6.3 %), Q 13.749 -> 10.880, Pinj 33.10 -> 44.45, V 138.06 -> 138.06
+   a_h1_95    Pfus 472.96 -> 502.17 (+6.2 %), Q 15.195 -> 11.745, Pinj 31.13 -> 42.76, V 138.06 -> 138.06
+   a_h2_00    Pfus 490.43 -> 520.28 (+6.1 %), Q 16.811 -> 12.664, Pinj 29.17 -> 41.08, V 138.06 -> 138.06
+   a_h2_05    Pfus 507.45 -> 537.88 (+6.0 %), Q 18.628 -> 13.643, Pinj 27.24 -> 39.42, V 138.06 -> 138.06
+   a_h2_10    Pfus 524.00 -> 554.96 (+5.9 %), Q 20.688 -> 14.689, Pinj 25.33 -> 37.78, V 138.06 -> 138.06
+   a_h2_20    Pfus 555.68 -> 587.57 (+5.7 %), Q 25.757 -> 17.005, Pinj 21.57 -> 34.55, V 138.06 -> 138.06
+   he3_h1_80  Pfus 464.57 -> 493.55 (+6.2 %), Q 13.045 -> 10.572, Pinj 35.61 -> 46.69, V 138.06 -> 138.06
+   he3_h1_90  Pfus 506.30 -> 536.80 (+6.0 %), Q 16.107 -> 12.449, Pinj 31.43 -> 43.12, V 138.06 -> 138.06
+   he3_h2_00  Pfus 546.15 -> 577.92 (+5.8 %), Q 19.993 -> 14.592, Pinj 27.32 -> 39.61, V 138.06 -> 138.06
+   k_h1_80    Pfus 435.48 -> 475.28 (+9.1 %), Q 15.228 -> 11.293, Pinj 28.60 -> 42.09, V 152.05 -> 152.05
+   k_h1_90    Pfus 475.66 -> 517.81 (+8.9 %), Q 19.771 -> 13.535, Pinj 24.06 -> 38.26, V 152.05 -> 152.05
+   k_h2_00    Pfus 514.21 -> 558.36 (+8.6 %), Q 26.244 -> 16.192, Pinj 19.59 -> 34.48, V 152.05 -> 152.05
+   k_h2_10    Pfus 550.90 -> 596.73 (+8.3 %), Q 36.198 -> 19.384, Pinj 15.22 -> 30.78, V 152.05 -> 152.05
+   t_h1_80    Pfus 422.81 -> 453.49 (+7.3 %), Q 12.164 -> 9.728, Pinj 34.76 -> 46.62, V 140.56 -> 140.56
+   t_h1_90    Pfus 460.36 -> 492.80 (+7.0 %), Q 15.038 -> 11.435, Pinj 30.61 -> 43.09, V 140.56 -> 140.56
+   t_h2_00    Pfus 496.27 -> 530.20 (+6.8 %), Q 18.702 -> 13.380, Pinj 26.53 -> 39.63, V 140.56 -> 140.56
+   t_h2_10    Pfus 530.36 -> 565.55 (+6.6 %), Q 23.531 -> 15.613, Pinj 22.54 -> 36.22, V 140.56 -> 140.56
+
+6. Contraintes violees (nombre de configurations) :
+   21  TF quench hotspot current density upper limit
+   21  TF coil case stress upper limit
+   21  TF coil conduit stress upper limit
+   20  (PₛₑₚBₜ / q₉₅AR₀) upper limit
+   17  Alpha to energy confinement ratio (τ α/τₑ) lower limit
+    3  Neutron wall load upper limit
+    1  Net electric power lower limit

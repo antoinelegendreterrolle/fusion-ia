@@ -51,6 +51,10 @@
     {
      "texte": "ARC : avec le profil de courant de Wesson calculé par PROCESS (alphaj 3,61), Pfus 525 MW et Q 12,9 (−4,9 % sur 13,6) ensemble ; l'écart de Q venait du bootstrap (alphaj 1,0 par défaut).",
      "source": "A-04e, campagnes/052_arc_bootstrap_cale/analyse.md"
+    },
+    {
+     "texte": "ARC, base Wesson (arc_wes_IN.DAT) : à Pfus 525 MW, Q 12,9 (−5,0 %), Pinj 40,6 MW (+5,3 %), fBS 0,61 (−3,0 %) ; seuls H98 et βN de PROCESS restent à plus de 5 % de la publication.",
+     "source": "A-04f, campagnes/055_arc_wesson_base/analyse.md"
     }
    ],
    "verrous": [
@@ -59,8 +63,8 @@
      "source": "campagne 048"
     },
     {
-     "texte": "ARC : pour 525 MW, PROCESS demande βN 3,21 (+24 % sur 2,59 publié) et H98 2,01-2,03 (publié 1,8), même avec un bootstrap calé.",
-     "source": "A-04e, campagnes/052_arc_bootstrap_cale/analyse.md"
+     "texte": "ARC : pour 525 MW, PROCESS demande H98 1,92-2,01 selon la lecture de la géométrie (publié 1,8) et βN 2,95-3,21 (publié 2,59 thermique ; PROCESS compte 14-17 % d'α rapides).",
+     "source": "A-04f, campagnes/055_arc_wesson_base/analyse.md ; A-04c"
     },
     {
      "texte": "τE de PROCESS 14 % au-dessus du τE publié de SPARC à P_loss presque égal.",
@@ -81,6 +85,7 @@
     "A-04d",
     "A-04e",
     "A-04f",
+    "A-04g",
     "A-05b",
     "A-05g",
     "A-05g2",

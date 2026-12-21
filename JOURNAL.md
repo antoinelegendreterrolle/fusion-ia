@@ -664,3 +664,10 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : aucune (test de forme) ; la base est bien formée.
 - Statut de l'unité : A-04f ATTENTE CALCUL (campagne 055).
 - Suite proposée : analyser 055 (H98 à Pfus 525 MW et Q pour chaque lecture) puis mettre à jour les fiches et A-04 ; A-05i10.
+
+## 2026-12-21 01:20 — [A-04f] Analyse de la campagne 055 : base ARC au profil de courant de Wesson
+- Tenté : analyse des 21 configurations de 055 (base `references/arc_wes_IN.DAT`, `i_alphaj` 1) ; script `pistes/tokamak/campagnes/055_arc_wesson_base/verif_055.py` (sortie `verif_055.txt`) : contrôles contre 052, interpolation à Pfus 525 MW, fenêtres ±15 %, comparaison à H98 égal avec 049.
+- Résultat (chiffres, liens vers fichiers) : 21/21 faisables ; `q95_5_6` et `a_h1_80/1_90/2_00/2_10` = `052/wes_*` sur 40 colonnes (écart 0). À 525 MW : lecture a H98 2,013, Q 12,93 (−5,0 %), Pinj 40,64 MW (+5,3 %), fBS 0,6108 (−3,0 %), βN 3,212 (+24,0 %) ; lecture κ95 H98 1,918, Q 14,01 (+3,0 %), βN 2,954, V +7,8 % ; δ 0,6 H98 1,986, Q 13,11 ; He 3 % H98 1,873, Q 11,94 (−12,2 %). Fenêtres ±15 % non vides pour les quatre lectures (κ95 : 1,812-1,979, vide en 049). À H98 égal, Wesson donne Pfus +5,7 à +9,1 % et Pinj +10,8 à +15,6 MW face à 049 (`analyse.md` § 4).
+- Conclusion : réponse oui (provisoire) : H98 et βN de PROCESS sont les seuls écarts > 5 % ; βN s'explique par les α rapides (A-04c ; βN thermique estimé +2,8 à +6,6 %), H98 par la relecture d'A-04 (à recalculer sur cette base). `arc_wes_IN.DAT` devient la base ARC. Rien de surprenant : pas de PR. Fiche `fiches/arc_0D.md` et `composants.json` mis à jour.
+- Statut de l'unité : A-04f VALIDE (provisoire).
+- Suite proposée : A-04g (P3, nouvelle) : refaire la décomposition du H98 et le βN thermique sur la base Wesson, à la main.

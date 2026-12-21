@@ -2,6 +2,8 @@
 
 > Statut : **non reproduit dans la tolérance du DESK (±15 %) à H98 1,8 imposé** ; écart expliqué terme par terme
 > (`calculs/a04_relecture/README.md`) ; à vérifier par Antoine (PR). Provisoire.
+> Mise à jour 2026-12-21 : base ARC basculée sur le profil de courant de Wesson (`references/arc_wes_IN.DAT`,
+> A-04f, campagne 055) : voir la section « Base Wesson » ci-dessous.
 > Mise à jour 2026-12-19 : réponses proposées aux trois questions ci-dessous (source TeX de l'article relue,
 > `calculs/a04e_tau_e_publie/`) ; campagne 049 analysée.
 > Sources : Sorbom et al., Fusion Eng. Des. 100 (2015) 378, arXiv:1409.3540 (tableau 1 et `03PlasmaPhysicsBasis.tex`
@@ -19,6 +21,22 @@ Pfus 525 MW ; Pext 25 (LH) + 13,6 MW (ICRF), d'où Q = 13,6 ; R0 3,3 m ; a 1,13 
 | `ip_h98_2_0` | 2,0 | 7,770 | 490,4 | −6,6 % | 16,81 | +23,6 % | 13,83 |
 | `ip_h89_2_8` | H89 2,8 | 7,770 | 400,0 | −23,8 % | 10,26 | −24,6 % | 12,02 |
 | `pub` (q95 7,2 publié) | 1,8 | 6,043 | 188,7 | −64,1 % | 7,58 | −44,2 % | 8,01 |
+
+## Base Wesson (A-04e, A-04f ; campagnes 052 et 055, provisoire)
+Le profil de courant par défaut (alphaj 1,0, non publié) donnait un bootstrap trop fort (A-04d). Avec l'alphaj de
+Wesson que PROCESS calcule lui-même (`i_alphaj` 1 : 3,606 en lecture a ; choix de modèle, pas calage), au point
+Pfus 525 MW interpolé en H98 (`campagnes/055_arc_wesson_base/analyse.md`, `verif_055.txt`) :
+
+| Lecture | H98 | Q (13,6) | Pinj (38,6 MW) | fBS (0,63) | βN PROCESS (2,59) | V (141 m³) |
+|---|---|---|---|---|---|---|
+| a : κ 1,84 séparatrice, δ 0,4 (base) | 2,013 | 12,93 (−5,0 %) | 40,64 (+5,3 %) | 0,6108 (−3,0 %) | 3,212 (+24,0 %) | 138,1 (−2,1 %) |
+| k : κ95 = 1,84 | 1,918 | 14,01 (+3,0 %) | 37,59 (−2,6 %) | 0,6413 (+1,8 %) | 2,954 (+14,1 %) | 152,1 (+7,8 %) |
+| t : δ 0,6 | 1,986 | 13,11 (−3,6 %) | 40,11 (+3,9 %) | 0,6175 (−2,0 %) | 3,151 (+21,6 %) | 140,6 (−0,3 %) |
+| he3 : He 3 % | 1,873 | 11,94 (−12,2 %) | 44,09 (+14,2 %) | 0,5777 (−8,3 %) | 3,055 (+18,0 %) | 138,1 (−2,1 %) |
+
+Seuls H98 (+6,5 à +11,9 %) et le βN de PROCESS dépassent 5 % d'écart. βN : PROCESS compte 14-17 % de pression
+d'α rapides, le βN publié est thermique (A-04c) ; βN thermique estimé 2,66-2,76 (+2,8 à +6,6 %). H98 : voir la
+question 2 ci-dessous ; décomposition à refaire sur cette base (A-04g).
 
 ## Ce qu'Antoine est invité à vérifier (avec les réponses proposées)
 1. **Le τE publié (0,64 s) est-il incohérent avec le reste du tableau 1 ?** Oui, et l'explication la plus
@@ -44,5 +62,6 @@ Pfus 525 MW ; Pext 25 (LH) + 13,6 MW (ICRF), d'où Q = 13,6 ; R0 3,3 m ; a 1,13 
 - Conducteur TF ARTIFICIEL (Nb3Sn utilisateur, aucun REBCO utilisable sans changer la formulation) : sans effet
   sur le plasma (`pub_fcu05` identique à `pub`).
 - δ, He, O, rayonnement non publiés : aucune de ces entrées ne ferme seule l'écart (He 3 % : −11,5 %).
-- Campagne 049 analysée (A-04b) ; le bootstrap de PROCESS, plus fort que publié, reste ouvert (A-04d).
+- Campagne 049 analysée (A-04b) ; le bootstrap trop fort de 049 venait du profil de courant par défaut (A-04d, A-04e) :
+  résolu par la base Wesson (A-04f).
 - Autre incohérence mineure de l'article : G98 publié 0,08 correspond à H98 ≈ 1,60, pas 1,8 (G89 0,14 est cohérent).
