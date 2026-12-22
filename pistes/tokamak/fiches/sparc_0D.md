@@ -68,3 +68,20 @@ Calcul `calculs/a05g2_sparc_tau_e/decomposition.py` (sortie `decomposition.txt`,
   117,77 MW (−15,9 %) si tous les ions publiés étaient D-T. L'accord de A-02 (Pfus −7,7 %) vient de ce que PROCESS
   tourne 8,1 % plus chaud grâce à un τ98 9,5 % plus long : **deux écarts qui se compensent**. Suites : A-05g4 (profils),
   A-05g3 (ITER).
+
+## Rayonnement et énergie stockée : l'écart de ⟨T⟩ serait une convention de W (A-02c, question 2b, 2026-12-22, provisoire, à vérifier par Antoine)
+Calcul à la main `calculs/a02c_sparc_portee/rayonnement_coeur.py` (sortie `.txt`), détail dans `calculs/a02c_sparc_portee/README.md`.
+Source : [Creely 2020](https://doi.org/10.1017/S0022377820001257), § 4 (page Cambridge relue le 2026-12-22) : rayonnement =
+bremsstrahlung + impuretés (ion moyen), ≈ 2,25 × bremsstrahlung, sans synchrotron, retiré en entier de P_loss.
+- Le modèle publié donne 11,48-12,25 MW aux conditions publiées (αn 0,33-0,43) ; PROCESS rayonne autant (tables ADAS :
+  11,34 MW aux mêmes profils ; 11,52 MW + 2,34 MW de synchrotron à sa solution) mais n'en retire que 9,91 MW.
+- P_heat − Prad = 28,57-29,34 MW, au P_sep publié (28,96 MW) près de ±1,3 % : le budget publié est cohérent.
+- **W concorde** : τE 0,77 s × P_loss publié = 22,00-22,59 MJ ; PROCESS 22,755 MJ (+0,7 % à +3,5 %).
+- Ces 22,0-22,6 MJ correspondent à W / (1,5 (⟨ne⟩ + ⟨ni⟩) V) = 7,35-7,55 keV, c'est-à-dire au ⟨T⟩ 7,3 keV publié
+  **sans corrélation des profils**. PROCESS intègre W sur ses profils (⟨Te⟩ pondéré en densité = 1,175 × ⟨Te⟩ volumique) :
+  pour la même W, il trouve ⟨Te⟩ volumique 6,47 keV, d'où moins de fusion.
+- **Hypothèse** : le tableau 2 est cohérent si l'article calcule W avec les moyennes volumiques (W ≈ 3⟨n⟩⟨T⟩V) et la
+  fusion avec des profils piqués. La définition de W n'est pas dans le texte lu **[à vérifier sur le PDF]**. Si elle se
+  confirme, l'écart de A-02 avec les piquages publiés (PR #3) relève d'une convention de l'article, pas d'une physique
+  manquante de PROCESS ; le critère de reproduction devrait alors comparer W et τE·P_loss plutôt que ⟨T⟩ volumique.
+- Ce calcul corrige l'attribution « rayonnement de cœur » de `campagnes/060_sparc_piedestal/analyse.md` (note en tête).
