@@ -1,0 +1,157 @@
+{
+ "base": "references/large_tokamak_rr10_IN.DAT",
+ "description": "A-05i11. Figure de merite 7 (capex), base large_tokamak_rr10_IN.DAT. Campagne 056 : a densite x2,0 (f_nd_plasma_electron_limit_max) et q95 borne 2,0, la limite de beta (beta_norm_max 3,0, i_beta_component 1 : beta thermique) sature et arrete le levier q95 (q95 effectif 2,739, capex 8339,34 contre 7760,12 attendus par addition). Question : en relachant beta_norm_max 3,0 -> 3,25 -> 3,5 -> 3,75 -> 4,0 (chaine b_ depuis d_dn2_q2_00, departs paralleles pb_), combien gagne le capex, le q95 effectif redescend-il vers 2,0, et quel verrou prend le relais (bobine TF, divertor, tau_alpha/tau_E, puissance L-H) ? Decomposition : densite x2 sans borne q95 (n_dn2_bn*) et controle a densite x1 (k_c7_bn*, beta non saturee en 056 : gain attendu nul). Chaine de depart ref -> c7 -> p7_dn2_00 -> d_dn2_q2_00 = configurations de 056.",
+ "configs": [
+  {
+   "nom": "ref",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0
+   }
+  },
+  {
+   "nom": "c7",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "i_figure_merit": 7
+   },
+   "depart_de": "ref"
+  },
+  {
+   "nom": "p7_dn2_00",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "i_figure_merit": 7,
+    "f_nd_plasma_electron_limit_max": 2.0
+   },
+   "depart_de": "c7"
+  },
+  {
+   "nom": "d_dn2_q2_00",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "i_figure_merit": 7,
+    "f_nd_plasma_electron_limit_max": 2.0,
+    "boundl(18)": 2.0
+   },
+   "depart_de": "p7_dn2_00"
+  },
+  {
+   "nom": "b_bn3_25",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "i_figure_merit": 7,
+    "f_nd_plasma_electron_limit_max": 2.0,
+    "boundl(18)": 2.0,
+    "beta_norm_max": 3.25
+   },
+   "depart_de": "d_dn2_q2_00"
+  },
+  {
+   "nom": "b_bn3_5",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "i_figure_merit": 7,
+    "f_nd_plasma_electron_limit_max": 2.0,
+    "boundl(18)": 2.0,
+    "beta_norm_max": 3.5
+   },
+   "depart_de": "b_bn3_25"
+  },
+  {
+   "nom": "b_bn3_75",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "i_figure_merit": 7,
+    "f_nd_plasma_electron_limit_max": 2.0,
+    "boundl(18)": 2.0,
+    "beta_norm_max": 3.75
+   },
+   "depart_de": "b_bn3_5"
+  },
+  {
+   "nom": "b_bn4_0",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "i_figure_merit": 7,
+    "f_nd_plasma_electron_limit_max": 2.0,
+    "boundl(18)": 2.0,
+    "beta_norm_max": 4.0
+   },
+   "depart_de": "b_bn3_75"
+  },
+  {
+   "nom": "pb_bn3_5",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "i_figure_merit": 7,
+    "f_nd_plasma_electron_limit_max": 2.0,
+    "boundl(18)": 2.0,
+    "beta_norm_max": 3.5
+   },
+   "depart_de": "d_dn2_q2_00"
+  },
+  {
+   "nom": "pb_bn4_0",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "i_figure_merit": 7,
+    "f_nd_plasma_electron_limit_max": 2.0,
+    "boundl(18)": 2.0,
+    "beta_norm_max": 4.0
+   },
+   "depart_de": "d_dn2_q2_00"
+  },
+  {
+   "nom": "n_dn2_bn3_5",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "i_figure_merit": 7,
+    "f_nd_plasma_electron_limit_max": 2.0,
+    "beta_norm_max": 3.5
+   },
+   "depart_de": "p7_dn2_00"
+  },
+  {
+   "nom": "n_dn2_bn4_0",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "i_figure_merit": 7,
+    "f_nd_plasma_electron_limit_max": 2.0,
+    "beta_norm_max": 4.0
+   },
+   "depart_de": "p7_dn2_00"
+  },
+  {
+   "nom": "k_c7_bn3_5",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "i_figure_merit": 7,
+    "beta_norm_max": 3.5
+   },
+   "depart_de": "c7"
+  },
+  {
+   "nom": "k_c7_bn4_0",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "i_figure_merit": 7,
+    "beta_norm_max": 4.0
+   },
+   "depart_de": "c7"
+  }
+ ]
+}

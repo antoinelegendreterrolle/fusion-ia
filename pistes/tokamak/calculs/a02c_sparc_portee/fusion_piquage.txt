@@ -1,0 +1,12 @@
+controle Bosch-Hale : sigv(10 keV) = 1.1362e-22 m3/s
+
+1) A <n> et <T> fixes (7,3 keV et 6,25 keV volumiques) : effet du seul piquage de densite
+   <T> 6.2524 keV, alphan 0.33 : facteur/facteur(0,53) = 0.8106
+   <T> 6.2524 keV, alphan 0.43 : facteur/facteur(0,53) = 0.9043
+   <T> 6.2524 keV, alphan 0.53 : facteur/facteur(0,53) = 1.0000
+   <T> 7.3000 keV, alphan 0.33 : facteur/facteur(0,53) = 0.8140
+   <T> 7.3000 keV, alphan 0.43 : facteur/facteur(0,53) = 0.9061
+   <T> 7.3000 keV, alphan 0.53 : facteur/facteur(0,53) = 1.0000
+   loi simple (1+an)^2/(1+2an) (sigv independant de T) : 0.33: 0.9377, 0.43: 0.9675
+
+(campagne 057 pas encore calculee : controle contre PROCESS non fait)

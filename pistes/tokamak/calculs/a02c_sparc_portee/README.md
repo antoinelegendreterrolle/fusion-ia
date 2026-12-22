@@ -1,0 +1,35 @@
+# A-02c — SPARC : portée de l'accord par compensation (travail en cours)
+
+Statut : **en attente de la campagne 057** (`campagnes/057_sparc_piquage_publie/`). Rien n'est conclu ici avant son analyse.
+
+## Fait nouveau de la relecture (2026-12-22)
+Creely et al. 2020, § 4 ([doi:10.1017/S0022377820001257](https://doi.org/10.1017/S0022377820001257)) :
+ν_ne = ν_ne^Angioni − 0,1 (« to be conservative ») et ν_ni = ν_ne^Angioni − 0,2 (« since the scaling from Angioni et al.
+is for the electron density »), éq. 4.2 : ν_ne^Angioni = 1,347 − 0,117 ln ν_eff − 4,03 β. Avec ν_ni = 1,33 (tableau 2),
+**ν_ne = 1,43** (αn 0,43). Les deux formules sont rendues en image dans la page : la lecture −0,1 / −0,2 est
+**[à vérifier]** sur le PDF. L'en-tête de `references/sparc_IN.DAT` écrit « nu_ne = nu_ni + 0,2 = 1,53 » : d'après ce texte,
+l'écart est de 0,1, pas de 0,2. Le αn 0,53 de la base ne correspond ni aux électrons (0,43) ni aux ions (0,33).
+PROCESS n'a qu'un indice αn pour les deux espèces : 057 essaie 0,33 (ions : fusion), 0,43 (électrons : densité ligne
+de IPB98) et 0,53 (contrôle = 031).
+
+## Fusion par unité de densité (script `fusion_piquage.py`, sortie `fusion_piquage.txt`)
+Profils paraboliques de PROCESS, ⟨σv⟩ de Bosch & Hale 1992 (coefficients de mémoire **[à vérifier]**, contrôle
+1,136e-22 m³/s à 10 keV).
+- À ⟨n⟩ et ⟨T⟩ fixés (αT 1,5) : αn 0,33 donne ×0,811 (6,25 keV) à ×0,814 (7,3 keV) face à 0,53 ; αn 0,43 donne ×0,904-0,906.
+  L'estimation de départ « ×0,82 » de la relecture du 2026-12-21 est donc confirmée à 1 % près ; la loi simple
+  (1+αn)²/(1+2αn), qui ignore le couplage n-T, ne donne que ×0,938.
+- Contrôle contre PROCESS sur le test local de 057 (`campagnes/057_sparc_piquage_publie/test_local.md`, ⟨Te⟩ de PROCESS) :
+  Pfus(0,33)/Pfus(0,53) modèle 0,87481 contre PROCESS 0,87480 ; Pfus(0,43)/Pfus(0,53) 0,93539 contre 0,93539.
+  Le modèle reproduit donc la fusion de PROCESS ; il sera relancé sur `resultats.csv` de 057 (partie 2 du script).
+
+## Piquage des autres bases (lu dans `references/*_IN.DAT`)
+| Base | αn | αT | piédestal |
+|---|---|---|---|
+| `sparc_IN.DAT`, `sparc_rr10_IN.DAT` | 0,53 | 1,5 | non |
+| `iter_pub_IN.DAT` | 0,03 | 1,57 | non |
+| `arc_IN.DAT`, `arc_wes_IN.DAT` | 0,38 | 0,93 | non |
+| `large_tokamak_IN.DAT`, `large_tokamak_rr10_IN.DAT` | 1,00 | 1,45 | oui |
+
+## À faire après 057
+1. A-02 tient-il dans ±15 % avec αn 0,33 et 0,43 (Pfus, Q ; calage d'Ip q95 3,3-3,44) ?
+2. Question 2 du DESK (W/τE, profil à piédestal) et question 3 (portée, critère de reproduction).
