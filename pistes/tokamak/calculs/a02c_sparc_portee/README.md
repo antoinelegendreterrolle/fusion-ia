@@ -1,6 +1,6 @@
 # A-02c — SPARC : portée de l'accord par compensation (travail en cours)
 
-Statut : question 1 traitée (campagne 057 analysée, provisoire) ; question 2 traitée (calcul à la main, puis campagne 060 analysée, provisoire) ; question 3 à faire.
+Statut : question 1 traitée (campagne 057 analysée, provisoire) ; question 2 traitée (calcul à la main, puis campagne 060 analysée, provisoire) ; question 2b traitée (rayonnement de cœur, calcul à la main, provisoire) ; question 3 à faire.
 
 ## Fait nouveau de la relecture (2026-12-22)
 Creely et al. 2020, § 4 ([doi:10.1017/S0022377820001257](https://doi.org/10.1017/S0022377820001257)) :
@@ -62,6 +62,38 @@ formes balayées (ρ_ped 0,90-0,96, n_ped/⟨n⟩ 0,70-1,15, n_sep/⟨n⟩ 0,3-0
   rayonnés » ne tient donc pas dans PROCESS : le verrou est le bilan de puissance (rayonnement de cœur), pas seulement
   la forme.
 
+## Question 2b : rayonnement de cœur de PROCESS contre le modèle publié (calcul à la main, `rayonnement_coeur.py`, sortie `rayonnement_coeur.txt`, provisoire)
+Modèle publié (Creely 2020, § 4, [doi:10.1017/S0022377820001257](https://doi.org/10.1017/S0022377820001257), page Cambridge
+relue le 2026-12-22) : rayonnement = bremsstrahlung + impuretés (modèle de l'ion moyen ; 6 % He, W ≈ 1,5e-5, impureté
+groupée Z = 8), Zeff 1,5, fraction D-T 0,85 ; le calcul complet équivaut à peu près à **2,25 × le bremsstrahlung** ;
+le synchrotron n'est pas mentionné ; P_loss exclut tout le rayonnement. Aucune puissance rayonnée totale n'est publiée
+dans le texte lu. Bremsstrahlung : formule du NRL (de mémoire, **[à vérifier]**).
+- **Contrôle** : avec les tables Lz ADAS de PROCESS et les profils de `060/ctrl_an33_q3_44`, le cœur soustrait est
+  reconstitué à 9,908 MW (PROCESS 9,886, +0,2 %), le total à 13,859 MW (PROCESS 14,175, −2,2 %).
+- **Décomposition PROCESS** (ctrl) : H 2,80 MW, He 0,73, O 2,39, **W 5,60** (raie et freinage, tout le plasma) =
+  11,52 MW, + synchrotron 2,34 MW. PROCESS ne retire de P_loss que le cœur ρ < 0,75 (7,57 MW) **plus** le synchrotron :
+  9,91 MW ; le bord (3,95 MW) reste dans P_loss.
+- **Modèle publié aux conditions publiées** (⟨T⟩ 7,3 keV, αT 1,5, ⟨ne⟩ 3,1e20) : 2,25 × bremsstrahlung = 11,48 MW
+  (αn 0,33) à 12,25 MW (αn 0,43) ; les tables ADAS de PROCESS donnent 11,34 MW aux mêmes profils (−1 à −7 %).
+  **La quantité de rayonnement est donc la même** ; seule la part retirée diffère : PROCESS retire 1,6 à 2,3 MW de moins
+  que le modèle publié (cœur seul, mais synchrotron compris).
+- **Le budget publié est cohérent avec P_loss ≈ P_sep** : P_heat 40,82 − 11,48/12,25 = 29,34/28,57 MW, contre P_sep
+  publié 28,96 MW (+1,3 % / −1,3 %). La correction « cible mal posée » de la question 2 (CIMETIÈRE du 2026-12-22) était
+  donc trop rapide : avec le rayonnement du modèle publié, P_loss vaut bien P_sep à ±1,3 %, et les formes à piédestal qui
+  n'admettaient que 0,7-4,6 MW de rayonnement ne sont pas compatibles avec le modèle de l'article.
+- **Le rayonnement n'explique pas pourquoi PROCESS est plus froid.** Retirer davantage de rayonnement (comme l'article)
+  baisserait P_loss, donc W ∝ τE·P_loss ∝ P_loss^0,31 (IPB98) : PROCESS serait un peu plus froid encore. L'attribution
+  « le verrou est le rayonnement de cœur » de `060/analyse.md` n'est pas confirmée (CIMETIÈRE).
+- **Ce qui concorde : l'énergie stockée.** W publié impliqué = τE 0,77 s × P_loss = 22,59 MJ (αn 0,33) à 22,00 MJ (0,43) ;
+  PROCESS : 22,755 MJ (+0,7 % / +3,5 %). PROCESS a la même W mais la répartit autrement : τE +14,7 % × P_loss −10 à −12 %.
+  Et 22,00-22,59 MJ correspondent à une température « plate » W / (1,5 (⟨ne⟩ + ⟨ni⟩) V) de 7,35-7,55 keV, soit le
+  ⟨T⟩ 7,3 keV publié à +0,7 / +3,4 % ; dans PROCESS, W porte la corrélation n-T des profils (⟨Te⟩ pondéré par la densité
+  7,61 keV = 1,175 × ⟨Te⟩ volumique 6,47 keV), ce qui explique l'écart de ⟨Te⟩ volumique (−11 à −14 %).
+- **Hypothèse (provisoire, à vérifier par Antoine, PR)** : les chiffres du tableau 2 de Creely 2020 sont cohérents entre
+  eux si l'énergie stockée est calculée avec les moyennes volumiques (W ≈ 3 ⟨n⟩⟨T⟩ V, sans corrélation des profils),
+  alors que la fusion l'est avec des profils piqués. Le texte lu ne donne pas la définition de W **[à vérifier]** sur le
+  PDF. Si c'est le cas, aucun code 0D qui intègre W sur les profils (PROCESS) ne peut redonner à la fois τE, ⟨T⟩ et Pfus
+  publiés : l'écart de A-02 viendrait d'une convention, pas d'une physique manquante.
+
 ## Reste à faire
-- Comparer à la main le rayonnement de cœur de PROCESS au budget publié (13,4 MW pour tout le rayonnement, `fiches/sparc_0D.md`).
 - Question 3 (portée pour ITER, ARC et le grand tokamak ; critère de reproduction).

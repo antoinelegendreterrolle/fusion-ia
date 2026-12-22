@@ -1,0 +1,39 @@
+Partie 1 — contrôle : profils paraboliques de ctrl_an33_q3_44 (⟨ne⟩ 3,1e20, ⟨Te⟩ 6,4746 keV, αn 0,33, αT 1,5)
+
+== PROCESS ctrl (f_nd du MFILE, sans W pour Zeff)
+  H  f=0.835 : total   2.803 MW, cœur (ρ<0,75)   2.402 MW
+  He f=0.06 : total   0.729 MW, cœur (ρ<0,75)   0.605 MW
+  O  f=0.0055 : total   2.390 MW, cœur (ρ<0,75)   1.438 MW
+  W  f=1.5e-05 : total   5.600 MW, cœur (ρ<0,75)   3.126 MW
+  impuretés+brems (tables ADAS) : total 11.522 MW, cœur 7.571 MW, bord 3.951 MW
+  bremsstrahlung NRL (Zeff 1.428) : total 4.576 MW, cœur 3.950 MW ; ×2,25 = 10.295 MW
+  reconstitution : cœur soustrait = 7.571 + synchrotron 2.337 = 9.908 MW (PROCESS 9,886) ; total = 13.859 MW (PROCESS 14,175)
+  part de la raie du W et de O dans le cœur : voir lignes W et O ci-dessus
+
+Partie 2 — conditions publiées (⟨T⟩ 7,3 keV vol., αT 1,5 ; ⟨ne⟩ 3,1e20) avec le modèle publié (2,25 × brems, Zeff 1,5)
+
+== publié, αn 0.33
+  H  f=0.835 : total   2.967 MW, cœur (ρ<0,75)   2.544 MW
+  He f=0.06 : total   0.759 MW, cœur (ρ<0,75)   0.631 MW
+  O  f=0.0055 : total   2.370 MW, cœur (ρ<0,75)   1.483 MW
+  W  f=1.5e-05 : total   5.242 MW, cœur (ρ<0,75)   2.884 MW
+  impuretés+brems (tables ADAS) : total 11.338 MW, cœur 7.541 MW, bord 3.796 MW
+  bremsstrahlung NRL (Zeff 1.500) : total 5.102 MW, cœur 4.405 MW ; ×2,25 = 11.480 MW
+
+== publié, αn 0.43
+  H  f=0.835 : total   3.161 MW, cœur (ρ<0,75)   2.780 MW
+  He f=0.06 : total   0.802 MW, cœur (ρ<0,75)   0.688 MW
+  O  f=0.0055 : total   2.247 MW, cœur (ρ<0,75)   1.616 MW
+  W  f=1.5e-05 : total   5.126 MW, cœur (ρ<0,75)   3.094 MW
+  impuretés+brems (tables ADAS) : total 11.336 MW, cœur 8.178 MW, bord 3.159 MW
+  bremsstrahlung NRL (Zeff 1.500) : total 5.447 MW, cœur 4.815 MW ; ×2,25 = 12.255 MW
+
+Partie 3 — budget publié reconstitué (fiches/sparc_0D.md) : P_heat 40,82 MW ; P_sep 28,96 MW ; W/τE (⟨n⟩⟨T⟩) 27,44 MW
+  αn 0.33 : Prad publié-modèle (2,25 × brems) 11.48 MW ; P_heat − Prad = 29.34 MW (P_sep publié 28,96 ; W/τE 27,44) ; tables ADAS mêmes profils : 11.34 MW
+  αn 0.43 : Prad publié-modèle (2,25 × brems) 12.25 MW ; P_heat − Prad = 28.57 MW (P_sep publié 28,96 ; W/τE 27,44) ; tables ADAS mêmes profils : 11.34 MW
+  PROCESS ctrl soustrait 9.91 MW (cœur ρ<0,75 + synchrotron) sur 13.86 MW rayonnés ; le modèle publié soustrairait tout le rayonnement (sans synchrotron).
+
+Partie 4 — énergie stockée : W publié impliqué = τE × (P_heat − Prad modèle publié), contre W de PROCESS
+  PROCESS ctrl : W 22.755 MJ = τE 0.8833 s × P_loss 25.760 MW (22.755) ; ⟨Te⟩_n/⟨Te⟩ = 1.1749 → ⟨Te⟩_n 7.607 keV
+  αn 0.33 : P_loss 29.34 MW → W publié impliqué 22.59 MJ ; PROCESS/publié = 1.0072 ; T « plat » W/(1,5 (ne+ni) V) = 7.55 keV (publié 7,3)
+  αn 0.43 : P_loss 28.57 MW → W publié impliqué 22.00 MJ ; PROCESS/publié = 1.0345 ; T « plat » W/(1,5 (ne+ni) V) = 7.35 keV (publié 7,3)

@@ -1,5 +1,8 @@
 # Analyse — campagne 060 : SPARC avec des profils à piédestal (A-02c, question 2)
 
+> **Note de correction (2026-12-22, A-02c question 2b)** : l'attribution du § 2-3 (« PROCESS est plus froid parce qu'il retire ≈ 9-10 MW de rayonnement de cœur ; le verrou est le bilan de puissance ») n'est pas confirmée. Le modèle de rayonnement publié (2,25 × bremsstrahlung, Creely 2020 § 4) donne 11,5-12,3 MW, tous retirés de P_loss, soit plus que PROCESS ; et PROCESS a la même énergie stockée que le point publié (22,755 MJ contre 22,0-22,6 MJ). Voir `calculs/a02c_sparc_portee/README.md`, section Question 2b, et `rayonnement_coeur.txt`. Les chiffres ci-dessous restent justes.
+
+
 Date : 2026-12-22. Chaîne : PROCESS v3.4.2, mode évaluation, base `references/sparc_IN.DAT`, rr 1,0. Conclusions
 **provisoires** (règle 3 : aucune machine n'est reproduite sans réserve). Chiffres : `resultats.csv`, relus par
 `verif_060.py` (sortie `verif_060.txt`). Publié (Creely 2020, [doi:10.1017/S0022377820001257](https://doi.org/10.1017/S0022377820001257),
