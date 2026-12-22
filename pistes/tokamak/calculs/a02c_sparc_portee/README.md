@@ -1,6 +1,6 @@
 # A-02c — SPARC : portée de l'accord par compensation (travail en cours)
 
-Statut : question 1 traitée (campagne 057 analysée, provisoire) ; question 2 : calcul à la main fait (ci-dessous), campagne 060 en calcul ; question 3 à faire.
+Statut : question 1 traitée (campagne 057 analysée, provisoire) ; question 2 traitée (calcul à la main, puis campagne 060 analysée, provisoire) ; question 3 à faire.
 
 ## Fait nouveau de la relecture (2026-12-22)
 Creely et al. 2020, § 4 ([doi:10.1017/S0022377820001257](https://doi.org/10.1017/S0022377820001257)) :
@@ -53,6 +53,15 @@ formes balayées (ρ_ped 0,90-0,96, n_ped/⟨n⟩ 0,70-1,15, n_sep/⟨n⟩ 0,3-0
 - Six formes retenues pour PROCESS (`choix_060.py`, `choix_060.txt`) : campagne 060 (`campagnes/060_sparc_piedestal/`),
   où PROCESS calcule lui-même ⟨T⟩ par le bilan de puissance.
 
+## Question 2 (suite) : les formes à piédestal dans PROCESS (campagne 060, provisoire)
+`campagnes/060_sparc_piedestal/analyse.md` (`verif_060.txt`). Six formes, rr 1,0, extrapolées à fni 0,2 (contrôle : ±2 %).
+- Au calage d'Ip (q95 3,44) : Pfus 86,94-100,88 MW (−28 % à −38 %), Q 6,663-7,395 (−33 % à −39 %) ; à q95 3,3 :
+  Pfus −9,9 % à −22,6 %, Q −17,5 % à −22,9 %. **Plus loin de SPARC que le profil parabolique de 057** (−19,3 % / −26,5 %).
+- PROCESS est plus froid que les 7,3 keV imposés à la main : ⟨Te⟩ 6,25-6,67 keV, τE +16 % à +30 % ; il retire
+  9,1-9,4 MW de rayonnement de cœur, contre 0,7-4,6 MW admis à la main. La réconciliation « piédestal + quelques MW
+  rayonnés » ne tient donc pas dans PROCESS : le verrou est le bilan de puissance (rayonnement de cœur), pas seulement
+  la forme.
+
 ## Reste à faire
-- Analyser 060 : PROCESS retrouve-t-il Pfus 140 MW et Q 11 avec ces formes, ou reste-t-il plus froid ?
+- Comparer à la main le rayonnement de cœur de PROCESS au budget publié (13,4 MW pour tout le rayonnement, `fiches/sparc_0D.md`).
 - Question 3 (portée pour ITER, ARC et le grand tokamak ; critère de reproduction).
