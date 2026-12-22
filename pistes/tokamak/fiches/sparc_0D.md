@@ -70,6 +70,15 @@ Calcul `calculs/a05g2_sparc_tau_e/decomposition.py` (sortie `decomposition.txt`,
   A-05g3 (ITER).
 
 ## Rayonnement et énergie stockée : l'écart de ⟨T⟩ serait une convention de W (A-02c, question 2b, 2026-12-22, provisoire, à vérifier par Antoine)
+> **Relecture du 2026-12-22** : le texte de Creely 2020 ne définit pas W (aucune occurrence de « stored energy »).
+> En revanche, le code POPCON ouvert de CFS, **cfspopcon 9.0.2** (PyPI, licence MIT, auteur Commonwealth Fusion
+> Systems), calcule `plasma_stored_energy` = 3/2 (⟨ne⟩⟨Te⟩ + (⟨ni⟩ + ⟨nz⟩)⟨Ti⟩) V avec des moyennes **volumiques**
+> (`formulas/energy_confinement/plasma_stored_energy.py`), soit exactement l'hypothèse ci-dessous. Il évalue aussi
+> IPB98(y,2) avec la densité **volumique** (`average_electron_density`, constante 0,0562 non corrigée ;
+> `energy_confinement_scalings.yaml`), alors que l'éq. (4.1) de l'article parle de densité ligne. Dans ces conventions,
+> le point publié donne H98 0,968-1,005 (`calculs/a02c_sparc_portee/convention_cfspopcon.py`). Réserve : cfspopcon est
+> postérieur à 2020 ; rien ne prouve que l'article a utilisé ce code. Les 7,35-7,55 keV « plats » ci-dessous utilisent
+> le ⟨ni⟩ de PROCESS ; avec le ⟨ni⟩ publié (2,7e20) : 7,47-7,67 keV.
 Calcul à la main `calculs/a02c_sparc_portee/rayonnement_coeur.py` (sortie `.txt`), détail dans `calculs/a02c_sparc_portee/README.md`.
 Source : [Creely 2020](https://doi.org/10.1017/S0022377820001257), § 4 (page Cambridge relue le 2026-12-22) : rayonnement =
 bremsstrahlung + impuretés (ion moyen), ≈ 2,25 × bremsstrahlung, sans synchrotron, retiré en entier de P_loss.
