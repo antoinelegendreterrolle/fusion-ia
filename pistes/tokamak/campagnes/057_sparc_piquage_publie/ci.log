@@ -1,0 +1,12 @@
+9 configurations, 4 en parallèle (~90 s chacune sur 1 cœur pour le grand tokamak de référence)
+  an33_q3_3: ok, faisable=True, 73.8 s, saturées=0
+  an43_q3_44: ok, faisable=True, 74.0 s, saturées=0
+  an33_q3_4: ok, faisable=True, 74.0 s, saturées=0
+  an33_q3_44: ok, faisable=True, 74.3 s, saturées=0
+  an43_q3_4: ok, faisable=True, 9.8 s, saturées=0
+  an53_q3_44: ok, faisable=True, 9.7 s, saturées=0
+  an43_q3_3: ok, faisable=True, 9.8 s, saturées=0
+  an53_q3_4: ok, faisable=True, 9.6 s, saturées=0
+  an53_q3_3: ok, faisable=True, 6.0 s, saturées=0
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/057_sparc_piquage_publie/resultats.csv
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/057_sparc_piquage_publie/verrous.md
