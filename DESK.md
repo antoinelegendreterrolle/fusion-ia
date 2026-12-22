@@ -71,7 +71,7 @@ la calcule. En mode évaluation, PROCESS n'affiche pas « feasible solution » :
 *Validation (2026-12-04)* : campagne 006 analysée ; Ip 8,705 MA, τE 0,764 s, Pinj 11,12 MW, Pohm 1,32 MW (−22 % vs 1,7) ; fiche mise à jour (limite 1 levée) ; Te publié à vérifier.
 Les colonnes `Ip_MA`, `Te_keV`, `tauE_s`, `Pohm_MW`, `Pinj_MW` ajoutées à `campagne.py`. À l'analyse de 006 : compléter la limite 1 de `fiches/sparc_0D.md` (Ip ≈ 8,7 MA, τE publié 0,77 s, Pohm 1,7 MW). **Validé si** les valeurs de 006 remplacent les valeurs « déduites » dans la fiche.
 
-#### A-02c · SPARC : portée de l'accord par compensation (impacts et informations) · P2 · A FAIRE (question 1 : campagne 057 analysée, Q hors ±15 % avec les piquages publiés, PR #3 à vérifier par Antoine ; questions 2 et 3 restantes) · dépend de A-02, A-05g2
+#### A-02c · SPARC : portée de l'accord par compensation (impacts et informations) · P2 · EN COURS (2026-12-22 02:20 ; question 1 : campagne 057 analysée, Q hors ±15 % avec les piquages publiés, PR #3 à vérifier par Antoine ; questions 2 et 3 restantes) · dépend de A-02, A-05g2
 Décision d'Antoine (2026-12-21, fusion de la PR #2) : A-02 reste VALIDE ; les questions ouvertes par A-05g2 et sa relecture sont traitées ici.
 Faits établis ([Creely 2020](https://doi.org/10.1017/S0022377820001257) ; `calculs/a05g2_sparc_tau_e/README.md`, section Relecture) : IPB98 écrite avec la densité moyenne **ligne** (éq. 4.1) ; T et n en moyennes **volumiques** (légende de la fig. 4) ; **ν_ni 1,33** et ν_Te 2,5 (tableau 2), alors que la base a αn 0,53 (ν 1,53) ; H98 implicite du point publié 0,959 (densité ligne, P_sep publié). PROCESS (031) : ⟨Te⟩ volumique 6,25 keV (−14 %), Pfus −7,7 %, τE +14 %.
 Questions :
