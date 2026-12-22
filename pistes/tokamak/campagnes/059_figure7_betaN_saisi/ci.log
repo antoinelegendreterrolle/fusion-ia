@@ -1,0 +1,22 @@
+16 configurations, 4 en parallèle (~90 s chacune sur 1 cœur pour le grand tokamak de référence)
+  ref: ok, faisable=True, 147.5 s, saturées=11
+  c7: ok, faisable=True, 52.7 s, saturées=11
+  k_c7_bn5_00: ok, faisable=True, 29.9 s, saturées=11
+  l_c7_bn3_00: ok, faisable=True, 39.5 s, saturées=11
+  p7_dn2_00: ok, faisable=True, 823.8 s, saturées=11
+  d_dn2_q2_00: ok, faisable=True, 74.0 s, saturées=12
+  l_dn2_bn3_00: ok, faisable=True, 241.3 s, saturées=11
+  u_bn3_60: ok, faisable=True, 38.7 s, saturées=12
+  l_dn2_q2_bn3_00: ok, faisable=True, 283.0 s, saturées=11
+  pb_bn4_00: ok, faisable=True, 825.6 s, saturées=9
+  pb_bn5_00: ok, faisable=True, 897.9 s, saturées=9
+  b_bn3_80: ok, faisable=True, 56.9 s, saturées=11
+  b_bn4_00: timeout, faisable=False, 900.0 s, saturées=0
+  b_bn4_25: départ b_bn4_00 non faisable, démarrage à froid
+  b_bn4_25: timeout, faisable=False, 900.0 s, saturées=0
+  b_bn4_50: départ b_bn4_25 non faisable, démarrage à froid
+  b_bn4_50: timeout, faisable=False, 900.0 s, saturées=0
+  b_bn5_00: départ b_bn4_50 non faisable, démarrage à froid
+  b_bn5_00: timeout, faisable=False, 900.0 s, saturées=0
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/059_figure7_betaN_saisi/resultats.csv
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/059_figure7_betaN_saisi/verrous.md
