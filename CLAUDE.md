@@ -74,6 +74,11 @@ dépôt est ta seule mémoire.
       d'exécution : la ligne `Mis à jour : AAAA-MM-JJ HH:MM`, une section `## Où on en est`
       (4 à 6 puces, chiffres clés, ce qui est validé ou provisoire) et une section
       `## Suite prévue` (3 à 5 puces). Ce n'est pas un journal : ce qui est périmé disparaît.
+    - **État des PR** : avant de citer une PR comme en attente (dans `STATUT.md`, le DESK ou le JOURNAL),
+      vérifie son état : `gh api repos/antoinelegendreterrolle/fusion-ia/pulls/N --jq '.state, .merged'`
+      (si `gh` n'est pas disponible : `git fetch origin` puis
+      `git branch -r --merged origin/main | grep <branche de la PR>`). Une PR fusionnée ou fermée ne figure
+      plus dans « Avis d'Antoine attendu » ; corrige au passage les mentions « PR #N à vérifier » devenues fausses.
     - Les barres d'avancement sont calculées à partir des titres du DESK. Garde le format
       `### ID · titre court · Pn · STATUT (précisions)`, avec le statut juste après la
       priorité. Pour une sous-unité en puce, écris toujours
