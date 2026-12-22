@@ -1,5 +1,7 @@
 # Analyse — campagne 056 (A-05i10 : densité et q95 combinés en figure de mérite 7)
 
+> **Correction (2026-12-22, A-05i11)** : la limite de β appliquée dans cette campagne n'est pas `beta_norm_max` 3,0 mais βN thermique ≤ 3,6 (PROCESS v3.4.2 : `i_beta_norm_max` 1 par défaut, échelle de Wesson 4 × lᵢ, lᵢ 0,9 ; la saisie 3,0 est écrasée). Les chiffres ci-dessous sont inchangés ; voir `../058_figure7_levier_betaN/analyse.md` § 3.
+
 **Résultat (provisoire) : 52/52 faisables. Les leviers ne s'additionnent pas. Densité ×2,0 seule :
 −19,17 % de capex (`p7_dn2_00` 8529,45) ; q95 2,0 seul : −9,02 % (`d_q2_00` 9600,77) ; addition stricte
 attendue 7760,12 (−26,46 %). Le meilleur point combiné coûte 8339,34 (−20,97 %) : à densité ×2,0, le

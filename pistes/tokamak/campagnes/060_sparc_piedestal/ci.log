@@ -1,0 +1,30 @@
+27 configurations, 4 en parallèle (~90 s chacune sur 1 cœur pour le grand tokamak de référence)
+  r90_t18_q3_44_fni25: ok, faisable=True, 52.7 s, saturées=0
+  ctrl_an33_q3_44_fni30: ok, faisable=True, 52.7 s, saturées=0
+  ctrl_an33_q3_44_fni25: ok, faisable=True, 52.8 s, saturées=0
+  ctrl_an33_q3_44: ok, faisable=True, 53.1 s, saturées=0
+  r90_t18_q3_44_fni30: ok, faisable=True, 7.0 s, saturées=0
+  r90_t18_q3_3_fni25: ok, faisable=True, 7.3 s, saturées=0
+  r90_t18_q3_3_fni30: ok, faisable=True, 7.2 s, saturées=0
+  r90_t22_q3_44_fni25: ok, faisable=True, 7.3 s, saturées=0
+  r90_t22_q3_44_fni30: ok, faisable=True, 7.3 s, saturées=0
+  r90_t22_q3_3_fni25: ok, faisable=True, 7.1 s, saturées=0
+  r90_t22_q3_3_fni30: ok, faisable=True, 7.3 s, saturées=0
+  r90_t37_q3_44_fni25: ok, faisable=True, 7.2 s, saturées=0
+  r90_t37_q3_3_fni25: ok, faisable=True, 6.9 s, saturées=0
+  r90_t37_q3_44_fni30: ok, faisable=True, 7.2 s, saturées=0
+  r90_t37_q3_3_fni30: ok, faisable=True, 7.3 s, saturées=0
+  r94_t15_q3_44_fni25: ok, faisable=True, 7.2 s, saturées=0
+  r94_t15_q3_44_fni30: ok, faisable=True, 7.3 s, saturées=0
+  r94_t15_q3_3_fni25: ok, faisable=True, 7.1 s, saturées=0
+  r94_t15_q3_3_fni30: ok, faisable=True, 7.0 s, saturées=0
+  r94_t22_q3_44_fni25: ok, faisable=True, 7.3 s, saturées=0
+  r94_t22_q3_44_fni30: ok, faisable=True, 7.2 s, saturées=0
+  r94_t22_q3_3_fni30: ok, faisable=True, 7.0 s, saturées=0
+  r94_t22_q3_3_fni25: ok, faisable=True, 7.4 s, saturées=0
+  r94_t37_q3_44_fni25: ok, faisable=True, 7.0 s, saturées=0
+  r94_t37_q3_3_fni30: ok, faisable=True, 5.8 s, saturées=0
+  r94_t37_q3_3_fni25: ok, faisable=True, 6.2 s, saturées=0
+  r94_t37_q3_44_fni30: ok, faisable=True, 6.7 s, saturées=0
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/060_sparc_piedestal/resultats.csv
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/060_sparc_piedestal/verrous.md

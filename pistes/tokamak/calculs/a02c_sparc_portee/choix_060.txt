@@ -1,0 +1,6 @@
+rho_ped 0.90 n_sep 0.50 n_ped 0.85 alphan_i 1.115 T_ped 1.82 keV tbeta 1.5 alphat 1.017 : W/tau 32.00 MW Pfus 141.0 MW
+rho_ped 0.90 n_sep 0.30 n_ped 0.90 alphan_i 1.204 T_ped 2.19 keV tbeta 1.5 alphat 1.079 : W/tau 32.18 MW Pfus 139.8 MW
+rho_ped 0.90 n_sep 0.30 n_ped 0.90 alphan_i 1.204 T_ped 3.65 keV tbeta 2.5 alphat 2.651 : W/tau 32.08 MW Pfus 140.0 MW
+rho_ped 0.94 n_sep 0.50 n_ped 0.70 alphan_i 0.786 T_ped 1.46 keV tbeta 1.5 alphat 1.118 : W/tau 32.21 MW Pfus 140.0 MW
+rho_ped 0.94 n_sep 0.30 n_ped 0.85 alphan_i 1.326 T_ped 2.19 keV tbeta 2.0 alphat 1.712 : W/tau 31.87 MW Pfus 140.0 MW
+rho_ped 0.94 n_sep 0.50 n_ped 0.70 alphan_i 0.786 T_ped 3.65 keV tbeta 3.0 alphat 4.405 : W/tau 31.97 MW Pfus 140.4 MW

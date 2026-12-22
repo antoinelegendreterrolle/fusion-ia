@@ -1,0 +1,17 @@
+14 configurations, 4 en parallèle (~90 s chacune sur 1 cœur pour le grand tokamak de référence)
+  ref: ok, faisable=True, 113.0 s, saturées=11
+  c7: ok, faisable=True, 39.4 s, saturées=11
+  k_c7_bn3_5: ok, faisable=True, 19.9 s, saturées=11
+  k_c7_bn4_0: ok, faisable=True, 27.3 s, saturées=11
+  p7_dn2_00: ok, faisable=True, 292.0 s, saturées=11
+  d_dn2_q2_00: ok, faisable=True, 107.8 s, saturées=12
+  n_dn2_bn3_5: ok, faisable=True, 155.0 s, saturées=11
+  n_dn2_bn4_0: ok, faisable=True, 194.9 s, saturées=11
+  pb_bn4_0: ok, faisable=True, 47.0 s, saturées=12
+  pb_bn3_5: ok, faisable=True, 63.5 s, saturées=12
+  b_bn3_25: ok, faisable=True, 64.2 s, saturées=12
+  b_bn3_5: ok, faisable=True, 22.9 s, saturées=12
+  b_bn3_75: ok, faisable=True, 22.8 s, saturées=12
+  b_bn4_0: ok, faisable=True, 22.7 s, saturées=12
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/058_figure7_levier_betaN/resultats.csv
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/058_figure7_levier_betaN/verrous.md

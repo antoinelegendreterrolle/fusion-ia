@@ -1,6 +1,6 @@
 {
  "_lisez_moi": "Texte de la vue 3D du tableau de bord (unité S-02). Tenu par l'agent : quand une unité change un acquis ou un verrou d'un composant, mettre à jour ce fichier dans la même exécution. Les statuts des unités et la couleur des composants sont calculés depuis DESK.md par scripts/tableau_de_bord.py : ne pas les écrire ici. Chaque acquis ou verrou porte sa source (unité, campagne ou fichier).",
- "mis_a_jour": "2026-12-21",
+ "mis_a_jour": "2026-12-22",
  "chiffres_cles": [
   {
    "valeur": "3 / 3",
@@ -79,8 +79,12 @@
      "source": "A-11e"
     },
     {
-     "texte": "À densité ×2, la limite de β (beta_norm_max 3,0) arrête le levier q95 : combien vaut un βN plus haut ?",
-     "source": "A-05i11 (campagne 056)"
+     "texte": "Forme des profils en 0D : à ⟨n⟩, ⟨T⟩ et piquages publiés de SPARC fixés, la seule forme du piédestal fait varier la fusion de 86 à 177 MW (calcul à la main). PROCESS, qui calcule ⟨T⟩ lui-même, reste plus froid (6,2-6,7 keV contre 7,3) : Pfus −28 à −38 %, Q −33 à −39 % au calage d'Ip avec six de ces formes. Ce n'est pas le rayonnement (PROCESS rayonne autant que le modèle publié, 11,5 contre 11,5-12,3 MW, et en retire moins) : l'énergie stockée concorde (22,8 contre 22,0-22,6 MJ). Hypothèse : l'article calcule W avec les moyennes volumiques et la fusion avec les profils (provisoire, à vérifier par Antoine).",
+     "source": "A-02c, calculs/a02c_sparc_portee/profils_piedestal.txt, rayonnement_coeur.txt, campagnes/060_sparc_piedestal/analyse.md"
+    },
+    {
+     "texte": "La limite de β appliquée est βN thermique ≤ 3,6 (Wesson, 4 lᵢ, défaut de PROCESS v3.4.2), pas le 3,0 écrit dans les bases. À densité ×2, la relâcher ne rapporte que −1,1 % de capex (elle se libère vers βN total 4,3, puis la bobine TF bute sur ses dimensions minimales imposées) ; la durcir à 3,0 coûterait +8 % (provisoire).",
+     "source": "A-05i11, A-05i12 (campagnes 056, 058, 059), campagnes/059_figure7_betaN_saisi/analyse.md"
     }
    ],
    "unites": [
@@ -110,7 +114,9 @@
     "A-11e",
     "A-11f",
     "A-11h",
-    "A-05i11"
+    "A-05i11",
+    "A-05i12",
+    "A-05i13"
    ]
   },
   {
