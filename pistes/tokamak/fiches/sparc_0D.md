@@ -68,3 +68,28 @@ Calcul `calculs/a05g2_sparc_tau_e/decomposition.py` (sortie `decomposition.txt`,
   117,77 MW (−15,9 %) si tous les ions publiés étaient D-T. L'accord de A-02 (Pfus −7,7 %) vient de ce que PROCESS
   tourne 8,1 % plus chaud grâce à un τ98 9,5 % plus long : **deux écarts qui se compensent**. Suites : A-05g4 (profils),
   A-05g3 (ITER).
+
+## Piquages de densité publiés : A-02 hors tolérance sur Q (A-02c, 2026-12-22, provisoire, à vérifier par Antoine)
+> **Relecture du 2026-12-22** : la page Cambridge contient les deux formules en texte LaTeX (pas en image) :
+> « ν_ne = ν_ne^Angioni − 0.1 » et « ν_ni = ν_ne^Angioni − 0.2 » (§ 4, après l'éq. 4.4) : **ν_ne = ν_ni + 0,1 = 1,43 confirmé**.
+> Contrôle : l'éq. (4.2) avec ν_eff 0,16 et β 0,012 du tableau 2 donne ν_ne^Angioni = 1,513, soit ν_ne 1,41 et ν_ni 1,31
+> (publié 1,33 : arrondi de ν_eff). PROCESS n'a qu'un αn pour les électrons et les ions : 0,33 (fusion, ions) et
+> 0,43 (densité ligne, électrons) encadrent le point publié, aucune valeur ne reproduit les deux à la fois.
+- **Source** : Creely 2020, § 4 ([doi:10.1017/S0022377820001257](https://doi.org/10.1017/S0022377820001257)) :
+  ν_ne = ν_ne^Angioni − 0,1 et ν_ni = ν_ne^Angioni − 0,2 ; tableau 2 : ν_ni 1,33, donc **ν_ne 1,43**. Les deux formules
+  sont des images dans la page web : lecture **[à vérifier]** sur le PDF. L'en-tête de `references/sparc_IN.DAT`
+  (« nu_ne = nu_ni + 0,2 = 1,53 ») lit un écart de 0,2 : αn 0,53 ne correspond à aucune des deux espèces (CIMETIÈRE 2026-12-22).
+- **Campagne 057** (`campagnes/057_sparc_piquage_publie/analyse.md`, rr 1,0, Ip 8,705 MA) :
+  | αn | lecture | Pfus (MW) | vs 140 | Q | vs 11 |
+  |---|---|---|---|---|---|
+  | 0,33 | ν_ni publié (fusion) | 112,99 | −19,3 % | 8,083 | **−26,5 %** |
+  | 0,43 | ν_ne publié (densité ligne) | 120,82 | −13,7 % | 8,900 | **−19,1 %** |
+  | 0,53 | base (= 031) | 129,16 | −7,7 % | 9,815 | −10,8 % |
+  La tolérance de ±15 % n'est retrouvée qu'à Ip +4,3 % (q95 3,3 : −4,8 % / −13,8 % pour αn 0,33).
+- **Pourquoi** (`calculs/a02c_sparc_portee/fusion_piquage.py`, qui redonne les rapports de Pfus de PROCESS à < 0,01 %) :
+  à ⟨n⟩ et ⟨T⟩ fixés, αn 0,33 donne ×0,811 de fusion ; PROCESS réchauffe le plasma (⟨Te⟩ 6,475 contre 6,252 keV),
+  ce qui ne rend que ×1,079.
+- **Ce qui est demandé à Antoine** : (1) vérifier la lecture ν_ne = ν_ni + 0,1 sur le PDF ; (2) décider si A-02 reste
+  VALIDE avec αn 0,53 (choix de construction documenté) ou repasse à reprendre avec les piquages publiés (base
+  `sparc_IN.DAT` corrigée : unité dédiée, car elle change une référence) ; (3) dire si le critère de reproduction doit
+  porter aussi sur ⟨T⟩, τE et W (question 3 d'A-02c).
