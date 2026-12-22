@@ -755,3 +755,10 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : (provisoire) l'hypothèse de la PR #4 est appuyée par le code de CFS, pas par l'article ; cfspopcon est postérieur à 2020.
 - Statut de l'unité : A-02c A FAIRE (reste question 3) ; A-02d A FAIRE (P2), créée ; A-02 inchangé (VALIDE avec réserve).
 - Suite proposée : A-02c question 3, puis A-02d (effet des conventions sur le Q ≈ 11 publié).
+
+## 2026-12-22 16:20 — [A-04] Mention périmée de la PR #1 corrigée
+- Tenté : vérification de l'état de la PR #1 (API GitHub) à la demande d'Antoine.
+- Résultat (chiffres, liens vers fichiers) : PR #1 fusionnée et fermée par Antoine le 2026-12-19 ; STATUT.md et le titre de A-04 la citaient encore comme « à vérifier ».
+- Conclusion : rien ne reste à faire sur la PR #1. La seule décision encore ouverte est la levée de la mention « provisoire » (règle 3).
+- Statut de l'unité : A-04 VALIDE (inchangé).
+- Suite proposée : avant de citer une PR comme en attente dans STATUT.md, vérifier son état.
