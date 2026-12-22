@@ -1,6 +1,6 @@
 {
  "_lisez_moi": "Texte de la vue 3D du tableau de bord (unité S-02). Tenu par l'agent : quand une unité change un acquis ou un verrou d'un composant, mettre à jour ce fichier dans la même exécution. Les statuts des unités et la couleur des composants sont calculés depuis DESK.md par scripts/tableau_de_bord.py : ne pas les écrire ici. Chaque acquis ou verrou porte sa source (unité, campagne ou fichier).",
- "mis_a_jour": "2026-12-21",
+ "mis_a_jour": "2026-12-22",
  "chiffres_cles": [
   {
    "valeur": "3 / 3",
@@ -79,8 +79,8 @@
      "source": "A-11e"
     },
     {
-     "texte": "À densité ×2, la limite de β (beta_norm_max 3,0) arrête le levier q95 : combien vaut un βN plus haut ?",
-     "source": "A-05i11 (campagne 056)"
+     "texte": "À densité ×2, la limite de β arrête le levier q95. Cette limite est βN thermique ≤ 3,6 (Wesson, 4 lᵢ, valeur par défaut de PROCESS v3.4.2), pas le 3,0 écrit dans les bases : combien vaut un βN plus haut, et que coûterait 3,0 ?",
+     "source": "A-05i11, A-05i12 (campagnes 056, 058, 059), campagnes/058_figure7_levier_betaN/analyse.md"
     }
    ],
    "unites": [
@@ -110,7 +110,9 @@
     "A-11e",
     "A-11f",
     "A-11h",
-    "A-05i11"
+    "A-05i11",
+    "A-05i12",
+    "A-05i13"
    ]
   },
   {
