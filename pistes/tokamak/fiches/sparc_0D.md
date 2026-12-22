@@ -93,3 +93,29 @@ Calcul `calculs/a05g2_sparc_tau_e/decomposition.py` (sortie `decomposition.txt`,
   VALIDE avec αn 0,53 (choix de construction documenté) ou repasse à reprendre avec les piquages publiés (base
   `sparc_IN.DAT` corrigée : unité dédiée, car elle change une référence) ; (3) dire si le critère de reproduction doit
   porter aussi sur ⟨T⟩, τE et W (question 3 d'A-02c).
+
+## Rayonnement et énergie stockée : l'écart de ⟨T⟩ serait une convention de W (A-02c, question 2b, 2026-12-22, provisoire, à vérifier par Antoine)
+> **Relecture du 2026-12-22** : le texte de Creely 2020 ne définit pas W (aucune occurrence de « stored energy »).
+> En revanche, le code POPCON ouvert de CFS, **cfspopcon 9.0.2** (PyPI, licence MIT, auteur Commonwealth Fusion
+> Systems), calcule `plasma_stored_energy` = 3/2 (⟨ne⟩⟨Te⟩ + (⟨ni⟩ + ⟨nz⟩)⟨Ti⟩) V avec des moyennes **volumiques**
+> (`formulas/energy_confinement/plasma_stored_energy.py`), soit exactement l'hypothèse ci-dessous. Il évalue aussi
+> IPB98(y,2) avec la densité **volumique** (`average_electron_density`, constante 0,0562 non corrigée ;
+> `energy_confinement_scalings.yaml`), alors que l'éq. (4.1) de l'article parle de densité ligne. Dans ces conventions,
+> le point publié donne H98 0,968-1,005 (`calculs/a02c_sparc_portee/convention_cfspopcon.py`). Réserve : cfspopcon est
+> postérieur à 2020 ; rien ne prouve que l'article a utilisé ce code. Les 7,35-7,55 keV « plats » ci-dessous utilisent
+> le ⟨ni⟩ de PROCESS ; avec le ⟨ni⟩ publié (2,7e20) : 7,47-7,67 keV.
+Calcul à la main `calculs/a02c_sparc_portee/rayonnement_coeur.py` (sortie `.txt`), détail dans `calculs/a02c_sparc_portee/README.md`.
+Source : [Creely 2020](https://doi.org/10.1017/S0022377820001257), § 4 (page Cambridge relue le 2026-12-22) : rayonnement =
+bremsstrahlung + impuretés (ion moyen), ≈ 2,25 × bremsstrahlung, sans synchrotron, retiré en entier de P_loss.
+- Le modèle publié donne 11,48-12,25 MW aux conditions publiées (αn 0,33-0,43) ; PROCESS rayonne autant (tables ADAS :
+  11,34 MW aux mêmes profils ; 11,52 MW + 2,34 MW de synchrotron à sa solution) mais n'en retire que 9,91 MW.
+- P_heat − Prad = 28,57-29,34 MW, au P_sep publié (28,96 MW) près de ±1,3 % : le budget publié est cohérent.
+- **W concorde** : τE 0,77 s × P_loss publié = 22,00-22,59 MJ ; PROCESS 22,755 MJ (+0,7 % à +3,5 %).
+- Ces 22,0-22,6 MJ correspondent à W / (1,5 (⟨ne⟩ + ⟨ni⟩) V) = 7,35-7,55 keV, c'est-à-dire au ⟨T⟩ 7,3 keV publié
+  **sans corrélation des profils**. PROCESS intègre W sur ses profils (⟨Te⟩ pondéré en densité = 1,175 × ⟨Te⟩ volumique) :
+  pour la même W, il trouve ⟨Te⟩ volumique 6,47 keV, d'où moins de fusion.
+- **Hypothèse** : le tableau 2 est cohérent si l'article calcule W avec les moyennes volumiques (W ≈ 3⟨n⟩⟨T⟩V) et la
+  fusion avec des profils piqués. La définition de W n'est pas dans le texte lu **[à vérifier sur le PDF]**. Si elle se
+  confirme, l'écart de A-02 avec les piquages publiés (PR #3) relève d'une convention de l'article, pas d'une physique
+  manquante de PROCESS ; le critère de reproduction devrait alors comparer W et τE·P_loss plutôt que ⟨T⟩ volumique.
+- Ce calcul corrige l'attribution « rayonnement de cœur » de `campagnes/060_sparc_piedestal/analyse.md` (note en tête).
