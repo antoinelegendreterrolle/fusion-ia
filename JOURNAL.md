@@ -713,3 +713,10 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : aucune conclusion physique avant le calcul complet (les tests locaux ne servent qu'à la forme). Erreur de lecture du piquage électronique dans la base SPARC notée au CIMETIÈRE.
 - Statut de l'unité : A-02c ATTENTE CALCUL (campagne 057) ; A-05i11 ATTENTE CALCUL (campagne 058).
 - Suite proposée : analyser 057 (A-02c : A-02 dans ±15 % avec αn 0,33 et 0,43 ? puis questions 2 et 3, relancer `fusion_piquage.py` sur `resultats.csv`) ; analyser 058 ; A-05g3 ; A-05i6.
+
+## 2026-12-22 01:35 — [A-02c] Analyse de la campagne 057 : SPARC avec les piquages de densité publiés
+- Tenté : la campagne 057 est revenue du calcul pendant l'exécution ; analyse des 9 configurations, partie 2 de `pistes/tokamak/calculs/a02c_sparc_portee/fusion_piquage.py` (contrôle du modèle à la main contre `resultats.csv`). Rien installé de plus, aucune simulation.
+- Résultat (chiffres, liens vers fichiers) : 9/9 faisables ; `an53_*` = `031/q3_*_rr10`. Au calage d'Ip (8,705 MA) : αn 0,33 → Pfus 112,99 MW (−19,3 %), Q 8,083 (−26,5 %) ; αn 0,43 → 120,82 MW (−13,7 %), Q 8,900 (−19,1 %). À Ip 9,075 MA (q95 3,3, +4,3 %) : −4,8 % / −13,8 % et +2,7 % / −3,8 %. ⟨Te⟩ vol. 6,35-6,47 keV (−11 à −13 %), τE 0,882-0,883 s (+14,6 %). Modèle à la main = PROCESS à < 0,01 % sur les 6 rapports ; à q95 3,44, αn 0,33 = piquage ×0,8106 × température ×1,0793. `campagnes/057_sparc_piquage_publie/analyse.md`.
+- Conclusion : (provisoire) avec les piquages publiés, Q de SPARC sort de ±15 % au même Ip ; l'accord A-02 reposait sur αn 0,53, qui ne correspond à aucune espèce publiée. Désaccord avec la publication : PR `[À VÉRIFIER PAR ANTOINE]` (section ajoutée à `fiches/sparc_0D.md`). Statut d'A-02 non modifié (décision d'Antoine). `composants.json` mis à jour.
+- Statut de l'unité : A-02c A FAIRE (question 1 faite ; questions 2 et 3 restantes) ; A-05i11 toujours ATTENTE CALCUL (campagne 058).
+- Suite proposée : A-02c questions 2 et 3 (profil à piédestal, portée pour ITER αn 0,03, ARC αn 0,38, grand tokamak αn 1,0 ; critère de reproduction) ; analyser 058 ; A-05g3.

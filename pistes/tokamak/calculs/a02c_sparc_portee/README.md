@@ -1,6 +1,6 @@
 # A-02c — SPARC : portée de l'accord par compensation (travail en cours)
 
-Statut : **en attente de la campagne 057** (`campagnes/057_sparc_piquage_publie/`). Rien n'est conclu ici avant son analyse.
+Statut : question 1 traitée (campagne 057 analysée, `campagnes/057_sparc_piquage_publie/analyse.md`, provisoire) ; questions 2 et 3 à faire.
 
 ## Fait nouveau de la relecture (2026-12-22)
 Creely et al. 2020, § 4 ([doi:10.1017/S0022377820001257](https://doi.org/10.1017/S0022377820001257)) :
@@ -30,6 +30,11 @@ Profils paraboliques de PROCESS, ⟨σv⟩ de Bosch & Hale 1992 (coefficients de
 | `arc_IN.DAT`, `arc_wes_IN.DAT` | 0,38 | 0,93 | non |
 | `large_tokamak_IN.DAT`, `large_tokamak_rr10_IN.DAT` | 1,00 | 1,45 | oui |
 
-## À faire après 057
-1. A-02 tient-il dans ±15 % avec αn 0,33 et 0,43 (Pfus, Q ; calage d'Ip q95 3,3-3,44) ?
-2. Question 2 du DESK (W/τE, profil à piédestal) et question 3 (portée, critère de reproduction).
+## Question 1 : A-02 avec les piquages publiés (campagne 057, provisoire)
+Au point de calage d'Ip (8,705 MA, q95 3,44) : αn 0,33 → Pfus −19,3 %, Q −26,5 % ; αn 0,43 → Pfus −13,7 %, Q −19,1 %
+(`campagnes/057_sparc_piquage_publie/resultats.csv`). **Q sort de ±15 % dans les deux lectures.** Il faut Ip +4,3 %
+(q95 3,3) pour revenir dans la tolérance. Rapports de Pfus reproduits par `fusion_piquage.py` (partie 2 de
+`fusion_piquage.txt`) : piquage ×0,811 × température ×1,079 à αn 0,33. PR `[À VÉRIFIER PAR ANTOINE]` ouverte.
+
+## Reste à faire
+- Question 2 du DESK (W/τE, profil à piédestal) et question 3 (portée pour ITER, ARC et le grand tokamak ; critère de reproduction).

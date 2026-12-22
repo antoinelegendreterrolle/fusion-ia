@@ -9,4 +9,10 @@ controle Bosch-Hale : sigv(10 keV) = 1.1362e-22 m3/s
    <T> 7.3000 keV, alphan 0.53 : facteur/facteur(0,53) = 1.0000
    loi simple (1+an)^2/(1+2an) (sigv independant de T) : 0.33: 0.9377, 0.43: 0.9675
 
-(campagne 057 pas encore calculee : controle contre PROCESS non fait)
+2) Controle contre PROCESS (campagne 057) : Pfus(an)/Pfus(0,53) au meme q95, <Te> de PROCESS
+   q95 3_44 alphan 0.33 : PROCESS 0.8748 ; modele 0.8748 (ecart +0.00 %) = piquage 0.8106 x temperature 1.0793
+   q95 3_44 alphan 0.43 : PROCESS 0.9354 ; modele 0.9354 (ecart +0.00 %) = piquage 0.9043 x temperature 1.0344
+   q95 3_4 alphan 0.33 : PROCESS 0.8697 ; modele 0.8697 (ecart +0.00 %) = piquage 0.8111 x temperature 1.0723
+   q95 3_4 alphan 0.43 : PROCESS 0.9327 ; modele 0.9327 (ecart +0.00 %) = piquage 0.9045 x temperature 1.0311
+   q95 3_3 alphan 0.33 : PROCESS 0.8586 ; modele 0.8586 (ecart +0.00 %) = piquage 0.8124 x temperature 1.0569
+   q95 3_3 alphan 0.43 : PROCESS 0.9268 ; modele 0.9268 (ecart +0.00 %) = piquage 0.9053 x temperature 1.0237

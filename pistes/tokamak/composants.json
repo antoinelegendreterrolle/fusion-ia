@@ -71,8 +71,8 @@
      "source": "A-04g, calculs/a04g_h98_wesson/README.md"
     },
     {
-     "texte": "SPARC : l'accord de Pfus (−7,7 %) se fait par compensation : PROCESS est 14 % plus froid en ⟨Te⟩ volumique mais sa densité est plus piquée que le ν_ni 1,33 publié (1,53). Le τE publié équivaut à H98 0,959 avec la densité ligne de Creely 2020. A-02 reste VALIDE avec cette réserve ; impacts à chiffrer.",
-     "source": "A-05g2, A-02c, calculs/a05g2_sparc_tau_e/README.md"
+     "texte": "SPARC : l'accord de Pfus (−7,7 %) se fait par compensation : PROCESS est 14 % plus froid en ⟨Te⟩ volumique mais sa densité est plus piquée que le ν_ni 1,33 publié (1,53). Le τE publié équivaut à H98 0,959 avec la densité ligne de Creely 2020. A-02 reste VALIDE avec cette réserve. Avec les piquages publiés (ν_ni 1,33, ν_ne 1,43), au même Ip : Pfus −19,3 % / −13,7 %, Q −26,5 % / −19,1 % (hors ±15 %, provisoire, à vérifier par Antoine).",
+     "source": "A-05g2, A-02c, calculs/a05g2_sparc_tau_e/README.md, campagnes/057_sparc_piquage_publie/analyse.md"
     },
     {
      "texte": "Piédestal : TORAX + QLKNN divise Q par 5,9 entre T_ped EPED et T_ped/2 (TRANSP + TGLF : 3,0).",
