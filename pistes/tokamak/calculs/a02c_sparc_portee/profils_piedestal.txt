@@ -1,0 +1,41 @@
+Cible : W/tau_E = P_sep publie 28.96 MW (W 22.30 MJ) ; Pfus 140 MW ; H98 = 1
+
+Reference parabolique (nu publies) : W 25.77 MJ, W/tau 33.47 MW (+15.5 %), H98(P_sep, n ligne) 0.948, n_ligne/n_vol 1.1548, Pfus 157.4 MW (+12.4 %)
+Base sparc_IN.DAT (alphan 0,53 pour ne et ni, alphat 1,5) : W 27.13 MJ, W/tau 35.23 MW, Pfus 193.3 MW
+
+Famille a piedestal : 3480 formes admissibles (rho_ped 0,90-0,96 ; n_sep/<n> 0,3-0,5 ; n_ped/<n> 0,70-1,15 ; T_ped/<T> 0,15-0,85 ; tbeta 1,5-3 ; T_sep 0,1 keV)
+   W/tau_E (MW)           min   28.81 (-0.5 %) ; max   34.00 (+17.4 %)
+   Pfus (MW)              min   74.53 (-46.8 %) ; max  176.96 (+26.4 %)
+   H98 (P_sep, n ligne)   min    0.95 (-5.2 %) ; max    0.98 (-2.2 %)
+
+Formes avec W/tau_E a +-5 % de P_sep : 810
+   Pfus de ces formes : 74.5 a 140.4 MW (-46.8 a +0.3 %)
+   T_ped/<T> de ces formes : 0.15 a 0.85 ; n_ped/<n> : 0.70 a 1.05
+   forme de Pfus maximale : rho_ped 0.92, n_sep 0.50, n_ped 1.00 (alphan 6.17), T_ped/<T> 0.15 (1.09 keV), tbeta 3.0 (alphat 2.17) : W/tau 30.33 MW, H98 0.968, Pfus 140.4 MW
+
+Formes avec W/tau_E ET Pfus a +-5 % des valeurs publiees : 11
+   rho_ped 0.92, n_sep 0.50, n_ped 1.00 (alphan 6.17), T_ped/<T> 0.15 (1.09 keV), tbeta 2.5 (alphat 1.70) : W/tau 30.28 MW, H98 0.968, Pfus 135.5 MW
+   rho_ped 0.92, n_sep 0.50, n_ped 1.00 (alphan 6.17), T_ped/<T> 0.15 (1.09 keV), tbeta 3.0 (alphat 2.17) : W/tau 30.33 MW, H98 0.968, Pfus 140.4 MW
+   rho_ped 0.92, n_sep 0.50, n_ped 1.00 (alphan 6.17), T_ped/<T> 0.20 (1.46 keV), tbeta 2.5 (alphat 1.81) : W/tau 30.25 MW, H98 0.968, Pfus 133.2 MW
+   rho_ped 0.92, n_sep 0.50, n_ped 1.00 (alphan 6.17), T_ped/<T> 0.20 (1.46 keV), tbeta 3.0 (alphat 2.33) : W/tau 30.30 MW, H98 0.968, Pfus 138.0 MW
+   rho_ped 0.92, n_sep 0.50, n_ped 1.00 (alphan 6.17), T_ped/<T> 0.25 (1.82 keV), tbeta 3.0 (alphat 2.51) : W/tau 30.27 MW, H98 0.968, Pfus 135.4 MW
+   rho_ped 0.94, n_sep 0.30, n_ped 1.00 (alphan 6.08), T_ped/<T> 0.15 (1.09 keV), tbeta 2.5 (alphat 1.86) : W/tau 30.38 MW, H98 0.967, Pfus 135.1 MW
+   rho_ped 0.94, n_sep 0.30, n_ped 1.00 (alphan 6.08), T_ped/<T> 0.20 (1.46 keV), tbeta 3.0 (alphat 2.56) : W/tau 30.41 MW, H98 0.967, Pfus 137.8 MW
+   rho_ped 0.94, n_sep 0.30, n_ped 1.00 (alphan 6.08), T_ped/<T> 0.25 (1.82 keV), tbeta 3.0 (alphat 2.76) : W/tau 30.38 MW, H98 0.967, Pfus 135.2 MW
+   rho_ped 0.96, n_sep 0.50, n_ped 0.95 (alphan 4.17), T_ped/<T> 0.15 (1.09 keV), tbeta 2.5 (alphat 2.02) : W/tau 30.41 MW, H98 0.965, Pfus 136.5 MW
+   rho_ped 0.96, n_sep 0.50, n_ped 0.95 (alphan 4.17), T_ped/<T> 0.20 (1.46 keV), tbeta 2.5 (alphat 2.15) : W/tau 30.38 MW, H98 0.965, Pfus 134.1 MW
+
+Lecture : W/tau_E = P_sep demande <nT>/(<n><T>) ~ 1.038 (parabolique : 1.175).
+
+Formes regulieres (alphan ionique <= 1,5) : 1920
+   W/tau_E 29.69 a 34.00 MW (+2.5 a +17.4 %) ; Pfus 86.1 a 177.0 MW ; H98 0.948 a 0.956
+   dont W/tau_E a +-5 % de P_sep : 106 ; leur Pfus 86.1 a 106.7 MW
+   dont W/tau_E a +-10 % de P_sep : 1042 ; leur Pfus 86.1 a 147.6 MW
+
+Lecture P_loss = W/tau_E (P_sep <= P_loss <= 40,8 MW) : H98 auto-coherent (P = W/tau_E, n ligne de la forme)
+   toutes : H98 0.971 a 1.059 ; formes a H98 1 +-5 % : 3465, Pfus 74.5 a 172.1 MW, rayonnement de coeur implicite P_loss - P_sep -0.2 a 4.6 MW
+      dont Pfus a +-5 % de 140 MW : 748
+      rho_ped 0.90-0.96 ; n_ped/<n> 0.70-1.05 ; T_ped 1.09-4.75 keV ; tbeta 1.5-3.0
+   regulieres : H98 0.971 a 1.059 ; formes a H98 1 +-5 % : 1905, Pfus 86.1 a 172.1 MW, rayonnement de coeur implicite P_loss - P_sep 0.7 a 4.6 MW
+      dont Pfus a +-5 % de 140 MW : 485
+      rho_ped 0.90-0.96 ; n_ped/<n> 0.70-0.90 ; T_ped 1.09-4.75 keV ; tbeta 1.5-3.0

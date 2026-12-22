@@ -1,6 +1,6 @@
 # A-02c — SPARC : portée de l'accord par compensation (travail en cours)
 
-Statut : question 1 traitée (campagne 057 analysée, `campagnes/057_sparc_piquage_publie/analyse.md`, provisoire) ; questions 2 et 3 à faire.
+Statut : question 1 traitée (campagne 057 analysée, provisoire) ; question 2 : calcul à la main fait (ci-dessous), campagne 060 en calcul ; question 3 à faire.
 
 ## Fait nouveau de la relecture (2026-12-22)
 Creely et al. 2020, § 4 ([doi:10.1017/S0022377820001257](https://doi.org/10.1017/S0022377820001257)) :
@@ -36,5 +36,23 @@ Au point de calage d'Ip (8,705 MA, q95 3,44) : αn 0,33 → Pfus −19,3 %, Q �
 (q95 3,3) pour revenir dans la tolérance. Rapports de Pfus reproduits par `fusion_piquage.py` (partie 2 de
 `fusion_piquage.txt`) : piquage ×0,811 × température ×1,079 à αn 0,33. PR `[À VÉRIFIER PAR ANTOINE]` ouverte.
 
+## Question 2 : formes à piédestal (calcul à la main, `profils_piedestal.py`, sortie `profils_piedestal.txt`, provisoire)
+Données imposées : ⟨T⟩ 7,3 keV **volumique**, ⟨ne⟩ 3,1e20, ⟨ni⟩ 2,7e20 (tous D-T : borne haute de Pfus), ν_Te 2,5,
+ν_ni 1,33, ν_ne 1,43, τE 0,77 s, V 21,12 m³ (Creely 2020, tableau 2). Forme de PROCESS (`i_plasma_pedestal` 1), 3480
+formes balayées (ρ_ped 0,90-0,96, n_ped/⟨n⟩ 0,70-1,15, n_sep/⟨n⟩ 0,3-0,5, T_ped/⟨T⟩ 0,15-0,85, tbeta 1,5-3).
+- Paraboliques aux ν publiés : W 25,77 MJ, W/τE 33,47 MW (+15,5 % sur P_sep 28,96 MW), Pfus 157,4 MW (+12,4 %).
+- **L'écart « W/τE +13 % » de la relecture venait de la cible P_loss = P_sep.** IPB98 (Creely 2020, éq. 4.1) prend
+  P_loss sans le rayonnement, donc P_sep ≤ P_loss = W/τE ≤ P_heat (40,8 MW). Avec H98 auto-cohérent (P = W/τE,
+  densité ligne de chaque forme) : H98 0,971 à 1,059 pour toutes les formes ; 1905 formes régulières (αn ionique
+  ≤ 1,5) à H98 1 ± 5 %, dont **485 donnent aussi Pfus 140 MW ± 5 %**, avec 0,7 à 4,6 MW de rayonnement de cœur
+  implicite. Le point publié est donc cohérent en 0D avec ses piquages, à condition d'une forme à piédestal.
+- Si l'on impose W/τE = P_sep ± 5 % (formes régulières) : Pfus 86,1 à 106,7 MW seulement ; la cible P_sep est donc
+  à écarter.
+- **La forme seule, à ⟨n⟩, ⟨T⟩, ν_n et ν_T fixés, fait varier Pfus de 86,1 à 177,0 MW** (formes régulières), soit
+  −38 % à +26 % autour de 140 MW : un verrou « profils » propre au 0D, plus grand que la tolérance de ±15 %.
+- Six formes retenues pour PROCESS (`choix_060.py`, `choix_060.txt`) : campagne 060 (`campagnes/060_sparc_piedestal/`),
+  où PROCESS calcule lui-même ⟨T⟩ par le bilan de puissance.
+
 ## Reste à faire
-- Question 2 du DESK (W/τE, profil à piédestal) et question 3 (portée pour ITER, ARC et le grand tokamak ; critère de reproduction).
+- Analyser 060 : PROCESS retrouve-t-il Pfus 140 MW et Q 11 avec ces formes, ou reste-t-il plus froid ?
+- Question 3 (portée pour ITER, ARC et le grand tokamak ; critère de reproduction).

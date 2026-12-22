@@ -1,0 +1,488 @@
+{
+ "base": "references/sparc_IN.DAT",
+ "description": "A-02c, question 2. Le calcul a la main (calculs/a02c_sparc_portee/profils_piedestal.txt) montre qu'a <T> 7,3 keV volumique, nu_ni 1,33 et nu_Te 2,5 publies (Creely 2020, doi:10.1017/S0022377820001257), 485 formes a piedestal regulieres (forme PROCESS) donnent a la fois H98 = 1 +-5 % (P_loss = W/tau_E, 0,7 a 4,6 MW de rayonnement de coeur) et Pfus 140 MW +-5 %. Question : avec ces formes (6 choisies par choix_060.py : rho_ped 0,90 / 0,94, T_ped 1,5 a 3,7 keV), PROCESS, qui calcule lui-meme <T> par le bilan de puissance, retrouve-t-il Pfus 140 MW et Q 11 au calage d'Ip (q95 3,44, Ip 8,705 MA) ? Est-il toujours 11-13 % plus froid et tau_E +15 % (campagne 057) ? q95 3,3 = sensibilite au calage. Controle ctrl_an33_q3_44 = 057/an33_q3_44 (parabolique, alphan 0,33). f_c_plasma_non_inductive 0,25 et 0,30 au lieu de 0,2 pour les formes a piedestal (sinon bootstrap > 0,2 et division par zero dans le bloc de CD, test local ; 0,4 ajoutait 10 MW de CD) : effet mesure par ctrl_an33_q3_44_fni25/30 ; lire Pinj et corriger Q (garder la plus petite fni qui converge). rr 1,0, mode evaluation, i_nd_plasma_pedestal_separatrix 0 (densites absolues, comme 027). Limite : PROCESS n'a qu'un profil de densite (forme ionique nu 1,33 ici). A lire : Pfus, Q, Te, tauE, W, Ploss, H98, ne0/<ne>, te0/<te>.",
+ "configs": [
+  {
+   "nom": "ctrl_an33_q3_44",
+   "params": {
+    "q95": 3.44,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "alphan": 0.33
+   }
+  },
+  {
+   "nom": "ctrl_an33_q3_44_fni25",
+   "params": {
+    "q95": 3.44,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "alphan": 0.33,
+    "f_c_plasma_non_inductive": 0.25
+   }
+  },
+  {
+   "nom": "ctrl_an33_q3_44_fni30",
+   "params": {
+    "q95": 3.44,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "alphan": 0.33,
+    "f_c_plasma_non_inductive": 0.3
+   }
+  },
+  {
+   "nom": "r90_t18_q3_44_fni25",
+   "params": {
+    "q95": 3.44,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "i_plasma_pedestal": 1,
+    "i_nd_plasma_pedestal_separatrix": 0,
+    "radius_plasma_pedestal_density_norm": 0.9,
+    "radius_plasma_pedestal_temp_norm": 0.9,
+    "nd_plasma_pedestal_electron": 2.635e+20,
+    "nd_plasma_separatrix_electron": 1.55e+20,
+    "alphan": 1.115,
+    "temp_plasma_pedestal_kev": 1.82,
+    "temp_plasma_separatrix_kev": 0.1,
+    "tbeta": 1.5,
+    "alphat": 1.017,
+    "f_c_plasma_non_inductive": 0.25
+   }
+  },
+  {
+   "nom": "r90_t18_q3_44_fni30",
+   "params": {
+    "q95": 3.44,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "i_plasma_pedestal": 1,
+    "i_nd_plasma_pedestal_separatrix": 0,
+    "radius_plasma_pedestal_density_norm": 0.9,
+    "radius_plasma_pedestal_temp_norm": 0.9,
+    "nd_plasma_pedestal_electron": 2.635e+20,
+    "nd_plasma_separatrix_electron": 1.55e+20,
+    "alphan": 1.115,
+    "temp_plasma_pedestal_kev": 1.82,
+    "temp_plasma_separatrix_kev": 0.1,
+    "tbeta": 1.5,
+    "alphat": 1.017,
+    "f_c_plasma_non_inductive": 0.3
+   }
+  },
+  {
+   "nom": "r90_t18_q3_3_fni25",
+   "params": {
+    "q95": 3.3,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "i_plasma_pedestal": 1,
+    "i_nd_plasma_pedestal_separatrix": 0,
+    "radius_plasma_pedestal_density_norm": 0.9,
+    "radius_plasma_pedestal_temp_norm": 0.9,
+    "nd_plasma_pedestal_electron": 2.635e+20,
+    "nd_plasma_separatrix_electron": 1.55e+20,
+    "alphan": 1.115,
+    "temp_plasma_pedestal_kev": 1.82,
+    "temp_plasma_separatrix_kev": 0.1,
+    "tbeta": 1.5,
+    "alphat": 1.017,
+    "f_c_plasma_non_inductive": 0.25
+   }
+  },
+  {
+   "nom": "r90_t18_q3_3_fni30",
+   "params": {
+    "q95": 3.3,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "i_plasma_pedestal": 1,
+    "i_nd_plasma_pedestal_separatrix": 0,
+    "radius_plasma_pedestal_density_norm": 0.9,
+    "radius_plasma_pedestal_temp_norm": 0.9,
+    "nd_plasma_pedestal_electron": 2.635e+20,
+    "nd_plasma_separatrix_electron": 1.55e+20,
+    "alphan": 1.115,
+    "temp_plasma_pedestal_kev": 1.82,
+    "temp_plasma_separatrix_kev": 0.1,
+    "tbeta": 1.5,
+    "alphat": 1.017,
+    "f_c_plasma_non_inductive": 0.3
+   }
+  },
+  {
+   "nom": "r90_t22_q3_44_fni25",
+   "params": {
+    "q95": 3.44,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "i_plasma_pedestal": 1,
+    "i_nd_plasma_pedestal_separatrix": 0,
+    "radius_plasma_pedestal_density_norm": 0.9,
+    "radius_plasma_pedestal_temp_norm": 0.9,
+    "nd_plasma_pedestal_electron": 2.79e+20,
+    "nd_plasma_separatrix_electron": 9.3e+19,
+    "alphan": 1.204,
+    "temp_plasma_pedestal_kev": 2.19,
+    "temp_plasma_separatrix_kev": 0.1,
+    "tbeta": 1.5,
+    "alphat": 1.079,
+    "f_c_plasma_non_inductive": 0.25
+   }
+  },
+  {
+   "nom": "r90_t22_q3_44_fni30",
+   "params": {
+    "q95": 3.44,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "i_plasma_pedestal": 1,
+    "i_nd_plasma_pedestal_separatrix": 0,
+    "radius_plasma_pedestal_density_norm": 0.9,
+    "radius_plasma_pedestal_temp_norm": 0.9,
+    "nd_plasma_pedestal_electron": 2.79e+20,
+    "nd_plasma_separatrix_electron": 9.3e+19,
+    "alphan": 1.204,
+    "temp_plasma_pedestal_kev": 2.19,
+    "temp_plasma_separatrix_kev": 0.1,
+    "tbeta": 1.5,
+    "alphat": 1.079,
+    "f_c_plasma_non_inductive": 0.3
+   }
+  },
+  {
+   "nom": "r90_t22_q3_3_fni25",
+   "params": {
+    "q95": 3.3,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "i_plasma_pedestal": 1,
+    "i_nd_plasma_pedestal_separatrix": 0,
+    "radius_plasma_pedestal_density_norm": 0.9,
+    "radius_plasma_pedestal_temp_norm": 0.9,
+    "nd_plasma_pedestal_electron": 2.79e+20,
+    "nd_plasma_separatrix_electron": 9.3e+19,
+    "alphan": 1.204,
+    "temp_plasma_pedestal_kev": 2.19,
+    "temp_plasma_separatrix_kev": 0.1,
+    "tbeta": 1.5,
+    "alphat": 1.079,
+    "f_c_plasma_non_inductive": 0.25
+   }
+  },
+  {
+   "nom": "r90_t22_q3_3_fni30",
+   "params": {
+    "q95": 3.3,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "i_plasma_pedestal": 1,
+    "i_nd_plasma_pedestal_separatrix": 0,
+    "radius_plasma_pedestal_density_norm": 0.9,
+    "radius_plasma_pedestal_temp_norm": 0.9,
+    "nd_plasma_pedestal_electron": 2.79e+20,
+    "nd_plasma_separatrix_electron": 9.3e+19,
+    "alphan": 1.204,
+    "temp_plasma_pedestal_kev": 2.19,
+    "temp_plasma_separatrix_kev": 0.1,
+    "tbeta": 1.5,
+    "alphat": 1.079,
+    "f_c_plasma_non_inductive": 0.3
+   }
+  },
+  {
+   "nom": "r90_t37_q3_44_fni25",
+   "params": {
+    "q95": 3.44,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "i_plasma_pedestal": 1,
+    "i_nd_plasma_pedestal_separatrix": 0,
+    "radius_plasma_pedestal_density_norm": 0.9,
+    "radius_plasma_pedestal_temp_norm": 0.9,
+    "nd_plasma_pedestal_electron": 2.79e+20,
+    "nd_plasma_separatrix_electron": 9.3e+19,
+    "alphan": 1.204,
+    "temp_plasma_pedestal_kev": 3.65,
+    "temp_plasma_separatrix_kev": 0.1,
+    "tbeta": 2.5,
+    "alphat": 2.651,
+    "f_c_plasma_non_inductive": 0.25
+   }
+  },
+  {
+   "nom": "r90_t37_q3_44_fni30",
+   "params": {
+    "q95": 3.44,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "i_plasma_pedestal": 1,
+    "i_nd_plasma_pedestal_separatrix": 0,
+    "radius_plasma_pedestal_density_norm": 0.9,
+    "radius_plasma_pedestal_temp_norm": 0.9,
+    "nd_plasma_pedestal_electron": 2.79e+20,
+    "nd_plasma_separatrix_electron": 9.3e+19,
+    "alphan": 1.204,
+    "temp_plasma_pedestal_kev": 3.65,
+    "temp_plasma_separatrix_kev": 0.1,
+    "tbeta": 2.5,
+    "alphat": 2.651,
+    "f_c_plasma_non_inductive": 0.3
+   }
+  },
+  {
+   "nom": "r90_t37_q3_3_fni25",
+   "params": {
+    "q95": 3.3,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "i_plasma_pedestal": 1,
+    "i_nd_plasma_pedestal_separatrix": 0,
+    "radius_plasma_pedestal_density_norm": 0.9,
+    "radius_plasma_pedestal_temp_norm": 0.9,
+    "nd_plasma_pedestal_electron": 2.79e+20,
+    "nd_plasma_separatrix_electron": 9.3e+19,
+    "alphan": 1.204,
+    "temp_plasma_pedestal_kev": 3.65,
+    "temp_plasma_separatrix_kev": 0.1,
+    "tbeta": 2.5,
+    "alphat": 2.651,
+    "f_c_plasma_non_inductive": 0.25
+   }
+  },
+  {
+   "nom": "r90_t37_q3_3_fni30",
+   "params": {
+    "q95": 3.3,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "i_plasma_pedestal": 1,
+    "i_nd_plasma_pedestal_separatrix": 0,
+    "radius_plasma_pedestal_density_norm": 0.9,
+    "radius_plasma_pedestal_temp_norm": 0.9,
+    "nd_plasma_pedestal_electron": 2.79e+20,
+    "nd_plasma_separatrix_electron": 9.3e+19,
+    "alphan": 1.204,
+    "temp_plasma_pedestal_kev": 3.65,
+    "temp_plasma_separatrix_kev": 0.1,
+    "tbeta": 2.5,
+    "alphat": 2.651,
+    "f_c_plasma_non_inductive": 0.3
+   }
+  },
+  {
+   "nom": "r94_t15_q3_44_fni25",
+   "params": {
+    "q95": 3.44,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "i_plasma_pedestal": 1,
+    "i_nd_plasma_pedestal_separatrix": 0,
+    "radius_plasma_pedestal_density_norm": 0.94,
+    "radius_plasma_pedestal_temp_norm": 0.94,
+    "nd_plasma_pedestal_electron": 2.17e+20,
+    "nd_plasma_separatrix_electron": 1.55e+20,
+    "alphan": 0.786,
+    "temp_plasma_pedestal_kev": 1.46,
+    "temp_plasma_separatrix_kev": 0.1,
+    "tbeta": 1.5,
+    "alphat": 1.118,
+    "f_c_plasma_non_inductive": 0.25
+   }
+  },
+  {
+   "nom": "r94_t15_q3_44_fni30",
+   "params": {
+    "q95": 3.44,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "i_plasma_pedestal": 1,
+    "i_nd_plasma_pedestal_separatrix": 0,
+    "radius_plasma_pedestal_density_norm": 0.94,
+    "radius_plasma_pedestal_temp_norm": 0.94,
+    "nd_plasma_pedestal_electron": 2.17e+20,
+    "nd_plasma_separatrix_electron": 1.55e+20,
+    "alphan": 0.786,
+    "temp_plasma_pedestal_kev": 1.46,
+    "temp_plasma_separatrix_kev": 0.1,
+    "tbeta": 1.5,
+    "alphat": 1.118,
+    "f_c_plasma_non_inductive": 0.3
+   }
+  },
+  {
+   "nom": "r94_t15_q3_3_fni25",
+   "params": {
+    "q95": 3.3,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "i_plasma_pedestal": 1,
+    "i_nd_plasma_pedestal_separatrix": 0,
+    "radius_plasma_pedestal_density_norm": 0.94,
+    "radius_plasma_pedestal_temp_norm": 0.94,
+    "nd_plasma_pedestal_electron": 2.17e+20,
+    "nd_plasma_separatrix_electron": 1.55e+20,
+    "alphan": 0.786,
+    "temp_plasma_pedestal_kev": 1.46,
+    "temp_plasma_separatrix_kev": 0.1,
+    "tbeta": 1.5,
+    "alphat": 1.118,
+    "f_c_plasma_non_inductive": 0.25
+   }
+  },
+  {
+   "nom": "r94_t15_q3_3_fni30",
+   "params": {
+    "q95": 3.3,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "i_plasma_pedestal": 1,
+    "i_nd_plasma_pedestal_separatrix": 0,
+    "radius_plasma_pedestal_density_norm": 0.94,
+    "radius_plasma_pedestal_temp_norm": 0.94,
+    "nd_plasma_pedestal_electron": 2.17e+20,
+    "nd_plasma_separatrix_electron": 1.55e+20,
+    "alphan": 0.786,
+    "temp_plasma_pedestal_kev": 1.46,
+    "temp_plasma_separatrix_kev": 0.1,
+    "tbeta": 1.5,
+    "alphat": 1.118,
+    "f_c_plasma_non_inductive": 0.3
+   }
+  },
+  {
+   "nom": "r94_t22_q3_44_fni25",
+   "params": {
+    "q95": 3.44,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "i_plasma_pedestal": 1,
+    "i_nd_plasma_pedestal_separatrix": 0,
+    "radius_plasma_pedestal_density_norm": 0.94,
+    "radius_plasma_pedestal_temp_norm": 0.94,
+    "nd_plasma_pedestal_electron": 2.635e+20,
+    "nd_plasma_separatrix_electron": 9.3e+19,
+    "alphan": 1.326,
+    "temp_plasma_pedestal_kev": 2.19,
+    "temp_plasma_separatrix_kev": 0.1,
+    "tbeta": 2.0,
+    "alphat": 1.712,
+    "f_c_plasma_non_inductive": 0.25
+   }
+  },
+  {
+   "nom": "r94_t22_q3_44_fni30",
+   "params": {
+    "q95": 3.44,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "i_plasma_pedestal": 1,
+    "i_nd_plasma_pedestal_separatrix": 0,
+    "radius_plasma_pedestal_density_norm": 0.94,
+    "radius_plasma_pedestal_temp_norm": 0.94,
+    "nd_plasma_pedestal_electron": 2.635e+20,
+    "nd_plasma_separatrix_electron": 9.3e+19,
+    "alphan": 1.326,
+    "temp_plasma_pedestal_kev": 2.19,
+    "temp_plasma_separatrix_kev": 0.1,
+    "tbeta": 2.0,
+    "alphat": 1.712,
+    "f_c_plasma_non_inductive": 0.3
+   }
+  },
+  {
+   "nom": "r94_t22_q3_3_fni25",
+   "params": {
+    "q95": 3.3,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "i_plasma_pedestal": 1,
+    "i_nd_plasma_pedestal_separatrix": 0,
+    "radius_plasma_pedestal_density_norm": 0.94,
+    "radius_plasma_pedestal_temp_norm": 0.94,
+    "nd_plasma_pedestal_electron": 2.635e+20,
+    "nd_plasma_separatrix_electron": 9.3e+19,
+    "alphan": 1.326,
+    "temp_plasma_pedestal_kev": 2.19,
+    "temp_plasma_separatrix_kev": 0.1,
+    "tbeta": 2.0,
+    "alphat": 1.712,
+    "f_c_plasma_non_inductive": 0.25
+   }
+  },
+  {
+   "nom": "r94_t22_q3_3_fni30",
+   "params": {
+    "q95": 3.3,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "i_plasma_pedestal": 1,
+    "i_nd_plasma_pedestal_separatrix": 0,
+    "radius_plasma_pedestal_density_norm": 0.94,
+    "radius_plasma_pedestal_temp_norm": 0.94,
+    "nd_plasma_pedestal_electron": 2.635e+20,
+    "nd_plasma_separatrix_electron": 9.3e+19,
+    "alphan": 1.326,
+    "temp_plasma_pedestal_kev": 2.19,
+    "temp_plasma_separatrix_kev": 0.1,
+    "tbeta": 2.0,
+    "alphat": 1.712,
+    "f_c_plasma_non_inductive": 0.3
+   }
+  },
+  {
+   "nom": "r94_t37_q3_44_fni25",
+   "params": {
+    "q95": 3.44,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "i_plasma_pedestal": 1,
+    "i_nd_plasma_pedestal_separatrix": 0,
+    "radius_plasma_pedestal_density_norm": 0.94,
+    "radius_plasma_pedestal_temp_norm": 0.94,
+    "nd_plasma_pedestal_electron": 2.17e+20,
+    "nd_plasma_separatrix_electron": 1.55e+20,
+    "alphan": 0.786,
+    "temp_plasma_pedestal_kev": 3.65,
+    "temp_plasma_separatrix_kev": 0.1,
+    "tbeta": 3.0,
+    "alphat": 4.405,
+    "f_c_plasma_non_inductive": 0.25
+   }
+  },
+  {
+   "nom": "r94_t37_q3_44_fni30",
+   "params": {
+    "q95": 3.44,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "i_plasma_pedestal": 1,
+    "i_nd_plasma_pedestal_separatrix": 0,
+    "radius_plasma_pedestal_density_norm": 0.94,
+    "radius_plasma_pedestal_temp_norm": 0.94,
+    "nd_plasma_pedestal_electron": 2.17e+20,
+    "nd_plasma_separatrix_electron": 1.55e+20,
+    "alphan": 0.786,
+    "temp_plasma_pedestal_kev": 3.65,
+    "temp_plasma_separatrix_kev": 0.1,
+    "tbeta": 3.0,
+    "alphat": 4.405,
+    "f_c_plasma_non_inductive": 0.3
+   }
+  },
+  {
+   "nom": "r94_t37_q3_3_fni25",
+   "params": {
+    "q95": 3.3,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "i_plasma_pedestal": 1,
+    "i_nd_plasma_pedestal_separatrix": 0,
+    "radius_plasma_pedestal_density_norm": 0.94,
+    "radius_plasma_pedestal_temp_norm": 0.94,
+    "nd_plasma_pedestal_electron": 2.17e+20,
+    "nd_plasma_separatrix_electron": 1.55e+20,
+    "alphan": 0.786,
+    "temp_plasma_pedestal_kev": 3.65,
+    "temp_plasma_separatrix_kev": 0.1,
+    "tbeta": 3.0,
+    "alphat": 4.405,
+    "f_c_plasma_non_inductive": 0.25
+   }
+  },
+  {
+   "nom": "r94_t37_q3_3_fni30",
+   "params": {
+    "q95": 3.3,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "i_plasma_pedestal": 1,
+    "i_nd_plasma_pedestal_separatrix": 0,
+    "radius_plasma_pedestal_density_norm": 0.94,
+    "radius_plasma_pedestal_temp_norm": 0.94,
+    "nd_plasma_pedestal_electron": 2.17e+20,
+    "nd_plasma_separatrix_electron": 1.55e+20,
+    "alphan": 0.786,
+    "temp_plasma_pedestal_kev": 3.65,
+    "temp_plasma_separatrix_kev": 0.1,
+    "tbeta": 3.0,
+    "alphat": 4.405,
+    "f_c_plasma_non_inductive": 0.3
+   }
+  }
+ ]
+}

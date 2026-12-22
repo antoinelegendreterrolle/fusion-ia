@@ -79,6 +79,10 @@
      "source": "A-11e"
     },
     {
+     "texte": "Forme des profils en 0D : à ⟨n⟩, ⟨T⟩ et piquages publiés de SPARC fixés, la seule forme du piédestal fait varier la fusion de 86 à 177 MW (calcul à la main, provisoire). Le point publié est cohérent (H98 ≈ 1, 140 MW) pour 485 formes à piédestal, avec quelques MW de rayonnement de cœur. PROCESS retrouve-t-il 140 MW avec ces formes ?",
+     "source": "A-02c, calculs/a02c_sparc_portee/profils_piedestal.txt, campagne 060"
+    },
+    {
      "texte": "À densité ×2, la limite de β arrête le levier q95. Cette limite est βN thermique ≤ 3,6 (Wesson, 4 lᵢ, valeur par défaut de PROCESS v3.4.2), pas le 3,0 écrit dans les bases : combien vaut un βN plus haut, et que coûterait 3,0 ?",
      "source": "A-05i11, A-05i12 (campagnes 056, 058, 059), campagnes/058_figure7_levier_betaN/analyse.md"
     }
