@@ -70,6 +70,11 @@ Calcul `calculs/a05g2_sparc_tau_e/decomposition.py` (sortie `decomposition.txt`,
   A-05g3 (ITER).
 
 ## Piquages de densité publiés : A-02 hors tolérance sur Q (A-02c, 2026-12-22, provisoire, à vérifier par Antoine)
+> **Relecture du 2026-12-22** : la page Cambridge contient les deux formules en texte LaTeX (pas en image) :
+> « ν_ne = ν_ne^Angioni − 0.1 » et « ν_ni = ν_ne^Angioni − 0.2 » (§ 4, après l'éq. 4.4) : **ν_ne = ν_ni + 0,1 = 1,43 confirmé**.
+> Contrôle : l'éq. (4.2) avec ν_eff 0,16 et β 0,012 du tableau 2 donne ν_ne^Angioni = 1,513, soit ν_ne 1,41 et ν_ni 1,31
+> (publié 1,33 : arrondi de ν_eff). PROCESS n'a qu'un αn pour les électrons et les ions : 0,33 (fusion, ions) et
+> 0,43 (densité ligne, électrons) encadrent le point publié, aucune valeur ne reproduit les deux à la fois.
 - **Source** : Creely 2020, § 4 ([doi:10.1017/S0022377820001257](https://doi.org/10.1017/S0022377820001257)) :
   ν_ne = ν_ne^Angioni − 0,1 et ν_ni = ν_ne^Angioni − 0,2 ; tableau 2 : ν_ni 1,33, donc **ν_ne 1,43**. Les deux formules
   sont des images dans la page web : lecture **[à vérifier]** sur le PDF. L'en-tête de `references/sparc_IN.DAT`
