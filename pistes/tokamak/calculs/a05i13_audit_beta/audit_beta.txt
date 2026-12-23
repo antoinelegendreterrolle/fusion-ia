@@ -1,0 +1,125 @@
+campagne                                    fais   b24  sat  <1/6  marge min betaN@min  point
+001_continuation_puissance                     4     4    0     0     0.2221         -  p400
+002_test_ci                                    2     2    0     0     0.2202         -  p450
+003_champ_tf_et_temperature                   19    19    0     0     0.2221         -  ref
+004_sparc_eval                                 9     9    0     0     0.6801         -  q95_3_0
+005_champ_tf_r0_libre                         11    11    0     0     0.2139         -  b15
+006_sparc_calage                               2     2    0     0     0.7078         -  q95_3_4
+007_confinement_hfact                          7     7    1     4     0.0000         -  h1_5
+008_hfact_bas                                  4     4    0     0     0.2140         -  ref
+009_hfact_bas_continuation                    24    24    0     0     0.2140         -  ref
+010_tf_bornes_conducteur                      17    17    0     0     0.2125         -  e4
+011_puissance_electrique                      17    17    0     0     0.1801         -  d100
+012_iter_eval                                 20    20    0     0     0.4063         -  alphan_0_5
+013_puissance_fin_faisabilite                 11    11    0     0     0.2139         -  b400
+014_densite_q95                               11    11    4     9     0.0000         -  dnh2_0
+015_plafond_fusion                            15    15    0     0     0.2093         -  g1000_q25
+016_densite_bas_fin                            6     6    0     0     0.2140         -  ref
+017_puissance_1200_1250                       22    22    0     0     0.2140         -  p400
+018_densite_fin_pas_fins                       6     6    0     0     0.2140         -  ref
+019_puissance_1250_plus                       23    23    0     0     0.2140         -  p400
+020_densite_hfact_relache                      6     6    0     0     0.2140         -  ref
+021_verrous_1400_et_redemarrage               32    32    0     0     0.2140         -  p400
+022_prix_divertor                             38    38    0     0     0.1949         -  p400_pd14
+023_densite_autres_branches                   17    17    0     0     0.2043         -  p400_pd12
+024_piedestal_densite                         16    16    0     0     0.2067         -  ref_fp95
+025_piedestal_r0_libre                        27    27    0     0     0.2140         -  ref
+026_iter_entrees_publiees                     25    25    0     0     0.4909     2.024  chauf_v1
+027_iter_profils_piedestal                    21    21    0     0     0.4978     1.992  ped_hf105
+028_iter_rr10_robustesse                      16    16    0     0     0.5182     1.900  rr10_hf105
+029_grand_tokamak_rr10                        40    40    0     0     0.2140     3.326  ref
+030_grand_tokamak_rr10_haute_puissance        22    22    0     0     0.2140     3.326  p400
+031_sparc_rr10                                 8     8    0     0     0.7078     1.139  q3_4_rr06
+032_grand_tokamak_rr10_divertor_haute_puissance    40    40    0     0     0.2140     3.326  p400
+033_grand_tokamak_rr10_plafonds_divertor      47    47    0     0     0.2140     3.326  p400
+034_grand_tokamak_rr10_plafonds_paralleles    48    48    0     0     0.2140     3.326  p400
+035_base_rr10_grand_tokamak                    7     7    0     0     0.3273     2.805  ref
+036_base_rr10_sparc                            5     5    0     0     0.7164     1.106  q3_3
+037_relecture_rr10_verrous                    74    74    0    13     0.0289     3.855  h_dnh2_0
+038_hfact_bas_rr10_r0_libre                   29    29    0     0     0.2140     3.326  ref_rr06
+039_hfact_plancher_rr10                       34    34    0     0     0.2140     3.326  ref_rr06
+040_hfact_plancher_bobines_rr10               37    37    0     0     0.2140     3.326  ref_rr06
+041_hfact_plancher_courant_tf_rr10            50    50    0     0     0.2140     3.326  ref_rr06
+042_hfact_coherence_torax                     30    30    0     0     0.2140     3.326  ref_rr06
+043_hfact_branche_basse                       35    35    0     0     0.2140     3.326  ref_rr06
+044_hfact_q95_densite_branche_basse          116   116    0    19     0.0289     3.855  l_dn2_00
+045_figure_merite_cout                        16    16    0     0     0.2140     3.326  ref_rr06
+046_arc_eval                                   0     0    0     0          -         -  
+047_arc_eval_v2                               53    53    0     0     0.2977     3.029  ip_h98_2_0
+048_figure7_leviers                           51    51    0    11     0.0538     3.736  p7_dn2_00
+049_arc_calage_h98                            19    19    0     0     0.2266     3.381  a_h2_20
+050_tf_borne_wp                               25    25    0     0     0.3273     2.805  ref
+051_tf_limites_bobine                         27    27    0     0     0.3286     2.796  tout_130_p14
+052_arc_bootstrap_cale                        19    19    0     0     0.2172     3.428  aj_h2_15
+053_cs_q95_depuis_tout130                     24    24    0     0     0.1767     3.433  csq2_5
+054_marges_temperature_sc                     25    25    0     0     0.1762     3.435  qb_075_dir
+055_arc_wesson_base                           21    21    0     0     0.1899     3.565  a_h2_20
+056_figure7_densite_q95                       52    52   25    37     0.0000     3.939  a_q2_60
+057_sparc_piquage_publie                       9     9    0     0     0.7164     1.106  an53_q3_3
+058_figure7_levier_betaN                      14    14    7    10     0.0000     3.939  d_dn2_q2_00
+059_figure7_betaN_saisi                       12    12    5     7     0.0000     3.330  l_dn2_bn3_00
+060_sparc_piedestal                           27    27    0     0     0.7102     1.134  r94_t37_q3_3_fni30
+061_sparc_hfact_convention                    13    13    0     0     0.6509     1.394  an43_h1150_fni25
+
+seuil de saturation : marge < 0.001 ; seuil « 3,0 » : marge < 0.1667
+total faisables : 1457 ; beta saturée : 42 ; marge < 1/6 : 110
+campagnes avec beta saturée : 007_confinement_hfact, 014_densite_q95, 056_figure7_densite_q95, 058_figure7_levier_betaN, 059_figure7_betaN_saisi
+campagnes avec au moins un point sous la limite 3,0 : 007_confinement_hfact, 014_densite_q95, 037_relecture_rr10_verrous, 044_hfact_q95_densite_branche_basse, 048_figure7_leviers, 056_figure7_densite_q95, 058_figure7_levier_betaN, 059_figure7_betaN_saisi
+
+Détail des points à marge < 1/6 (007, 011, 014, 037, 044, 048) :
+  007 h1_3                   marge 0.1364  betaN_th(limite 3,6) 3.109  betaN total None  R0 7.637  capex 10689.4
+  007 h1_35                  marge 0.0961  betaN_th(limite 3,6) 3.254  betaN total None  R0 7.521  capex 10493.3
+  007 h1_4                   marge 0.0564  betaN_th(limite 3,6) 3.397  betaN total None  R0 7.412  capex 10330.6
+  007 h1_5                   marge 0.0000  betaN_th(limite 3,6) 3.600  betaN total None  R0 7.269  capex 10127.8
+  014 dnh1_1                 marge 0.1484  betaN_th(limite 3,6) 3.066  betaN total None  R0 7.585  capex 10424.7
+  014 dnh1_2                 marge 0.0894  betaN_th(limite 3,6) 3.278  betaN total None  R0 7.296  capex 9872.2
+  014 dnh1_4                 marge 0.0000  betaN_th(limite 3,6) 3.600  betaN total None  R0 6.855  capex 9144.2
+  014 dnh1_6                 marge 0.0000  betaN_th(limite 3,6) 3.600  betaN total None  R0 6.677  capex 8986.3
+  014 dnh2_0                 marge 0.0000  betaN_th(limite 3,6) 3.600  betaN total None  R0 6.523  capex 8939.2
+  014 q2_0                   marge 0.0000  betaN_th(limite 3,6) 3.600  betaN total None  R0 7.441  capex 9812.4
+  014 q2_25                  marge 0.0093  betaN_th(limite 3,6) 3.567  betaN total None  R0 7.454  capex 9850.9
+  014 q2_5                   marge 0.0862  betaN_th(limite 3,6) 3.290  betaN total None  R0 7.590  capex 10217.3
+  014 q2_75                  marge 0.1539  betaN_th(limite 3,6) 3.046  betaN total None  R0 7.747  capex 10659.0
+  037 h_dnh1_4               marge 0.1359  betaN_th(limite 3,6) 3.111  betaN total 3.534  R0 7.447  capex 10033.2
+  037 h_dnh1_6               marge 0.0901  betaN_th(limite 3,6) 3.276  betaN total 3.682  R0 7.228  capex 9642.0
+  037 h_dnh2_0               marge 0.0289  betaN_th(limite 3,6) 3.496  betaN total 3.855  R0 7.012  capex 9292.4
+  037 h_hf1_4                marge 0.1517  betaN_th(limite 3,6) 3.054  betaN total 3.559  R0 7.788  capex 11045.4
+  037 h_hf1_5                marge 0.0762  betaN_th(limite 3,6) 3.326  betaN total 3.88  R0 7.577  capex 10717.6
+  037 h_q2_0                 marge 0.0506  betaN_th(limite 3,6) 3.418  betaN total 3.959  R0 7.768  capex 10193.3
+  037 h_q2_25                marge 0.1111  betaN_th(limite 3,6) 3.200  betaN total 3.709  R0 7.838  capex 10490.4
+  037 l_dnh1_4               marge 0.1359  betaN_th(limite 3,6) 3.111  betaN total 3.534  R0 7.447  capex 10033.2
+  037 l_dnh1_6               marge 0.0901  betaN_th(limite 3,6) 3.276  betaN total 3.682  R0 7.228  capex 9642.0
+  037 l_dnh2_0               marge 0.0289  betaN_th(limite 3,6) 3.496  betaN total 3.855  R0 7.012  capex 9292.4
+  037 l_hf1_5                marge 0.1194  betaN_th(limite 3,6) 3.170  betaN total 3.698  R0 7.644  capex 9360.1
+  037 l_q2_0                 marge 0.0506  betaN_th(limite 3,6) 3.418  betaN total 3.959  R0 7.768  capex 10193.1
+  037 l_q2_25                marge 0.1111  betaN_th(limite 3,6) 3.200  betaN total 3.709  R0 7.839  capex 10492.9
+  044 l_dn1_30               marge 0.1653  betaN_th(limite 3,6) 3.005  betaN total 3.432  R0 7.598  capex 10319.3
+  044 l_dn1_35               marge 0.1500  betaN_th(limite 3,6) 3.060  betaN total 3.486  R0 7.518  capex 10163.6
+  044 l_dn1_40               marge 0.1359  betaN_th(limite 3,6) 3.111  betaN total 3.534  R0 7.446  capex 10028.5
+  044 l_dn1_50               marge 0.1112  betaN_th(limite 3,6) 3.200  betaN total 3.616  R0 7.324  capex 9808.7
+  044 l_dn1_60               marge 0.0901  betaN_th(limite 3,6) 3.275  betaN total 3.682  R0 7.228  capex 9640.0
+  044 l_dn1_70               marge 0.0721  betaN_th(limite 3,6) 3.341  betaN total 3.737  R0 7.152  capex 9512.6
+  044 l_dn1_80               marge 0.0562  betaN_th(limite 3,6) 3.398  betaN total 3.782  R0 7.093  capex 9418.1
+  044 l_dn1_90               marge 0.0419  betaN_th(limite 3,6) 3.449  betaN total 3.821  R0 7.048  capex 9346.4
+  044 l_dn2_00               marge 0.0289  betaN_th(limite 3,6) 3.496  betaN total 3.855  R0 7.012  capex 9292.4
+  044 l_q2_00                marge 0.0497  betaN_th(limite 3,6) 3.421  betaN total 3.963  R0 7.767  capex 10188.8
+  044 l_q2_05                marge 0.0499  betaN_th(limite 3,6) 3.420  betaN total 3.962  R0 7.767  capex 10189.5
+  044 l_q2_10                marge 0.0658  betaN_th(limite 3,6) 3.363  betaN total 3.896  R0 7.778  capex 10276.0
+  044 l_q2_15                marge 0.0814  betaN_th(limite 3,6) 3.307  betaN total 3.832  R0 7.797  capex 10344.9
+  044 l_q2_20                marge 0.0964  betaN_th(limite 3,6) 3.253  betaN total 3.77  R0 7.817  capex 10415.7
+  044 l_q2_25                marge 0.1111  betaN_th(limite 3,6) 3.200  betaN total 3.709  R0 7.838  capex 10488.7
+  044 l_q2_30                marge 0.1254  betaN_th(limite 3,6) 3.149  betaN total 3.65  R0 7.859  capex 10563.2
+  044 l_q2_35                marge 0.1394  betaN_th(limite 3,6) 3.098  betaN total 3.593  R0 7.886  capex 10642.3
+  044 l_q2_40                marge 0.1530  betaN_th(limite 3,6) 3.049  betaN total 3.536  R0 7.915  capex 10724.2
+  044 l_q2_45                marge 0.1662  betaN_th(limite 3,6) 3.002  betaN total 3.482  R0 7.944  capex 10808.3
+  048 f7_dn1_50              marge 0.1572  betaN_th(limite 3,6) 3.034  betaN total 3.413  R0 7.626  capex 9028.1
+  048 f7_dn1_60              marge 0.1334  betaN_th(limite 3,6) 3.120  betaN total 3.491  R0 7.539  capex 8878.7
+  048 f7_dn1_70              marge 0.1115  betaN_th(limite 3,6) 3.199  betaN total 3.56  R0 7.469  capex 8761.2
+  048 f7_dn1_80              marge 0.0914  betaN_th(limite 3,6) 3.271  betaN total 3.622  R0 7.405  capex 8660.0
+  048 f7_dn1_90              marge 0.0723  betaN_th(limite 3,6) 3.340  betaN total 3.68  R0 7.353  capex 8579.5
+  048 f7_q2_00               marge 0.0998  betaN_th(limite 3,6) 3.241  betaN total 3.737  R0 8.145  capex 9600.4
+  048 f7_q2_05               marge 0.1144  betaN_th(limite 3,6) 3.188  betaN total 3.678  R0 8.155  capex 9651.9
+  048 f7_q2_15               marge 0.1422  betaN_th(limite 3,6) 3.088  betaN total 3.563  R0 8.143  capex 9661.1
+  048 p7_dn1_50              marge 0.1571  betaN_th(limite 3,6) 3.034  betaN total 3.414  R0 7.628  capex 9035.5
+  048 p7_dn2_00              marge 0.0538  betaN_th(limite 3,6) 3.406  betaN total 3.736  R0 7.316  capex 8526.3
+  048 p7_q2_00               marge 0.1000  betaN_th(limite 3,6) 3.240  betaN total 3.736  R0 8.148  capex 9609.6
