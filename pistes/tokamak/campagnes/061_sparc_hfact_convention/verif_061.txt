@@ -1,0 +1,31 @@
+== an33 : 5 points ok (hfact 1.0-1.1), échecs : ['an33_h1125', 'an33_h1150']
+  contrôle hfact 1,00 : Pfus 112.9924 MW, 057 112.9924 MW, écart 0.00e+00
+  hfact 1.000 : Pfus  112.99 Q  8.083 Pinj 12.446 Pohm 1.533 <Te> 6.475 tauE 0.8833 W  22.75 MJ fBS 0.1680
+  hfact 1.025 : Pfus  122.96 Q  9.074 Pinj 12.107 Pohm 1.445 <Te> 6.737 tauE 0.8756 W  23.68 MJ fBS 0.1748
+  hfact 1.050 : Pfus  133.30 Q 10.158 Pinj 11.760 Pohm 1.363 <Te> 7.005 tauE 0.8678 W  24.62 MJ fBS 0.1818
+  hfact 1.075 : Pfus  143.94 Q 11.339 Pinj 11.407 Pohm 1.288 <Te> 7.277 tauE 0.8600 W  25.58 MJ fBS 0.1889
+  hfact 1.100 : Pfus  154.82 Q 12.620 Pinj 11.049 Pohm 1.219 <Te> 7.553 tauE 0.8525 W  26.55 MJ fBS 0.1960
+  Pfus_MW = 140.0 : hfact 1.0657 (entre 1.05 et 1.075) ; prédit 1.082 ; écart -0.0163 ; |écart| < 0,02 : True
+     au croisement : Pfus 140.00 Q 10.901 Pinj 11.537 Pohm 1.316 Pinj+Pohm 12.853 <Te> 7.176 (prédit 7.3, -1.69 %) fBS 0.1862
+  Q = 11.0 : hfact 1.0678 (entre 1.05 et 1.075) ; prédit 1.082 ; écart -0.0142 ; |écart| < 0,02 : True
+     au croisement : Pfus 140.89 Q 11.000 Pinj 11.508 Pohm 1.310 Pinj+Pohm 12.817 <Te> 7.199 (prédit 7.3, -1.38 %) fBS 0.1868
+  d ln Pfus / d ln hfact (1,00 -> 1.1) : 1.3702 rapport ; exposant 3.305
+== an43 : 4 points ok (hfact 1.0-1.075), échecs : ['an43_h1100', 'an43_h1125', 'an43_h1150']
+  contrôle hfact 1,00 : Pfus 120.8179 MW, 057 120.8179 MW, écart 0.00e+00
+  hfact 1.000 : Pfus  120.82 Q  8.900 Pinj 12.084 Pohm 1.491 <Te> 6.350 tauE 0.8824 W  23.18 MJ fBS 0.1753
+  hfact 1.025 : Pfus  132.18 Q 10.083 Pinj 11.709 Pohm 1.400 <Te> 6.622 tauE 0.8703 W  24.17 MJ fBS 0.1828
+  hfact 1.050 : Pfus  143.99 Q 11.388 Pinj 11.326 Pohm 1.317 <Te> 6.900 tauE 0.8584 W  25.18 MJ fBS 0.1905
+  hfact 1.075 : Pfus  156.15 Q 12.822 Pinj 10.937 Pohm 1.241 <Te> 7.183 tauE 0.8470 W  26.21 MJ fBS 0.1983
+  Pfus_MW = 140.0 : hfact 1.0416 (entre 1.025 et 1.05) ; prédit 1.057 ; écart -0.0154 ; |écart| < 0,02 : True
+     au croisement : Pfus 140.00 Q 10.947 Pinj 11.455 Pohm 1.345 Pinj+Pohm 12.801 <Te> 6.806 (prédit 6.92, -1.64 %) fBS 0.1879
+  Q = 11.0 : hfact 1.0426 (entre 1.025 et 1.05) ; prédit 1.057 ; écart -0.0144 ; |écart| < 0,02 : True
+     au croisement : Pfus 140.48 Q 11.000 Pinj 11.440 Pohm 1.342 Pinj+Pohm 12.782 <Te> 6.817 (prédit 6.92, -1.48 %) fBS 0.1882
+  d ln Pfus / d ln hfact (1,00 -> 1.075) : 1.2924 rapport ; exposant 3.547
+== variantes fni 0,25 (CD ajoutée : surestiment Pfus, cf. 060) ==
+  an33_h1100_fni25 : Pfus 165.79 Q 11.617 Pinj 13.187 fBS 0.2032 ; fni 0,2 : Pfus 154.82 (+7.08 %)
+  an33_h1150_fni25 : Pfus 187.85 Q 13.968 Pinj 12.470 fBS 0.2175 ; fni 0,2 : échec
+  an43_h1100_fni25 : Pfus 180.51 Q 13.173 Pinj 12.663 fBS 0.2137 ; fni 0,2 : échec
+  an43_h1150_fni25 : Pfus 205.53 Q 16.040 Pinj 11.877 fBS 0.2294 ; fni 0,2 : échec
+== correction du biais du modèle à la main ==
+  an33 : prédit 1.082 -> corrigé 1.0633 (exposant 3.305)
+  an43 : prédit 1.057 -> corrigé 1.0375 (exposant 3.547)

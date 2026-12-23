@@ -783,3 +783,10 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : aucune pour l'instant.
 - Statut de l'unité : A-02e ATTENTE CALCUL (campagne 061).
 - Suite proposée : analyser 061 ; si la CD divise par zéro à hfact élevé, utiliser les variantes fni 0,25 et l'extrapolation de 060.
+
+## 2026-12-23 02:30 — [A-02e] Campagne 061 analysée : PROCESS confirme le H98 de convention cohérente de SPARC
+- Tenté : `campagnes_a_analyser.sh` signale 061 revenue du calcul (unité de l'exécution). Rien installé, aucune simulation. Interpolation linéaire dans `resultats.csv` par `campagnes/061_sparc_hfact_convention/verif_061.py` (sortie `.txt`).
+- Résultat (chiffres, liens vers fichiers) : 13/18 faisables ; contrôles hfact 1,00 = 057 au bit près (112,9924 et 120,8179 MW). 5 échecs à hfact ≥ 1,10 (αn 0,43) ou ≥ 1,125 (αn 0,33) : `ZeroDivisionError` de la CD quand fBS atteint fni 0,2 (fBS 0,196-0,198 aux derniers points faisables) ; variantes fni 0,25 faisables mais avec CD ajoutée (+7,08 % de Pfus). Pfus 140 MW à hfact 1,0657 (αn 0,33, prédit 1,082) et 1,0416 (αn 0,43, prédit 1,057) ; Q 11 à 1,0678 et 1,0426 ; écart −0,014 à −0,016. Chauffage au croisement 12,85 / 12,80 MW (prédiction 12,8). Écart restant = biais connu du modèle à la main (prédiction corrigée 1,0633 / 1,0375). `campagnes/061_sparc_hfact_convention/analyse.md`.
+- Conclusion : (provisoire) en convention 0D cohérente, le point publié de SPARC demande hfact 1,04-1,07 dans PROCESS (un seul piquage), ce qui confirme A-02d à < 0,02. Le 1,100 de A-02d (ne et ni piqués différemment) reste non testé par un second outil. Pas surprenant par rapport à la PR #5 (encore ouverte, API GitHub) : pas de nouvelle PR. Rien au CIMETIÈRE (mécanisme des échecs déjà noté le 2026-12-06 et le 2026-12-22). `composants.json` (plasma) mis à jour.
+- Statut de l'unité : A-02e VALIDE (provisoire) ; nouvelle unité A-02f (A FAIRE, P3).
+- Suite proposée : A-05i13 ; A-11i ; A-02f ; relecture de la PR #5 par Antoine.

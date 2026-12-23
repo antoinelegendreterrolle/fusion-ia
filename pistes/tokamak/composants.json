@@ -93,6 +93,10 @@
     {
      "texte": "SPARC : le Q ≈ 11 publié est calculé avec W en moyennes volumiques et la densité volumique dans IPB98 (POPCON de CFS). En calcul 0D cohérent (comme PROCESS), à H98 = 1 et P_RF 11,1 MW, Q tombe à 6,0-6,9 ; il faut H98 ≈ 1,10 pour retrouver 140 MW (provisoire, PR à vérifier).",
      "source": "A-02d, calculs/a02d_convention_popcon/README.md ; Body, Hasse & Creely 2023, arXiv:2311.05016"
+    },
+    {
+     "texte": "PROCESS confirme ce calcul à la main : aux piquages publiés de SPARC (un seul piquage de densité, 0,33 ou 0,43), Pfus 140 MW et Q 11 reviennent ensemble à hfact 1,042-1,068, à moins de 0,02 de la prédiction ; l'écart restant est le biais connu (≈ 6 % sur Q) du modèle à la main (provisoire).",
+     "source": "A-02e, campagnes/061_sparc_hfact_convention/analyse.md"
     }
    ],
    "unites": [
@@ -127,7 +131,8 @@
     "A-05i12",
     "A-05i13",
     "A-11i",
-    "A-02e"
+    "A-02e",
+    "A-02f"
    ]
   },
   {
