@@ -55,6 +55,10 @@
     {
      "texte": "ARC, base Wesson (arc_wes_IN.DAT) : à Pfus 525 MW, Q 12,9 (−5,0 %), Pinj 40,6 MW (+5,3 %), fBS 0,61 (−3,0 %) ; seuls H98 et βN de PROCESS restent à plus de 5 % de la publication.",
      "source": "A-04f, campagnes/055_arc_wesson_base/analyse.md"
+    },
+    {
+     "texte": "ITER : τE de PROCESS à −7 % du publié (3,437 contre 3,7 s) sans écart de convention ni de loi : ⟨Te⟩ et ⟨ne⟩ publiés sont volumiques comme dans PROCESS (n ligne/volumique 1,015) ; l'écart vient de P_loss +10 % (95,5 contre 86,7 MW), H98 implicite du point publié 1,02-1,03 (provisoire).",
+     "source": "A-05g3, calculs/a05g3_iter_tau_e/README.md"
     }
    ],
    "verrous": [

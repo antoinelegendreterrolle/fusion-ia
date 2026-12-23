@@ -1,0 +1,55 @@
+1) Profils a piedestal de PROCESS reconstruits (028/rr10 = 027/ped_rr10)
+   n0 1.0470e20, <n> 1.0100e20, n ligne 1.0251e20 -> n_ligne/<n> = 1.0149
+   T0 21.922 keV, <Te> volumique 8.702 keV, <Te> ponderee en densite 8.874 keV (rapport 1.0197)
+   composition (Zeff 1.6663) : Z_Ar 17.88, n_DT/ne 0.8345, ni/ne 0.8877
+   W thermique a la main 328.16 MJ ; W_J de PROCESS 328.17 MJ (rapport 1.0000, le reste = alphas rapides, beta total) 
+   Pfus a la main 415.31 MW ; PROCESS 415.69 MW (-0.09%)
+
+2) tau98 de PROCESS (tau_E/H) contre IPB98(y,2) a la main, 16 points de 028
+   nom           n_l/<n>  tau/H P  n ligne    n vol
+   rr09           1.0149   3.3388  -0.109%  -0.715%
+   rr10           1.0149   3.4372  -0.109%  -0.715%
+   rr10_an10      1.0099   3.4183  -0.107%  -0.511%
+   rr10_at13      1.0149   3.5729  -0.109%  -0.715%
+   rr10_at17      1.0149   3.3357  -0.109%  -0.715%
+   rr10_hf095     1.0149   3.8220  -0.109%  -0.715%
+   rr10_hf105     1.0149   3.1296  -0.109%  -0.715%
+   rr10_np90      1.0187   3.4242  -0.108%  -0.864%
+   rr10_q2_95     1.0149   3.3420  -0.109%  -0.715%
+   rr10_q3_05     1.0149   3.5415  -0.109%  -0.715%
+   rr10_rc06      1.0149   3.1397  -0.109%  -0.715%
+   rr10_rpt094    1.0149   3.3460  -0.109%  -0.715%
+   rr10_tb20      1.0149   3.5466  -0.109%  -0.715%
+   rr10_tie10     1.0149   3.0700  -0.109%  -0.715%
+   rr10_tp29      1.0149   3.3598  -0.109%  -0.715%
+   rr10_tp35      1.0149   3.5212  -0.109%  -0.715%
+   n ligne : ecart -0.109% .. -0.107% ; n volumique : -0.864% .. -0.511%
+   (M 2,5 et kappa_a = V/(2 pi^2 R a^2), comme pour SPARC et ARC)
+
+3) H98 implicite du point publie (tableau 1 : n volumique 10,1e19, kappa_a de V 831 m3)
+   kappa_a publie (V 831 m3) = 1.6975 ; PROCESS (V 843.1 m3) = 1.7223
+   W tire des moyennes du tableau 1,5 (<ne><Te> + <ni><Ti>) V = 320.8 MJ (le tableau ne donne pas W ; a la ponderation des profils pres, c = 1.0197)
+   P_loss W_moy/tau_E                               86.69 MW, n volumique            : tau98 3.6108 s -> H98 implicite 1.0247
+   P_loss W_moy/tau_E                               86.69 MW, n ligne (profil 027)   : tau98 3.6328 s -> H98 implicite 1.0185
+   P_loss Palpha+Paux-Prad (tout le rayonnement)    73.05 MW, n volumique            : tau98 4.0637 s -> H98 implicite 0.9105
+   P_loss Palpha+Paux-Prad (tout le rayonnement)    73.05 MW, n ligne (profil 027)   : tau98 4.0885 s -> H98 implicite 0.9050
+   P_loss Palpha+Paux (aucun rayonnement)          120.05 MW, n volumique            : tau98 2.8844 s -> H98 implicite 1.2828
+   P_loss Palpha+Paux (aucun rayonnement)          120.05 MW, n ligne (profil 027)   : tau98 2.9020 s -> H98 implicite 1.2750
+
+4) Decomposition tau_E PROCESS / tau_E publie (entrees publiees : n ligne, P_loss = W_moy/tau_E)
+     Ip (14.982/15)^0,93                x 0.9989
+     kappa_a (1.7223/1.6975)^0,78       x 1.0114
+     P_loss (95.48/86.69)^-0,69         x 0.9356
+     1/H98 implicite                    x 0.9818
+   produit 0.9280 ; tau_E PROCESS / publie = 0.9290 (residu 1.0011)
+   P_loss PROCESS 95.48 MW = Palpha 83.60 + Pinj 40.90 + Pohm 0.97 - rayonnement de coeur retire 26.11 - alphas perdus ; publie : Palpha 80.05 + Paux 40
+   P_loss qui redonne tau_E 3,7 s a H 1 (entrees PROCESS, n ligne) : 85.81 MW
+
+5) <Te> : convention
+   tableau 1 : 8,8 keV « volume-averaged » ; PROCESS volumique 8.702 keV (-1.11%) ; pondere en densite 8.874 keV (+0.84%)
+   Pfus a <Te> 8,8 keV volumique, profils de 027 (a la main) : 426.39 MW (V PROCESS 843.1) ; 420.26 MW (V 831)
+
+6) W « publie » 321 MJ : moyennes du tableau sans ponderation ; avec la ponderation des profils de 027
+   W = 320.8 x 1.0197 = 327.1 MJ -> P_loss 88.40 MW -> H98 implicite 1.0323 (n ligne)
+   rayonnement retire implicite (W_moy) : 80.05 + 40 - 86.69 = 33.35 MW = 71.0% de Prad 47 MW
+   rayonnement retire implicite (W profils) : 80.05 + 40 - 88.40 = 31.64 MW = 67.3% de Prad 47 MW
