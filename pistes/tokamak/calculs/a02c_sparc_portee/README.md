@@ -1,6 +1,6 @@
 # A-02c — SPARC : portée de l'accord par compensation (travail en cours)
 
-Statut : question 1 traitée (campagne 057 analysée, provisoire) ; question 2 traitée (calcul à la main, puis campagne 060 analysée, provisoire) ; question 2b traitée (rayonnement de cœur, calcul à la main, provisoire) ; question 3 à faire.
+Statut : questions 1, 2, 2b et 3 traitées (provisoire) ; décision sur le critère de reproduction proposée à Antoine (fin du fichier).
 
 ## Fait nouveau de la relecture (2026-12-22)
 Creely et al. 2020, § 4 ([doi:10.1017/S0022377820001257](https://doi.org/10.1017/S0022377820001257)) :
@@ -95,5 +95,55 @@ dans le texte lu. Bremsstrahlung : formule du NRL (de mémoire, **[à vérifier]
   PDF. Si c'est le cas, aucun code 0D qui intègre W sur les profils (PROCESS) ne peut redonner à la fois τE, ⟨T⟩ et Pfus
   publiés : l'écart de A-02 viendrait d'une convention, pas d'une physique manquante.
 
-## Reste à faire
-- Question 3 (portée pour ITER, ARC et le grand tokamak ; critère de reproduction).
+## Question 3 : portée et critère de reproduction (calcul à la main, `portee_question3.py`, sortie `portee_question3.txt`, provisoire)
+Aucune simulation : lecture des `resultats.csv` de 028 (ITER), 055 (ARC) et 057 (SPARC) ; valeurs publiées et profils
+sourcés dans l'en-tête du script.
+
+**(1) La convention de W ne touche que SPARC.** Rapport W publié / W en moyennes volumiques (3/2 V ⟨n⟩⟨T⟩), comparé au
+facteur de corrélation des profils c = ⟨nT⟩/(⟨n⟩⟨T⟩) de chaque base :
+| Machine | W publié / W moyennes | c des profils | Lecture |
+|---|---|---|---|
+| SPARC (Creely 2020) | 1,024-1,051 (W impliqué 22,00-22,59 MJ, W moyennes 21,49 MJ) | 1,175-1,262 | moyennes (PR #4, cfspopcon) |
+| ITER (IAEA 2002) | 1,001 (321 contre 320,7 MJ) | 1,020 (densité presque plate) | indiscernable (2 %) |
+| ARC (Sorbom 2015) | 1,122-1,190 (138,4 MJ tiré de βN ; 116,3-123,3 MJ selon ni/ne) | 1,153 | profils (W tiré de β) |
+Pour ITER la question est sans objet (c − 1 = 2 %) ; pour ARC, W vient de β et inclut la corrélation : l'écart
+d'ARC (A-04, H98 et ⟨T⟩) n'est pas un artefact de convention. **L'écart « par compensation » de A-02 est propre à SPARC.**
+
+**(2) Sensibilité de la fusion au piquage de densité** (⟨n⟩, ⟨T⟩ fixés, αn ± 0,1) : SPARC ×0,906 / ×1,095 ; ARC
+×0,915 / ×1,085 ; ITER (piédestal ajusté, densité plate) ×0,989 / ×1,011 ; grand tokamak (proxy parabolique αn 1,0,
+sans piédestal, indicatif) ×0,938 / ×1,062. Le verrou « profils » du 0D pèse donc environ ±9 % de Pfus par 0,1 de αn
+pour les machines compactes à densité piquée (SPARC, ARC), ±1 % pour ITER. Pour comparaison, TORAX (A-11c, SPARC avec
+le profil de densité publié de Rodriguez-Fernandez 2020) donne Q 11,10 contre 9,0 publié (`../../torax/a11c_sparc_rf2020/`).
+
+**(3) Conclusions du projet qui dépendent du piquage.**
+- A-02 (SPARC) : oui, au premier ordre. Aux piquages publiés, Pfus −19,3 % et Q −26,5 % (057) ; l'accord de A-02 tient
+  à αn 0,53, non publié. La réserve d'Antoine (2026-12-21) reste nécessaire.
+- A-03 (ITER) : non (densité plate, ×0,989-1,011 par 0,1 de αn ; robustesse de lecture déjà couverte par 028).
+- A-04 (ARC) : αn 0,38 est tiré de n0/⟨n⟩ publiés ; l'incertitude ±0,1 vaut ±8,5 % de Pfus, moins que l'écart de
+  ⟨T⟩ déjà expliqué (A-04c, A-04g). Pas de changement.
+- A-05 (grand tokamak, cartographie des verrous) : les conclusions sont des comparaisons entre configurations de même
+  forme de profil, sans référence publiée : la convention de W n'intervient pas (PROCESS est cohérent avec lui-même).
+  La valeur absolue de Pfus, donc R0 et le coût à puissance nette fixée, dépend de αn 1,0 (≈ ±6 % de fusion par 0,1,
+  proxy) : déjà dans la mention « provisoire ».
+- A-11h (H ≈ 0,77 à 400 MWe) : TORAX y reçoit la densité **prescrite** depuis le profil PROCESS (αn 1,0) ; le point de
+  cohérence dépend donc de ce piquage, non testé. Nouvelle unité A-11i.
+
+**(4) Critère de reproduction plus strict : chiffrage aux points de référence** (W, ⟨Te⟩ volumique, τE à ±15 %) :
+| Point | Pfus | Q | W | ⟨Te⟩ | τE |
+|---|---|---|---|---|---|
+| SPARC A-02 (057/an53_q3_44) | −7,7 % | −10,8 % | +4,5/+7,3 % | −14,4 % | +14,2 % |
+| SPARC piquage publié (057/an33_q3_44) | **−19,3 %** | **−26,5 %** | +0,7/+3,4 % | −11,3 % | +14,7 % |
+| ITER A-03 (028/rr10) | +3,9 % | −0,7 % | +2,2 % | −1,1 % | −7,1 % |
+| ARC A-04 (055/a_h1_80, H98 1,8) | **−15,2 %** | **−31,6 %** | −10,1 % | −7,8 % | **+69,9 %** (+12,8 % contre W/P = 0,964 s) |
+W passe partout ; ⟨Te⟩ et τE de SPARC sont à la limite (−14,4 %, +14,2 %), ce qui traduit la convention de W ; le τE
+publié d'ARC est incohérent avec son propre W (a04e). Ajouter ⟨Te⟩ et τE ne disqualifie aucun point déjà validé, mais
+ne détecte pas la compensation de A-02 (W et τE y concordent mieux au mauvais piquage qu'au bon).
+
+## Décision proposée à Antoine (critère de reproduction pour A-02 à A-04)
+Garder Pfus et Q à ±15 %, et ajouter deux exigences :
+1. **Entrées de profil publiées** : l'accord doit tenir avec les piquages publiés (pas seulement avec un piquage libre
+   qui compense) ; sinon la reproduction est « VALIDE avec réserve » et l'écart aux piquages publiés est chiffré.
+2. **W à ±15 % dans la convention de la publication** (W publié, ou τE × P_loss publiés ; facteur c indiqué), à la place
+   de τE et ⟨T⟩, qui dépendent de la convention et ne sont pas fiables dans toutes les publications (ARC).
+Avec ce critère : ITER VALIDE ; ARC VALIDE avec réserve (déjà : écart expliqué terme par terme) ; SPARC VALIDE avec
+réserve (Q −26,5 % aux piquages publiés). Rien ne change de statut ; la décision reste à Antoine.

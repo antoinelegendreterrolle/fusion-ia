@@ -1,0 +1,37 @@
+====================================================================================================
+Partie 1 - convention de l'energie stockee dans chaque publication
+====================================================================================================
+SPARC : W_moyennes = 21.49 MJ ; W publie implique 22,00-22,59 MJ -> rapport 1.024-1.051
+        facteur de correlation c (paraboliques, alphat 1,5) : alphan 0.33: 1.175, alphan 0.43: 1.220, alphan 0.53: 1.262
+        W avec profils = c x W_moyennes = 25.25-27.13 MJ
+ITER  : ions/ne 0.888 (dont D-T 0.834) ; W_moyennes = 320.7 MJ ; W publie 321 MJ -> rapport 1.001
+        facteur c des profils a piedestal ajustes (027 ped) : 1.020 (n0/<n> 1.037, T0/<T> 2.519)
+ARC   : ni/ne 0,886 (base) : W_moyennes = 116.3 MJ ; W publie (betaN) 138,4 MJ -> rapport 1.190
+ARC   : ni = ne (borne haute) : W_moyennes = 123.3 MJ ; W publie (betaN) 138,4 MJ -> rapport 1.122
+        facteur c (paraboliques de la base, alphan 0,38, alphat 0,93) : 1.153
+Lecture : rapport W_publie / W_moyennes ~ 1 -> convention des moyennes ; ~ c -> profils.
+
+====================================================================================================
+Partie 2 - fusion a <n> et <T> fixes : effet de alphan +/- 0,1 (alphat et forme de T de chaque base)
+====================================================================================================
+SPARC (alphan 0,53, alphat 1,5, 7,3 keV)                                                       : alphan -0,1 -> x0.906 ; +0,1 -> x1.095 ; c = 1.262
+ARC (alphan 0,38, alphat 0,93, 14 keV)                                                         : alphan -0,1 -> x0.915 ; +0,1 -> x1.085 ; c = 1.153
+ITER (piedestal 027, alphan coeur 0,26, 8,7 keV)                                               : alphan -0,1 -> x0.989 ; +0,1 -> x1.011 ; c = 1.020
+grand tokamak, proxy parabolique (alphan 1,0, alphat 1,45, 12 keV) [sans piedestal : indicatif]: alphan -0,1 -> x0.938 ; +0,1 -> x1.062 ; c = 1.420
+
+====================================================================================================
+Partie 3 - critere plus strict : W, <Te> volumique, tauE a +/-15 % (en plus de Pfus et Q)
+====================================================================================================
+SPARC 031 = 057/an53_q3_44 (point de A-02)
+   Pfus 129.16 MW (-7.7 % ok) ; Q 9.815 (-10.8 % ok)
+   W 23.61 MJ (+4.5/+7.3 % ok) ; <Te> 6.252 keV (-14.4 % ok) ; tauE 0.8790 s (+14.2 % ok) ; Ploss 26.86 MW
+SPARC 057/an33_q3_44 (piquage ionique publie)
+   Pfus 112.99 MW (-19.3 % HORS) ; Q 8.083 (-26.5 % HORS)
+   W 22.75 MJ (+0.7/+3.4 % ok) ; <Te> 6.475 keV (-11.3 % ok) ; tauE 0.8833 s (+14.7 % ok) ; Ploss 25.76 MW
+ITER 028/rr10 (= 027/ped_rr10, point de A-03)
+   Pfus 415.69 MW (+3.9 % ok) ; Q 9.927 (-0.7 % ok)
+   W 328.17 MJ (+2.2/+2.2 % ok) ; <Te> 8.702 keV (-1.1 % ok) ; tauE 3.4372 s (-7.1 % ok) ; Ploss 95.48 MW
+ARC 055/a_h1_80 (H98 1,8 publie, point de A-04)
+   Pfus 445.03 MW (-15.2 % HORS) ; Q 9.298 (-31.6 % HORS)
+   W 124.36 MJ (-10.1/-10.1 % ok) ; <Te> 12.907 keV (-7.8 % ok) ; tauE 1.0876 s (+69.9 % HORS) ; Ploss 114.34 MW
+Note ARC : tauE publie 0,64 s incoherent avec son propre W (a04e : W/P = 0,964 s) ; contre 0,964 s : +12.8 %

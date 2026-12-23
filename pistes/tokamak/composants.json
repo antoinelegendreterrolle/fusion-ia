@@ -1,6 +1,6 @@
 {
  "_lisez_moi": "Texte de la vue 3D du tableau de bord (unité S-02). Tenu par l'agent : quand une unité change un acquis ou un verrou d'un composant, mettre à jour ce fichier dans la même exécution. Les statuts des unités et la couleur des composants sont calculés depuis DESK.md par scripts/tableau_de_bord.py : ne pas les écrire ici. Chaque acquis ou verrou porte sa source (unité, campagne ou fichier).",
- "mis_a_jour": "2026-12-22",
+ "mis_a_jour": "2026-12-23",
  "chiffres_cles": [
   {
    "valeur": "3 / 3",
@@ -71,7 +71,7 @@
      "source": "A-04g, calculs/a04g_h98_wesson/README.md"
     },
     {
-     "texte": "SPARC : l'accord de Pfus (−7,7 %) se fait par compensation : PROCESS est 14 % plus froid en ⟨Te⟩ volumique mais sa densité est plus piquée que le ν_ni 1,33 publié (1,53). Le τE publié équivaut à H98 0,959 avec la densité ligne de Creely 2020. A-02 reste VALIDE avec cette réserve. Avec les piquages publiés (ν_ni 1,33, ν_ne 1,43), au même Ip : Pfus −19,3 % / −13,7 %, Q −26,5 % / −19,1 % (hors ±15 %, provisoire, à vérifier par Antoine).",
+     "texte": "SPARC : l'accord de Pfus (−7,7 %) se fait par compensation : PROCESS est 14 % plus froid en ⟨Te⟩ volumique mais sa densité est plus piquée que le ν_ni 1,33 publié (1,53). Le τE publié équivaut à H98 0,959 avec la densité ligne de Creely 2020. A-02 reste VALIDE avec cette réserve. Avec les piquages publiés (ν_ni 1,33, ν_ne 1,43), au même Ip : Pfus −19,3 % / −13,7 %, Q −26,5 % / −19,1 % (hors ±15 %, provisoire ; PR #3 fusionnée par Antoine).",
      "source": "A-05g2, A-02c, calculs/a05g2_sparc_tau_e/README.md, campagnes/057_sparc_piquage_publie/analyse.md"
     },
     {
@@ -79,12 +79,16 @@
      "source": "A-11e"
     },
     {
-     "texte": "Forme des profils en 0D : à ⟨n⟩, ⟨T⟩ et piquages publiés de SPARC fixés, la seule forme du piédestal fait varier la fusion de 86 à 177 MW (calcul à la main). PROCESS, qui calcule ⟨T⟩ lui-même, reste plus froid (6,2-6,7 keV contre 7,3) : Pfus −28 à −38 %, Q −33 à −39 % au calage d'Ip avec six de ces formes. Ce n'est pas le rayonnement (PROCESS rayonne autant que le modèle publié, 11,5 contre 11,5-12,3 MW, et en retire moins) : l'énergie stockée concorde (22,8 contre 22,0-22,6 MJ). Hypothèse : l'article calcule W avec les moyennes volumiques et la fusion avec les profils (provisoire, à vérifier par Antoine).",
+     "texte": "Forme des profils en 0D : à ⟨n⟩, ⟨T⟩ et piquages publiés de SPARC fixés, la seule forme du piédestal fait varier la fusion de 86 à 177 MW (calcul à la main). PROCESS, qui calcule ⟨T⟩ lui-même, reste plus froid (6,2-6,7 keV contre 7,3) : Pfus −28 à −38 %, Q −33 à −39 % au calage d'Ip avec six de ces formes. Ce n'est pas le rayonnement (PROCESS rayonne autant que le modèle publié, 11,5 contre 11,5-12,3 MW, et en retire moins) : l'énergie stockée concorde (22,8 contre 22,0-22,6 MJ). Hypothèse : l'article calcule W avec les moyennes volumiques et la fusion avec les profils (provisoire ; appuyée par le code ouvert de CFS, cfspopcon 9.0.2, PR #4 fusionnée).",
      "source": "A-02c, calculs/a02c_sparc_portee/profils_piedestal.txt, rayonnement_coeur.txt, campagnes/060_sparc_piedestal/analyse.md"
     },
     {
      "texte": "La limite de β appliquée est βN thermique ≤ 3,6 (Wesson, 4 lᵢ, défaut de PROCESS v3.4.2), pas le 3,0 écrit dans les bases. À densité ×2, la relâcher ne rapporte que −1,1 % de capex (elle se libère vers βN total 4,3, puis la bobine TF bute sur ses dimensions minimales imposées) ; la durcir à 3,0 coûterait +8 % (provisoire).",
      "source": "A-05i11, A-05i12 (campagnes 056, 058, 059), campagnes/059_figure7_betaN_saisi/analyse.md"
+    },
+    {
+     "texte": "Portée de l'écart de SPARC : la convention de l'énergie stockée ne touche que SPARC (W publié = 1,02-1,05 × W en moyennes, contre 1,18-1,26 avec les profils) ; ITER a une densité presque plate (c = 1,02) et ARC tire W de β (1,12-1,19 × W en moyennes, c = 1,15). La fusion bouge d'environ ±9 % par 0,1 de piquage de densité pour SPARC et ARC, ±1 % pour ITER (provisoire).",
+     "source": "A-02c, calculs/a02c_sparc_portee/portee_question3.txt"
     }
    ],
    "unites": [
@@ -117,7 +121,8 @@
     "A-11h",
     "A-05i11",
     "A-05i12",
-    "A-05i13"
+    "A-05i13",
+    "A-11i"
    ]
   },
   {

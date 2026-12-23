@@ -762,3 +762,10 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : rien ne reste à faire sur la PR #1. La seule décision encore ouverte est la levée de la mention « provisoire » (règle 3).
 - Statut de l'unité : A-04 VALIDE (inchangé).
 - Suite proposée : avant de citer une PR comme en attente dans STATUT.md, vérifier son état.
+
+## 2026-12-23 01:10 — [A-02c] Question 3 : portée de l'écart de SPARC et critère de reproduction
+- Tenté : `campagnes_a_analyser.sh` vide ; pas la première exécution du mois (V-07 de décembre faite). A-02c (P2) reprise sur la question 3. Rien installé, aucune simulation : calcul à la main `pistes/tokamak/calculs/a02c_sparc_portee/portee_question3.py` (sortie `.txt`) sur les `resultats.csv` de 028 (ITER), 055 (ARC) et 057 (SPARC).
+- Résultat (chiffres, liens vers fichiers) : W publié / W en moyennes volumiques : SPARC 1,024-1,051 (facteur de corrélation des profils c 1,175-1,262), ITER 1,001 (c 1,020), ARC 1,122-1,190 (c 1,153, W tiré de βN). Fusion à ⟨n⟩, ⟨T⟩ fixés, αn ± 0,1 : SPARC ×0,906/×1,095, ARC ×0,915/×1,085, ITER ×0,989/×1,011, grand tokamak (proxy parabolique) ×0,938/×1,062. Critère plus strict aux points de référence : W ±15 % passe partout (SPARC +0,7 à +7,3 %, ITER +2,2 %, ARC −10,1 %) ; ⟨Te⟩ et τE de SPARC à la limite (−14,4 %, +14,2 %) ; τE publié d'ARC +69,9 % (incohérent avec son W, a04e). README de `calculs/a02c_sparc_portee/`, section Question 3.
+- Conclusion : (provisoire) l'écart « par compensation » est propre à SPARC (convention de W de Creely 2020) ; A-03 et A-04 n'en dépendent pas ; A-05 seulement en valeur absolue ; A-11h dépend du piquage de densité prescrit à TORAX, non testé. Décision proposée à Antoine : Pfus et Q ±15 % aux piquages publiés (sinon « VALIDE avec réserve ») + W ±15 % dans la convention de la publication. Rien de surprenant par rapport aux PR #3 et #4 (fusionnées) : pas de nouvelle PR. Aucune PR ouverte (API GitHub). `composants.json` (plasma) mis à jour.
+- Statut de l'unité : A-02c VALIDE (provisoire) ; A-02d débloquée (A FAIRE) ; nouvelle unité A-11i (A FAIRE, P3).
+- Suite proposée : A-02d ; A-05i13 ; A-11i.
