@@ -776,3 +776,10 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : (provisoire) la convention de W du POPCON est écrite par les auteurs ; elle explique au premier ordre l'écart de A-02 aux piquages publiés. Le « H98 = 1 » de SPARC vaut ≈ 1,04-1,10 en convention cohérente ; les prédictions physiques à profils (TRANSP/TGLF, TORAX A-11c) ne sont pas concernées. Résultat surprenant (désaccord de convention avec une publication, effet > 40 % sur Q) : PR #5 `[À VÉRIFIER PAR ANTOINE]` (section de `fiches/sparc_0D.md`). Rien au CIMETIÈRE (aucune approche en échec). `composants.json` (plasma) mis à jour.
 - Statut de l'unité : A-02d VALIDE (provisoire, PR #5 à relire) ; nouvelle unité A-02e (A FAIRE, P2 : PROCESS aux piquages publiés avec hfact 1,00-1,15).
 - Suite proposée : A-02e (campagne) ; A-05i13 ; A-11i ; relecture de la PR #5 par Antoine.
+
+## 2026-12-23 02:05 — [A-02e] Campagne 061 : SPARC aux piquages publiés, balayage de hfact
+- Tenté : unité ouverte par A-02d dans la même exécution (budget restant). Campagne `pistes/tokamak/campagnes/061_sparc_hfact_convention/` écrite par `generer.py` (18 configurations, base `sparc_IN.DAT`, mode évaluation) et poussée ; pas de test local (hfact déjà utilisé sur cette base en 004 ; contrôles hfact 1,00 = 057).
+- Résultat (chiffres, liens vers fichiers) : aucun encore (calcul GitHub Actions). Prédiction à tester : hfact 1,082 (αn 0,33) et 1,057 (αn 0,43) pour Pfus 140 MW (`calculs/a02d_convention_popcon/conventions_q.txt`).
+- Conclusion : aucune pour l'instant.
+- Statut de l'unité : A-02e ATTENTE CALCUL (campagne 061).
+- Suite proposée : analyser 061 ; si la CD divise par zéro à hfact élevé, utiliser les variantes fni 0,25 et l'extrapolation de 060.

@@ -1,6 +1,6 @@
 # Statut du projet
 
-Mis à jour : 2026-12-23 01:55
+Mis à jour : 2026-12-23 02:05
 
 ## Où on en est
 - **Couche 0D (PROCESS)** : 60 campagnes revenues de GitHub Actions et analysées. SPARC, ITER et ARC sont validés (A-02 à A-04) : ITER Pfus +3,9 %, Q −0,7 % ; SPARC Pfus −7,7 %, Q −10,8 % ; ARC par écart expliqué terme par terme. Conclusions 0D encore marquées **provisoires** : la levée de cette mention (règle 3) reste à décider par Antoine, SPARC étant validé avec réserve (A-02c, A-02d, PR #5).
@@ -11,7 +11,7 @@ Mis à jour : 2026-12-23 01:55
 - **Champ TF en Nb3Sn : ligne close** (champ crête 11-12 T, provisoire). **Tritium** (V-03) : 56 kg brûlés par an et par GW de fusion, stock mondial ≈ 20 kg.
 
 ## Suite prévue
-- A-02e : campagne PROCESS de SPARC aux piquages publiés, hfact 1,00-1,15 : retrouve-t-on Q 11 vers H98 1,10 comme prévu à la main ?
+- A-02e : campagne 061 en calcul (SPARC aux piquages publiés, hfact 1,00-1,15) : PROCESS retrouve-t-il Q 11 vers H98 1,06-1,08 comme prévu à la main ?
 - A-05i13 : audit de la limite de β dans toutes les bases (3,0 écrit, 3,6 appliqué ; 3,0 réel coûterait 8 %).
 - A-05g3 (ITER, τE et ⟨Te⟩) ; A-11i (cohérence 0D/1,5D et piquage de densité prescrit) ; A-12d (L–H de SPARC).
 - Avis d'Antoine attendu : PR #5 (convention du POPCON de SPARC, H98 ≈ 1,10) ; critère de reproduction proposé (Pfus et Q ±15 % aux piquages publiés, plus W ±15 % dans la convention de la publication) ; levée ou non de la mention « provisoire » (règle 3) ; relecture de la vue 3D (S-02).
