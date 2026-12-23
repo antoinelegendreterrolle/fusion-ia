@@ -39,3 +39,7 @@ Vérifié le 19/12/2026 : tous les domaines ci-dessous figurent dans les hôtes 
 - api.crossref.org : métadonnées DOI, https://api.crossref.org/works/10.1088/1741-4326/adc3a9
 - iopscience.iop.org (PDF via `curl`) : PDF en accès ouvert de Hughes et al. 2025,
   https://iopscience.iop.org/article/10.1088/1741-4326/adc3a9/pdf
+
+**23/12/2026 (A-02d, convention du POPCON de SPARC)**
+- cfspopcon.readthedocs.io : documentation de cfsPOPCON (glossaire des variables, mémo « Changes to SPARC PRD »),
+  https://cfspopcon.readthedocs.io/en/latest/ ; le mémo a été lu sur arXiv (2311.05016), qui est autorisé.
