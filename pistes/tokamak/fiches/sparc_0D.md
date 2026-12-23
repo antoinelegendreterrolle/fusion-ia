@@ -119,3 +119,26 @@ bremsstrahlung + impuretés (ion moyen), ≈ 2,25 × bremsstrahlung, sans synchr
   confirme, l'écart de A-02 avec les piquages publiés (PR #3) relève d'une convention de l'article, pas d'une physique
   manquante de PROCESS ; le critère de reproduction devrait alors comparer W et τE·P_loss plutôt que ⟨T⟩ volumique.
 - Ce calcul corrige l'attribution « rayonnement de cœur » de `campagnes/060_sparc_piedestal/analyse.md` (note en tête).
+
+## Convention du POPCON publié : le Q ≈ 11 correspond à H98 ≈ 1,10 en calcul 0D cohérent (A-02d, 2026-12-23, provisoire, à vérifier par Antoine)
+Détail et chiffres : `calculs/a02d_convention_popcon/README.md`, script `conventions_q.py` (sortie `conventions_q.txt`).
+- **Source de la convention** : Body, Hasse & Creely, « The SPARC Primary Reference Discharge defined by cfsPOPCON »
+  (mémo du 2023-10-23, [arXiv:2311.05016](https://arxiv.org/abs/2311.05016)). Le point de Creely 2020 a été défini avec
+  « a precursor to the cfsPOPCON scoping tool » (p. 1) ; l'algorithme part de (⟨ne⟩, ⟨Te⟩) et calcule la puissance
+  nécessaire avec τE = W_p/P et « W_p ∼ ⟨n_e⟩⟨T_e⟩ » (p. 6) ; profils paraboliques, Prad 2,25 × bremsstrahlung,
+  P_SOL = P_in − P_rad dans τE (tableau p. 4). L'hypothèse de la PR #4 (W en moyennes volumiques) est donc écrite par
+  les auteurs ; la densité utilisée dans IPB98 n'est pas dite (volumique dans cfspopcon 9.0.2).
+- **Effet sur Q** (modèle 0D à la main, contrôlé contre PROCESS à −5,6/−6,4/−7,2 % sur Q de 057) : à P_RF 11,1 MW,
+  piquages publiés, passer de la convention POPCON à la convention cohérente (W intégré sur les profils, densité ligne,
+  comme l'ITER Physics Basis et PROCESS) fait passer Q de 12,24 à 6,94 (−43,3 %) à H98 1, de 10,94 à 6,00 (−45,1 %)
+  au H98 0,973 qui recale le point publié dans sa propre convention. W seul : −58,7 % ; densité ligne seule : +24,2 %.
+- **H98 équivalent** : en convention cohérente, Pfus 140 MW et Q 10,94 demandent **H98 1,100** aux piquages publiés
+  (1,082 / 1,057 / 1,036 avec un seul αn 0,33 / 0,43 / 0,53). L'écart de A-02 aux piquages publiés (057 : Q −26,5 %)
+  est donc expliqué au premier ordre par cette convention.
+- **Portée** : ce n'est pas une remise en cause de SPARC. Les prédictions physiques à profils (Rodriguez-Fernandez 2020,
+  TRANSP/TGLF ; TORAX en A-11c, Q 11,10) n'utilisent pas cette convention, et le mémo montre que la version actuelle de
+  cfsPOPCON (profils TRANSP, P_in dans τE) redonne Pfus 136 MW, Q 14,35. Ce qui change, c'est la marge de confinement
+  empirique : « H98 = 1 » dans le tableau 2 vaut ≈ 1,04-1,10 dans la convention de la base de données d'IPB98.
+- **Ce qui est demandé à Antoine** : (1) relire le mémo (p. 4-7) et dire si « W_p ∼ ⟨n_e⟩⟨T_e⟩ » doit se lire comme une
+  définition ou une simple proportionnalité ; (2) valider ou non la lecture « Q 11 ≈ H98 1,10 en convention cohérente » ;
+  (3) A-02e (campagne PROCESS à hfact 1,00-1,15) en vérifiera la prédiction.
