@@ -22,3 +22,12 @@ PROCESS. La campagne 042 affine l'échelle ; où est le point de cohérence, que
 
 **Limites.** Mêmes que A-11g (géométrie ITER hybride remise à l'échelle, QLKNN, densité prescrite,
 cas d'exemple PROCESS, chaîne 0D non validée sur ARC) : **provisoire**.
+
+**À vérifier par Antoine (A-11i, A-11j, 2026-12-24, provisoire).** Le H de cohérence ≈ 0,769 est obtenu avec la
+densité PROCESS (αn 1,0) prescrite à TORAX. Il est sensible au piquage : à αn 1,5, fusion TORAX +7,8 % (H +0,03 si
+PROCESS ne change pas, ≈ +0,016 avec le proxy PROCESS ; campagne 062 en calcul). Sous αn ≈ 0,75-0,9, la fusion
+TORAX tombe de moitié (826-848 contre 1701 MW) : seuil de transport QLKNN dans ρ 0,8-0,94 (χ_i 31,7 contre
+2,4 m²/s à ρ 0,92), déclenché par la marche de densité raide de la forme PROCESS à piédestal pour αn < 1, sans
+bistabilité (`../a11i_piquage/README.md`, `../a11j_decrochage/README.md`). Question : accepter que la passerelle
+ne transmette que des piquages αn ≥ 1 (ou un profil lissé, A-11k), et garder H ≈ 0,77 comme point de cohérence
+de référence à αn 1,0 ?
