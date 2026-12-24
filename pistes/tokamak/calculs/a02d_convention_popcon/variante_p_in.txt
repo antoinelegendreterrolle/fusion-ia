@@ -1,0 +1,65 @@
+Contrôle : sigv(10 keV) = 1.1362e-22 m3/s
+Point publié (<T> 7,3 keV) : Pfus 149.89 MW (publié 140), Palpha 30.00, Prad (2,25 x brems) 12.25 MW
+  W moyennes 21.493 MJ ; W profils 25.773 MJ (rapport 1.1991) ; nbar/<ne> 1.1548 => tau98(ligne)/tau98(vol) 1.0608
+  Calage de la fusion sur 140 MW : facteur 0.9340 appliqué partout (seuls les rapports comptent)
+
+Mode 1 — à rebours (<ne> 3,1e20, <T> 7,3 keV fixés, H98 = 1) : puissance nécessaire et Q = Pfus/(P_aux + P_ohm)
+  POPCON (W moy., n vol.)          P_loss  26.16 MW, tauE 0.822 s, P_aux  -3.56 MW, Q -75.36 (+0.0 %)
+  W moy., n ligne                  P_loss  21.63 MW, tauE 0.994 s, P_aux  -8.09 MW, Q -21.91 (-70.9 %)
+  W profils, n vol.                P_loss  46.98 MW, tauE 0.549 s, P_aux  17.27 MW, Q   7.38 (-109.8 %)
+  cohérente (W profils, n ligne)   P_loss  38.84 MW, tauE 0.664 s, P_aux   9.13 MW, Q  12.93 (-117.2 %)
+
+Mode 2 — à l'endroit (P_RF 11,1 MW et P_ohm 1,7 MW fixés, H98 = 1) : <T> par le bilan, puis Pfus et Q
+  -- piquages publiés (nu_ne 1,43, nu_ni 1,33)
+  POPCON (W moy., n vol.)          <T> 9.222 keV, Pfus 213.84 MW, Q  16.71 (+0.0 %), tauE 0.488 s
+  W moy., n ligne                  <T> 10.149 keV, Pfus 248.87 MW, Q  19.44 (+16.4 %), tauE 0.477 s
+  W profils, n vol.                <T> 6.769 keV, Pfus 120.03 MW, Q   9.38 (-43.9 %), tauE 0.649 s
+  cohérente (W profils, n ligne)   <T> 7.496 keV, Pfus 147.47 MW, Q  11.52 (-31.0 %), tauE 0.625 s
+  -- nu 1,33 pour ne et ni (= 057 an33)
+  POPCON (W moy., n vol.)          <T> 9.222 keV, Pfus 213.84 MW, Q  16.71 (+0.0 %), tauE 0.488 s
+  W moy., n ligne                  <T> 9.951 keV, Pfus 241.45 MW, Q  18.86 (+12.9 %), tauE 0.479 s
+  W profils, n vol.                <T> 7.012 keV, Pfus 129.11 MW, Q  10.09 (-39.6 %), tauE 0.628 s
+  cohérente (W profils, n ligne)   <T> 7.601 keV, Pfus 151.48 MW, Q  11.83 (-29.2 %), tauE 0.610 s
+  -- nu 1,43 pour ne et ni (= 057 an43)
+  POPCON (W moy., n vol.)          <T> 9.610 keV, Pfus 253.40 MW, Q  19.80 (+0.0 %), tauE 0.446 s
+  W moy., n ligne                  <T> 10.569 keV, Pfus 292.53 MW, Q  22.85 (+15.4 %), tauE 0.436 s
+  W profils, n vol.                <T> 6.828 keV, Pfus 136.20 MW, Q  10.64 (-46.3 %), tauE 0.612 s
+  cohérente (W profils, n ligne)   <T> 7.576 keV, Pfus 167.49 MW, Q  13.08 (-33.9 %), tauE 0.588 s
+  -- piquage de la base PROCESS (nu 1,53 pour ne et ni, = 057 an53)
+  POPCON (W moy., n vol.)          <T> 9.988 keV, Pfus 295.46 MW, Q  23.08 (+0.0 %), tauE 0.409 s
+  W moy., n ligne                  <T> 11.173 keV, Pfus 346.88 MW, Q  27.10 (+17.4 %), tauE 0.400 s
+  W profils, n vol.                <T> 6.673 keV, Pfus 143.45 MW, Q  11.21 (-51.4 %), tauE 0.598 s
+  cohérente (W profils, n ligne)   <T> 7.575 keV, Pfus 184.68 MW, Q  14.43 (-37.5 %), tauE 0.566 s
+
+Calage : H98 = 0.8712 redonne en convention POPCON P_aux 11.10 MW, tauE 0.527 s (publié 0,77), P_loss 40.82 MW, Q 10.94 (publié 11,0)
+Mode 2 avec ce H98 calé (même H pour toutes les conventions) :
+  -- piquages publiés (nu_ne 1,43, nu_ni 1,33)
+  POPCON (W moy., n vol.)          <T> 7.300 keV, Pfus 140.00 MW, Q  10.94 (+0.0 %), tauE 0.527 s, W 21.49 MJ
+  W moy., n ligne                  <T> 8.078 keV, Pfus 169.84 MW, Q  13.27 (+21.3 %), tauE 0.508 s, W 23.79 MJ
+  W profils, n vol.                <T> 5.348 keV, Pfus  70.33 MW, Q   5.49 (-49.8 %), tauE 0.703 s, W 18.88 MJ
+  cohérente (W profils, n ligne)   <T> 5.907 keV, Pfus  89.04 MW, Q   6.96 (-36.4 %), tauE 0.681 s, W 20.86 MJ
+  -- nu 1,33 pour ne et ni (= 057 an33)
+  POPCON (W moy., n vol.)          <T> 7.300 keV, Pfus 140.00 MW, Q  10.94 (+0.0 %), tauE 0.527 s, W 21.49 MJ
+  W moy., n ligne                  <T> 7.910 keV, Pfus 163.37 MW, Q  12.76 (+16.7 %), tauE 0.512 s, W 23.29 MJ
+  W profils, n vol.                <T> 5.533 keV, Pfus  76.37 MW, Q   5.97 (-45.5 %), tauE 0.682 s, W 19.14 MJ
+  cohérente (W profils, n ligne)   <T> 5.989 keV, Pfus  91.89 MW, Q   7.18 (-34.4 %), tauE 0.664 s, W 20.72 MJ
+  -- nu 1,43 pour ne et ni (= 057 an43)
+  POPCON (W moy., n vol.)          <T> 7.603 keV, Pfus 168.64 MW, Q  13.17 (+0.0 %), tauE 0.481 s, W 22.39 MJ
+  W moy., n ligne                  <T> 8.421 keV, Pfus 203.32 MW, Q  15.88 (+20.6 %), tauE 0.464 s, W 24.79 MJ
+  W profils, n vol.                <T> 5.359 keV, Pfus  78.99 MW, Q   6.17 (-53.2 %), tauE 0.673 s, W 19.25 MJ
+  cohérente (W profils, n ligne)   <T> 5.938 keV, Pfus 100.57 MW, Q   7.86 (-40.4 %), tauE 0.648 s, W 21.33 MJ
+  -- piquage de la base PROCESS (nu 1,53 pour ne et ni, = 057 an53)
+  POPCON (W moy., n vol.)          <T> 7.909 keV, Pfus 200.18 MW, Q  15.64 (+0.0 %), tauE 0.441 s, W 23.29 MJ
+  W moy., n ligne                  <T> 8.934 keV, Pfus 247.65 MW, Q  19.35 (+23.7 %), tauE 0.422 s, W 26.30 MJ
+  W profils, n vol.                <T> 5.209 keV, Pfus  81.68 MW, Q   6.38 (-59.2 %), tauE 0.664 s, W 19.36 MJ
+  cohérente (W profils, n ligne)   <T> 5.907 keV, Pfus 110.00 MW, Q   8.59 (-45.0 %), tauE 0.631 s, W 21.96 MJ
+
+Repère PROCESS (campagne 057, `campagnes/057_sparc_piquage_publie/resultats.csv`) : au calage d'Ip,
+  q95 3,44 (Ip 8,705 MA), rr 1,0, hfact 1,0, P_RF + P_ohm ~ 12,4 MW : an33 Q 8,083 (<Te> 6,475 keV, tauE 0,883 s, W 22,75 MJ) ;
+  an43 Q 8,900 (6,350 keV, 0,882 s, 23,18 MJ) ; an53 Q 9,815 (6,252 keV, 0,879 s, 23,61 MJ).
+
+H98 qui redonne Pfus 140 MW (Q 10,94) avec P_RF 11,1 MW en convention cohérente :
+  piquages publiés (nu_ne 1,43, nu_ni 1,33)                      H98 0.985 (<T> 7.300 keV, soit H/H_calé 1.130)
+  nu 1,33 pour ne et ni (= 057 an33)                             H98 0.977 (<T> 7.300 keV, soit H/H_calé 1.121)
+  nu 1,43 pour ne et ni (= 057 an43)                             H98 0.950 (<T> 6.920 keV, soit H/H_calé 1.090)
+  piquage de la base PROCESS (nu 1,53 pour ne et ni, = 057 an53) H98 0.926 (<T> 6.595 keV, soit H/H_calé 1.063)
