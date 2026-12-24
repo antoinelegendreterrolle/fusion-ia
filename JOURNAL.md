@@ -860,3 +860,10 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : (provisoire) recommandation de fusionner les deux PR avec leurs encadrés. `CLAUDE.md` : règle 9 (contre-expertise par une exécution différente, section « Pour Antoine »), nouvelle règle 10 (rôle d'Antoine), étape 0 bis de l'ordre de lecture ; règles 10-13 renumérotées 11-14.
 - Statut de l'unité : S-03 A FAIRE (P1, créée) ; A-02g et A-11m A FAIRE (créées) ; A-05i14 rattachée à S-03.
 - Suite proposée : S-03, puis A-02g.
+
+## 2026-12-24 12:30 — [S-03] PR #5 et #6 fusionnées par Antoine
+- Tenté : fusion des PR #5 (A-02d) et #6 (A-11j) à la demande d'Antoine, après contre-expertise (règle 9).
+- Résultat (chiffres, liens vers fichiers) : les deux PR sont fusionnées sans conflit ; les encadrés « Relecture » sont dans `fiches/sparc_0D.md` et `torax/a11h_coherence/README.md`, avec `calculs/a02d_convention_popcon/variante_p_in.py` (H98 0,985 avec P_in, 1,10 avec P_in − P_rad).
+- Conclusion : aucune PR ouverte ; le seul avis encore attendu d'Antoine est la relecture de la vue 3D (S-02).
+- Statut de l'unité : S-03 A FAIRE (inchangé) ; A-02g et A-11m A FAIRE.
+- Suite proposée : S-03, puis A-02g.
