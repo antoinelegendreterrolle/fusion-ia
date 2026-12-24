@@ -35,3 +35,8 @@ la fusion.
 **Limites.** Mêmes que A-11h (géométrie ITER hybride remise à l'échelle, QLKNN, densité prescrite et non
 transportée, rayonnement en fraction fixe du chauffage, cas d'exemple PROCESS, chaîne 0D non validée sur ARC) ;
 décomposition « effet direct » au poids cylindrique 2ρdρ et avec Ti final de αn 1,0. **Provisoire.**
+
+**Suite (A-11j, 2026-12-24).** Pas de bistabilité ; seuil entre αn 0,75 et 0,9, localisé dans la fenêtre de bord de
+QLKNN (ρ 0,8-0,94) et déclenché par la marche de densité raide de la forme PROCESS pour αn < 1
+(`../a11j_decrochage/README.md`). Les points αn < 1 de ce tableau ne sont donc pas utilisables tels quels pour le
+H de cohérence (lissage à faire : A-11k).

@@ -111,8 +111,8 @@
      "source": "A-02e, campagnes/061_sparc_hfact_convention/analyse.md"
     },
     {
-     "texte": "Machine de 400 MWe : le point de cohérence 0D/1,5D (H ≈ 0,77) dépend du piquage de densité prescrit à TORAX. À αn 1,5 au lieu de 1,0, la fusion TORAX monte de 7,8 % (H de cohérence +0,03 si PROCESS ne change pas) ; à αn 0,5, elle est divisée par 2,06 (826 contre 1701 MW), dont ×0,51 par le transport QLKNN (provisoire, cause à établir en A-11j).",
-     "source": "A-11i, torax/a11i_piquage/tableau.md"
+     "texte": "Machine de 400 MWe : le point de cohérence 0D/1,5D (H ≈ 0,77) dépend du piquage de densité prescrit à TORAX. À αn 1,5 au lieu de 1,0, la fusion TORAX monte de 7,8 % (H de cohérence +0,03 si PROCESS ne change pas). Sous αn ≈ 0,75-0,9, elle est divisée par 2 (826-848 contre 1701 MW) : seuil de transport QLKNN juste sous le haut du piédestal (χ_i ×13 à ρ 0,92), déclenché par la marche de densité raide de la forme PROCESS pour αn < 1, sans bistabilité (provisoire).",
+     "source": "A-11i, A-11j : torax/a11i_piquage/tableau.md, torax/a11j_decrochage/tableau.md"
     }
    ],
    "unites": [
@@ -151,7 +151,8 @@
     "A-02e",
     "A-02f",
     "A-05g5",
-    "A-11j"
+    "A-11j",
+    "A-11k"
    ]
   },
   {
