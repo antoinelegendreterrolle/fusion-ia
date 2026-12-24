@@ -1,0 +1,69 @@
+"""A-11i — Copie de `../a11h_coherence/cas_h.py` (passerelle A-11 + dents de scie + rayonnement piloté,
+f_imp = fraction rayonnée PROCESS − 0,203), avec un seul changement : le piquage de densité `alphan`
+prescrit à TORAX (profil PROCESS à piédestal, même ⟨n⟩ volumique, même n_ped et n_sep) est lu
+de l'option `--alphan` au lieu de la base `large_tokamak_rr10_IN.DAT` (αn 1,0).
+Sans `--alphan`, le calcul doit redonner `../a11h_coherence/<nom>_scie_cf*_t100.json` (contrôle).
+La température prescrite au départ et le point PROCESS (R0, Ip, ⟨n⟩, ⟨Te⟩, composition) ne changent pas.
+"""
+import argparse, json, os, sys
+import numpy as np
+
+ICI = os.path.dirname(os.path.abspath(__file__))
+for d in ('a11f_rayonnement_pilote', 'a11b_grand_tokamak_scie', 'a11_passerelle'):
+    sys.path.insert(0, os.path.join(ICI, '..', d))
+sys.path.insert(0, os.path.join(ICI, '..', 'a11g_cartographie_h'))
+sys.path.insert(0, os.path.join(ICI, '..', 'a11h_coherence'))
+import passerelle as P  # noqa: E402
+import cas_scie as S  # noqa: E402
+from cas_rad import moy_fen  # noqa: E402
+
+if __name__ == '__main__':
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--campagne', default='043_hfact_branche_basse')
+    ap.add_argument('--alphan', type=float, default=None, help='piquage de densité prescrit (sinon celui de la base)')
+    ap.add_argument('--nom', required=True)
+    ap.add_argument('--t_final', type=float, default=100.0)
+    ap.add_argument('--fraction', type=float, default=None, help='f_imp imposée (sinon calculée)')
+    args = ap.parse_args()
+    pt = P.lire_point(args.campagne, args.nom)
+    base = P.lire_in_dat(os.path.join(P.PISTE, 'references', 'large_tokamak_rr10_IN.DAT'))
+    if args.alphan is not None:
+        base['alphan'] = args.alphan
+    cfg, entrees = P.construire(pt, base, args.t_final)
+    cfg['mhd'] = {'sawtooth': {'trigger_model': {'model_name': 'simple'},
+                               'redistribution_model': {'model_name': 'simple'}}}
+    chauff = pt['Palpha_MW'] + pt['Pinj_MW'] + pt['Pohm_MW']
+    frac_process = pt['Prad_MW'] / chauff
+    f = args.fraction if args.fraction is not None else max(frac_process - 0.203, 0.0)
+    cfg['sources']['impurity_radiation'] = {'model_name': 'P_in_scaled_flat_profile', 'fraction_P_heating': f}
+    entrees.update(variante='scie', rayonnement={'model_name': 'P_in_scaled_flat_profile', 'fraction_P_heating': f})
+    dt, duree, erreur = P.lancer(cfg)
+    res = P.bilan(dt, pt)
+    s = dt['scalars'].dataset
+    t = np.asarray(s['time'])
+    res['fenetre_2e_moitie'] = S.stats_fenetre(s, t, 0.5 * t[-1])
+    res['fenetre_10pc_finaux'] = S.stats_fenetre(s, t, 0.9 * t[-1])
+    w10 = res['fenetre_10pc_finaux']['W_J']
+    res['amplitude_W_10pc_finaux'] = (w10['max'] - w10['min']) / w10['moy']
+    d = 0.5 * t[-1]
+    b = {k: moy_fen(s, t, n, d) for k, n in [('Palpha_MW', 'P_alpha_total'), ('Paux_MW', 'P_aux_total'),
+                                             ('Pohm_MW', 'P_ohmic_e'), ('Prad_imp_MW', 'P_impurity_radiation_e'),
+                                             ('Pbrems_MW', 'P_bremsstrahlung_e'),
+                                             ('Pcyclo_MW', 'P_cyclotron_radiation_e')]}
+    b['Pin_MW'] = b['Palpha_MW'] + b['Paux_MW'] + b['Pohm_MW']
+    b['Prad_tot_MW'] = b['Prad_imp_MW'] + b['Pbrems_MW'] + b['Pcyclo_MW']
+    b['frac_rad_tot'] = b['Prad_tot_MW'] / b['Pin_MW']
+    res['bilan_rad_2e_moitie'] = b
+    if 'sawtooth_crash' in s:
+        res['n_dents_de_scie'] = int(np.asarray(s['sawtooth_crash']).astype(bool).sum())
+    res['profil_final'] = {v: np.asarray(dt['profiles'].dataset[v].isel(time=-1)).tolist() for v in ('T_e', 'T_i', 'q')}
+    nom = f'{args.nom}_an{base["alphan"]:.2f}_scie_cf{f:.3f}_t{int(args.t_final)}.json'
+    out = {'source': {'campagne': args.campagne, 'nom': args.nom, 'base': 'large_tokamak_rr10_IN.DAT', 'alphan_prescrit': base['alphan']},
+           'process': {'H': pt['H'], 'Pfus_MW': pt['Pfus_MW'], 'chauffage_MW': chauff, 'frac_rad_tot': frac_process,
+                       'Te_vol_keV': pt['Te_keV'], 'R0_m': pt['R0_m']},
+           'entrees_torax': entrees, 'torax': res, 'erreur_torax': erreur, 'duree_calcul_s': duree, 'config': cfg}
+    json.dump(out, open(os.path.join(ICI, nom), 'w'), indent=1, ensure_ascii=False)
+    cles = ['Pfus_MW_moy2', 'Pfus_MW_min2', 'Pfus_MW_max2', 'H98_moy2', 'Te_vol_keV_moy2', 'q_min_moy2',
+            'variation_W_dernier_10pc', 'amplitude_W_10pc_finaux', 'Te0_keV', 'n_dents_de_scie', 't_final_s', 'V_m3']
+    print(json.dumps({'process': out['process'], 'f_imp': f} | {c: res.get(c) for c in cles}
+                     | {'bilan': b, 'erreur': erreur, 'duree': duree}, indent=1))

@@ -1,522 +1,527 @@
 {
-  "_lisez_moi": "Texte de la vue 3D du tableau de bord (unité S-02). Tenu par l'agent : quand une unité change un acquis ou un verrou d'un composant, mettre à jour ce fichier dans la même exécution. Les statuts des unités et la couleur des composants sont calculés depuis DESK.md par scripts/tableau_de_bord.py : ne pas les écrire ici. Chaque acquis ou verrou porte sa source (unité, campagne ou fichier).",
-  "mis_a_jour": "2026-12-24",
-  "chiffres_cles": [
-    {
-      "valeur": "3 / 3",
-      "texte": "machines publiées reproduites en 0D : SPARC, ITER, ARC",
-      "source": "A-02, A-03, A-04"
-    },
-    {
-      "valeur": "≤ 1,5 %",
-      "texte": "écart de TORAX au cas publié ITER L-mode",
-      "source": "A-10"
-    },
-    {
-      "valeur": "H 0,77",
-      "texte": "confinement cohérent 0D/1,5D à 400 MWe : R0 +24 %, coût +44 %",
-      "source": "A-11h, campagne 043"
-    }
-  ],
-  "composants": [
-    {
-      "id": "plasma",
-      "nom": "Plasma (cœur)",
-      "role": "Le gaz de deutérium-tritium à 100-150 millions de degrés, confiné par le champ magnétique. Sa qualité de confinement (facteur H) décide de la taille de la machine.",
-      "acquis": [
-        {
-          "texte": "SPARC reproduit en 0D : Pfus −7,7 %, Q −10,8 % (tolérance ±15 %).",
-          "source": "A-05g, campagne 031"
-        },
-        {
-          "texte": "ITER reproduit en 0D : Pfus +3,9 %, Q −0,7 %, entrées toutes sourcées.",
-          "source": "A-03, campagne 027"
-        },
-        {
-          "texte": "ARC : écart de Pfus de −20 % expliqué terme par terme (volume −2 %, composition −3 %, température −16 %). Le τE publié (0,64 s) vaut probablement ⟨p⟩V/P_heat, facteur 3/2 omis.",
-          "source": "A-04, calculs/a04_relecture, a04e"
-        },
-        {
-          "texte": "TORAX 2.0.0 reproduit le cas ITER L-mode publié à ≤ 1,5 %.",
-          "source": "A-10"
-        },
-        {
-          "texte": "SPARC en 1,5D avec QLKNN : Q 11,1 contre 9,0 pour TRANSP + TGLF (+23 %).",
-          "source": "A-11c"
-        },
-        {
-          "texte": "Machine de 400 MWe : cohérence 0D/1,5D à H ≈ 0,77, soit R0 ≈ 10,3 m (+24 %) et coût ≈ +44 %.",
-          "source": "A-11h, campagne 043"
-        },
-        {
-          "texte": "ARC : avec le profil de courant de Wesson calculé par PROCESS (alphaj 3,61), Pfus 525 MW et Q 12,9 (−4,9 % sur 13,6) ensemble ; l'écart de Q venait du bootstrap (alphaj 1,0 par défaut).",
-          "source": "A-04e, campagnes/052_arc_bootstrap_cale/analyse.md"
-        },
-        {
-          "texte": "ARC, base Wesson (arc_wes_IN.DAT) : à Pfus 525 MW, Q 12,9 (−5,0 %), Pinj 40,6 MW (+5,3 %), fBS 0,61 (−3,0 %) ; seuls H98 et βN de PROCESS restent à plus de 5 % de la publication.",
-          "source": "A-04f, campagnes/055_arc_wesson_base/analyse.md"
-        },
-        {
-          "texte": "ITER : τE de PROCESS à −7 % du publié (3,437 contre 3,7 s) sans écart de convention ni de loi : ⟨Te⟩ et ⟨ne⟩ publiés sont volumiques comme dans PROCESS (n ligne/volumique 1,015) ; l'écart vient de P_loss +10 % (95,5 contre 86,7 MW), H98 implicite du point publié 1,02-1,03 (provisoire).",
-          "source": "A-05g3, calculs/a05g3_iter_tau_e/README.md"
-        },
-        {
-          "texte": "SPARC : les entrées publiées (POPCON) donnent Pfus 149,9 MW à 7,3 keV volumique (+7 %, un piquage de température 2,31 au lieu de 2,5 suffit). Fusion par unité de pression au carré : PROCESS et POPCON à ±10 % l'un de l'autre, mais 26-33 % au-dessus des profils TRANSP (piédestal −23 %, Ti < Te −10 %) (provisoire).",
-          "source": "A-05g4, calculs/a05g4_sparc_fusion_pression/README.md"
-        },
-        {
-          "texte": "Machine de 400 MWe : PROCESS (profils à piédestal) et TORAX (densité prescrite) ont le même rendement fusion par unité de pression au carré à 4-5,5 % près (TORAX en dessous, surtout parce que Ti < Te) ; l'écart de 26-33 % de SPARC venait des profils paraboliques. Égaliser ce rendement ne déplace la cohérence 0D/1,5D que de H ≈ 0,77 à 0,79 (provisoire).",
-          "source": "A-05g5, calculs/a05g5_grand_tokamak_fusion_pression/README.md"
-        }
-      ],
-      "verrous": [
-        {
-          "texte": "Le confinement est le levier de coût le plus sensible : H 1,0 donne +13 % de coût d'investissement, H 0,86 : +29 %.",
-          "source": "campagne 048"
-        },
-        {
-          "texte": "ARC : pour 525 MW, PROCESS demande H98 1,92-2,01 selon la lecture de la géométrie (publié 1,8) et βN 2,95-3,21 (publié 2,59 thermique ; PROCESS compte 14-17 % d'α rapides).",
-          "source": "A-04f, campagnes/055_arc_wesson_base/analyse.md ; A-04c"
-        },
-        {
-          "texte": "ARC, base Wesson : l'excès de H98 (2,01 contre 1,8) s'explique sans terme de confinement : rayonnement de cœur soustrait de P_loss (×1,058), convention de puissance (×1,013), température plus haute à volume et composition de la base (×1,040) ; résidu 0,999. βN thermique 2,69 (+3,9 %).",
-          "source": "A-04g, calculs/a04g_h98_wesson/README.md"
-        },
-        {
-          "texte": "SPARC : l'accord de Pfus (−7,7 %) se fait par compensation : PROCESS est 14 % plus froid en ⟨Te⟩ volumique mais sa densité est plus piquée que le ν_ni 1,33 publié (1,53). Le τE publié équivaut à H98 0,959 avec la densité ligne de Creely 2020. A-02 reste VALIDE avec cette réserve. Avec les piquages publiés (ν_ni 1,33, ν_ne 1,43), au même Ip : Pfus −19,3 % / −13,7 %, Q −26,5 % / −19,1 % (hors ±15 %, provisoire ; PR #3 fusionnée par Antoine).",
-          "source": "A-05g2, A-02c, calculs/a05g2_sparc_tau_e/README.md, campagnes/057_sparc_piquage_publie/analyse.md"
-        },
-        {
-          "texte": "Piédestal : TORAX + QLKNN divise Q par 5,9 entre T_ped EPED et T_ped/2 (TRANSP + TGLF : 3,0).",
-          "source": "A-11e"
-        },
-        {
-          "texte": "Forme des profils en 0D : à ⟨n⟩, ⟨T⟩ et piquages publiés de SPARC fixés, la seule forme du piédestal fait varier la fusion de 86 à 177 MW (calcul à la main). PROCESS, qui calcule ⟨T⟩ lui-même, reste plus froid (6,2-6,7 keV contre 7,3) : Pfus −28 à −38 %, Q −33 à −39 % au calage d'Ip avec six de ces formes. Ce n'est pas le rayonnement (PROCESS rayonne autant que le modèle publié, 11,5 contre 11,5-12,3 MW, et en retire moins) : l'énergie stockée concorde (22,8 contre 22,0-22,6 MJ). Hypothèse : l'article calcule W avec les moyennes volumiques et la fusion avec les profils (provisoire ; appuyée par le code ouvert de CFS, cfspopcon 9.0.2, PR #4 fusionnée).",
-          "source": "A-02c, calculs/a02c_sparc_portee/profils_piedestal.txt, rayonnement_coeur.txt, campagnes/060_sparc_piedestal/analyse.md"
-        },
-        {
-          "texte": "La limite de β appliquée est βN thermique ≤ 3,6 (Wesson, 4 lᵢ, défaut de PROCESS v3.4.2), pas le 3,0 écrit dans les bases. À densité ×2, la relâcher ne rapporte que −1,1 % de capex (elle se libère vers βN total 4,3, puis la bobine TF bute sur ses dimensions minimales imposées) ; la durcir à 3,0 coûterait +8 % (provisoire). Audit de toutes les campagnes : les reproductions de SPARC, ITER et ARC ne s'approchent jamais de la limite (βN thermique ≤ 2,92) ; les leviers de densité, q95 et hfact de la machine de 400 MWe tournent à βN thermique 3,0-3,6 et sont donc obtenus avec 3,6.",
-          "source": "A-05i11, A-05i12, A-05i13 (campagnes 056, 058, 059), campagnes/059_figure7_betaN_saisi/analyse.md, calculs/a05i13_audit_beta/audit_beta.txt"
-        },
-        {
-          "texte": "Portée de l'écart de SPARC : la convention de l'énergie stockée ne touche que SPARC (W publié = 1,02-1,05 × W en moyennes, contre 1,18-1,26 avec les profils) ; ITER a une densité presque plate (c = 1,02) et ARC tire W de β (1,12-1,19 × W en moyennes, c = 1,15). La fusion bouge d'environ ±9 % par 0,1 de piquage de densité pour SPARC et ARC, ±1 % pour ITER (provisoire).",
-          "source": "A-02c, calculs/a02c_sparc_portee/portee_question3.txt"
-        },
-        {
-          "texte": "SPARC : le Q ≈ 11 publié est calculé avec W en moyennes volumiques et la densité volumique dans IPB98 (POPCON de CFS). En calcul 0D cohérent (comme PROCESS), à H98 = 1 et P_RF 11,1 MW, Q tombe à 6,0-6,9 ; il faut H98 ≈ 1,10 pour retrouver 140 MW (provisoire, PR à vérifier).",
-          "source": "A-02d, calculs/a02d_convention_popcon/README.md ; Body, Hasse & Creely 2023, arXiv:2311.05016"
-        },
-        {
-          "texte": "PROCESS confirme ce calcul à la main : aux piquages publiés de SPARC (un seul piquage de densité, 0,33 ou 0,43), Pfus 140 MW et Q 11 reviennent ensemble à hfact 1,042-1,068, à moins de 0,02 de la prédiction ; l'écart restant est le biais connu (≈ 6 % sur Q) du modèle à la main (provisoire).",
-          "source": "A-02e, campagnes/061_sparc_hfact_convention/analyse.md"
-        }
-      ],
-      "unites": [
-        "A-01",
-        "A-02",
-        "A-02c",
-        "A-02d",
-        "A-03",
-        "A-04",
-        "A-04b",
-        "A-04c",
-        "A-04d",
-        "A-04e",
-        "A-04f",
-        "A-04g",
-        "A-05b",
-        "A-05g",
-        "A-05g2",
-        "A-05g3",
-        "A-05g4",
-        "A-10",
-        "A-10b",
-        "A-10c",
-        "A-11",
-        "A-11b",
-        "A-11c",
-        "A-11d",
-        "A-11e",
-        "A-11f",
-        "A-11h",
-        "A-05i11",
-        "A-05i12",
-        "A-05i13",
-        "A-05i14",
-        "A-11i",
-        "A-02e",
-        "A-02f",
-        "A-05g5"
-      ]
-    },
-    {
-      "id": "tf",
-      "nom": "Bobines de champ toroïdal",
-      "role": "Les grands aimants en D qui créent le champ principal. Le pari des aimants supraconducteurs à haute température (HTS) est de monter ce champ pour réduire la taille.",
-      "acquis": [
-        {
-          "texte": "Plateau de champ crête vers 12,2 T : monter le plafond de 14 à 20 T ne change R0 que de −0,08 %.",
-          "source": "campagne 005"
-        },
-        {
-          "texte": "Plateau structurel : relâcher le courant par spire ou l'acier ne rend que −1,3 % de R0 ; l'épaisseur minimale du bobinage prend le relais.",
-          "source": "A-05a4, campagne 010"
-        },
-        {
-          "texte": "Sur la base à rayonnement 1,0, 11,06 T de champ crête suffisent sur la branche à 75 MW d'injection.",
-          "source": "A-05i, campagne 037"
-        },
-        {
-          "texte": "Plateau confirmé sur la base à rayonnement 1,0 : en libérant courant, acier et épaisseur du bobinage, le champ crête passe de 11,04 à 11,26 T et R0 ne baisse que de 1,08 % (coût +1,43 %) ; le plafond de 14 T n'est jamais atteint (provisoire).",
-          "source": "A-05a5, campagne 050 (analyse.md)"
-        },
-        {
-          "texte": "Limites de la bobine relâchées une à une : le boîtier est le levier le plus fort (+10 % : R0 −0,54 %, coût −1,79 %) avant que l'acier du conduit ne prenne le relais ; le courant critique est un faux levier (la marge en température prend le relais) ; les quatre à +30 % ne rendent que R0 −1,11 % et coût −3,17 % (provisoire).",
-          "source": "A-05a6, campagne 051 (analyse.md)"
-        },
-        {
-          "texte": "Solénoïde central et q95 relâchés depuis la bobine TF relâchée : le champ crête ne monte pas vers 14 T (au plus 12,0 T) et baisse même quand q95 baisse ; R0 −6,8 % au mieux (Tresca du solénoïde ×1,5 et q95 2,5), mais sur une branche à 200 MW d'injection, coût +2,6 % (provisoire).",
-          "source": "A-05a7, campagne 053 (analyse.md)"
-        },
-        {
-          "texte": "Marges en température des supraconducteurs abaissées de 1,5 à 0,75 K : R0 −0,15 à −0,62 % selon la branche, champ crête au plus 11,8 T. Sur les campagnes 050-054, aucune limite de bobine, de solénoïde, de q95 ou de marge ne fait monter le champ vers 14 T : la ligne « champ TF » est close pour le Nb3Sn sur cette base (provisoire).",
-          "source": "A-05a8, campagne 054 (analyse.md)"
-        }
-      ],
-      "verrous": [
-        {
-          "texte": "Le conducteur REBCO (HTS) ne tourne pas dans la formulation PROCESS actuelle : l'aimant d'ARC est modélisé par un Nb3Sn ARTIFICIEL.",
-          "source": "A-05a2, A-04"
-        },
-        {
-          "texte": "Pour aller au-delà de 12 T de champ crête, il faudrait un autre supraconducteur (REBCO), que la formulation PROCESS actuelle ne fait pas tourner.",
-          "source": "A-05a2 ; A-05a8, campagne 054 (analyse.md)"
-        },
-        {
-          "texte": "Protection au quench (100 s, 10 kV de décharge) : coin infranchissable sous H 0,42.",
-          "source": "A-05i6"
-        }
-      ],
-      "unites": [
-        "A-05a",
-        "A-05a2",
-        "A-05a4",
-        "A-05a5",
-        "A-05a6",
-        "A-05a7",
-        "A-05i5",
-        "A-05i6",
-        "A-05a8"
-      ]
-    },
-    {
-      "id": "cs",
-      "nom": "Solénoïde central",
-      "role": "La colonne d'aimants au centre : elle induit le courant dans le plasma comme le primaire d'un transformateur. Son épaisseur dispute la place aux bobines TF.",
-      "acquis": [
-        {
-          "texte": "La falaise de coût de +21,7 % entre H 0,52 et 0,51 venait de la borne d'épaisseur du solénoïde (≥ 0,30 m) : à 0,20 m, le coût baisse de 15,1 %.",
-          "source": "A-05i4, campagne 040"
-        },
-        {
-          "texte": "Prix de cette borne aux autres points : −0,16 % au plus.",
-          "source": "A-05i5, campagne 041"
-        },
-        {
-          "texte": "Relâcher la limite de Tresca du solénoïde (×1,1 à ×1,5) rend R0 −0,90 % à −2,47 % (coût −1,05 % à ×1,5) ; la limite reste active à chaque pas : le solénoïde s'épaissit (0,51 → 0,61 m) avec moins d'acier (provisoire).",
-          "source": "A-05a7, campagne 053 (analyse.md)"
-        },
-        {
-          "texte": "La marge en température du solénoïde ne rapporte presque rien : active jusqu'à 1,34 K seulement, puis relayée par sa limite de Tresca et sa densité de courant ; R0 −0,095 % au plus sur la branche de référence (provisoire).",
-          "source": "A-05a8, campagne 054 (analyse.md)"
-        }
-      ],
-      "verrous": [
-        {
-          "texte": "Même coin de quench que les bobines TF sous H 0,42 (épaisseur à 0,2025 m, près de sa borne).",
-          "source": "A-05i6"
-        }
-      ],
-      "unites": [
-        "A-05i3",
-        "A-05i4",
-        "A-05i5",
-        "A-05i6",
-        "A-05a7",
-        "A-05a8"
-      ]
-    },
-    {
-      "id": "pf",
-      "nom": "Bobines poloïdales (forme, q95)",
-      "role": "Les anneaux horizontaux qui façonnent et tiennent le plasma. Ils fixent l'élongation, la triangularité et, avec le courant, le facteur de sécurité q95.",
-      "acquis": [
-        {
-          "texte": "Abaisser q95 minimal à 2,25 : R0 −6,0 %, coût −11,4 %.",
-          "source": "A-05c, campagne 014"
-        },
-        {
-          "texte": "En coût d'investissement : q95 2,0 donne −9,0 %, avec un palier dès 2,3 (TF à ses dimensions minimales).",
-          "source": "A-05i9, campagne 048"
-        },
-        {
-          "texte": "Densité ×2 et q95 2,0 ensemble : capex −21,0 % (pas −26,5 %) ; q95 s'arrête à 2,74, bloqué par la limite de β. À densité nominale, lever l'encombrement TF porte q95 2,0 à −10,9 %.",
-          "source": "A-05i10, campagne 056"
-        },
-        {
-          "texte": "ARC : le q95 7,2 publié sort de l'équilibre ACCOME (profils construits pour q95 ≈ 6) ; caler Ip est justifié.",
-          "source": "A-04, PR #1"
-        }
-      ],
-      "verrous": [
-        {
-          "texte": "Géométrie de SPARC dans la passerelle : q95 4,0-4,1 contre ≈ 3,4 publié.",
-          "source": "A-11d"
-        }
-      ],
-      "unites": [
-        "A-05c",
-        "A-05i7",
-        "A-05i9",
-        "A-05i10",
-        "A-11d"
-      ]
-    },
-    {
-      "id": "fuel",
-      "nom": "Injection de combustible (densité)",
-      "role": "Les injecteurs de glaçons et de gaz qui alimentent le plasma. La densité est plafonnée par la limite de Greenwald.",
-      "acquis": [
-        {
-          "texte": "Relâcher la limite de densité ×2 : R0 −15,6 % ; coût d'investissement −19,2 %.",
-          "source": "A-05i (037), A-05i9 (048)"
-        },
-        {
-          "texte": "Combinée à q95 bas, la densité ×2 sature la limite de β : −21,0 % de capex au mieux.",
-          "source": "A-05i10, campagne 056"
-        },
-        {
-          "texte": "Plancher de faisabilité à ×0,84 de la limite de densité.",
-          "source": "A-05c2, campagne 016"
-        },
-        {
-          "texte": "Le seuil suit l'hypothèse de piédestal (f_ped 0,75 confirmé analytiquement).",
-          "source": "A-05c8, campagne 024"
-        }
-      ],
-      "verrous": [
-        {
-          "texte": "Opérer au-dessus de la limite de Greenwald reste un pari physique, pas un réglage de code.",
-          "source": "docs/VERROUS.md"
-        }
-      ],
-      "unites": [
-        "A-05c",
-        "A-05c2",
-        "A-05c3",
-        "A-05c4",
-        "A-05c5",
-        "A-05c6",
-        "A-05c7",
-        "A-05c8",
-        "A-05c9",
-        "A-05i10"
-      ]
-    },
-    {
-      "id": "div",
-      "nom": "Divertor",
-      "role": "Le « pot d'échappement » en bas de la chambre : il reçoit la chaleur et les particules qui sortent du plasma. Verrou ★★★.",
-      "acquis": [
-        {
-          "texte": "Limite PsepBt/qAR active partout mais ne commande la taille qu'au-dessus de ~1200 MWe, quand la fenêtre de Psep se ferme.",
-          "source": "A-05d6, campagne 022"
-        },
-        {
-          "texte": "Passer la limite de 10 à 14 : R0 −17,8 %, coût −14,7 % à 1350 MWe.",
-          "source": "campagne 022"
-        },
-        {
-          "texte": "Plafonds de puissance : 1138 MWe (limite 10), 1296 (12), 1400 MWe (14, avec 150 kA par spire TF).",
-          "source": "A-05f4, A-05f5, campagnes 033-034"
-        }
-      ],
-      "verrous": [
-        {
-          "texte": "Où se ferme la fenêtre de Psep à limite 14 ?",
-          "source": "A-05f6"
-        },
-        {
-          "texte": "La physique du divertor n'est pas simulée (code 1D Hermes-3 non branché, attaquabilité 2/5).",
-          "source": "docs/VERROUS.md"
-        }
-      ],
-      "unites": [
-        "A-05d",
-        "A-05d6",
-        "A-05f",
-        "A-05f2",
-        "A-05f3",
-        "A-05f4",
-        "A-05f5",
-        "A-05f6"
-      ]
-    },
-    {
-      "id": "heat",
-      "nom": "Chauffage et génération de courant",
-      "role": "Antennes radiofréquence (ICRF, hybride basse) et injecteurs : ils chauffent le plasma, le font passer en mode H et entretiennent son courant.",
-      "acquis": [
-        {
-          "texte": "SPARC au point nominal : P_sep ≈ 0,75 × le seuil L–H.",
-          "source": "A-12c"
-        },
-        {
-          "texte": "En L-mode à ⟨n⟩ 2,0e20, 25 MW d'ICRF donnent 1,06-1,09 × le seuil de Martin (DT), mais 0,95-0,98 × le P_min de l'EPFL.",
-          "source": "A-12b"
-        },
-        {
-          "texte": "Deux branches de solution (75 ou 200 MW d'injection) expliquaient les écarts entre critères d'optimisation.",
-          "source": "A-05e, campagnes 045 et 048"
-        }
-      ],
-      "verrous": [
-        {
-          "texte": "La H-mode installée à 2e20 tient-elle jusqu'à la densité nominale ?",
-          "source": "A-12d"
-        },
-        {
-          "texte": "ARC : l'injection revient à 36,8-40,6 MW (publié 38,6) avec un bootstrap calé, mais la base garde le profil de courant par défaut (25,2 MW à 525 MW) : à basculer.",
-          "source": "A-04e, campagnes/052_arc_bootstrap_cale/analyse.md ; A-04f"
-        }
-      ],
-      "unites": [
-        "A-12",
-        "A-12b",
-        "A-12c",
-        "A-12d",
-        "A-05e"
-      ]
-    },
-    {
-      "id": "blanket",
-      "nom": "Couverture tritigène",
-      "role": "La couche autour du plasma qui capte les neutrons, en tire la chaleur et régénère le tritium à partir du lithium. Verrou ★★★.",
-      "acquis": [
-        {
-          "texte": "56 kg de tritium brûlés par an et par GW de fusion, pour un stock civil mondial d'environ 20 kg.",
-          "source": "V-03, docs/fiches/verrou_tritium.md"
-        },
-        {
-          "texte": "TBR requis entre ≈ 1,01 et 1,82 selon les hypothèses de cycle.",
-          "source": "V-03"
-        },
-        {
-          "texte": "Monter l'efficacité de combustion de 2 % à 10 % divise l'inventaire de démarrage d'ARC par 3,4 (1,14 → 0,33 kg).",
-          "source": "V-03"
-        }
-      ],
-      "verrous": [
-        {
-          "texte": "Le TBR n'est pas calculé : PROCESS n'en donne pas, OpenMC est absent de PyPI et conda-forge est refusé par le proxy.",
-          "source": "A-20"
-        },
-        {
-          "texte": "Modèle de cycle du tritium à compartiments à écrire.",
-          "source": "T-02"
-        }
-      ],
-      "unites": [
-        "V-03",
-        "A-20",
-        "T-02"
-      ]
-    },
-    {
-      "id": "vv",
-      "nom": "Chambre à vide et première paroi",
-      "role": "L'enceinte étanche et la paroi face au plasma, bombardées par les neutrons de 14 MeV.",
-      "acquis": [
-        {
-          "texte": "Quand on relâche la densité, la charge neutronique sur la paroi devient l'une des limites qui prennent le relais.",
-          "source": "A-05c, campagne 014"
-        }
-      ],
-      "verrous": [
-        {
-          "texte": "Matériaux sous neutrons de 14 MeV : aucune source représentative avant IFMIF-DONES (2034). Non attaqué : la simulation peut en mesurer le coût, pas le résoudre.",
-          "source": "docs/VERROUS.md"
-        }
-      ],
-      "unites": []
-    },
-    {
-      "id": "cryo",
-      "nom": "Cryostat et cryogénie",
-      "role": "La grande enceinte isolante qui garde les aimants supraconducteurs à très basse température.",
-      "acquis": [],
-      "verrous": [
-        {
-          "texte": "Échecs de PROCESS sous 4,5 K d'hélium dans les bobines TF, pas encore diagnostiqués (erreur d'entrée ou vraie limite ?).",
-          "source": "A-05a3"
-        }
-      ],
-      "unites": [
-        "A-05a3"
-      ]
-    },
-    {
-      "id": "diag",
-      "nom": "Diagnostics et contrôle",
-      "role": "Les capteurs et le pilotage en temps réel, dont la prédiction et l'évitement des disruptions. Verrou ★★★.",
-      "acquis": [],
-      "verrous": [
-        {
-          "texte": "Prédiction des disruptions : benchmark ouvert TokaMark (FAIR-MAST, 11 573 tirs), pas encore attaqué par le projet.",
-          "source": "docs/VERROUS.md"
-        }
-      ],
-      "unites": []
-    },
-    {
-      "id": "plant",
-      "nom": "Centrale (puissance et coût)",
-      "role": "Le bilan global : puissance électrique visée, taille et coût. C'est l'objectif que PROCESS optimise.",
-      "acquis": [
-        {
-          "texte": "Grand tokamak faisable de 100 à 1400 MWe selon les bornes ; coût minimal vers 700 MWe avec le rayonnement du bilan d'ITER.",
-          "source": "A-05d, A-05f, campagnes 011-034"
-        },
-        {
-          "texte": "Le rayonnement de cœur (0,6 → 1,0) change peu le classement des verrous mais beaucoup les chiffres : coût +27 % à 900 MWe.",
-          "source": "A-05f, campagne 029"
-        }
-      ],
-      "verrous": [
-        {
-          "texte": "Classement quantitatif de chaque verrou (gain si on le relâche de 10 %) à faire.",
-          "source": "A-06"
-        },
-        {
-          "texte": "Choix du premier zoom après la couche 0D.",
-          "source": "D-01"
-        }
-      ],
-      "unites": [
-        "A-05",
-        "A-05d",
-        "A-05d2",
-        "A-05d3",
-        "A-05d4",
-        "A-05d5",
-        "A-05i8",
-        "A-06",
-        "D-01"
-      ]
-    }
-  ],
-  "hors_maquette": {
-    "V-02b": "chiffres de l'état de l'art, pas un composant",
-    "V-10": "équilibres MHD 3D (stellarators), hors tokamak"
+ "_lisez_moi": "Texte de la vue 3D du tableau de bord (unité S-02). Tenu par l'agent : quand une unité change un acquis ou un verrou d'un composant, mettre à jour ce fichier dans la même exécution. Les statuts des unités et la couleur des composants sont calculés depuis DESK.md par scripts/tableau_de_bord.py : ne pas les écrire ici. Chaque acquis ou verrou porte sa source (unité, campagne ou fichier).",
+ "mis_a_jour": "2026-12-24",
+ "chiffres_cles": [
+  {
+   "valeur": "3 / 3",
+   "texte": "machines publiées reproduites en 0D : SPARC, ITER, ARC",
+   "source": "A-02, A-03, A-04"
+  },
+  {
+   "valeur": "≤ 1,5 %",
+   "texte": "écart de TORAX au cas publié ITER L-mode",
+   "source": "A-10"
+  },
+  {
+   "valeur": "H 0,77",
+   "texte": "confinement cohérent 0D/1,5D à 400 MWe : R0 +24 %, coût +44 %",
+   "source": "A-11h, campagne 043"
   }
+ ],
+ "composants": [
+  {
+   "id": "plasma",
+   "nom": "Plasma (cœur)",
+   "role": "Le gaz de deutérium-tritium à 100-150 millions de degrés, confiné par le champ magnétique. Sa qualité de confinement (facteur H) décide de la taille de la machine.",
+   "acquis": [
+    {
+     "texte": "SPARC reproduit en 0D : Pfus −7,7 %, Q −10,8 % (tolérance ±15 %).",
+     "source": "A-05g, campagne 031"
+    },
+    {
+     "texte": "ITER reproduit en 0D : Pfus +3,9 %, Q −0,7 %, entrées toutes sourcées.",
+     "source": "A-03, campagne 027"
+    },
+    {
+     "texte": "ARC : écart de Pfus de −20 % expliqué terme par terme (volume −2 %, composition −3 %, température −16 %). Le τE publié (0,64 s) vaut probablement ⟨p⟩V/P_heat, facteur 3/2 omis.",
+     "source": "A-04, calculs/a04_relecture, a04e"
+    },
+    {
+     "texte": "TORAX 2.0.0 reproduit le cas ITER L-mode publié à ≤ 1,5 %.",
+     "source": "A-10"
+    },
+    {
+     "texte": "SPARC en 1,5D avec QLKNN : Q 11,1 contre 9,0 pour TRANSP + TGLF (+23 %).",
+     "source": "A-11c"
+    },
+    {
+     "texte": "Machine de 400 MWe : cohérence 0D/1,5D à H ≈ 0,77, soit R0 ≈ 10,3 m (+24 %) et coût ≈ +44 %.",
+     "source": "A-11h, campagne 043"
+    },
+    {
+     "texte": "ARC : avec le profil de courant de Wesson calculé par PROCESS (alphaj 3,61), Pfus 525 MW et Q 12,9 (−4,9 % sur 13,6) ensemble ; l'écart de Q venait du bootstrap (alphaj 1,0 par défaut).",
+     "source": "A-04e, campagnes/052_arc_bootstrap_cale/analyse.md"
+    },
+    {
+     "texte": "ARC, base Wesson (arc_wes_IN.DAT) : à Pfus 525 MW, Q 12,9 (−5,0 %), Pinj 40,6 MW (+5,3 %), fBS 0,61 (−3,0 %) ; seuls H98 et βN de PROCESS restent à plus de 5 % de la publication.",
+     "source": "A-04f, campagnes/055_arc_wesson_base/analyse.md"
+    },
+    {
+     "texte": "ITER : τE de PROCESS à −7 % du publié (3,437 contre 3,7 s) sans écart de convention ni de loi : ⟨Te⟩ et ⟨ne⟩ publiés sont volumiques comme dans PROCESS (n ligne/volumique 1,015) ; l'écart vient de P_loss +10 % (95,5 contre 86,7 MW), H98 implicite du point publié 1,02-1,03 (provisoire).",
+     "source": "A-05g3, calculs/a05g3_iter_tau_e/README.md"
+    },
+    {
+     "texte": "SPARC : les entrées publiées (POPCON) donnent Pfus 149,9 MW à 7,3 keV volumique (+7 %, un piquage de température 2,31 au lieu de 2,5 suffit). Fusion par unité de pression au carré : PROCESS et POPCON à ±10 % l'un de l'autre, mais 26-33 % au-dessus des profils TRANSP (piédestal −23 %, Ti < Te −10 %) (provisoire).",
+     "source": "A-05g4, calculs/a05g4_sparc_fusion_pression/README.md"
+    },
+    {
+     "texte": "Machine de 400 MWe : PROCESS (profils à piédestal) et TORAX (densité prescrite) ont le même rendement fusion par unité de pression au carré à 4-5,5 % près (TORAX en dessous, surtout parce que Ti < Te) ; l'écart de 26-33 % de SPARC venait des profils paraboliques. Égaliser ce rendement ne déplace la cohérence 0D/1,5D que de H ≈ 0,77 à 0,79 (provisoire).",
+     "source": "A-05g5, calculs/a05g5_grand_tokamak_fusion_pression/README.md"
+    }
+   ],
+   "verrous": [
+    {
+     "texte": "Le confinement est le levier de coût le plus sensible : H 1,0 donne +13 % de coût d'investissement, H 0,86 : +29 %.",
+     "source": "campagne 048"
+    },
+    {
+     "texte": "ARC : pour 525 MW, PROCESS demande H98 1,92-2,01 selon la lecture de la géométrie (publié 1,8) et βN 2,95-3,21 (publié 2,59 thermique ; PROCESS compte 14-17 % d'α rapides).",
+     "source": "A-04f, campagnes/055_arc_wesson_base/analyse.md ; A-04c"
+    },
+    {
+     "texte": "ARC, base Wesson : l'excès de H98 (2,01 contre 1,8) s'explique sans terme de confinement : rayonnement de cœur soustrait de P_loss (×1,058), convention de puissance (×1,013), température plus haute à volume et composition de la base (×1,040) ; résidu 0,999. βN thermique 2,69 (+3,9 %).",
+     "source": "A-04g, calculs/a04g_h98_wesson/README.md"
+    },
+    {
+     "texte": "SPARC : l'accord de Pfus (−7,7 %) se fait par compensation : PROCESS est 14 % plus froid en ⟨Te⟩ volumique mais sa densité est plus piquée que le ν_ni 1,33 publié (1,53). Le τE publié équivaut à H98 0,959 avec la densité ligne de Creely 2020. A-02 reste VALIDE avec cette réserve. Avec les piquages publiés (ν_ni 1,33, ν_ne 1,43), au même Ip : Pfus −19,3 % / −13,7 %, Q −26,5 % / −19,1 % (hors ±15 %, provisoire ; PR #3 fusionnée par Antoine).",
+     "source": "A-05g2, A-02c, calculs/a05g2_sparc_tau_e/README.md, campagnes/057_sparc_piquage_publie/analyse.md"
+    },
+    {
+     "texte": "Piédestal : TORAX + QLKNN divise Q par 5,9 entre T_ped EPED et T_ped/2 (TRANSP + TGLF : 3,0).",
+     "source": "A-11e"
+    },
+    {
+     "texte": "Forme des profils en 0D : à ⟨n⟩, ⟨T⟩ et piquages publiés de SPARC fixés, la seule forme du piédestal fait varier la fusion de 86 à 177 MW (calcul à la main). PROCESS, qui calcule ⟨T⟩ lui-même, reste plus froid (6,2-6,7 keV contre 7,3) : Pfus −28 à −38 %, Q −33 à −39 % au calage d'Ip avec six de ces formes. Ce n'est pas le rayonnement (PROCESS rayonne autant que le modèle publié, 11,5 contre 11,5-12,3 MW, et en retire moins) : l'énergie stockée concorde (22,8 contre 22,0-22,6 MJ). Hypothèse : l'article calcule W avec les moyennes volumiques et la fusion avec les profils (provisoire ; appuyée par le code ouvert de CFS, cfspopcon 9.0.2, PR #4 fusionnée).",
+     "source": "A-02c, calculs/a02c_sparc_portee/profils_piedestal.txt, rayonnement_coeur.txt, campagnes/060_sparc_piedestal/analyse.md"
+    },
+    {
+     "texte": "La limite de β appliquée est βN thermique ≤ 3,6 (Wesson, 4 lᵢ, défaut de PROCESS v3.4.2), pas le 3,0 écrit dans les bases. À densité ×2, la relâcher ne rapporte que −1,1 % de capex (elle se libère vers βN total 4,3, puis la bobine TF bute sur ses dimensions minimales imposées) ; la durcir à 3,0 coûterait +8 % (provisoire). Audit de toutes les campagnes : les reproductions de SPARC, ITER et ARC ne s'approchent jamais de la limite (βN thermique ≤ 2,92) ; les leviers de densité, q95 et hfact de la machine de 400 MWe tournent à βN thermique 3,0-3,6 et sont donc obtenus avec 3,6.",
+     "source": "A-05i11, A-05i12, A-05i13 (campagnes 056, 058, 059), campagnes/059_figure7_betaN_saisi/analyse.md, calculs/a05i13_audit_beta/audit_beta.txt"
+    },
+    {
+     "texte": "Portée de l'écart de SPARC : la convention de l'énergie stockée ne touche que SPARC (W publié = 1,02-1,05 × W en moyennes, contre 1,18-1,26 avec les profils) ; ITER a une densité presque plate (c = 1,02) et ARC tire W de β (1,12-1,19 × W en moyennes, c = 1,15). La fusion bouge d'environ ±9 % par 0,1 de piquage de densité pour SPARC et ARC, ±1 % pour ITER (provisoire).",
+     "source": "A-02c, calculs/a02c_sparc_portee/portee_question3.txt"
+    },
+    {
+     "texte": "SPARC : le Q ≈ 11 publié est calculé avec W en moyennes volumiques et la densité volumique dans IPB98 (POPCON de CFS). En calcul 0D cohérent (comme PROCESS), à H98 = 1 et P_RF 11,1 MW, Q tombe à 6,0-6,9 ; il faut H98 ≈ 1,10 pour retrouver 140 MW (provisoire, PR à vérifier).",
+     "source": "A-02d, calculs/a02d_convention_popcon/README.md ; Body, Hasse & Creely 2023, arXiv:2311.05016"
+    },
+    {
+     "texte": "PROCESS confirme ce calcul à la main : aux piquages publiés de SPARC (un seul piquage de densité, 0,33 ou 0,43), Pfus 140 MW et Q 11 reviennent ensemble à hfact 1,042-1,068, à moins de 0,02 de la prédiction ; l'écart restant est le biais connu (≈ 6 % sur Q) du modèle à la main (provisoire).",
+     "source": "A-02e, campagnes/061_sparc_hfact_convention/analyse.md"
+    },
+    {
+     "texte": "Machine de 400 MWe : le point de cohérence 0D/1,5D (H ≈ 0,77) dépend du piquage de densité prescrit à TORAX. À αn 1,5 au lieu de 1,0, la fusion TORAX monte de 7,8 % (H de cohérence +0,03 si PROCESS ne change pas) ; à αn 0,5, elle est divisée par 2,06 (826 contre 1701 MW), dont ×0,51 par le transport QLKNN (provisoire, cause à établir en A-11j).",
+     "source": "A-11i, torax/a11i_piquage/tableau.md"
+    }
+   ],
+   "unites": [
+    "A-01",
+    "A-02",
+    "A-02c",
+    "A-02d",
+    "A-03",
+    "A-04",
+    "A-04b",
+    "A-04c",
+    "A-04d",
+    "A-04e",
+    "A-04f",
+    "A-04g",
+    "A-05b",
+    "A-05g",
+    "A-05g2",
+    "A-05g3",
+    "A-05g4",
+    "A-10",
+    "A-10b",
+    "A-10c",
+    "A-11",
+    "A-11b",
+    "A-11c",
+    "A-11d",
+    "A-11e",
+    "A-11f",
+    "A-11h",
+    "A-05i11",
+    "A-05i12",
+    "A-05i13",
+    "A-05i14",
+    "A-11i",
+    "A-02e",
+    "A-02f",
+    "A-05g5",
+    "A-11j"
+   ]
+  },
+  {
+   "id": "tf",
+   "nom": "Bobines de champ toroïdal",
+   "role": "Les grands aimants en D qui créent le champ principal. Le pari des aimants supraconducteurs à haute température (HTS) est de monter ce champ pour réduire la taille.",
+   "acquis": [
+    {
+     "texte": "Plateau de champ crête vers 12,2 T : monter le plafond de 14 à 20 T ne change R0 que de −0,08 %.",
+     "source": "campagne 005"
+    },
+    {
+     "texte": "Plateau structurel : relâcher le courant par spire ou l'acier ne rend que −1,3 % de R0 ; l'épaisseur minimale du bobinage prend le relais.",
+     "source": "A-05a4, campagne 010"
+    },
+    {
+     "texte": "Sur la base à rayonnement 1,0, 11,06 T de champ crête suffisent sur la branche à 75 MW d'injection.",
+     "source": "A-05i, campagne 037"
+    },
+    {
+     "texte": "Plateau confirmé sur la base à rayonnement 1,0 : en libérant courant, acier et épaisseur du bobinage, le champ crête passe de 11,04 à 11,26 T et R0 ne baisse que de 1,08 % (coût +1,43 %) ; le plafond de 14 T n'est jamais atteint (provisoire).",
+     "source": "A-05a5, campagne 050 (analyse.md)"
+    },
+    {
+     "texte": "Limites de la bobine relâchées une à une : le boîtier est le levier le plus fort (+10 % : R0 −0,54 %, coût −1,79 %) avant que l'acier du conduit ne prenne le relais ; le courant critique est un faux levier (la marge en température prend le relais) ; les quatre à +30 % ne rendent que R0 −1,11 % et coût −3,17 % (provisoire).",
+     "source": "A-05a6, campagne 051 (analyse.md)"
+    },
+    {
+     "texte": "Solénoïde central et q95 relâchés depuis la bobine TF relâchée : le champ crête ne monte pas vers 14 T (au plus 12,0 T) et baisse même quand q95 baisse ; R0 −6,8 % au mieux (Tresca du solénoïde ×1,5 et q95 2,5), mais sur une branche à 200 MW d'injection, coût +2,6 % (provisoire).",
+     "source": "A-05a7, campagne 053 (analyse.md)"
+    },
+    {
+     "texte": "Marges en température des supraconducteurs abaissées de 1,5 à 0,75 K : R0 −0,15 à −0,62 % selon la branche, champ crête au plus 11,8 T. Sur les campagnes 050-054, aucune limite de bobine, de solénoïde, de q95 ou de marge ne fait monter le champ vers 14 T : la ligne « champ TF » est close pour le Nb3Sn sur cette base (provisoire).",
+     "source": "A-05a8, campagne 054 (analyse.md)"
+    }
+   ],
+   "verrous": [
+    {
+     "texte": "Le conducteur REBCO (HTS) ne tourne pas dans la formulation PROCESS actuelle : l'aimant d'ARC est modélisé par un Nb3Sn ARTIFICIEL.",
+     "source": "A-05a2, A-04"
+    },
+    {
+     "texte": "Pour aller au-delà de 12 T de champ crête, il faudrait un autre supraconducteur (REBCO), que la formulation PROCESS actuelle ne fait pas tourner.",
+     "source": "A-05a2 ; A-05a8, campagne 054 (analyse.md)"
+    },
+    {
+     "texte": "Protection au quench (100 s, 10 kV de décharge) : coin infranchissable sous H 0,42.",
+     "source": "A-05i6"
+    }
+   ],
+   "unites": [
+    "A-05a",
+    "A-05a2",
+    "A-05a4",
+    "A-05a5",
+    "A-05a6",
+    "A-05a7",
+    "A-05i5",
+    "A-05i6",
+    "A-05a8"
+   ]
+  },
+  {
+   "id": "cs",
+   "nom": "Solénoïde central",
+   "role": "La colonne d'aimants au centre : elle induit le courant dans le plasma comme le primaire d'un transformateur. Son épaisseur dispute la place aux bobines TF.",
+   "acquis": [
+    {
+     "texte": "La falaise de coût de +21,7 % entre H 0,52 et 0,51 venait de la borne d'épaisseur du solénoïde (≥ 0,30 m) : à 0,20 m, le coût baisse de 15,1 %.",
+     "source": "A-05i4, campagne 040"
+    },
+    {
+     "texte": "Prix de cette borne aux autres points : −0,16 % au plus.",
+     "source": "A-05i5, campagne 041"
+    },
+    {
+     "texte": "Relâcher la limite de Tresca du solénoïde (×1,1 à ×1,5) rend R0 −0,90 % à −2,47 % (coût −1,05 % à ×1,5) ; la limite reste active à chaque pas : le solénoïde s'épaissit (0,51 → 0,61 m) avec moins d'acier (provisoire).",
+     "source": "A-05a7, campagne 053 (analyse.md)"
+    },
+    {
+     "texte": "La marge en température du solénoïde ne rapporte presque rien : active jusqu'à 1,34 K seulement, puis relayée par sa limite de Tresca et sa densité de courant ; R0 −0,095 % au plus sur la branche de référence (provisoire).",
+     "source": "A-05a8, campagne 054 (analyse.md)"
+    }
+   ],
+   "verrous": [
+    {
+     "texte": "Même coin de quench que les bobines TF sous H 0,42 (épaisseur à 0,2025 m, près de sa borne).",
+     "source": "A-05i6"
+    }
+   ],
+   "unites": [
+    "A-05i3",
+    "A-05i4",
+    "A-05i5",
+    "A-05i6",
+    "A-05a7",
+    "A-05a8"
+   ]
+  },
+  {
+   "id": "pf",
+   "nom": "Bobines poloïdales (forme, q95)",
+   "role": "Les anneaux horizontaux qui façonnent et tiennent le plasma. Ils fixent l'élongation, la triangularité et, avec le courant, le facteur de sécurité q95.",
+   "acquis": [
+    {
+     "texte": "Abaisser q95 minimal à 2,25 : R0 −6,0 %, coût −11,4 %.",
+     "source": "A-05c, campagne 014"
+    },
+    {
+     "texte": "En coût d'investissement : q95 2,0 donne −9,0 %, avec un palier dès 2,3 (TF à ses dimensions minimales).",
+     "source": "A-05i9, campagne 048"
+    },
+    {
+     "texte": "Densité ×2 et q95 2,0 ensemble : capex −21,0 % (pas −26,5 %) ; q95 s'arrête à 2,74, bloqué par la limite de β. À densité nominale, lever l'encombrement TF porte q95 2,0 à −10,9 %.",
+     "source": "A-05i10, campagne 056"
+    },
+    {
+     "texte": "ARC : le q95 7,2 publié sort de l'équilibre ACCOME (profils construits pour q95 ≈ 6) ; caler Ip est justifié.",
+     "source": "A-04, PR #1"
+    }
+   ],
+   "verrous": [
+    {
+     "texte": "Géométrie de SPARC dans la passerelle : q95 4,0-4,1 contre ≈ 3,4 publié.",
+     "source": "A-11d"
+    }
+   ],
+   "unites": [
+    "A-05c",
+    "A-05i7",
+    "A-05i9",
+    "A-05i10",
+    "A-11d"
+   ]
+  },
+  {
+   "id": "fuel",
+   "nom": "Injection de combustible (densité)",
+   "role": "Les injecteurs de glaçons et de gaz qui alimentent le plasma. La densité est plafonnée par la limite de Greenwald.",
+   "acquis": [
+    {
+     "texte": "Relâcher la limite de densité ×2 : R0 −15,6 % ; coût d'investissement −19,2 %.",
+     "source": "A-05i (037), A-05i9 (048)"
+    },
+    {
+     "texte": "Combinée à q95 bas, la densité ×2 sature la limite de β : −21,0 % de capex au mieux.",
+     "source": "A-05i10, campagne 056"
+    },
+    {
+     "texte": "Plancher de faisabilité à ×0,84 de la limite de densité.",
+     "source": "A-05c2, campagne 016"
+    },
+    {
+     "texte": "Le seuil suit l'hypothèse de piédestal (f_ped 0,75 confirmé analytiquement).",
+     "source": "A-05c8, campagne 024"
+    }
+   ],
+   "verrous": [
+    {
+     "texte": "Opérer au-dessus de la limite de Greenwald reste un pari physique, pas un réglage de code.",
+     "source": "docs/VERROUS.md"
+    }
+   ],
+   "unites": [
+    "A-05c",
+    "A-05c2",
+    "A-05c3",
+    "A-05c4",
+    "A-05c5",
+    "A-05c6",
+    "A-05c7",
+    "A-05c8",
+    "A-05c9",
+    "A-05i10"
+   ]
+  },
+  {
+   "id": "div",
+   "nom": "Divertor",
+   "role": "Le « pot d'échappement » en bas de la chambre : il reçoit la chaleur et les particules qui sortent du plasma. Verrou ★★★.",
+   "acquis": [
+    {
+     "texte": "Limite PsepBt/qAR active partout mais ne commande la taille qu'au-dessus de ~1200 MWe, quand la fenêtre de Psep se ferme.",
+     "source": "A-05d6, campagne 022"
+    },
+    {
+     "texte": "Passer la limite de 10 à 14 : R0 −17,8 %, coût −14,7 % à 1350 MWe.",
+     "source": "campagne 022"
+    },
+    {
+     "texte": "Plafonds de puissance : 1138 MWe (limite 10), 1296 (12), 1400 MWe (14, avec 150 kA par spire TF).",
+     "source": "A-05f4, A-05f5, campagnes 033-034"
+    }
+   ],
+   "verrous": [
+    {
+     "texte": "Où se ferme la fenêtre de Psep à limite 14 ?",
+     "source": "A-05f6"
+    },
+    {
+     "texte": "La physique du divertor n'est pas simulée (code 1D Hermes-3 non branché, attaquabilité 2/5).",
+     "source": "docs/VERROUS.md"
+    }
+   ],
+   "unites": [
+    "A-05d",
+    "A-05d6",
+    "A-05f",
+    "A-05f2",
+    "A-05f3",
+    "A-05f4",
+    "A-05f5",
+    "A-05f6"
+   ]
+  },
+  {
+   "id": "heat",
+   "nom": "Chauffage et génération de courant",
+   "role": "Antennes radiofréquence (ICRF, hybride basse) et injecteurs : ils chauffent le plasma, le font passer en mode H et entretiennent son courant.",
+   "acquis": [
+    {
+     "texte": "SPARC au point nominal : P_sep ≈ 0,75 × le seuil L–H.",
+     "source": "A-12c"
+    },
+    {
+     "texte": "En L-mode à ⟨n⟩ 2,0e20, 25 MW d'ICRF donnent 1,06-1,09 × le seuil de Martin (DT), mais 0,95-0,98 × le P_min de l'EPFL.",
+     "source": "A-12b"
+    },
+    {
+     "texte": "Deux branches de solution (75 ou 200 MW d'injection) expliquaient les écarts entre critères d'optimisation.",
+     "source": "A-05e, campagnes 045 et 048"
+    }
+   ],
+   "verrous": [
+    {
+     "texte": "La H-mode installée à 2e20 tient-elle jusqu'à la densité nominale ?",
+     "source": "A-12d"
+    },
+    {
+     "texte": "ARC : l'injection revient à 36,8-40,6 MW (publié 38,6) avec un bootstrap calé, mais la base garde le profil de courant par défaut (25,2 MW à 525 MW) : à basculer.",
+     "source": "A-04e, campagnes/052_arc_bootstrap_cale/analyse.md ; A-04f"
+    }
+   ],
+   "unites": [
+    "A-12",
+    "A-12b",
+    "A-12c",
+    "A-12d",
+    "A-05e"
+   ]
+  },
+  {
+   "id": "blanket",
+   "nom": "Couverture tritigène",
+   "role": "La couche autour du plasma qui capte les neutrons, en tire la chaleur et régénère le tritium à partir du lithium. Verrou ★★★.",
+   "acquis": [
+    {
+     "texte": "56 kg de tritium brûlés par an et par GW de fusion, pour un stock civil mondial d'environ 20 kg.",
+     "source": "V-03, docs/fiches/verrou_tritium.md"
+    },
+    {
+     "texte": "TBR requis entre ≈ 1,01 et 1,82 selon les hypothèses de cycle.",
+     "source": "V-03"
+    },
+    {
+     "texte": "Monter l'efficacité de combustion de 2 % à 10 % divise l'inventaire de démarrage d'ARC par 3,4 (1,14 → 0,33 kg).",
+     "source": "V-03"
+    }
+   ],
+   "verrous": [
+    {
+     "texte": "Le TBR n'est pas calculé : PROCESS n'en donne pas, OpenMC est absent de PyPI et conda-forge est refusé par le proxy.",
+     "source": "A-20"
+    },
+    {
+     "texte": "Modèle de cycle du tritium à compartiments à écrire.",
+     "source": "T-02"
+    }
+   ],
+   "unites": [
+    "V-03",
+    "A-20",
+    "T-02"
+   ]
+  },
+  {
+   "id": "vv",
+   "nom": "Chambre à vide et première paroi",
+   "role": "L'enceinte étanche et la paroi face au plasma, bombardées par les neutrons de 14 MeV.",
+   "acquis": [
+    {
+     "texte": "Quand on relâche la densité, la charge neutronique sur la paroi devient l'une des limites qui prennent le relais.",
+     "source": "A-05c, campagne 014"
+    }
+   ],
+   "verrous": [
+    {
+     "texte": "Matériaux sous neutrons de 14 MeV : aucune source représentative avant IFMIF-DONES (2034). Non attaqué : la simulation peut en mesurer le coût, pas le résoudre.",
+     "source": "docs/VERROUS.md"
+    }
+   ],
+   "unites": []
+  },
+  {
+   "id": "cryo",
+   "nom": "Cryostat et cryogénie",
+   "role": "La grande enceinte isolante qui garde les aimants supraconducteurs à très basse température.",
+   "acquis": [],
+   "verrous": [
+    {
+     "texte": "Échecs de PROCESS sous 4,5 K d'hélium dans les bobines TF, pas encore diagnostiqués (erreur d'entrée ou vraie limite ?).",
+     "source": "A-05a3"
+    }
+   ],
+   "unites": [
+    "A-05a3"
+   ]
+  },
+  {
+   "id": "diag",
+   "nom": "Diagnostics et contrôle",
+   "role": "Les capteurs et le pilotage en temps réel, dont la prédiction et l'évitement des disruptions. Verrou ★★★.",
+   "acquis": [],
+   "verrous": [
+    {
+     "texte": "Prédiction des disruptions : benchmark ouvert TokaMark (FAIR-MAST, 11 573 tirs), pas encore attaqué par le projet.",
+     "source": "docs/VERROUS.md"
+    }
+   ],
+   "unites": []
+  },
+  {
+   "id": "plant",
+   "nom": "Centrale (puissance et coût)",
+   "role": "Le bilan global : puissance électrique visée, taille et coût. C'est l'objectif que PROCESS optimise.",
+   "acquis": [
+    {
+     "texte": "Grand tokamak faisable de 100 à 1400 MWe selon les bornes ; coût minimal vers 700 MWe avec le rayonnement du bilan d'ITER.",
+     "source": "A-05d, A-05f, campagnes 011-034"
+    },
+    {
+     "texte": "Le rayonnement de cœur (0,6 → 1,0) change peu le classement des verrous mais beaucoup les chiffres : coût +27 % à 900 MWe.",
+     "source": "A-05f, campagne 029"
+    }
+   ],
+   "verrous": [
+    {
+     "texte": "Classement quantitatif de chaque verrou (gain si on le relâche de 10 %) à faire.",
+     "source": "A-06"
+    },
+    {
+     "texte": "Choix du premier zoom après la couche 0D.",
+     "source": "D-01"
+    }
+   ],
+   "unites": [
+    "A-05",
+    "A-05d",
+    "A-05d2",
+    "A-05d3",
+    "A-05d4",
+    "A-05d5",
+    "A-05i8",
+    "A-06",
+    "D-01"
+   ]
+  }
+ ],
+ "hors_maquette": {
+  "V-02b": "chiffres de l'état de l'art, pas un composant",
+  "V-10": "équilibres MHD 3D (stellarators), hors tokamak"
+ }
 }
