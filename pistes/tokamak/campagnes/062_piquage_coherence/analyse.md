@@ -21,13 +21,13 @@ Chaîne `c077` (tableau complet des trois chaînes dans `tables_analyse.txt`) :
 
 | αn | R0 (m) | Pfus (MW) | coût | ⟨Te⟩ (keV) | ⟨ne⟩ (1e19 m⁻³) |
 |---|---|---|---|---|---|
-| 0,5 (`an05_c077`) | 10,3373 | 1707,7 | 772,89 | 10,373 | 6,7388 |
+| 0,5 (`an05_c077`) | 10,3368 | 1707,7 | 772,89 | 10,373 | 6,7388 |
 | 1,0 (`m_c077`) | 10,3154 | 1706,5 | 769,17 | 10,406 | 6,6321 |
-| 1,5 (`an15_c077`) | 10,2923 | 1705,3 | 765,42 | 10,453 | 6,5597 |
+| 1,5 (`an15_c077`) | 10,2920 | 1705,3 | 765,42 | 10,453 | 6,5597 |
 
-- **Pfus de PROCESS ne bouge presque pas** (×1,00069 à αn 0,5, ×0,99929 à αn 1,5) : la puissance électrique nette
+- **Pfus de PROCESS ne bouge presque pas** (×1,00071 à αn 0,5, ×0,99928 à αn 1,5) : la puissance électrique nette
   (400 MWe) est une contrainte saturée, la fusion est donc tenue. Le gain du piquage passe dans la taille de la machine :
-  R0 +0,21 % / −0,22 %, coût +0,48 % / −0,49 % (×1,00483 / ×0,99513 à c077 ; mêmes ordres à c075 et c080 : coût
+  R0 +0,21 % / −0,23 %, coût +0,48 % / −0,49 % (×1,00484 / ×0,99513 à c077 ; mêmes ordres à c075 et c080 : coût
   795,95 / 787,64 contre 791,81 ; 741,95 / 735,48 contre 738,77).
 - Le proxy « ⟨T⟩ et machine fixés » de A-11i (×0,954 / ×1,038 sur la fusion) ne décrit donc pas PROCESS réoptimisé : à
   l'optimum, la sensibilité de PROCESS au piquage est environ huit fois plus faible en coût (±0,5 %) qu’en fusion à machine fixée (−4,6 % / +3,8 %).
@@ -82,3 +82,22 @@ Le H de cohérence 0D/1,5D de la machine de 400 MWe dépend du piquage de densit
 presque insensible (Pfus tenue par la puissance nette, coût ±0,5 %) ; la sensibilité vient du transport TORAX + QLKNN.
 Le piquage de densité est donc une hypothèse de premier ordre pour le point de cohérence (≈ ±0,03 en H), du même ordre que
 l'écart H 0,75-0,80 étudié par A-11h.
+
+## 6. Correction par A-11l (2026-12-24, même jour, provisoire) — la conclusion du § 5 est révisée
+Les § 3 à 5 utilisent TORAX sur la géométrie **et la densité** de `m_c077`. A-11l a refait TORAX sur les optima
+réoptimisés (`../../torax/a11l_coherence_lissee/tableau.md`, 3 calculs) :
+
+| cas | Pfus TORAX (MW) | écart à PROCESS(αn) | H de cohérence |
+|---|---|---|---|
+| αn 1,5, optimum `an15_c077` | 1757,5 (contre 1833,8 sur m_c077) | +3,06 % | **0,7834 (+0,014)** |
+| αn 0,5 lissé ρ_a 0,75, optimum `an05_c077` | 1681,2 (contre 1634,6 sur m_c077) | −1,55 % | **0,7637 (−0,005)** |
+| αn 0,5 lissé ρ_a 0,80, optimum `an05_c077` | 993,7 (état bas) | −41,81 % | non défini |
+
+- L'estimation d'erreur du § 4 (ΔH ≈ ∓0,003) était **sous-estimée d'un facteur ≈ 5-6** : elle ne tenait compte que de R0,
+  alors que PROCESS réoptimisé change aussi ⟨ne⟩ (6,7388 / 6,5597 contre 6,6321e19 m⁻³ à αn 0,5 / 1,5, soit +1,6 % / −1,1 %),
+  que la passerelle transmet à TORAX et dont la fusion dépend au carré.
+- **Conclusion révisée** : sur les machines cohérentes, le H de cohérence vaut 0,764-0,783 pour αn 0,5-1,5 (0,769 à
+  αn 1,0) : il bouge de **moins de 0,02** (+0,014 au plus). La plage 0,752-0,802 du § 5 et la réponse « oui » à la
+  question de A-11i sont remplacées par celles-ci. Le constat « PROCESS presque insensible au piquage (coût ±0,5 %) » tient.
+- Machine cohérente révisée (`../../torax/a11l_coherence_lissee/tableau.md`) : R0 10,386 / 10,323 / 10,197 m et coût
+  780,2 / 770,3 / 752,1 à αn 0,5 / 1,0 / 1,5 (au lieu de 794,1 / 770,3 / 733,9 au § 3), soit +1,3 % / −2,4 %.

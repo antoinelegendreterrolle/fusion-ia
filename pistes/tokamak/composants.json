@@ -119,8 +119,8 @@
      "source": "A-11k : torax/a11k_lissage/README.md, torax/a11k_lissage/tableau.md"
     },
     {
-     "texte": "Avec PROCESS réoptimisé au même piquage αn (campagne 062), la fusion PROCESS ne bouge pas (contrainte de 400 MWe nets) et le coût varie de ±0,5 % seulement ; le point de cohérence 0D/1,5D se déplace donc par TORAX : H 0,752 (αn 0,5, densité lissée) à 0,802 (αn 1,5), contre 0,769 à αn 1,0, soit un coût de 734 à 794 contre 770 mUSD/kWh (1990) (provisoire).",
-     "source": "A-11i : campagnes/062_piquage_coherence/analyse.md, tables_analyse.txt"
+     "texte": "Avec PROCESS réoptimisé au même piquage αn (campagne 062), la fusion PROCESS ne bouge pas (contrainte de 400 MWe nets) et le coût varie de ±0,5 % seulement. TORAX relancé sur ces optima (densité lissée sous αn 1) donne un H de cohérence 0D/1,5D de 0,764 (αn 0,5) à 0,783 (αn 1,5), contre 0,769 à αn 1,0 : le point de cohérence est robuste au piquage supposé à ±0,015 (coût 752-780 contre 770 mUSD/kWh 1990) (provisoire).",
+     "source": "A-11i, A-11l : campagnes/062_piquage_coherence/analyse.md, torax/a11l_coherence_lissee/tableau.md"
     }
    ],
    "unites": [
