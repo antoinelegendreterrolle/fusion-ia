@@ -120,7 +120,23 @@ bremsstrahlung + impuretés (ion moyen), ≈ 2,25 × bremsstrahlung, sans synchr
   manquante de PROCESS ; le critère de reproduction devrait alors comparer W et τE·P_loss plutôt que ⟨T⟩ volumique.
 - Ce calcul corrige l'attribution « rayonnement de cœur » de `campagnes/060_sparc_piedestal/analyse.md` (note en tête).
 
-## Convention du POPCON publié : le Q ≈ 11 correspond à H98 ≈ 1,10 en calcul 0D cohérent (A-02d, 2026-12-23, provisoire, à vérifier par Antoine)
+## Convention du POPCON publié : le Q ≈ 11 demande ≈ 13 % de confinement de plus en calcul 0D cohérent (H98 0,99-1,10 selon la convention de rayonnement) (A-02d, 2026-12-23, provisoire, relu le 2026-12-24)
+> **Relecture du 2026-12-24 (contre-expertise)** :
+> 1. **Citation vérifiée** dans le PDF d'[arXiv:2311.05016](https://arxiv.org/abs/2311.05016) : p. 1 « a precursor to
+>    the cfsPOPCON scoping tool » ; p. 6 « plasma stored energy W_p ∼ ⟨n_e⟩⟨T_e⟩ » ; tableau p. 4 : P_rad 2,25 × brems,
+>    décalages ν −0,1 / −0,2, « P in τ_E calc. » P_SOL (ancienne) puis P_in (actuelle). **Limite** : « ∼ » ne tranche
+>    pas, car à piquage fixé W intégré sur les profils est aussi proportionnel à ⟨n⟩⟨T⟩. La preuve que W est calculé
+>    sans corrélation des profils reste le code cfspopcon 9.0.2 (PR #4), pas le mémo.
+> 2. **Le chiffre H98 1,10 dépend d'une troisième convention, celle de la puissance dans τE.** La convention
+>    « cohérente » de `conventions_q.py` retire tout le rayonnement (P_loss = P_in − P_rad, comme l'article). Si l'on
+>    garde P_in, comme la version actuelle de cfsPOPCON et, semble-t-il, la base de données d'IPB98 **[à vérifier]**,
+>    le même calcul (`variante_p_in.py`, sortie `.txt`, seul changement : un interrupteur) donne **H98 0,985** pour
+>    Pfus 140 MW aux piquages publiés (0,977 / 0,950 / 0,926 pour αn 0,33 / 0,43 / 0,53), et Q 11,52 à H98 1.
+>    Ce qui est robuste, c'est le **rapport** : en convention cohérente, il faut ≈ 13 % de confinement de plus que
+>    dans la convention de l'article (H/H_calé 1,130 dans les deux variantes). La valeur absolue de H98 dépend de la
+>    convention de rayonnement : de 0,99 à 1,10.
+> 3. Conséquence pour A-02e (campagne 061, hfact 1,042-1,068) : PROCESS y retire le rayonnement de cœur (rr 1,0) ;
+>    le hfact trouvé dépend donc lui aussi de ce choix. Suite : A-02g (convention de P_loss dans IPB98).
 Détail et chiffres : `calculs/a02d_convention_popcon/README.md`, script `conventions_q.py` (sortie `conventions_q.txt`).
 - **Source de la convention** : Body, Hasse & Creely, « The SPARC Primary Reference Discharge defined by cfsPOPCON »
   (mémo du 2023-10-23, [arXiv:2311.05016](https://arxiv.org/abs/2311.05016)). Le point de Creely 2020 a été défini avec
