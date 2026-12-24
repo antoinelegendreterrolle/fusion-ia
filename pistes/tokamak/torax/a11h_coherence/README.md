@@ -22,3 +22,14 @@ PROCESS. La campagne 042 affine l'échelle ; où est le point de cohérence, que
 
 **Limites.** Mêmes que A-11g (géométrie ITER hybride remise à l'échelle, QLKNN, densité prescrite,
 cas d'exemple PROCESS, chaîne 0D non validée sur ARC) : **provisoire**.
+
+**Sensibilité au piquage de densité (A-11i à A-11l, 2026-12-24, provisoire).** Le H de cohérence ≈ 0,769 est
+obtenu avec la densité PROCESS (αn 1,0) prescrite à TORAX. Avec la forme PROCESS brute, la fusion TORAX tombe de moitié
+sous αn ≈ 0,75-0,9 (826-848 contre 1701 MW, `../a11j_decrochage/README.md`) : seuil de transport TEM de QLKNN au
+dernier point de sa fenêtre (ρ 0,92), déclenché par le gradient de densité près de ρ 0,90-0,94, sans bistabilité
+(`../a11k_lissage/README.md`). C'est un **artefact de passerelle** : avec la marche de densité lissée depuis ρ_a 0,75 à
+⟨n⟩ égal, la fusion revient (1634,6 MW à αn 0,5, A-11k) et, sur les optima réoptimisés par PROCESS (campagne 062), le
+H de cohérence vaut **0,764-0,783 de αn 0,5 à 1,5** (`../a11l_coherence_lissee/README.md`). **Choix de construction
+proposé** : H ≈ 0,77 à αn 1,0 reste le point de cohérence de référence ; le lissage depuis ρ_a 0,75 (aujourd'hui dans
+`../a11k_lissage/lissage.py`, pas encore dans `../a11_passerelle/`) devient le défaut de la passerelle pour αn < 1
+(unité A-11m). Limite : le seuil se situe entre ρ_a 0,75 et 0,80 ; un raccord plus étroit retombe dans l'état bas.
