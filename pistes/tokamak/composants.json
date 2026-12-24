@@ -117,6 +117,10 @@
     {
      "texte": "Ce décrochage est un artefact de passerelle : en lissant la marche de densité depuis ρ 0,75 (même ⟨n⟩), la fusion TORAX revient à 1634,6 MW à αn 0,5 (×0,961, effet de forme seul ×0,952) et 1669,4 MW à αn 0,75. Un raccord depuis ρ 0,85 ne suffit pas (831,0 MW). Le transport de l'état bas est un TEM piloté par le gradient de densité au dernier point de QLKNN (ρ 0,92) (provisoire).",
      "source": "A-11k : torax/a11k_lissage/README.md, torax/a11k_lissage/tableau.md"
+    },
+    {
+     "texte": "Avec PROCESS réoptimisé au même piquage αn (campagne 062), la fusion PROCESS ne bouge pas (contrainte de 400 MWe nets) et le coût varie de ±0,5 % seulement ; le point de cohérence 0D/1,5D se déplace donc par TORAX : H 0,752 (αn 0,5, densité lissée) à 0,802 (αn 1,5), contre 0,769 à αn 1,0, soit un coût de 734 à 794 contre 770 mUSD/kWh (1990) (provisoire).",
+     "source": "A-11i : campagnes/062_piquage_coherence/analyse.md, tables_analyse.txt"
     }
    ],
    "unites": [
