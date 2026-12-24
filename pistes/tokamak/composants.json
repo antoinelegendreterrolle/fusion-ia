@@ -63,6 +63,10 @@
         {
           "texte": "SPARC : les entrées publiées (POPCON) donnent Pfus 149,9 MW à 7,3 keV volumique (+7 %, un piquage de température 2,31 au lieu de 2,5 suffit). Fusion par unité de pression au carré : PROCESS et POPCON à ±10 % l'un de l'autre, mais 26-33 % au-dessus des profils TRANSP (piédestal −23 %, Ti < Te −10 %) (provisoire).",
           "source": "A-05g4, calculs/a05g4_sparc_fusion_pression/README.md"
+        },
+        {
+          "texte": "Machine de 400 MWe : PROCESS (profils à piédestal) et TORAX (densité prescrite) ont le même rendement fusion par unité de pression au carré à 4-5,5 % près (TORAX en dessous, surtout parce que Ti < Te) ; l'écart de 26-33 % de SPARC venait des profils paraboliques. Égaliser ce rendement ne déplace la cohérence 0D/1,5D que de H ≈ 0,77 à 0,79 (provisoire).",
+          "source": "A-05g5, calculs/a05g5_grand_tokamak_fusion_pression/README.md"
         }
       ],
       "verrous": [
