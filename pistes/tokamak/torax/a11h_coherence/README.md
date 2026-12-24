@@ -30,5 +30,6 @@ dernier point de sa fenêtre (ρ 0,92), déclenché par le gradient de densité 
 (`../a11k_lissage/README.md`). C'est un **artefact de passerelle** : avec la marche de densité lissée depuis ρ_a 0,75 à
 ⟨n⟩ égal, la fusion revient (1634,6 MW à αn 0,5, A-11k) et, sur les optima réoptimisés par PROCESS (campagne 062), le
 H de cohérence vaut **0,764-0,783 de αn 0,5 à 1,5** (`../a11l_coherence_lissee/README.md`). **Choix de construction
-retenu** : la passerelle lisse la densité depuis ρ_a 0,75 pour αn < 1, et H ≈ 0,77 à αn 1,0 reste le point de cohérence
-de référence. Limite : le seuil se situe entre ρ_a 0,75 et 0,80 ; un raccord plus étroit retombe dans l'état bas.
+proposé** : H ≈ 0,77 à αn 1,0 reste le point de cohérence de référence ; le lissage depuis ρ_a 0,75 (aujourd'hui dans
+`../a11k_lissage/lissage.py`, pas encore dans `../a11_passerelle/`) devient le défaut de la passerelle pour αn < 1
+(unité A-11m). Limite : le seuil se situe entre ρ_a 0,75 et 0,80 ; un raccord plus étroit retombe dans l'état bas.
