@@ -12,7 +12,7 @@
 
 ## Valeurs publiées (tableau 1)
 R0 6,2 m ; a 2,0 m ; V 831 m³ ; κ95 1,70 ; δ95 0,33 ; Ip 15 MA ; q95 3,0 ; ⟨ne⟩ 10,1·10¹⁹ m⁻³ ;
-⟨Te⟩ 8,8 keV ; ⟨Ti⟩ 8,0 keV ; **Pfus 400 MW ; Paux 40 MW ; Q 10** ; τE 3,7 s ; W 321 MJ ;
+⟨Te⟩ 8,8 keV ; ⟨Ti⟩ 8,0 keV ; **Pfus 400 MW ; Paux 40 MW ; Q 10** ; τE 3,7 s ; W 321 MJ (non tabulé : 1,5(⟨ne⟩⟨Te⟩+⟨ni⟩⟨Ti⟩)V = 320,8 MJ, 327,1 MJ avec la pondération des profils ; `calculs/a05g3_iter_tau_e/`) ;
 fHe 3,2 % ; fBe 2,0 % ; fAr 0,12 % ; Zeff 1,66 ; Prad 47 MW.
 Note : l'objectif « 500 MW, Q 10 » souvent cité (Loarte 2025) n'est pas ce scénario documenté ;
 la campagne 012 comparait à tort à 500 MW (voir CIMETIÈRE).

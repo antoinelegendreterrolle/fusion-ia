@@ -1,4 +1,6 @@
 # Analyse — 028 ITER, robustesse de la reproduction avec rr = 1,0 (A-03c)
+> Note A-05g3 (2026-12-23) : « W 321 MJ » ne figure pas au tableau 1 d'arXiv 2408.14404 ; il est reconstitué par 1,5(⟨ne⟩⟨Te⟩ + ⟨ni⟩⟨Ti⟩)V = 320,8 MJ (327,1 MJ avec la pondération des profils de 027). La justification de rr 1,0 tient (rayonnement retiré implicite 67-71 % de Prad). Voir `../../calculs/a05g3_iter_tau_e/README.md`.
+
 
 Cible : scénario inductif 2 d'ITER (ITER Technical Basis, IAEA 2002, tableau 1 d'arXiv
 [2408.14404](https://arxiv.org/pdf/2408.14404)) : **Pfus 400 MW, Q 10**, W 321 MJ, τE 3,7 s

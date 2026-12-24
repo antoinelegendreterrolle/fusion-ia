@@ -1,5 +1,7 @@
 # Analyse — campagne 007 : facteur de confinement `hfact` (A-05b, version Nb3Sn, R0 libre)
 
+> **Précision (2026-12-23, A-05i13)** : la limite de β qui arrête la série à `h1_5` n'est pas une limite de Troyon saisie : PROCESS v3.4.2 applique βN thermique ≤ 4 lᵢ = 3,6 (Wesson ; `i_beta_norm_max` 1 par défaut, la valeur 3,0 de la base est écrasée, voir `../058_figure7_levier_betaN/analyse.md` § 3). Marges et βN thermiques de cette campagne : `../../calculs/a05i13_audit_beta/audit_beta.txt`.
+
 > **Provisoire** (règle 3 de CLAUDE.md) : la chaîne PROCESS a reproduit SPARC à ±10 % (A-02, `fiches/sparc_0D.md`) mais pas encore ITER (A-03), et la référence est un « grand tokamak » (R0 ≈ 8 m). Toutes les valeurs viennent de `resultats.csv` / `resultats.jsonl` de cette campagne. Coûts en dollars 1990 (modèle PROCESS) : seules les variations relatives ont un sens. `hfact` est le multiplicateur de la loi d'échelle de confinement (H98 dans les sorties).
 
 ## Question

@@ -1,6 +1,6 @@
 {
  "_lisez_moi": "Texte de la vue 3D du tableau de bord (unité S-02). Tenu par l'agent : quand une unité change un acquis ou un verrou d'un composant, mettre à jour ce fichier dans la même exécution. Les statuts des unités et la couleur des composants sont calculés depuis DESK.md par scripts/tableau_de_bord.py : ne pas les écrire ici. Chaque acquis ou verrou porte sa source (unité, campagne ou fichier).",
- "mis_a_jour": "2026-12-23",
+ "mis_a_jour": "2026-12-24",
  "chiffres_cles": [
   {
    "valeur": "3 / 3",
@@ -55,6 +55,18 @@
     {
      "texte": "ARC, base Wesson (arc_wes_IN.DAT) : à Pfus 525 MW, Q 12,9 (−5,0 %), Pinj 40,6 MW (+5,3 %), fBS 0,61 (−3,0 %) ; seuls H98 et βN de PROCESS restent à plus de 5 % de la publication.",
      "source": "A-04f, campagnes/055_arc_wesson_base/analyse.md"
+    },
+    {
+     "texte": "ITER : τE de PROCESS à −7 % du publié (3,437 contre 3,7 s) sans écart de convention ni de loi : ⟨Te⟩ et ⟨ne⟩ publiés sont volumiques comme dans PROCESS (n ligne/volumique 1,015) ; l'écart vient de P_loss +10 % (95,5 contre 86,7 MW), H98 implicite du point publié 1,02-1,03 (provisoire).",
+     "source": "A-05g3, calculs/a05g3_iter_tau_e/README.md"
+    },
+    {
+     "texte": "SPARC : les entrées publiées (POPCON) donnent Pfus 149,9 MW à 7,3 keV volumique (+7 %, un piquage de température 2,31 au lieu de 2,5 suffit). Fusion par unité de pression au carré : PROCESS et POPCON à ±10 % l'un de l'autre, mais 26-33 % au-dessus des profils TRANSP (piédestal −23 %, Ti < Te −10 %) (provisoire).",
+     "source": "A-05g4, calculs/a05g4_sparc_fusion_pression/README.md"
+    },
+    {
+     "texte": "Machine de 400 MWe : PROCESS (profils à piédestal) et TORAX (densité prescrite) ont le même rendement fusion par unité de pression au carré à 4-5,5 % près (TORAX en dessous, surtout parce que Ti < Te) ; l'écart de 26-33 % de SPARC venait des profils paraboliques. Égaliser ce rendement ne déplace la cohérence 0D/1,5D que de H ≈ 0,77 à 0,79 (provisoire).",
+     "source": "A-05g5, calculs/a05g5_grand_tokamak_fusion_pression/README.md"
     }
    ],
    "verrous": [
@@ -83,8 +95,8 @@
      "source": "A-02c, calculs/a02c_sparc_portee/profils_piedestal.txt, rayonnement_coeur.txt, campagnes/060_sparc_piedestal/analyse.md"
     },
     {
-     "texte": "La limite de β appliquée est βN thermique ≤ 3,6 (Wesson, 4 lᵢ, défaut de PROCESS v3.4.2), pas le 3,0 écrit dans les bases. À densité ×2, la relâcher ne rapporte que −1,1 % de capex (elle se libère vers βN total 4,3, puis la bobine TF bute sur ses dimensions minimales imposées) ; la durcir à 3,0 coûterait +8 % (provisoire).",
-     "source": "A-05i11, A-05i12 (campagnes 056, 058, 059), campagnes/059_figure7_betaN_saisi/analyse.md"
+     "texte": "La limite de β appliquée est βN thermique ≤ 3,6 (Wesson, 4 lᵢ, défaut de PROCESS v3.4.2), pas le 3,0 écrit dans les bases. À densité ×2, la relâcher ne rapporte que −1,1 % de capex (elle se libère vers βN total 4,3, puis la bobine TF bute sur ses dimensions minimales imposées) ; la durcir à 3,0 coûterait +8 % (provisoire). Audit de toutes les campagnes : les reproductions de SPARC, ITER et ARC ne s'approchent jamais de la limite (βN thermique ≤ 2,92) ; les leviers de densité, q95 et hfact de la machine de 400 MWe tournent à βN thermique 3,0-3,6 et sont donc obtenus avec 3,6.",
+     "source": "A-05i11, A-05i12, A-05i13 (campagnes 056, 058, 059), campagnes/059_figure7_betaN_saisi/analyse.md, calculs/a05i13_audit_beta/audit_beta.txt"
     },
     {
      "texte": "Portée de l'écart de SPARC : la convention de l'énergie stockée ne touche que SPARC (W publié = 1,02-1,05 × W en moyennes, contre 1,18-1,26 avec les profils) ; ITER a une densité presque plate (c = 1,02) et ARC tire W de β (1,12-1,19 × W en moyennes, c = 1,15). La fusion bouge d'environ ±9 % par 0,1 de piquage de densité pour SPARC et ARC, ±1 % pour ITER (provisoire).",
@@ -93,6 +105,22 @@
     {
      "texte": "SPARC : le Q ≈ 11 publié est calculé avec W en moyennes volumiques et la densité volumique dans IPB98 (POPCON de CFS). En calcul 0D cohérent (comme PROCESS), à H98 = 1 et P_RF 11,1 MW, Q tombe à 6,0-6,9 ; il faut H98 ≈ 1,10 pour retrouver 140 MW (provisoire, PR à vérifier).",
      "source": "A-02d, calculs/a02d_convention_popcon/README.md ; Body, Hasse & Creely 2023, arXiv:2311.05016"
+    },
+    {
+     "texte": "PROCESS confirme ce calcul à la main : aux piquages publiés de SPARC (un seul piquage de densité, 0,33 ou 0,43), Pfus 140 MW et Q 11 reviennent ensemble à hfact 1,042-1,068, à moins de 0,02 de la prédiction ; l'écart restant est le biais connu (≈ 6 % sur Q) du modèle à la main (provisoire).",
+     "source": "A-02e, campagnes/061_sparc_hfact_convention/analyse.md"
+    },
+    {
+     "texte": "Machine de 400 MWe : le point de cohérence 0D/1,5D (H ≈ 0,77) dépend du piquage de densité prescrit à TORAX. À αn 1,5 au lieu de 1,0, la fusion TORAX monte de 7,8 % (H de cohérence +0,03 si PROCESS ne change pas). Sous αn ≈ 0,75-0,9, elle est divisée par 2 (826-848 contre 1701 MW) : seuil de transport QLKNN juste sous le haut du piédestal (χ_i ×13 à ρ 0,92), déclenché par la marche de densité raide de la forme PROCESS pour αn < 1, sans bistabilité (provisoire).",
+     "source": "A-11i, A-11j : torax/a11i_piquage/tableau.md, torax/a11j_decrochage/tableau.md"
+    },
+    {
+     "texte": "Ce décrochage est un artefact de passerelle : en lissant la marche de densité depuis ρ 0,75 (même ⟨n⟩), la fusion TORAX revient à 1634,6 MW à αn 0,5 (×0,961, effet de forme seul ×0,952) et 1669,4 MW à αn 0,75. Un raccord depuis ρ 0,85 ne suffit pas (831,0 MW). Le transport de l'état bas est un TEM piloté par le gradient de densité au dernier point de QLKNN (ρ 0,92) (provisoire).",
+     "source": "A-11k : torax/a11k_lissage/README.md, torax/a11k_lissage/tableau.md"
+    },
+    {
+     "texte": "Avec PROCESS réoptimisé au même piquage αn (campagne 062), la fusion PROCESS ne bouge pas (contrainte de 400 MWe nets) et le coût varie de ±0,5 % seulement. TORAX relancé sur ces optima (densité lissée sous αn 1) donne un H de cohérence 0D/1,5D de 0,764 (αn 0,5) à 0,783 (αn 1,5), contre 0,769 à αn 1,0 : le point de cohérence est robuste au piquage supposé à ±0,015 (coût 752-780 contre 770 mUSD/kWh 1990) (provisoire).",
+     "source": "A-11i, A-11l : campagnes/062_piquage_coherence/analyse.md, torax/a11l_coherence_lissee/tableau.md"
     }
    ],
    "unites": [
@@ -126,8 +154,14 @@
     "A-05i11",
     "A-05i12",
     "A-05i13",
+    "A-05i14",
     "A-11i",
-    "A-02e"
+    "A-02e",
+    "A-02f",
+    "A-05g5",
+    "A-11j",
+    "A-11k",
+    "A-11l"
    ]
   },
   {

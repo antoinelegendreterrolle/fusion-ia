@@ -1,0 +1,51 @@
+Contrôle : sigv(10 keV) = 1.1362e-22 m3/s ; V = 21.123 m3
+
+1) Point publié (POPCON, profils paraboliques, <ne> 3,1e20, <T> 7,3 keV volumique)
+  nu_ne 1,43, nu_ni 1,33, nu_T 2,5, n_DT/ne 0,85       Pfus  149.89 MW | <p> 0.8134 MPa (moyennes 0.6784, x1.199) | Phi 10.7250 | <Te> 7.300 keV (pondéré 8.907) | nu_T 2.50, nu_ne 1.43 | Phi avec Pfus publiée/PROCESS 10.0173
+  idem, n_DT = ni (borne, = profils_piedestal 157,4)   Pfus  157.38 MW | <p> 0.8134 MPa (moyennes 0.6784, x1.199) | Phi 11.2607 | <Te> 7.300 keV (pondéré 8.907) | nu_T 2.50, nu_ne 1.43
+  nu 1,33 pour ne et ni                                Pfus  149.89 MW | <p> 0.7970 MPa (moyennes 0.6784, x1.175) | Phi 11.1708 | <Te> 7.300 keV (pondéré 8.577) | nu_T 2.50, nu_ne 1.33
+  -> Pfus calculée / publiée = 1.0706 (Pfus publiée 140 MW : Phi 10.0173)
+
+2) Base PROCESS (alphan 0,53, alphat 1,5 : nu 1,53 / 2,5), composition A-05g2 (n_DT/ne 0,8353, ni/ne 0,9008)
+  <T> 7,3 keV volumique                                Pfus  177.84 MW | <p> 0.8700 MPa (moyennes 0.6892, x1.262) | Phi 11.1230 | <Te> 7.300 keV (pondéré 9.215) | nu_T 2.50, nu_ne 1.53
+  <T> pondéré 7,3 keV (contrôle A-05g2 : 108,31 MW)    Pfus  108.32 MW | <p> 0.6892 MPa (moyennes 0.5459, x1.262) | Phi 10.7971 | <Te> 5.783 keV (pondéré 7.300) | nu_T 2.50, nu_ne 1.53
+
+3) PROCESS, campagne 057 (q95 3,44, Ip 8,705 MA, hfact 1, rr 1,0) : Pfus et <Te> de PROCESS, profils de la base
+  057 an33_q3_44 (alphan 0.33)                         Pfus  112.92 MW | <p> 0.7182 MPa (moyennes 0.6113, x1.175) | Phi 10.3652 | <Te> 6.475 keV (pondéré 7.607) | nu_T 2.50, nu_ne 1.33 | Phi avec Pfus publiée/PROCESS 10.3715 | W modèle 22.755 MJ / PROCESS 22.755 MJ
+  057 an43_q3_44 (alphan 0.43)                         Pfus  120.74 MW | <p> 0.7315 MPa (moyennes 0.5995, x1.220) | Phi 10.6839 | <Te> 6.350 keV (pondéré 7.748) | nu_T 2.50, nu_ne 1.43 | Phi avec Pfus publiée/PROCESS 10.6905 | W modèle 23.176 MJ / PROCESS 23.176 MJ
+  057 an53_q3_44 (alphan 0.53)                         Pfus  129.08 MW | <p> 0.7452 MPa (moyennes 0.5903, x1.262) | Phi 11.0058 | <Te> 6.252 keV (pondéré 7.893) | nu_T 2.50, nu_ne 1.53 | Phi avec Pfus publiée/PROCESS 11.0126 | W modèle 23.610 MJ / PROCESS 23.610 MJ
+
+4) TRANSP + TGLF (Rodriguez-Fernandez 2020, fig. 3(b) numérisée en A-11c), n_DT/ne 0,85, ni/ne 0,871
+  fig. 3(b), courbe Te n°1                             Pfus  107.39 MW | <p> 0.7891 MPa (moyennes 0.7228, x1.092) | Phi 8.1656 | <Te> 7.945 keV (pondéré 8.699) | nu_T 2.81, nu_ne 1.37 | Phi avec Pfus publiée/PROCESS 8.2500 | <Ti> 7.564 keV, nu_Ti 2.62
+  fig. 3(b), courbe Te n°2                             Pfus  107.39 MW | <p> 0.7883 MPa (moyennes 0.7217, x1.092) | Phi 8.1821 | <Te> 7.923 keV (pondéré 8.683) | nu_T 2.80, nu_ne 1.37 | Phi avec Pfus publiée/PROCESS 8.2667 | <Ti> 7.564 keV, nu_Ti 2.62
+  Décomposition de l'écart de Phi TRANSP / POPCON (profils de la courbe n°1) :
+    TRANSP (Ti de la figure)                                                       Phi 8.1656 (  +0.0 % / TRANSP), Pfus 107.39 MW, <p> 0.7891 MPa
+    TRANSP avec Ti = Te                                                            Phi 9.0769 ( +11.2 % / TRANSP), Pfus 125.61 MW, <p> 0.8094 MPa
+    paraboliques aux moyennes et nu de TRANSP (nu_n 1.37, nu_T 2.81), Ti = Te      Phi 11.8213 ( +44.8 % / TRANSP), Pfus 199.28 MW, <p> 0.8934 MPa
+    paraboliques, nu POPCON (1,43 / 1,33 / 2,5), moyennes TRANSP                   Phi 10.6513 ( +30.4 % / TRANSP), Pfus 176.79 MW, <p> 0.8864 MPa
+    POPCON publié recalculé (<T> 7,3, <ne> 3,1e20)                                 Phi 10.7250 ( +31.3 % / TRANSP), Pfus 149.89 MW, <p> 0.8134 MPa
+  publié (tableau 3) : <Te> 8,2, <Ti> 7,8 keV ; nu_Te 2,7, nu_Ti 2,5, nu_ne 1,3 ; Pfus ≈ 108,5 MW (A-11c)
+
+5) Quel piquage redonne Pfus 140 MW à <ne> 3,1e20 et <T> 7,3 keV ? (Pfus calculée, sans calage)
+  nu_T (nu_ne 1,43, nu_ni 1,33, <T> volumique)         : 2.314
+  nu_ni = nu_ne - 0,1 (nu_T 2,5, <T> volumique)        : 1.271
+  nu_T, <T> pondéré 7,3 keV (nu publiés pour n)        : aucune racine
+  nu_ni = nu_ne - 0,1, <T> pondéré 7,3 keV             : aucune racine
+  (nu_T de 1,01 à 4,0 à <T> pondéré 7,3 keV : Pfus maximale 133.59 MW à nu_T 4.00)
+  (à nu publiés et <T> pondéré 7,3 keV : <T> volumique 5.983 keV, Pfus 98.14 MW)
+
+6) Même question avec la composition de la base PROCESS (n_DT/ne 0,8353, nu_ne = nu_ni) à <T> 7,3 keV volumique
+  nu_T à nu_n 1,33                                     : 2.405
+  nu_T à nu_n 1,43                                     : 2.155
+  nu_n à nu_T 2,5                                      : 1.301
+
+7) Synthèse : Phi = Pfus/(<p>^2 V) (MW m^-3 MPa^-2), rapporté au point publié (Pfus 140 MW)
+  publié POPCON (Pfus 140 MW)                Phi 10.0173  (  +0.0 %)
+  POPCON recalculé (Bosch-Hale)              Phi 10.7250  (  +7.1 %)
+  base PROCESS à 7,3 keV vol. (modèle)       Phi 11.1230  ( +11.0 %)
+  PROCESS 057 alphan 0.33                    Phi 10.3715  (  +3.5 %)
+  PROCESS 057 alphan 0.43                    Phi 10.6905  (  +6.7 %)
+  PROCESS 057 alphan 0.53                    Phi 11.0126  (  +9.9 %)
+  TRANSP fig. 3(b), Pfus publiée 108,5 MW    Phi 8.2500  ( -17.6 %)
+  TRANSP fig. 3(b), Pfus recalculée          Phi 8.1656  ( -18.5 %)
+  Pfus à pression égale à celle du point publié (<p> 0.8134 MPa) : PROCESS 057 alphan 0.33 144.9 MW ; PROCESS 057 alphan 0.43 149.4 MW ; PROCESS 057 alphan 0.53 153.9 MW

@@ -1,0 +1,118 @@
+Poids effectif TORAX : w ∝ rho (1 -0.1646 rho^2 -0.1564 rho^4) (à un seul terme : 1 -0.3089 rho^2) ; rapport w_TORAX / (2 rho drho) : 1.155 au centre, 1.096 à rho 0,5, 0.785 au bord
+Contrôle : sigv(10 keV) = 1.1362e-22 m3/s ; W base 5e-06 ; rho_ped 0.94, alphan 1.0, alphat 1.45, tbeta 2.0
+
+== h_c070 (042, H 0.70, Pinj 75 MW) : Zeff 1.7544, f_He 0.0550, f_Xe 2.96e-04 -> Z_Xe 46.7, n_DT/ne 0.8760 (Z_W 40/60 : 0.8760/0.8760), ni/ne 0.9312
+    PROCESS (piédestal, Ti = Te)       Pfus   1735.5 MW | <p> 0.2086 MPa (x1.056 des moyennes) | Phi 8.32909 | <ne> 6.456e19 | <Te> 9.886 <Ti> 9.886 keV (Te pondéré 10.442) | W 1498.4 MJ | Pfus de l'outil 1736.2 MW (-0.03 %) | W PROCESS 1498.1 MJ (+0.02 %)
+    TORAX, poids 2 rho drho (sans ajust.) Pfus   1904.4 MW | <p> 0.2254 MPa (x1.048 des moyennes) | Phi 8.15218 | <ne> 6.441e19 | <Te> 10.792 <Ti> 10.493 keV (Te pondéré 11.486) | W 1554.4 MJ | Pfus de l'outil 2068.1 MW (-7.92 %) | W -5.66 %
+    TORAX (profils finaux, poids ajusté) Pfus   2087.8 MW | <p> 0.2392 MPa (x1.040 des moyennes) | Phi 7.93969 | <ne> 6.529e19 | <Te> 11.389 <Ti> 11.029 keV (Te pondéré 12.043) | W 1649.2 MJ | Pfus de l'outil 2068.1 MW (+0.95 %) | W TORAX 1647.6 MJ (+0.10 %) | ne_vol TORAX 6.529e19, Te_vol 11.387, Ti_vol 11.030
+    Phi par les scalaires des outils (Pfus, W, V) : PROCESS 8.33478 (<p> 0.2086 MPa), TORAX 7.87976 (<p> 0.2389 MPa) -> TORAX/PROCESS 0.9454
+    Décomposition de Phi (grandeur intensive : le volume n'y entre pas) :
+      PROCESS                                  Phi 8.32909 ( +0.00 % / PROCESS) | Pfus   1735.5 MW | <p> 0.2086 MPa | <Te> 9.886
+      profils PROCESS, poids TORAX             Phi 8.18198 ( -1.77 % / PROCESS) | Pfus   1896.8 MW | <p> 0.2200 MPa | <Te> 10.365
+      + forme de Te TORAX (Ti = Te, même <Te>) Phi 8.50359 ( +2.10 % / PROCESS) | Pfus   1996.1 MW | <p> 0.2214 MPa | <Te> 10.365
+      + niveau de Te TORAX (Ti = Te)           Phi 8.31333 ( -0.19 % / PROCESS) | Pfus   2356.3 MW | <p> 0.2433 MPa | <Te> 11.389
+      + Ti de TORAX (= TORAX)                  Phi 7.93969 ( -4.68 % / PROCESS) | Pfus   2174.9 MW | <p> 0.2392 MPa | <Te> 11.389
+      densité prescrite à TORAX / profil PROCESS (même rho) : écart max 4.97 %
+
+== m_c073 (042, H 0.73, Pinj 75 MW) : Zeff 1.8112, f_He 0.0560, f_Xe 3.19e-04 -> Z_Xe 46.9, n_DT/ne 0.8728 (Z_W 40/60 : 0.8728/0.8728), ni/ne 0.9291
+    PROCESS (piédestal, Ti = Te)       Pfus   1721.6 MW | <p> 0.2159 MPa (x1.057 des moyennes) | Phi 8.32251 | <ne> 6.538e19 | <Te> 10.107 <Ti> 10.107 keV (Te pondéré 10.684) | W 1437.2 MJ | Pfus de l'outil 1722.2 MW (-0.03 %) | W PROCESS 1436.9 MJ (+0.02 %)
+    TORAX, poids 2 rho drho (sans ajust.) Pfus   1745.7 MW | <p> 0.2243 MPa (x1.050 des moyennes) | Phi 8.14651 | <ne> 6.523e19 | <Te> 10.597 <Ti> 10.345 keV (Te pondéré 11.274) | W 1433.1 MJ | Pfus de l'outil 1895.3 MW (-7.90 %) | W -5.62 %
+    TORAX (profils finaux, poids ajusté) Pfus   1914.0 MW | <p> 0.2379 MPa (x1.041 des moyennes) | Phi 7.93988 | <ne> 6.612e19 | <Te> 11.179 <Ti> 10.870 keV (Te pondéré 11.817) | W 1520.0 MJ | Pfus de l'outil 1895.3 MW (+0.98 %) | W TORAX 1518.5 MJ (+0.10 %) | ne_vol TORAX 6.612e19, Te_vol 11.178, Ti_vol 10.872
+    Phi par les scalaires des outils (Pfus, W, V) : PROCESS 8.32818 (<p> 0.2159 MPa), TORAX 7.87839 (<p> 0.2376 MPa) -> TORAX/PROCESS 0.9460
+    Décomposition de Phi (grandeur intensive : le volume n'y entre pas) :
+      PROCESS                                  Phi 8.32251 ( +0.00 % / PROCESS) | Pfus   1721.6 MW | <p> 0.2159 MPa | <Te> 10.107
+      profils PROCESS, poids TORAX             Phi 8.16481 ( -1.89 % / PROCESS) | Pfus   1882.0 MW | <p> 0.2279 MPa | <Te> 10.605
+      + forme de Te TORAX (Ti = Te, même <Te>) Phi 8.40938 ( +1.04 % / PROCESS) | Pfus   1958.7 MW | <p> 0.2291 MPa | <Te> 10.605
+      + niveau de Te TORAX (Ti = Te)           Phi 8.30348 ( -0.23 % / PROCESS) | Pfus   2149.2 MW | <p> 0.2415 MPa | <Te> 11.179
+      + Ti de TORAX (= TORAX)                  Phi 7.93988 ( -4.60 % / PROCESS) | Pfus   1993.8 MW | <p> 0.2379 MPa | <Te> 11.179
+      densité prescrite à TORAX / profil PROCESS (même rho) : écart max 4.97 %
+
+== h_c075 (042, H 0.75, Pinj 199 MW) : Zeff 2.8343, f_He 0.0601, f_Xe 7.44e-04 -> Z_Xe 48.3, n_DT/ne 0.8437 (Z_W 40/60 : 0.8437/0.8437), ni/ne 0.9045
+    PROCESS (piédestal, Ti = Te)       Pfus   2245.3 MW | <p> 0.2543 MPa (x1.062 des moyennes) | Phi 7.93528 | <ne> 6.704e19 | <Te> 11.700 <Ti> 11.700 keV (Te pondéré 12.428) | W 1669.3 MJ | Pfus de l'outil 2246.1 MW (-0.04 %) | W PROCESS 1669.0 MJ (+0.02 %)
+    TORAX, poids 2 rho drho (sans ajust.) Pfus   1885.5 MW | <p> 0.2349 MPa (x1.071 des moyennes) | Phi 8.13609 | <ne> 6.689e19 | <Te> 10.746 <Ti> 10.895 keV (Te pondéré 11.448) | W 1480.1 MJ | Pfus de l'outil 2047.9 MW (-7.93 %) | W -5.75 %
+    TORAX (profils finaux, poids ajusté) Pfus   2068.0 MW | <p> 0.2495 MPa (x1.062 des moyennes) | Phi 7.91004 | <ne> 6.780e19 | <Te> 11.350 <Ti> 11.472 keV (Te pondéré 12.011) | W 1572.1 MJ | Pfus de l'outil 2047.9 MW (+0.98 %) | W TORAX 1570.5 MJ (+0.10 %) | ne_vol TORAX 6.780e19, Te_vol 11.342, Ti_vol 11.467
+    Phi par les scalaires des outils (Pfus, W, V) : PROCESS 7.94082 (<p> 0.2542 MPa), TORAX 7.84931 (<p> 0.2492 MPa) -> TORAX/PROCESS 0.9885
+    Décomposition de Phi (grandeur intensive : le volume n'y entre pas) :
+      PROCESS                                  Phi 7.93528 ( +0.00 % / PROCESS) | Pfus   2245.3 MW | <p> 0.2543 MPa | <Te> 11.700
+      profils PROCESS, poids TORAX             Phi 7.71717 ( -2.75 % / PROCESS) | Pfus   2456.2 MW | <p> 0.2697 MPa | <Te> 12.340
+      + forme de Te TORAX (Ti = Te, même <Te>) Phi 7.72009 ( -2.71 % / PROCESS) | Pfus   2466.5 MW | <p> 0.2702 MPa | <Te> 12.340
+      + niveau de Te TORAX (Ti = Te)           Phi 7.96053 ( +0.32 % / PROCESS) | Pfus   2151.6 MW | <p> 0.2485 MPa | <Te> 11.350
+      + Ti de TORAX (= TORAX)                  Phi 7.91004 ( -0.32 % / PROCESS) | Pfus   2154.3 MW | <p> 0.2495 MPa | <Te> 11.350
+      densité prescrite à TORAX / profil PROCESS (même rho) : écart max 4.97 %
+
+== m_c075 (042, H 0.75, Pinj 75 MW) : Zeff 1.8495, f_He 0.0567, f_Xe 3.33e-04 -> Z_Xe 47.1, n_DT/ne 0.8706 (Z_W 40/60 : 0.8706/0.8706), ni/ne 0.9277
+    PROCESS (piédestal, Ti = Te)       Pfus   1713.5 MW | <p> 0.2207 MPa (x1.058 des moyennes) | Phi 8.31111 | <ne> 6.587e19 | <Te> 10.256 <Ti> 10.256 keV (Te pondéré 10.847) | W 1401.4 MJ | Pfus de l'outil 1714.1 MW (-0.03 %) | W PROCESS 1401.1 MJ (+0.02 %)
+    TORAX, poids 2 rho drho (sans ajust.) Pfus   1650.7 MW | <p> 0.2233 MPa (x1.051 des moyennes) | Phi 8.14311 | <ne> 6.572e19 | <Te> 10.470 <Ti> 10.251 keV (Te pondéré 11.136) | W 1361.5 MJ | Pfus de l'outil 1793.2 MW (-7.95 %) | W -5.63 %
+    TORAX (profils finaux, poids ajusté) Pfus   1810.1 MW | <p> 0.2368 MPa (x1.042 des moyennes) | Phi 7.94049 | <ne> 6.662e19 | <Te> 11.042 <Ti> 10.769 keV (Te pondéré 11.670) | W 1443.8 MJ | Pfus de l'outil 1793.2 MW (+0.94 %) | W TORAX 1442.7 MJ (+0.08 %) | ne_vol TORAX 6.661e19, Te_vol 11.042, Ti_vol 10.772
+    Phi par les scalaires des outils (Pfus, W, V) : PROCESS 8.31677 (<p> 0.2206 MPa), TORAX 7.87871 (<p> 0.2367 MPa) -> TORAX/PROCESS 0.9473
+    Décomposition de Phi (grandeur intensive : le volume n'y entre pas) :
+      PROCESS                                  Phi 8.31111 ( +0.00 % / PROCESS) | Pfus   1713.5 MW | <p> 0.2207 MPa | <Te> 10.256
+      profils PROCESS, poids TORAX             Phi 8.14650 ( -1.98 % / PROCESS) | Pfus   1873.4 MW | <p> 0.2331 MPa | <Te> 10.767
+      + forme de Te TORAX (Ti = Te, même <Te>) Phi 8.34394 ( +0.40 % / PROCESS) | Pfus   1936.2 MW | <p> 0.2341 MPa | <Te> 10.767
+      + niveau de Te TORAX (Ti = Te)           Phi 8.29339 ( -0.21 % / PROCESS) | Pfus   2024.1 MW | <p> 0.2401 MPa | <Te> 11.042
+      + Ti de TORAX (= TORAX)                  Phi 7.94049 ( -4.46 % / PROCESS) | Pfus   1885.7 MW | <p> 0.2368 MPa | <Te> 11.042
+      densité prescrite à TORAX / profil PROCESS (même rho) : écart max 4.97 %
+
+== m_c077 (043, H 0.77, Pinj 75 MW) : Zeff 1.8881, f_He 0.0574, f_Xe 3.48e-04 -> Z_Xe 47.2, n_DT/ne 0.8685 (Z_W 40/60 : 0.8685/0.8685), ni/ne 0.9262
+    PROCESS (piédestal, Ti = Te)       Pfus   1706.0 MW | <p> 0.2254 MPa (x1.058 des moyennes) | Phi 8.29423 | <ne> 6.633e19 | <Te> 10.406 <Ti> 10.406 keV (Te pondéré 11.012) | W 1368.7 MJ | Pfus de l'outil 1706.5 MW (-0.03 %) | W PROCESS 1368.5 MJ (+0.02 %)
+    TORAX, poids 2 rho drho (sans ajust.) Pfus   1565.2 MW | <p> 0.2225 MPa (x1.052 des moyennes) | Phi 8.13791 | <ne> 6.618e19 | <Te> 10.353 <Ti> 10.167 keV (Te pondéré 11.009) | W 1296.8 MJ | Pfus de l'outil 1700.9 MW (-7.98 %) | W -5.62 %
+    TORAX (profils finaux, poids ajusté) Pfus   1716.5 MW | <p> 0.2359 MPa (x1.044 des moyennes) | Phi 7.93892 | <ne> 6.708e19 | <Te> 10.916 <Ti> 10.678 keV (Te pondéré 11.535) | W 1374.9 MJ | Pfus de l'outil 1700.9 MW (+0.91 %) | W TORAX 1374.0 MJ (+0.07 %) | ne_vol TORAX 6.708e19, Te_vol 10.917, Ti_vol 10.681
+    Phi par les scalaires des outils (Pfus, W, V) : PROCESS 8.29987 (<p> 0.2254 MPa), TORAX 7.87738 (<p> 0.2357 MPa) -> TORAX/PROCESS 0.9491
+    Décomposition de Phi (grandeur intensive : le volume n'y entre pas) :
+      PROCESS                                  Phi 8.29423 ( +0.00 % / PROCESS) | Pfus   1706.0 MW | <p> 0.2254 MPa | <Te> 10.406
+      profils PROCESS, poids TORAX             Phi 8.12290 ( -2.07 % / PROCESS) | Pfus   1865.4 MW | <p> 0.2382 MPa | <Te> 10.931
+      + forme de Te TORAX (Ti = Te, même <Te>) Phi 8.27714 ( -0.21 % / PROCESS) | Pfus   1915.5 MW | <p> 0.2391 MPa | <Te> 10.931
+      + niveau de Te TORAX (Ti = Te)           Phi 8.27975 ( -0.17 % / PROCESS) | Pfus   1911.1 MW | <p> 0.2388 MPa | <Te> 10.916
+      + Ti de TORAX (= TORAX)                  Phi 7.93892 ( -4.28 % / PROCESS) | Pfus   1788.1 MW | <p> 0.2359 MPa | <Te> 10.916
+      densité prescrite à TORAX / profil PROCESS (même rho) : écart max 4.97 %
+
+== m_c078 (043, H 0.78, Pinj 75 MW) : Zeff 1.9076, f_He 0.0578, f_Xe 3.56e-04 -> Z_Xe 47.3, n_DT/ne 0.8674 (Z_W 40/60 : 0.8674/0.8674), ni/ne 0.9255
+    PROCESS (piédestal, Ti = Te)       Pfus   1702.4 MW | <p> 0.2278 MPa (x1.058 des moyennes) | Phi 8.28382 | <ne> 6.655e19 | <Te> 10.482 <Ti> 10.482 keV (Te pondéré 11.094) | W 1353.4 MJ | Pfus de l'outil 1703.0 MW (-0.03 %) | W PROCESS 1353.2 MJ (+0.02 %)
+    TORAX, poids 2 rho drho (sans ajust.) Pfus   1526.4 MW | <p> 0.2221 MPa (x1.053 des moyennes) | Phi 8.13675 | <ne> 6.639e19 | <Te> 10.299 <Ti> 10.130 keV (Te pondéré 10.950) | W 1266.9 MJ | Pfus de l'outil 1658.1 MW (-7.94 %) | W -5.60 %
+    TORAX (profils finaux, poids ajusté) Pfus   1674.0 MW | <p> 0.2355 MPa (x1.045 des moyennes) | Phi 7.93942 | <ne> 6.730e19 | <Te> 10.858 <Ti> 10.639 keV (Te pondéré 11.472) | W 1343.1 MJ | Pfus de l'outil 1658.1 MW (+0.96 %) | W TORAX 1342.1 MJ (+0.08 %) | ne_vol TORAX 6.730e19, Te_vol 10.859, Ti_vol 10.642
+    Phi par les scalaires des outils (Pfus, W, V) : PROCESS 8.28945 (<p> 0.2277 MPa), TORAX 7.87636 (<p> 0.2353 MPa) -> TORAX/PROCESS 0.9502
+    Décomposition de Phi (grandeur intensive : le volume n'y entre pas) :
+      PROCESS                                  Phi 8.28382 ( +0.00 % / PROCESS) | Pfus   1702.4 MW | <p> 0.2278 MPa | <Te> 10.482
+      profils PROCESS, poids TORAX             Phi 8.10920 ( -2.11 % / PROCESS) | Pfus   1861.7 MW | <p> 0.2407 MPa | <Te> 11.013
+      + forme de Te TORAX (Ti = Te, même <Te>) Phi 8.24364 ( -0.49 % / PROCESS) | Pfus   1906.0 MW | <p> 0.2416 MPa | <Te> 11.013
+      + niveau de Te TORAX (Ti = Te)           Phi 8.27198 ( -0.14 % / PROCESS) | Pfus   1859.1 MW | <p> 0.2382 MPa | <Te> 10.858
+      + Ti de TORAX (= TORAX)                  Phi 7.93942 ( -4.16 % / PROCESS) | Pfus   1743.9 MW | <p> 0.2355 MPa | <Te> 10.858
+      densité prescrite à TORAX / profil PROCESS (même rho) : écart max 4.97 %
+
+== m_c080 (043, H 0.80, Pinj 75 MW) : Zeff 1.9466, f_He 0.0585, f_Xe 3.71e-04 -> Z_Xe 47.5, n_DT/ne 0.8652 (Z_W 40/60 : 0.8652/0.8652), ni/ne 0.9240
+    PROCESS (piédestal, Ti = Te)       Pfus   1695.8 MW | <p> 0.2325 MPa (x1.059 des moyennes) | Phi 8.25918 | <ne> 6.697e19 | <Te> 10.633 <Ti> 10.633 keV (Te pondéré 11.260) | W 1324.8 MJ | Pfus de l'outil 1696.4 MW (-0.03 %) | W PROCESS 1324.6 MJ (+0.02 %)
+    TORAX, poids 2 rho drho (sans ajust.) Pfus   1453.4 MW | <p> 0.2214 MPa (x1.054 des moyennes) | Phi 8.12945 | <ne> 6.682e19 | <Te> 10.197 <Ti> 10.058 keV (Te pondéré 10.840) | W 1211.2 MJ | Pfus de l'outil 1579.6 MW (-7.99 %) | W -5.60 %
+    TORAX (profils finaux, poids ajusté) Pfus   1594.1 MW | <p> 0.2347 MPa (x1.046 des moyennes) | Phi 7.93521 | <ne> 6.773e19 | <Te> 10.749 <Ti> 10.562 keV (Te pondéré 11.355) | W 1283.9 MJ | Pfus de l'outil 1579.6 MW (+0.92 %) | W TORAX 1283.1 MJ (+0.06 %) | ne_vol TORAX 6.773e19, Te_vol 10.750, Ti_vol 10.565
+    Phi par les scalaires des outils (Pfus, W, V) : PROCESS 8.26480 (<p> 0.2324 MPa), TORAX 7.87291 (<p> 0.2346 MPa) -> TORAX/PROCESS 0.9526
+    Décomposition de Phi (grandeur intensive : le volume n'y entre pas) :
+      PROCESS                                  Phi 8.25918 ( +0.00 % / PROCESS) | Pfus   1695.8 MW | <p> 0.2325 MPa | <Te> 10.633
+      profils PROCESS, poids TORAX             Phi 8.07815 ( -2.19 % / PROCESS) | Pfus   1854.6 MW | <p> 0.2458 MPa | <Te> 11.178
+      + forme de Te TORAX (Ti = Te, même <Te>) Phi 8.17572 ( -1.01 % / PROCESS) | Pfus   1888.1 MW | <p> 0.2466 MPa | <Te> 11.178
+      + niveau de Te TORAX (Ti = Te)           Phi 8.25449 ( -0.06 % / PROCESS) | Pfus   1762.8 MW | <p> 0.2371 MPa | <Te> 10.749
+      + Ti de TORAX (= TORAX)                  Phi 7.93521 ( -3.92 % / PROCESS) | Pfus   1660.6 MW | <p> 0.2347 MPa | <Te> 10.749
+      densité prescrite à TORAX / profil PROCESS (même rho) : écart max 4.97 %
+
+Synthèse : Phi TORAX / PROCESS (modèle à la main, et scalaires des outils), contrôles de Pfus
+  point   | H    | Pinj | Phi P   | Phi T   | T/P modèle | T/P scalaires | géométrie | forme Te | niveau Te | Ti<Te   | ctrl Pfus P | ctrl Pfus T | ctrl W T | W T/P  | Pfus T/P
+  h_c070  | 0.70 |   75 | 8.3291  | 7.9397  |  -4.68 %   |  -5.46 %      |  -1.77 %  |  +3.93 % |  -2.24 %  |  -4.49 % |  -0.03 %    |  +0.95 %    |  +0.10 % | 1.0998 | 1.1912
+  m_c073  | 0.73 |   75 | 8.3225  | 7.9399  |  -4.60 %   |  -5.40 %      |  -1.89 %  |  +3.00 % |  -1.26 %  |  -4.38 % |  -0.03 %    |  +0.98 %    |  +0.10 % | 1.0568 | 1.1005
+  h_c075  | 0.75 |  199 | 7.9353  | 7.9100  |  -0.32 %   |  -1.15 %      |  -2.75 %  |  +0.04 % |  +3.11 %  |  -0.63 % |  -0.04 %    |  +0.98 %    |  +0.10 % | 0.9410 | 0.9118
+  m_c075  | 0.75 |   75 | 8.3111  | 7.9405  |  -4.46 %   |  -5.27 %      |  -1.98 %  |  +2.42 % |  -0.61 %  |  -4.26 % |  -0.03 %    |  +0.94 %    |  +0.08 % | 1.0296 | 1.0462
+  m_c077  | 0.77 |   75 | 8.2942  | 7.9389  |  -4.28 %   |  -5.09 %      |  -2.07 %  |  +1.90 % |  +0.03 %  |  -4.12 % |  -0.03 %    |  +0.91 %    |  +0.07 % | 1.0040 | 0.9967
+  m_c078  | 0.78 |   75 | 8.2838  | 7.9394  |  -4.16 %   |  -4.98 %      |  -2.11 %  |  +1.66 % |  +0.34 %  |  -4.02 % |  -0.03 %    |  +0.96 %    |  +0.08 % | 0.9918 | 0.9736
+  m_c080  | 0.80 |   75 | 8.2592  | 7.9352  |  -3.92 %   |  -4.74 %      |  -2.19 %  |  +1.21 % |  +0.96 %  |  -3.87 % |  -0.03 %    |  +0.92 %    |  +0.06 % | 0.9687 | 0.9312
+
+  Pfus ∝ Phi <p>^2 V  =>  Pfus T/P = (Phi T/P) x (<p> T/P)^2 x (V T/P), <p> = W / (1,5 V).
+  h_c070  : Phi 0.9454 x <p>^2 1.3126 x V 0.9599 = 1.1912 (Pfus T/P 1.1912) ; H98 TORAX 0.646 contre H PROCESS 0.70
+  m_c073  : Phi 0.9460 x <p>^2 1.2119 x V 0.9599 = 1.1005 (Pfus T/P 1.1005) ; H98 TORAX 0.661 contre H PROCESS 0.73
+  h_c075  : Phi 0.9885 x <p>^2 0.9609 x V 0.9599 = 0.9118 (Pfus T/P 0.9118) ; H98 TORAX 0.613 contre H PROCESS 0.75
+  m_c075  : Phi 0.9473 x <p>^2 1.1505 x V 0.9599 = 1.0462 (Pfus T/P 1.0462) ; H98 TORAX 0.671 contre H PROCESS 0.75
+  m_c077  : Phi 0.9491 x <p>^2 1.0940 x V 0.9599 = 0.9967 (Pfus T/P 0.9967) ; H98 TORAX 0.680 contre H PROCESS 0.77
+  m_c078  : Phi 0.9502 x <p>^2 1.0674 x V 0.9599 = 0.9736 (Pfus T/P 0.9736) ; H98 TORAX 0.685 contre H PROCESS 0.78
+  m_c080  : Phi 0.9526 x <p>^2 1.0183 x V 0.9599 = 0.9312 (Pfus T/P 0.9312) ; H98 TORAX 0.694 contre H PROCESS 0.80
+
+Point de cohérence (Pfus TORAX = Pfus PROCESS) sur la branche Pinj 75 MW, interpolation linéaire en H :
+  tel quel (A-11h)                           : H ≈ 0.7687
+  si Phi TORAX = Phi PROCESS (scalaires)     : H ≈ 0.7905
+  si de plus V TORAX = V PROCESS             : hors de la plage 0,70-0,80
+  si seul V TORAX = V PROCESS                : H ≈ 0.7864

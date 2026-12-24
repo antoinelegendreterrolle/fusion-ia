@@ -1,5 +1,7 @@
 # Analyse — campagne 014 : q95 minimal et limite de densité du grand tokamak (A-05c, R0 libre)
 
+> **Précision (2026-12-23, A-05i13)** : la « ⟨β⟩ upper limit » saturée ici est βN thermique ≤ 3,6 (Wesson, `i_beta_norm_max` 1 par défaut de PROCESS v3.4.2 ; la valeur 3,0 de la base est écrasée, voir `../058_figure7_levier_betaN/analyse.md` § 3). Avec une limite 3,0, les gains à densité ≥ ×1,1 et q95 ≤ 2,75 seraient plus petits : `../../calculs/a05i13_audit_beta/audit_beta.txt`.
+
 > **Provisoire** (règle 3 de CLAUDE.md) : chaîne PROCESS reproduite sur SPARC (±10 %, A-02), pas sur ITER (A-03 non validée, voir `012_iter_eval/analyse.md`). Toutes les valeurs viennent de `resultats.csv` / `resultats.jsonl` de cette campagne (colonnes `R0_m`, `B0_T`, `Ip_MA`, `ne_m3`, `coe_mUSD_kWh_1990`, `capex_MUSD1990`, `Pinj_MW`, `bornes_atteintes`, `actives` ; `q95` et β lus dans `solution` du jsonl). Critère : minimiser R0 (`i_figure_merit = 1`), Pnet = 400 MWe. Question : de combien R0 et le coût varient-ils quand on relâche (ou durcit) la borne basse de q95 et la limite de densité (contrainte 5), quelle contrainte prend le relais, où devient-on infaisable vers le bas ?
 
 ## Résultat brut : 11 faisables sur 14

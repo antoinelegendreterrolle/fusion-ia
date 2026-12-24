@@ -1,0 +1,21 @@
+18 configurations, 4 en parallèle (~90 s chacune sur 1 cœur pour le grand tokamak de référence)
+  an33_h1000: ok, faisable=True, 77.1 s, saturées=0
+  an33_h1050: ok, faisable=True, 77.1 s, saturées=0
+  an33_h1025: ok, faisable=True, 77.2 s, saturées=0
+  an33_h1075: ok, faisable=True, 77.4 s, saturées=0
+  an33_h1125: code_1, faisable=False, 8.4 s, saturées=0
+  an33_h1150: code_1, faisable=False, 8.2 s, saturées=0
+  an33_h1100: ok, faisable=True, 10.3 s, saturées=0
+  an33_h1100_fni25: ok, faisable=True, 10.2 s, saturées=0
+  an43_h1000: ok, faisable=True, 10.0 s, saturées=0
+  an33_h1150_fni25: ok, faisable=True, 10.1 s, saturées=0
+  an43_h1025: ok, faisable=True, 9.9 s, saturées=0
+  an43_h1050: ok, faisable=True, 10.2 s, saturées=0
+  an43_h1100: code_1, faisable=False, 8.4 s, saturées=0
+  an43_h1125: code_1, faisable=False, 8.3 s, saturées=0
+  an43_h1075: ok, faisable=True, 10.3 s, saturées=0
+  an43_h1150: code_1, faisable=False, 8.2 s, saturées=0
+  an43_h1100_fni25: ok, faisable=True, 7.4 s, saturées=0
+  an43_h1150_fni25: ok, faisable=True, 6.6 s, saturées=0
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/061_sparc_hfact_convention/resultats.csv
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/061_sparc_hfact_convention/verrous.md
