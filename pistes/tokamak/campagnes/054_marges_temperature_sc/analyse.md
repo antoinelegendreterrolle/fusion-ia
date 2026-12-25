@@ -1,6 +1,6 @@
 # Analyse — campagne 054 : marges en température des supraconducteurs (A-05a8)
 
-**Statut : provisoire** (chaîne PROCESS v3.4.2, références A-02 à A-04 en attente de l'avis d'Antoine, règle 3).
+**Statut : provisoire** (chaîne PROCESS v3.4.2, références A-02 à A-04 en attente de l'avis d'Antoine, règle 3). *Note S-03 (2026-12-25)* : les références sont VALIDE ; les tendances relatives ne sont plus provisoires au titre de la règle 3 ; les valeurs absolues qui dépendent du confinement le restent (cas (a) de S-03, `DESK.md`).
 Tous les chiffres viennent de `resultats.csv` / `resultats.jsonl` et sont recalculés par `verif_054.py`
 (sortie : `verif_054.txt`). Base `references/large_tokamak_rr10_IN.DAT` (Nb3Sn), objectif R0.
 

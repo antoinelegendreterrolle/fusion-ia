@@ -48,7 +48,7 @@ Creely 2020 (§ 4, définition de τE) : « P_loss is the power lost through the
 
 **Résultat de 031 (2026-12-11, `campagnes/031_sparc_rr10/analyse.md`)** : avec rr 1,0 au point de calage (Ip 8,705 MA), Pfus 129,16 MW (−7,7 % vs 140) et Q 9,815 (−10,8 % vs 11) : la reproduction reste dans la tolérance de 15 %, avec un écart de signe inversé. Ploss PROCESS 26,86 MW (W/τE reconstitué 27,44), rayonnement retiré 11,07 MW. Écarts restants : τE 0,879 s (+14,2 %) et ⟨Te⟩ 6,25 keV (publié 7,3) → A-05g2. À q95 3,5 (Ip 8,556 MA), Q sort de la tolérance (−18,0 %).
 
-## τE et ⟨Te⟩ : décomposition à la main (A-05g2, 2026-12-21, provisoire, à vérifier par Antoine)
+## τE et ⟨Te⟩ : décomposition à la main (A-05g2, 2026-12-21, provisoire ; relue et fusionnée, PR #2)
 > **Relecture du 2026-12-21 (texte de Creely 2020)** : l'article écrit la loi IPB98 avec la densité **moyenne
 > ligne** (éq. 4.1) et donne T et n en **moyennes volumiques** (légende de la fig. 4) ; le tableau 2 publie
 > ν_ni = 1,33 (base : 1,53) et ν_Te = 2,5. Avec ces valeurs, H98 implicite = **0,959** (P_sep publié) au lieu de
@@ -69,7 +69,7 @@ Calcul `calculs/a05g2_sparc_tau_e/decomposition.py` (sortie `decomposition.txt`,
   tourne 8,1 % plus chaud grâce à un τ98 9,5 % plus long : **deux écarts qui se compensent**. Suites : A-05g4 (profils),
   A-05g3 (ITER).
 
-## Piquages de densité publiés : A-02 hors tolérance sur Q (A-02c, 2026-12-22, provisoire, à vérifier par Antoine)
+## Piquages de densité publiés : A-02 hors tolérance sur Q (A-02c, 2026-12-22, provisoire ; relue et fusionnée, PR #3)
 > **Relecture du 2026-12-22** : la page Cambridge contient les deux formules en texte LaTeX (pas en image) :
 > « ν_ne = ν_ne^Angioni − 0.1 » et « ν_ni = ν_ne^Angioni − 0.2 » (§ 4, après l'éq. 4.4) : **ν_ne = ν_ni + 0,1 = 1,43 confirmé**.
 > Contrôle : l'éq. (4.2) avec ν_eff 0,16 et β 0,012 du tableau 2 donne ν_ne^Angioni = 1,513, soit ν_ne 1,41 et ν_ni 1,31
@@ -89,12 +89,14 @@ Calcul `calculs/a05g2_sparc_tau_e/decomposition.py` (sortie `decomposition.txt`,
 - **Pourquoi** (`calculs/a02c_sparc_portee/fusion_piquage.py`, qui redonne les rapports de Pfus de PROCESS à < 0,01 %) :
   à ⟨n⟩ et ⟨T⟩ fixés, αn 0,33 donne ×0,811 de fusion ; PROCESS réchauffe le plasma (⟨Te⟩ 6,475 contre 6,252 keV),
   ce qui ne rend que ×1,079.
-- **Ce qui est demandé à Antoine** : (1) vérifier la lecture ν_ne = ν_ni + 0,1 sur le PDF ; (2) décider si A-02 reste
-  VALIDE avec αn 0,53 (choix de construction documenté) ou repasse à reprendre avec les piquages publiés (base
-  `sparc_IN.DAT` corrigée : unité dédiée, car elle change une référence) ; (3) dire si le critère de reproduction doit
-  porter aussi sur ⟨T⟩, τE et W (question 3 d'A-02c).
+- **Questions tranchées** (règle 10 ; S-03, 2026-12-25) : (1) lecture ν_ne = ν_ni + 0,1 confirmée dans le texte de la
+  page Cambridge (encadré ci-dessus, relecture du 2026-12-22) ; (2) A-02 reste VALIDE avec αn 0,53, **avec réserve**
+  (décision de la fusion de la PR #2, puis critère de S-03 : écart aux piquages publiés expliqué par A-02d et retrouvé
+  par PROCESS à hfact 1,042-1,068, `campagnes/061_sparc_hfact_convention/analyse.md`) ; (3) critère de reproduction
+  tranché dans S-03 (`DESK.md`) : Pfus et Q ±15 % aux piquages publiés, W ±15 % dans la convention de la publication,
+  ni ⟨T⟩ ni τE.
 
-## Rayonnement et énergie stockée : l'écart de ⟨T⟩ serait une convention de W (A-02c, question 2b, 2026-12-22, provisoire, à vérifier par Antoine)
+## Rayonnement et énergie stockée : l'écart de ⟨T⟩ serait une convention de W (A-02c, question 2b, 2026-12-22, provisoire ; relue et fusionnée, PR #4)
 > **Relecture du 2026-12-22** : le texte de Creely 2020 ne définit pas W (aucune occurrence de « stored energy »).
 > En revanche, le code POPCON ouvert de CFS, **cfspopcon 9.0.2** (PyPI, licence MIT, auteur Commonwealth Fusion
 > Systems), calcule `plasma_stored_energy` = 3/2 (⟨ne⟩⟨Te⟩ + (⟨ni⟩ + ⟨nz⟩)⟨Ti⟩) V avec des moyennes **volumiques**
@@ -155,6 +157,8 @@ Détail et chiffres : `calculs/a02d_convention_popcon/README.md`, script `conven
   TRANSP/TGLF ; TORAX en A-11c, Q 11,10) n'utilisent pas cette convention, et le mémo montre que la version actuelle de
   cfsPOPCON (profils TRANSP, P_in dans τE) redonne Pfus 136 MW, Q 14,35. Ce qui change, c'est la marge de confinement
   empirique : « H98 = 1 » dans le tableau 2 vaut ≈ 1,04-1,10 dans la convention de la base de données d'IPB98.
-- **Ce qui est demandé à Antoine** : (1) relire le mémo (p. 4-7) et dire si « W_p ∼ ⟨n_e⟩⟨T_e⟩ » doit se lire comme une
-  définition ou une simple proportionnalité ; (2) valider ou non la lecture « Q 11 ≈ H98 1,10 en convention cohérente » ;
-  (3) A-02e (campagne PROCESS à hfact 1,00-1,15) en vérifiera la prédiction.
+- **Questions tranchées** (contre-expertise de la PR #5 du 2026-12-24, fusionnée ; S-03) : (1) « W_p ∼ ⟨n_e⟩⟨T_e⟩ »
+  ne tranche pas seul (la proportionnalité vaut aussi avec des profils) ; la lecture « convention des moyennes » repose
+  sur cfspopcon 9.0.2 et sur le calage chiffré ; (2) « Q 11 ≈ H98 1,10 en convention cohérente » vaut si IPB98 prend
+  P_in − P_rad ; avec P_in, H98 0,985 (`calculs/a02d_convention_popcon/variante_p_in.txt`) : la convention est
+  tranchée par l'agent dans A-02g ; (3) A-02e (061) a vérifié la prédiction : hfact 1,042-1,068 à un seul piquage.

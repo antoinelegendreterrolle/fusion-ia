@@ -89,7 +89,7 @@ dans le texte lu. Bremsstrahlung : formule du NRL (de mémoire, **[à vérifier]
   Et 22,00-22,59 MJ correspondent à une température « plate » W / (1,5 (⟨ne⟩ + ⟨ni⟩) V) de 7,35-7,55 keV, soit le
   ⟨T⟩ 7,3 keV publié à +0,7 / +3,4 % ; dans PROCESS, W porte la corrélation n-T des profils (⟨Te⟩ pondéré par la densité
   7,61 keV = 1,175 × ⟨Te⟩ volumique 6,47 keV), ce qui explique l'écart de ⟨Te⟩ volumique (−11 à −14 %).
-- **Hypothèse (provisoire, à vérifier par Antoine, PR)** : les chiffres du tableau 2 de Creely 2020 sont cohérents entre
+- **Hypothèse (provisoire ; PR #4 relue et fusionnée le 2026-12-22)** : les chiffres du tableau 2 de Creely 2020 sont cohérents entre
   eux si l'énergie stockée est calculée avec les moyennes volumiques (W ≈ 3 ⟨n⟩⟨T⟩ V, sans corrélation des profils),
   alors que la fusion l'est avec des profils piqués. Le texte lu ne donne pas la définition de W **[à vérifier]** sur le
   PDF. Si c'est le cas, aucun code 0D qui intègre W sur les profils (PROCESS) ne peut redonner à la fois τE, ⟨T⟩ et Pfus

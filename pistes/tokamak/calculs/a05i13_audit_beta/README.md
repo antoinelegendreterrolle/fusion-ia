@@ -44,7 +44,7 @@ valeur saisie ; le seuil 1/6 n'y a pas de sens.
 Aucune autre conclusion ne cite « 3,0 » comme limite appliquée (`grep` sur tous les `.md` de `pistes/`, `docs/`,
 `STATUT.md`, 2026-12-23).
 
-## Proposition à Antoine
+## Proposition (tranchée par l'agent dans S-03 le 2026-12-25 : option 1, voir `DESK.md`, S-03 et A-05i14)
 
 Les bases disent 3,0 et appliquent 3,6. Deux choix, à trancher (changement de base = unité dédiée, A-05i14) :
 1. `i_beta_norm_max = 1` écrit explicitement : rien ne change dans les résultats, la base dit ce qu'elle fait ;

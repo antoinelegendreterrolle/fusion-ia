@@ -48,3 +48,4 @@ La validation A-02 de SPARC dépend d'un piquage de densité qui n'est pas celui
 hypothèses publiées : **PR `[À VÉRIFIER PAR ANTOINE]`** (fiche `fiches/sparc_0D.md`). Le statut d'A-02 n'est pas
 modifié ici : c'est à Antoine de décider (il l'a maintenu VALIDE avec réserve le 2026-12-21). Questions 2 et 3
 d'A-02c (forme des profils, portée pour ITER, ARC et le grand tokamak, critère de reproduction) restent à traiter.
+*Note S-03 (2026-12-25)* : tranché depuis : A-02 VALIDE avec réserve (fusion de la PR #3 ; critère de reproduction de S-03, `DESK.md`).

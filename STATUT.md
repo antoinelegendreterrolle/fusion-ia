@@ -1,9 +1,9 @@
 # Statut du projet
 
-Mis à jour : 2026-12-24 12:30
+Mis à jour : 2026-12-25 00:55
 
 ## Où on en est
-- **Couche 0D (PROCESS)** : 61 campagnes revenues de GitHub Actions et analysées. SPARC, ITER et ARC sont validés (A-02 à A-04) : ITER Pfus +3,9 %, Q −0,7 % ; SPARC Pfus −7,7 %, Q −10,8 % ; ARC par écart expliqué terme par terme. Conclusions 0D encore marquées **provisoires** : l'agent tranchera leur levée (S-03), SPARC étant validé avec réserve (A-02c, A-02d, A-02g).
+- **Couche 0D (PROCESS)** : 61 campagnes revenues de GitHub Actions et analysées. SPARC, ITER et ARC sont validés (A-02 à A-04) : ITER Pfus +3,9 %, Q −0,7 % ; SPARC Pfus −7,7 %, Q −10,8 % ; ARC par écart expliqué terme par terme. **Décisions de l'agent (S-03, à relire par une autre exécution)** : critère de reproduction = Pfus et Q ±15 % aux piquages publiés + énergie stockée ±15 % ; la mention « provisoire » générale est levée pour la couche 0D (les tendances relatives : quelle contrainte bloque, sens d'un levier) ; restent provisoires les valeurs absolues qui dépendent du confinement (jusqu'à A-02g), les points au-delà de βN thermique 3,0, et toute la couche 1,5D. Limite de β gardée à 3,6 (limite sans paroi 4 lᵢ, Sips 2004), à écrire dans les bases (A-05i14).
 - **SPARC : A-02 validé avec réserve (provisoire)**. Avec les piquages publiés (057), au même Ip : Q −26,5 % / −19,1 %, hors ±15 %. Cause trouvée (A-02d, PR #5 contre-expertisée et fusionnée) : le point publié vient d'un POPCON où W ∼ ⟨n⟩⟨T⟩ (mémo Body, Hasse & Creely 2023, arXiv:2311.05016). En calcul 0D cohérent, il faut **≈ 13 % de confinement de plus** que dans la convention de l'article pour retrouver 140 MW et Q 11 ; en valeur absolue, H98 0,99 à 1,10 selon que la loi d'échelle retire ou non le rayonnement (contre-expertise du 2026-12-24, A-02g). **PROCESS confirme le calcul à la main** (061, A-02e) : avec un seul piquage de densité (0,33-0,43), Pfus 140 MW et Q 11 reviennent ensemble à hfact 1,042-1,068, à moins de 0,02 de la prédiction ; le 1,10 (ne et ni piqués différemment) reste à vérifier par un second outil (A-02f). Cela touche la marge de confinement empirique, pas les prédictions à profils (TRANSP/TGLF, TORAX). Convention propre à SPARC : pour ITER, A-05g3 vérifie que ⟨Te⟩ et ⟨ne⟩ publiés sont volumiques comme dans PROCESS (n ligne/volumique 1,015) ; son τE −7 % vient de P_loss +10 % (95,5 contre 86,7 MW), H98 implicite 1,02-1,03. Les entrées publiées de SPARC redonnent bien ≈ 140 MW (+7 %, A-05g4) : le rendement fusion/pression n'est pas en cause, mais les profils paraboliques (PROCESS, POPCON) donnent 26-33 % de fusion de plus à pression égale que les profils TRANSP (provisoire).
 - **ARC sur la base Wesson (provisoire)** : Q 12,9 (−5,0 %), bootstrap 0,61 (−3,0 %) à Pfus 525 MW.
 - **Couche 1,5D (TORAX 2.0.0)** : ITER L-mode reproduit à ≤ 1,5 % (A-10). SPARC avec QLKNN : Q 11,1 contre 9,0 pour TRANSP + TGLF (provisoire).
@@ -11,7 +11,8 @@ Mis à jour : 2026-12-24 12:30
 - **Champ TF en Nb3Sn : ligne close** (champ crête 11-12 T, provisoire). **Tritium** (V-03) : 56 kg brûlés par an et par GW de fusion, stock mondial ≈ 20 kg.
 
 ## Suite prévue
-- S-03 (P1) : l'agent tranche les questions techniques qui étaient posées à Antoine (critère de reproduction, mention « provisoire », limite de β), avec la raison.
-- A-02g : quelle puissance entre dans IPB98 (P_in ou P_in − P_rad) et ce que devient le H98 de SPARC ; A-02f ; A-11m (lissage de densité par défaut dans la passerelle TORAX) ; A-12d (L–H de SPARC).
-- Avis d'Antoine attendu : relecture de la vue 3D (S-02). Aucune PR ouverte.
+- Relecture de S-03 par une autre exécution (P1) ; relecture de la vue 3D (S-02) sur la page publiée, par l'agent avec un navigateur.
+- A-02g : quelle puissance entre dans IPB98 (P_in ou P_in − P_rad) ; c'est elle qui lèvera la réserve sur les valeurs absolues de la couche 0D.
+- A-05i14 (limite de β écrite dans les bases, contrôle au bit près) ; A-02f ; A-11m (lissage de densité par défaut dans la passerelle TORAX) ; A-12d (L–H de SPARC).
+- Avis d'Antoine attendu : aucun (aucune PR ouverte).
 - Veille de janvier 2027 (V-07) à la 1re exécution du mois.
