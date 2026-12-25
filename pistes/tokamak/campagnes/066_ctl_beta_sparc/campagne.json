@@ -1,0 +1,24 @@
+{
+ "description": "A-05i14, controle de base. La base references/sparc_IN.DAT ecrit maintenant explicitement i_beta_norm_max = 1 (limite de Wesson, betaN thermique <= 4 li = 3,6 ; Sips, arXiv:physics/0410263, p. 19-20), qui etait la valeur par defaut de PROCESS v3.4.2 (campagnes/058_figure7_levier_betaN/analyse.md, section 3). Question : ce changement d'ecriture laisse-t-il les resultats inchanges ? Les configurations rr0_an33_h1000, ctrl_rr1_an33_h1050 sont copiees a l'identique de la campagne 063_sparc_hfact_p_in ; R0, Pfus, Q et cout doivent etre identiques au bit pres. Sinon : CIMETIERE et retour a S-03.",
+ "base": "references/sparc_IN.DAT",
+ "configs": [
+  {
+   "nom": "rr0_an33_h1000",
+   "params": {
+    "q95": 3.44,
+    "f_p_plasma_core_rad_reduction": 0.0,
+    "alphan": 0.33,
+    "hfact": 1.0
+   }
+  },
+  {
+   "nom": "ctrl_rr1_an33_h1050",
+   "params": {
+    "q95": 3.44,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "alphan": 0.33,
+    "hfact": 1.05
+   }
+  }
+ ]
+}

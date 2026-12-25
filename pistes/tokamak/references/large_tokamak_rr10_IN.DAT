@@ -333,8 +333,9 @@ alphan = 1.00
 * Temperature profile index
 alphat = 1.45 
 
-* (troyon-like) coefficient for beta scaling
-beta_norm_max = 3.0
+* beta limit: switch i_beta_norm_max made explicit (A-05i14), beta_norm_max value unused
+beta_norm_max   = 3.0 * ignored: PROCESS v3.4.2 recomputes it when i_beta_norm_max = 1 (kept for history, A-05i14)
+i_beta_norm_max = 1 * Wesson beta limit: thermal betaN <= 4 x li = 3.6 (li 0.9); Sips, arXiv:physics/0410263, p. 19-20; explicit since A-05i14 (was the v3.4.2 default)
 
 * Zohm elongation scaling adjustment factor (i_plasma_geometry=2; 3)
 fkzohm = 1.02

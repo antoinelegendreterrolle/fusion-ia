@@ -1,0 +1,21 @@
+{
+ "description": "A-05i14, controle de base. La base references/large_tokamak_rr10_IN.DAT ecrit maintenant explicitement i_beta_norm_max = 1 (limite de Wesson, betaN thermique <= 4 li = 3,6 ; Sips, arXiv:physics/0410263, p. 19-20), qui etait la valeur par defaut de PROCESS v3.4.2 (campagnes/058_figure7_levier_betaN/analyse.md, section 3). Question : ce changement d'ecriture laisse-t-il les resultats inchanges ? Les configurations ref, ref_rr06 sont copiees a l'identique de la campagne 062_piquage_coherence ; R0, Pfus, Q et cout doivent etre identiques au bit pres. Sinon : CIMETIERE et retour a S-03.",
+ "base": "references/large_tokamak_rr10_IN.DAT",
+ "configs": [
+  {
+   "nom": "ref",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0
+   }
+  },
+  {
+   "nom": "ref_rr06",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_p_plasma_core_rad_reduction": 0.6
+   }
+  }
+ ]
+}

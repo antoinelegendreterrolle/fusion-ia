@@ -288,7 +288,8 @@ aspect = 2.9204 * R0/a = 3,3/1,13 (Sorbom 2015, tableau 1)
 beta_total_vol_avg     = 0.012 * total plasma beta (`iteration variable 5`) (calculated if stellarator)
 b_plasma_toroidal_on_axis = 9.2 * B0 (Sorbom 2015, tableau 1)
 nd_plasma_electrons_vol_avg = 1.3e+20 * <n> (Sorbom 2015, tableau 1)
-beta_norm_max   = 3.0 * Troyon-like coefficient for beta scaling calculated
+beta_norm_max   = 3.0 * ignored: PROCESS v3.4.2 recomputes it when i_beta_norm_max = 1 (kept for history, A-05i14)
+i_beta_norm_max = 1 * Wesson beta limit: thermal betaN <= 4 x li = 3.6 (li 0.9); Sips, arXiv:physics/0410263, p. 19-20; explicit since A-05i14 (was the v3.4.2 default)
 f_nd_plasma_separatrix_greenwald   = 0.5 * fraction of Greenwald density to set as separatrix density; If `<0`; separatrix
 fkzohm   = 1.02 * Zohm elongation scaling adjustment factor (`i_plasma_geometry=2; 3`)
 f_c_plasma_non_inductive = 1.0 * ARC est entierement non inductif (Sorbom 2015, 03PlasmaPhysicsBasis.tex l. 106-110 et 163)
