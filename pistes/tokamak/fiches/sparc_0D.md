@@ -162,3 +162,27 @@ Détail et chiffres : `calculs/a02d_convention_popcon/README.md`, script `conven
   sur cfspopcon 9.0.2 et sur le calage chiffré ; (2) « Q 11 ≈ H98 1,10 en convention cohérente » vaut si IPB98 prend
   P_in − P_rad ; avec P_in, H98 0,985 (`calculs/a02d_convention_popcon/variante_p_in.txt`) : la convention est
   tranchée par l'agent dans A-02g ; (3) A-02e (061) a vérifié la prédiction : hfact 1,042-1,068 à un seul piquage.
+## Convention de puissance dans IPB98 : choix du projet (A-02g, 2026-12-25)
+- **Définition de la base** (lève le **[à vérifier]** de la relecture du 2026-12-24, point 2) : la base d'IPB98 ne
+  retire pas le rayonnement du cœur. ITER Physics Basis 1999 ch. 2, cité par
+  [arXiv:2311.05016](https://arxiv.org/abs/2311.05016) p. 6, et Sips et al. 2018
+  ([doi:10.1088/1741-4326/aade57](https://doi.org/10.1088/1741-4326/aade57), p. 2 : « Ploss = Pin − dWth/dt […] not
+  subtracting the plasma core radiation ») ; citations complètes sous A-02g dans `DESK.md`.
+- **Campagne 063** (`campagnes/063_sparc_hfact_p_in/analyse.md`) : avec rr 0, le point publié (140 MW, Q 11) revient à
+  hfact 0,9927 (αn 0,33) et 0,9639 (αn 0,43), contre 1,0657 / 1,0416 à rr 1,0 (061). Le rapport (0,93) est exactement
+  (P_loss rr0 / P_loss rr1)^−0,31, comme le veut la loi d'échelle ; PROCESS retire encore le synchrotron à rr 0.
+- **H98 en convention de la base (P_in strict)** : H98 = hfact × (P_in/P_loss)^−0,31, avec P_in = `Ploss_MW` +
+  `Prad_coeur_soustrait_MW` (conversion exacte au même état du plasma, vérifiée dans `verif_063.txt`). Point publié de
+  SPARC : **H98 0,943-0,969** ; reproductions à hfact nominal : ITER 0,928 (`028/rr10`), SPARC 0,901-0,904 (`057`),
+  ARC 1,712 au lieu de 1,80 (`047/q95_5_6`).
+- **Choix (décision de l'agent, réversible)** :
+  1. les bases PROCESS **gardent rr 1,0** : les reproductions (A-02 à A-04) ont été calées sur des bilans publiés qui
+     retirent le rayonnement (ITER : 73 % de P_rad retirés dans le bilan publié, `fiches/iter_0D.md` ; SPARC : Creely 2020
+     retire tout le rayonnement) ; les changer casserait des références validées sans rien apprendre, puisque la
+     conversion est exacte ;
+  2. toute valeur de **confinement requis** citée par le projet (« il faut H98 = … ») est donnée **dans la convention
+     de la base d'IPB98 (P_in)**, par la formule ci-dessus, en plus du hfact de PROCESS : c'est la seule qui se compare
+     aux mesures de la base de données (Sips 2018, résumé : « to allow a fair comparison with experimental data ») ;
+  3. conséquence : à hfact 1 et rr 1,0, les machines du projet supposent H98 ≈ 0,90-0,95 en convention de la base :
+     ces bases sont **prudentes** de 5 à 10 % sur le confinement, pas optimistes. Le cas (a) des conclusions provisoires
+     de S-03 (valeur absolue dépendant de la convention de P_loss) est levé, à condition de citer la convention.

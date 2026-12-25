@@ -1,0 +1,50 @@
+== 1. contrôles rr 1,0 (063) contre 061
+  an33 : colonnes différentes (hors nom, durée) : aucune ; Pfus 133.29822623290056
+  an43 : colonnes différentes (hors nom, durée) : aucune ; Pfus 143.9871031868908
+
+== an33 : rr 0 7 points ok (hfact 0.875-1.025), échecs ['rr0_an33_h1050']
+  hfact 0.875 : Pfus   95.76 Q  6.486 <Te> 6.008 Ploss 31.142 retiré 1.984 Pa+Pinj+Pohm-Ploss 2.880
+  hfact 0.900 : Pfus  104.47 Q  7.276 <Te> 6.246 Ploss 32.232 retiré 2.159 Pa+Pinj+Pohm-Ploss 3.136
+  hfact 0.925 : Pfus  113.58 Q  8.140 <Te> 6.490 Ploss 33.384 retiré 2.349 Pa+Pinj+Pohm-Ploss 3.411
+  hfact 0.950 : Pfus  123.05 Q  9.083 <Te> 6.739 Ploss 34.589 retiré 2.554 Pa+Pinj+Pohm-Ploss 3.705
+  hfact 0.975 : Pfus  132.85 Q 10.110 <Te> 6.993 Ploss 35.841 retiré 2.775 Pa+Pinj+Pohm-Ploss 4.017
+  hfact 1.000 : Pfus  142.94 Q 11.225 <Te> 7.252 Ploss 37.132 retiré 3.012 Pa+Pinj+Pohm-Ploss 4.348
+  hfact 1.025 : Pfus  153.27 Q 12.433 <Te> 7.514 Ploss 38.452 retiré 3.266 Pa+Pinj+Pohm-Ploss 4.699
+  Pfus_MW = 140.0 : hfact rr 0 0.9927 (entre rr0_an33_h0975 et rr0_an33_h1000) ; rr 1 (061) 1.0657 ; rapport 0.9315 (prédit 0,895)
+     au croisement rr 0 : Pfus 140.00 Q 10.900 <Te> 7.176 tauE 0.6862 Ploss 36.756 retiré 2.943 Prad 14.628
+     au croisement rr 1 : Pfus 140.00 Q 10.901 <Te> 7.176 tauE 0.8629 Ploss 29.232 retiré 10.466
+     Ploss rr0/rr1 1.2574 ; (Ploss rr0/rr1)^-0,31 0.9315 (à comparer au rapport des hfact) ; tauE rr0/rr1 0.7952
+     part retirée de P_in : rr 0 0.074 ; rr 1 0.264
+     H98 « P_in strict » : depuis rr 0 0.9693 ; depuis rr 1 0.9693
+  Q = 11.0 : hfact rr 0 0.9950 (entre rr0_an33_h0975 et rr0_an33_h1000) ; rr 1 (061) 1.0678 ; rapport 0.9318 (prédit 0,895)
+     au croisement rr 0 : Pfus 140.91 Q 11.000 <Te> 7.200 tauE 0.6862 Ploss 36.872 retiré 2.964 Prad 14.644
+     au croisement rr 1 : Pfus 140.89 Q 11.000 <Te> 7.199 tauE 0.8622 Ploss 29.347 retiré 10.487
+     Ploss rr0/rr1 1.2564 ; (Ploss rr0/rr1)^-0,31 0.9317 (à comparer au rapport des hfact) ; tauE rr0/rr1 0.7959
+     part retirée de P_in : rr 0 0.074 ; rr 1 0.263
+     H98 « P_in strict » : depuis rr 0 0.9714 ; depuis rr 1 0.9713
+
+== an43 : rr 0 6 points ok (hfact 0.875-1.0), échecs ['rr0_an43_h1025', 'rr0_an43_h1050']
+  hfact 0.875 : Pfus  103.22 Q  7.200 <Te> 5.917 Ploss 32.173 retiré 1.958 Pa+Pinj+Pohm-Ploss 2.923
+  hfact 0.900 : Pfus  112.97 Q  8.123 <Te> 6.159 Ploss 33.434 retiré 2.136 Pa+Pinj+Pohm-Ploss 3.193
+  hfact 0.925 : Pfus  123.19 Q  9.142 <Te> 6.407 Ploss 34.769 retiré 2.330 Pa+Pinj+Pohm-Ploss 3.482
+  hfact 0.950 : Pfus  133.84 Q 10.262 <Te> 6.661 Ploss 36.168 retiré 2.540 Pa+Pinj+Pohm-Ploss 3.791
+  hfact 0.975 : Pfus  144.88 Q 11.490 <Te> 6.921 Ploss 37.623 retiré 2.767 Pa+Pinj+Pohm-Ploss 4.121
+  hfact 1.000 : Pfus  156.24 Q 12.834 <Te> 7.185 Ploss 39.124 retiré 3.011 Pa+Pinj+Pohm-Ploss 4.471
+  Pfus_MW = 140.0 : hfact rr 0 0.9639 (entre rr0_an43_h0950 et rr0_an43_h0975) ; rr 1 (061) 1.0416 ; rapport 0.9255 (prédit 0,895)
+     au croisement rr 0 : Pfus 140.00 Q 10.947 <Te> 6.806 tauE 0.6717 Ploss 36.980 retiré 2.666 Prad 14.242
+     au croisement rr 1 : Pfus 140.00 Q 10.947 <Te> 6.806 tauE 0.8624 Ploss 28.807 retiré 10.839
+     Ploss rr0/rr1 1.2837 ; (Ploss rr0/rr1)^-0,31 0.9255 (à comparer au rapport des hfact) ; tauE rr0/rr1 0.7789
+     part retirée de P_in : rr 0 0.067 ; rr 1 0.273
+     H98 « P_in strict » : depuis rr 0 0.9434 ; depuis rr 1 0.9434
+  Q = 11.0 : hfact rr 0 0.9650 (entre rr0_an43_h0950 et rr0_an43_h0975) ; rr 1 (061) 1.0426 ; rapport 0.9256 (prédit 0,895)
+     au croisement rr 0 : Pfus 140.48 Q 11.000 <Te> 6.817 tauE 0.6717 Ploss 37.043 retiré 2.676 Prad 14.250
+     au croisement rr 1 : Pfus 140.48 Q 11.000 <Te> 6.817 tauE 0.8620 Ploss 28.871 retiré 10.848
+     Ploss rr0/rr1 1.2831 ; (Ploss rr0/rr1)^-0,31 0.9256 (à comparer au rapport des hfact) ; tauE rr0/rr1 0.7793
+     part retirée de P_in : rr 0 0.067 ; rr 1 0.273
+     H98 « P_in strict » : depuis rr 0 0.9444 ; depuis rr 1 0.9444
+
+== 6. H98 en convention stricte aux points de référence (bases à rr 1,0)
+  ITER (A-03c) (028_iter_rr10_robustesse/rr10) : hfact 1.000 Ploss 95.475 retiré 26.111 (part 0.215) -> H98 strict 0.9278 (facteur 0.9278)
+  SPARC αn 0,33, hfact 1 (057_sparc_piquage_publie/an33_q3_44) : hfact 1.000 Ploss 25.760 retiré 9.886 (part 0.277) -> H98 strict 0.9042 (facteur 0.9042)
+  SPARC αn 0,43, hfact 1 (057_sparc_piquage_publie/an43_q3_44) : hfact 1.000 Ploss 26.266 retiré 10.477 (part 0.285) -> H98 strict 0.9012 (facteur 0.9012)
+  ARC (A-04) (047_arc_eval_v2/q95_5_6) : hfact 1.800 Ploss 99.791 retiré 17.462 (part 0.149) -> H98 strict 1.7122 (facteur 0.9512)
