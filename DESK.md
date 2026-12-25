@@ -20,7 +20,7 @@ La campagne `002_test_ci` est poussée avec le dépôt. Vérifier que le workflo
 `001/p400` est inférieur à 0,1 %. Sinon, l'environnement GitHub donne des résultats
 différents du serveur de création : à comprendre avant toute autre campagne.
 
-### S-02 · Vue 3D du tokamak dans le tableau de bord · P2 · EN COURS (2026-12-25 02:20 : relecture de la page publiée par une exécution différente)
+### S-02 · Vue 3D du tokamak dans le tableau de bord · P2 · A RELIRE (2026-12-25 02:40 : relecture technique faite par une exécution différente, page générée et cliquable ; page publiée inaccessible depuis la session : reste la question oui/non à Antoine)
 Ajouter au tableau de bord GitHub Pages une page `tokamak.html` : maquette 3D cliquable d'un tokamak, où
 chaque composant montre ce que le projet a établi, les verrous restants et ses unités du DESK. Texte rédigé
 dans `pistes/tokamak/composants.json` (tenu par l'agent) ; statuts des unités et couleur de chaque composant
@@ -28,6 +28,7 @@ calculés par `scripts/tableau_de_bord.py` à partir du DESK, à chaque généra
 **Validé si** : la page est générée sans erreur par le workflow, chaque unité citée dans le JSON existe dans
 le DESK (contrôle du script), et la page publiée s'affiche et réagit aux clics (relecture par une exécution différente avec Chromium ; si la page publiée est inaccessible depuis la session, question oui/non à Antoine : « la maquette s'affiche-t-elle et un clic sur une bobine ouvre-t-il sa fiche ? »).
 *Fait (2026-12-19)* : `scripts/gabarit_tokamak.html` (three.js r128 depuis cdnjs), `construire_tokamak()` dans `scripts/tableau_de_bord.py` (écrit `site/tokamak.html` ; une erreur n'empêche pas `index.html`), données `pistes/tokamak/composants.json` (12 composants), lien depuis l'en-tête du tableau de bord, règle 13 (devenue 14 le 2026-12-24) complétée dans `CLAUDE.md`. Contrôle local : génération sans avertissement, maquette affichée et cliquable (Chromium, bureau et téléphone).
+*Relecture (2026-12-25 02:40, exécution différente ; `pistes/tokamak/calculs/s02_relecture/README.md`, script `s02.js`, sortie `s02.txt`)* : workflow de publication en succès, aucun avertissement du contrôle des unités (run 51700593047) ; page régénérée ouverte dans Chromium avec three.js r128 du paquet npm : maquette affichée, 10 composants sur 12 ouverts par clic sur la maquette au bureau (7 au téléphone), 12 puces et 12 fiches fonctionnelles, aucune erreur JavaScript. Correction : phrase d'introduction du gabarit (« provisoires tant qu'Antoine n'a pas statué ») alignée sur la décision 2 de S-03. Non vérifiable ici : la page publiée et le CDN (github.io, cdnjs, jsdelivr refusés par le proxy, ajoutés à `docs/domaines_a_autoriser.md`). **Question oui/non à Antoine** : « Sur https://antoinelegendreterrolle.github.io/fusion-ia/tokamak.html, la maquette 3D s'affiche-t-elle, et un clic sur une bobine orange ouvre-t-il sa fiche à droite ? » Oui → VALIDE ; non → l'agent cherche la cause (chargement de three.js depuis le CDN).
 
 ---
 

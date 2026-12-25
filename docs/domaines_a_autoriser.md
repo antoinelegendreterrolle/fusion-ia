@@ -7,8 +7,9 @@ l'a autorisé, déplace-la dans **Historique** (liste simple, avec la date et l'
 
 | Domaine | URL | Pourquoi il est utile |
 |---|---|---|
-
-*(aucune demande en attente)*
+| antoinelegendreterrolle.github.io | https://antoinelegendreterrolle.github.io/fusion-ia/tokamak.html | Relire la page publiée du tableau de bord (S-02) sans solliciter Antoine (2026-12-25) |
+| cdnjs.cloudflare.com | https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js | Bibliothèque three.js chargée par la vue 3D (S-02) |
+| cdn.jsdelivr.net | https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js | Contrôles de caméra de la vue 3D (S-02) |
 
 ## Historique (déjà autorisés)
 

@@ -1,0 +1,12 @@
+bureau canvas true [ 725, 648 ]
+bureau composants ouverts par clic sur la maquette : {"#cryo":[10,22,"Cryostat et cryogénie"],"#diag":[31,22,"Diagnostics et contrôle"],"#pf":[24,29,"Bobines poloïdales (forme, q95)"],"#tf":[38,29,"Bobines de champ toroïdal"],"#fuel":[87,29,"Injection de combustible (densité)"],"#vv":[38,36,"Chambre à vide et première paroi"],"#cs":[52,36,"Solénoïde central"],"#blanket":[66,43,"Couverture tritigène"],"#plasma":[45,57,"Plasma (cœur)"],"#div":[59,71,"Divertor"],"#plant":[87,85,"Centrale (puissance et coût)"]}
+bureau puces 12
+bureau puce 2 -> #tf
+bureau fiches 12
+bureau erreurs ["requete refusee (hors ligne volontaire) : https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@","Failed to load resource: net::ERR_FAILED"]
+telephone canvas true [ 358, 490 ]
+telephone composants ouverts par clic sur la maquette : {"#cryo":[10,29,"Cryostat et cryogénie"],"#diag":[31,29,"Diagnostics et contrôle"],"#pf":[17,36,"Bobines poloïdales (forme, q95)"],"#tf":[31,36,"Bobines de champ toroïdal"],"#cs":[52,36,"Solénoïde central"],"#vv":[31,43,"Chambre à vide et première paroi"],"#blanket":[66,43,"Couverture tritigène"],"#plasma":[38,57,"Plasma (cœur)"]}
+telephone puces 12
+telephone puce 2 -> #tf
+telephone fiches 12
+telephone erreurs ["requete refusee (hors ligne volontaire) : https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@","Failed to load resource: net::ERR_FAILED"]
