@@ -1,0 +1,5 @@
+2 configurations, 4 en parallèle (~90 s chacune sur 1 cœur pour le grand tokamak de référence)
+  aj_h1_80: ok, faisable=True, 6.6 s, saturées=0
+  ctl_h1_80: ok, faisable=True, 6.9 s, saturées=0
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/070_ctl_beta_arc/resultats.csv
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/070_ctl_beta_arc/verrous.md
