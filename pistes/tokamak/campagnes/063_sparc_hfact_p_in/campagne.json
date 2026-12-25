@@ -1,0 +1,168 @@
+{
+ "description": "A-02g, question 2. La loi d'echelle IPB98 doit-elle recevoir P_in ou P_in - P_rad ? A-02d (calculs/a02d_convention_popcon/variante_p_in.txt) predit a la main H98 1,10 au point publie de SPARC (Creely 2020, doi:10.1017/S0022377820001257 : Pfus 140 MW, Q 11) avec P_in - P_rad, et 0,985 avec P_in (convention de cfsPOPCON actuel, arXiv:2311.05016). La campagne 061 (rr 1,0, rayonnement de coeur retire de P_loss) trouve hfact 1,042-1,068. Question : avec f_p_plasma_core_rad_reduction 0 (aucun rayonnement retire, P_loss = P_in), quel hfact PROCESS redonne-t-il Pfus 140 MW et Q 11 aux piquages publies (alphan 0,33 et 0,43, q95 3,44), et le rapport hfact(rr 0)/hfact(rr 1) vaut-il ~0,985/1,10 = 0,895 comme le predit le modele a la main ? Balayage hfact 0,875 a 1,050 par 0,025 a rr 0 ; controles rr 1,0 hfact 1,050 = 061 (an33_h1050, an43_h1050) au bit pres. Mode evaluation.",
+ "base": "references/sparc_IN.DAT",
+ "configs": [
+  {
+   "nom": "rr0_an33_h0875",
+   "params": {
+    "q95": 3.44,
+    "f_p_plasma_core_rad_reduction": 0.0,
+    "alphan": 0.33,
+    "hfact": 0.875
+   }
+  },
+  {
+   "nom": "rr0_an33_h0900",
+   "params": {
+    "q95": 3.44,
+    "f_p_plasma_core_rad_reduction": 0.0,
+    "alphan": 0.33,
+    "hfact": 0.9
+   }
+  },
+  {
+   "nom": "rr0_an33_h0925",
+   "params": {
+    "q95": 3.44,
+    "f_p_plasma_core_rad_reduction": 0.0,
+    "alphan": 0.33,
+    "hfact": 0.925
+   }
+  },
+  {
+   "nom": "rr0_an33_h0950",
+   "params": {
+    "q95": 3.44,
+    "f_p_plasma_core_rad_reduction": 0.0,
+    "alphan": 0.33,
+    "hfact": 0.95
+   }
+  },
+  {
+   "nom": "rr0_an33_h0975",
+   "params": {
+    "q95": 3.44,
+    "f_p_plasma_core_rad_reduction": 0.0,
+    "alphan": 0.33,
+    "hfact": 0.975
+   }
+  },
+  {
+   "nom": "rr0_an33_h1000",
+   "params": {
+    "q95": 3.44,
+    "f_p_plasma_core_rad_reduction": 0.0,
+    "alphan": 0.33,
+    "hfact": 1.0
+   }
+  },
+  {
+   "nom": "rr0_an33_h1025",
+   "params": {
+    "q95": 3.44,
+    "f_p_plasma_core_rad_reduction": 0.0,
+    "alphan": 0.33,
+    "hfact": 1.025
+   }
+  },
+  {
+   "nom": "rr0_an33_h1050",
+   "params": {
+    "q95": 3.44,
+    "f_p_plasma_core_rad_reduction": 0.0,
+    "alphan": 0.33,
+    "hfact": 1.05
+   }
+  },
+  {
+   "nom": "ctrl_rr1_an33_h1050",
+   "params": {
+    "q95": 3.44,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "alphan": 0.33,
+    "hfact": 1.05
+   }
+  },
+  {
+   "nom": "rr0_an43_h0875",
+   "params": {
+    "q95": 3.44,
+    "f_p_plasma_core_rad_reduction": 0.0,
+    "alphan": 0.43,
+    "hfact": 0.875
+   }
+  },
+  {
+   "nom": "rr0_an43_h0900",
+   "params": {
+    "q95": 3.44,
+    "f_p_plasma_core_rad_reduction": 0.0,
+    "alphan": 0.43,
+    "hfact": 0.9
+   }
+  },
+  {
+   "nom": "rr0_an43_h0925",
+   "params": {
+    "q95": 3.44,
+    "f_p_plasma_core_rad_reduction": 0.0,
+    "alphan": 0.43,
+    "hfact": 0.925
+   }
+  },
+  {
+   "nom": "rr0_an43_h0950",
+   "params": {
+    "q95": 3.44,
+    "f_p_plasma_core_rad_reduction": 0.0,
+    "alphan": 0.43,
+    "hfact": 0.95
+   }
+  },
+  {
+   "nom": "rr0_an43_h0975",
+   "params": {
+    "q95": 3.44,
+    "f_p_plasma_core_rad_reduction": 0.0,
+    "alphan": 0.43,
+    "hfact": 0.975
+   }
+  },
+  {
+   "nom": "rr0_an43_h1000",
+   "params": {
+    "q95": 3.44,
+    "f_p_plasma_core_rad_reduction": 0.0,
+    "alphan": 0.43,
+    "hfact": 1.0
+   }
+  },
+  {
+   "nom": "rr0_an43_h1025",
+   "params": {
+    "q95": 3.44,
+    "f_p_plasma_core_rad_reduction": 0.0,
+    "alphan": 0.43,
+    "hfact": 1.025
+   }
+  },
+  {
+   "nom": "rr0_an43_h1050",
+   "params": {
+    "q95": 3.44,
+    "f_p_plasma_core_rad_reduction": 0.0,
+    "alphan": 0.43,
+    "hfact": 1.05
+   }
+  },
+  {
+   "nom": "ctrl_rr1_an43_h1050",
+   "params": {
+    "q95": 3.44,
+    "f_p_plasma_core_rad_reduction": 1.0,
+    "alphan": 0.43,
+    "hfact": 1.05
+   }
+  }
+ ]
+}
