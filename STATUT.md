@@ -1,6 +1,6 @@
 # Statut du projet
 
-Mis à jour : 2026-12-25 01:50
+Mis à jour : 2026-12-25 03:15
 
 ## Où on en est
 - **Couche 0D (PROCESS)** : 61 campagnes revenues de GitHub Actions et analysées. SPARC, ITER et ARC sont validés (A-02 à A-04) : ITER Pfus +3,9 %, Q −0,7 % ; SPARC Pfus −7,7 %, Q −10,8 % ; ARC par écart expliqué terme par terme. **Décisions de l'agent (S-03, relues et validées par une autre exécution le 2026-12-25)** : critère de reproduction = Pfus et Q ±15 % aux piquages publiés + énergie stockée ±15 % ; la mention « provisoire » générale est levée pour la couche 0D (les tendances relatives : quelle contrainte bloque, sens d'un levier) ; restent provisoires les valeurs absolues qui dépendent du confinement (jusqu'à A-02g), les points au-delà de βN thermique 3,0, et toute la couche 1,5D. Limite de β gardée à 3,6 (limite sans paroi 4 lᵢ, Sips 2004), à écrire dans les bases (A-05i14). Réserve de la relecture : la littérature énonce cette limite sur le β total, PROCESS sur le β thermique ; appliquée au total, elle coûterait ≈ +4,5 % au point densité ×2 (interpolé, à calculer : A-05i15).
@@ -11,8 +11,8 @@ Mis à jour : 2026-12-25 01:50
 - **Champ TF en Nb3Sn : ligne close** (champ crête 11-12 T, provisoire). **Tritium** (V-03) : 56 kg brûlés par an et par GW de fusion, stock mondial ≈ 20 kg.
 
 ## Suite prévue
-- Relecture de la vue 3D (S-02) sur la page publiée, par une exécution avec navigateur.
-- A-02g : quelle puissance entre dans IPB98 (P_in ou P_in − P_rad) ; c'est elle qui lèvera la réserve sur les valeurs absolues de la couche 0D.
-- A-05i14 (limite de β écrite dans les bases, contrôle au bit près) et A-05i15 (limite sur β total ou thermique : source et campagne courte) ; A-02f ; A-11m (lissage de densité par défaut dans la passerelle TORAX) ; A-12d (L–H de SPARC).
-- Avis d'Antoine attendu : aucun (aucune PR ouverte, vérifié le 2026-12-25 01:20).
+- **A-02g** : la base de données d'IPB98 ne retire pas le rayonnement du cœur (ITER Physics Basis 1999, ch. 2, cité par arXiv:2311.05016 p. 6 ; Sips 2018, Nucl. Fusion 58 126010, p. 2). La campagne 063 (SPARC avec cette convention, 18 configurations) est en calcul ; à son retour, choix de la convention de référence, en chiffrant d'abord l'effet sur ITER.
+- Vue 3D (S-02) : relue par une autre exécution, page générée et cliquable (10 composants sur 12 ouverts au clic) ; la page publiée n'est pas joignable depuis la session (domaines demandés dans `docs/domaines_a_autoriser.md`).
+- A-05i14 (limite de β écrite dans les bases) et A-05i15 (β total ou thermique) ; A-02f ; A-11m ; A-12d.
+- Avis d'Antoine attendu : aucune PR ouverte (vérifié le 2026-12-25 03:10). Une vérification oui/non : sur https://antoinelegendreterrolle.github.io/fusion-ia/tokamak.html, la maquette 3D s'affiche-t-elle, et un clic sur une bobine orange ouvre-t-il sa fiche à droite ?
 - Veille de janvier 2027 (V-07) à la 1re exécution du mois.

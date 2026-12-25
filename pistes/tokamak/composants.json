@@ -1,6 +1,6 @@
 {
  "_lisez_moi": "Texte de la vue 3D du tableau de bord (unité S-02). Tenu par l'agent : quand une unité change un acquis ou un verrou d'un composant, mettre à jour ce fichier dans la même exécution. Les statuts des unités et la couleur des composants sont calculés depuis DESK.md par scripts/tableau_de_bord.py : ne pas les écrire ici. Chaque acquis ou verrou porte sa source (unité, campagne ou fichier).",
- "mis_a_jour": "2026-12-24",
+ "mis_a_jour": "2026-12-25",
  "chiffres_cles": [
   {
    "valeur": "3 / 3",
@@ -121,6 +121,10 @@
     {
      "texte": "Avec PROCESS réoptimisé au même piquage αn (campagne 062), la fusion PROCESS ne bouge pas (contrainte de 400 MWe nets) et le coût varie de ±0,5 % seulement. TORAX relancé sur ces optima (densité lissée sous αn 1) donne un H de cohérence 0D/1,5D de 0,764 (αn 0,5) à 0,783 (αn 1,5), contre 0,769 à αn 1,0 : le point de cohérence est robuste au piquage supposé à ±0,015 (coût 752-780 contre 770 mUSD/kWh 1990) (provisoire).",
      "source": "A-11i, A-11l : campagnes/062_piquage_coherence/analyse.md, torax/a11l_coherence_lissee/tableau.md"
+    },
+    {
+     "texte": "Convention de la puissance de perte dans la loi de confinement IPB98 : la base de données d'origine ne retire pas le rayonnement du cœur (P_loss = P_in), alors que les reproductions de SPARC et d'ITER ont été calées en le retirant. Le niveau de confinement absolu (H98 ≈ 0,985 ou 1,10 au point de SPARC) en dépend ; campagne 063 en cours de calcul.",
+     "source": "A-02g : DESK.md (citations de l'ITER Physics Basis 1999 ch. 2 via arXiv:2311.05016 p. 6, et de Sips et al. 2018, Nucl. Fusion 58 126010, p. 2) ; calculs/a02d_convention_popcon/variante_p_in.txt"
     }
    ],
    "unites": [
