@@ -39,7 +39,7 @@ Couches : 0D (PROCESS, code système) → 1,5D (TORAX, transport ; TokaMaker ou 
 l'équilibre) → zooms (OpenMC pour le tritium, divertor…).
 Règle d'or : **une référence publiée reproduite avant toute conclusion** (voir CLAUDE.md).
 
-### S-03 · Trancher les questions techniques laissées à Antoine · P1 · A RELIRE (2026-12-25 : quatre décisions écrites ci-dessous, à relire par une exécution différente)
+### S-03 · Trancher les questions techniques laissées à Antoine · P1 · EN COURS (2026-12-25 01:20 : relecture par une exécution différente)
 Antoine n'est pas spécialiste de la fusion : les questions de physique ou de convention qui lui étaient posées sont tranchées par l'agent, avec la raison, de façon réversible. À traiter : (1) **critère de reproduction** de A-02 à A-04 (proposé : Pfus et Q ±15 % aux piquages publiés, plus W ±15 % dans la convention de la publication) : l'écrire dans le DESK ou le remplacer, avec la raison ; (2) **mention « provisoire » de la règle 3** : SPARC, ITER et ARC sont VALIDE ; dire, avec la raison, si les conclusions 0D la gardent (réserves de A-02c, A-02g) ou la perdent ; (3) **limite de β** (A-05i14) : choisir l'option 1 ou 2 et créer l'unité qui l'applique ; (4) relire les fiches et le DESK pour les mentions « à vérifier par Antoine » encore ouvertes, et les reformuler selon la règle 10 (décision de l'agent, vérification matérielle en oui/non, ou PR à fusionner).
 **Validé si** : chaque choix est écrit dans le DESK avec sa raison et ses sources, relu par une exécution différente (A RELIRE puis VALIDE), et `STATUT.md` ne demande plus à Antoine que des fusions de PR, des vérifications matérielles ou des choix d'orientation.
 *Décisions de l'agent (2026-12-25 00:20, à relire par une exécution différente ; réversibles)* :
