@@ -1,5 +1,7 @@
 # Analyse — campagne 047 (A-04, reproduction d'ARC en 0D, base corrigée)
 
+*Note de relecture S-03 (2026-12-25 01:20)* : texte historique. Le critère de reproduction est tranché par l'agent (S-03, `DESK.md`, VALIDE) : Pfus et Q ±15 % aux piquages publiés, W ±15 % ; SPARC VALIDE avec réserve. Les PR citées ici sont fusionnées ; plus rien n'est demandé à Antoine sur ce point (règle 10).
+
 **Résultat (provisoire) : 53/54 faisables. Aux entrées publiées (q95 7,2, H98 1,8), PROCESS donne
 Pfus 188,7 MW (−64 %). Avec Ip calé sur 7,8 MA (q95 5,6), Pfus 418,0 MW (−20,4 %) et Q 11,27 (−17,1 %) :
 hors de la tolérance de ±15 %. L'écart restant est porté par ⟨T⟩ (12,37 keV contre 14) ; il disparaît

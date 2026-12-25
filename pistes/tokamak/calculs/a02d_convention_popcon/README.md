@@ -1,5 +1,7 @@
 # A-02d — SPARC : la convention du POPCON publié change-t-elle le Q ≈ 11 ? (provisoire)
 
+*Note de relecture S-03 (2026-12-25 01:20)* : texte historique. Le critère de reproduction est tranché par l'agent (S-03, `DESK.md`, VALIDE) : Pfus et Q ±15 % aux piquages publiés, W ±15 % ; SPARC VALIDE avec réserve. Les PR citées ici sont fusionnées ; plus rien n'est demandé à Antoine sur ce point (règle 10).
+
 Statut : questions 1 et 2 traitées (2026-12-23), question 3 renvoyée au critère de A-02c. Résultat surprenant :
 PR `[À VÉRIFIER PAR ANTOINE]` (section « Convention du POPCON » de `fiches/sparc_0D.md`). Tout est **provisoire**.
 

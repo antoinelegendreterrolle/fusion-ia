@@ -1,0 +1,17 @@
+== Décision 1 : critère de reproduction (Pfus et Q ±15 % aux piquages publiés)
+ITER 028/rr10        Pfus   +3.9 %  Q   -0.7 %
+ITER 028/rr10_q2_95  Pfus  +12.7 %  Q   +7.3 %
+ITER 028/rr10_q3_05  Pfus   -4.6 %  Q   -8.6 %
+ITER 028/rr10_at13   Pfus   -4.0 %  Q   -8.4 %
+ITER 028/rr10_at17   Pfus  +10.5 %  Q   +5.6 %
+SPARC 057/an33_q3_44 Pfus  -19.3 %  Q  -26.5 %
+SPARC 057/an43_q3_44 Pfus  -13.7 %  Q  -19.1 %
+ARC 047/q95_5_6       Pfus  -20.4 %  Q  -17.1 %
+
+== Décision 3 : limite de β (option 1, Wesson 4 li)
+4 x li = 3.60
+βN total au point saturé : 3.939 (limite thermique 3,6) ; 3.330 (3,0)
+part thermique : 0.914 / 0.901  (α rapides 8.6 % / 9.9 %)
+Limite 3,6 sur le βN total -> βN thermique équivalent ≈ 3.27
+capex : 3,6 th 8339.4 ; 3,0 th 9009.0 (+8.03 %) ; 3.27 th (interpolé) ≈ 8711 (+4.5 %)
+levier densité x2 + q95 2,0 sur c7 : -21.0 % (3,6 th) ; -14.6 % (3,0 th) ; ≈ -17.5 % (limite sur βN total, interpolé)

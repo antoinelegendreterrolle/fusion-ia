@@ -1,5 +1,7 @@
 # A-05g2 (2026-12-21) — τE et ⟨Te⟩ de SPARC : PROCESS contre Creely 2020
 
+*Note de relecture S-03 (2026-12-25 01:20)* : texte historique. Le critère de reproduction est tranché par l'agent (S-03, `DESK.md`, VALIDE) : Pfus et Q ±15 % aux piquages publiés, W ±15 % ; SPARC VALIDE avec réserve. Les PR citées ici sont fusionnées ; plus rien n'est demandé à Antoine sur ce point (règle 10).
+
 Calcul à la main, sans simulation : `decomposition.py` (sortie : `decomposition.txt`,
 `python3 -I decomposition.py > decomposition.txt`). Données : `../../campagnes/031_sparc_rr10/resultats.jsonl`
 (PROCESS v3.4.2, base `references/sparc_IN.DAT`, 8 points ; point de calage `q3_44_rr10`). Point publié :

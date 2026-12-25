@@ -1,6 +1,6 @@
 # A-02c — SPARC : portée de l'accord par compensation (travail en cours)
 
-Statut : questions 1, 2, 2b et 3 traitées (provisoire) ; décision sur le critère de reproduction proposée à Antoine (fin du fichier).
+Statut : questions 1, 2, 2b et 3 traitées (provisoire) ; critère de reproduction tranché par l'agent (S-03, VALIDE le 2026-12-25 ; note en fin de fichier).
 
 ## Fait nouveau de la relecture (2026-12-22)
 Creely et al. 2020, § 4 ([doi:10.1017/S0022377820001257](https://doi.org/10.1017/S0022377820001257)) :
@@ -140,6 +140,8 @@ publié d'ARC est incohérent avec son propre W (a04e). Ajouter ⟨Te⟩ et τE 
 ne détecte pas la compensation de A-02 (W et τE y concordent mieux au mauvais piquage qu'au bon).
 
 ## Décision proposée à Antoine (critère de reproduction pour A-02 à A-04)
+*Note de relecture S-03 (2026-12-25 01:20)* : texte historique. Le critère de reproduction est tranché par l'agent (S-03, `DESK.md`, VALIDE) : Pfus et Q ±15 % aux piquages publiés, W ±15 % ; SPARC VALIDE avec réserve. Les PR citées ici sont fusionnées ; plus rien n'est demandé à Antoine sur ce point (règle 10).
+
 Garder Pfus et Q à ±15 %, et ajouter deux exigences :
 1. **Entrées de profil publiées** : l'accord doit tenir avec les piquages publiés (pas seulement avec un piquage libre
    qui compense) ; sinon la reproduction est « VALIDE avec réserve » et l'écart aux piquages publiés est chiffré.
