@@ -1,0 +1,559 @@
+{
+ "description": "A-05i16, recalcul apres bascule de references/large_tokamak_rr10_IN.DAT au beta total (i_beta_component = 0, limite 4 li = 3,6 sur le betaN total). Configurations copiees a l'identique de 048_figure7_leviers (les 54 configurations). Question : que deviennent les conclusions de 048_figure7_leviers (figure 7, leviers densite, q95 et hfact a 400 MWe) quand la limite porte sur le beta total ? Attendu : points a betaN total <= 3,6 dans 048_figure7_leviers inchanges (bruit <= 0,04 %), points au-dessus plafonnes a 3,6 avec un R0 et un cout plus eleves (072 : densite x2 +1,39 % de capex, densite x2 + q95 2,0 +3,67 %). Comparaison point par point avec 048_figure7_leviers.",
+ "base": "references/large_tokamak_rr10_IN.DAT",
+ "configs": [
+  {
+   "nom": "ref",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0
+   }
+  },
+  {
+   "nom": "c7",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "i_figure_merit": 7
+   },
+   "depart_de": "ref"
+  },
+  {
+   "nom": "f7_dn1_05",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 1.05,
+    "i_figure_merit": 7
+   },
+   "depart_de": "c7"
+  },
+  {
+   "nom": "f7_dn1_10",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 1.1,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_dn1_05"
+  },
+  {
+   "nom": "f7_dn1_15",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 1.15,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_dn1_10"
+  },
+  {
+   "nom": "f7_dn1_20",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 1.2,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_dn1_15"
+  },
+  {
+   "nom": "f7_dn1_25",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 1.25,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_dn1_20"
+  },
+  {
+   "nom": "f7_dn1_30",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 1.3,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_dn1_25"
+  },
+  {
+   "nom": "f7_dn1_35",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 1.35,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_dn1_30"
+  },
+  {
+   "nom": "f7_dn1_40",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 1.4,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_dn1_35"
+  },
+  {
+   "nom": "f7_dn1_50",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 1.5,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_dn1_40"
+  },
+  {
+   "nom": "f7_dn1_60",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 1.6,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_dn1_50"
+  },
+  {
+   "nom": "f7_dn1_70",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 1.7,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_dn1_60"
+  },
+  {
+   "nom": "f7_dn1_80",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 1.8,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_dn1_70"
+  },
+  {
+   "nom": "f7_dn1_90",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 1.9,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_dn1_80"
+  },
+  {
+   "nom": "f7_dn2_00",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 2.0,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_dn1_90"
+  },
+  {
+   "nom": "p7_dn1_25",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 1.25,
+    "i_figure_merit": 7
+   },
+   "depart_de": "c7"
+  },
+  {
+   "nom": "p7_dn1_50",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 1.5,
+    "i_figure_merit": 7
+   },
+   "depart_de": "c7"
+  },
+  {
+   "nom": "p7_dn2_00",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "f_nd_plasma_electron_limit_max": 2.0,
+    "i_figure_merit": 7
+   },
+   "depart_de": "c7"
+  },
+  {
+   "nom": "f7_q2_90",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundl(18)": 2.9,
+    "i_figure_merit": 7
+   },
+   "depart_de": "c7"
+  },
+  {
+   "nom": "f7_q2_80",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundl(18)": 2.8,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_q2_90"
+  },
+  {
+   "nom": "f7_q2_70",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundl(18)": 2.7,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_q2_80"
+  },
+  {
+   "nom": "f7_q2_60",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundl(18)": 2.6,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_q2_70"
+  },
+  {
+   "nom": "f7_q2_50",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundl(18)": 2.5,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_q2_60"
+  },
+  {
+   "nom": "f7_q2_45",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundl(18)": 2.45,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_q2_50"
+  },
+  {
+   "nom": "f7_q2_40",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundl(18)": 2.4,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_q2_45"
+  },
+  {
+   "nom": "f7_q2_35",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundl(18)": 2.35,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_q2_40"
+  },
+  {
+   "nom": "f7_q2_30",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundl(18)": 2.3,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_q2_35"
+  },
+  {
+   "nom": "f7_q2_25",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundl(18)": 2.25,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_q2_30"
+  },
+  {
+   "nom": "f7_q2_20",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundl(18)": 2.2,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_q2_25"
+  },
+  {
+   "nom": "f7_q2_15",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundl(18)": 2.15,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_q2_20"
+  },
+  {
+   "nom": "f7_q2_10",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundl(18)": 2.1,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_q2_15"
+  },
+  {
+   "nom": "f7_q2_05",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundl(18)": 2.05,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_q2_10"
+  },
+  {
+   "nom": "f7_q2_00",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundl(18)": 2.0,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_q2_05"
+  },
+  {
+   "nom": "p7_q2_50",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundl(18)": 2.5,
+    "i_figure_merit": 7
+   },
+   "depart_de": "c7"
+  },
+  {
+   "nom": "p7_q2_25",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundl(18)": 2.25,
+    "i_figure_merit": 7
+   },
+   "depart_de": "c7"
+  },
+  {
+   "nom": "p7_q2_00",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundl(18)": 2.0,
+    "i_figure_merit": 7
+   },
+   "depart_de": "c7"
+  },
+  {
+   "nom": "f7_h118",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.18,
+    "hfact": 1.17,
+    "i_figure_merit": 7
+   },
+   "depart_de": "c7"
+  },
+  {
+   "nom": "f7_h116",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.16,
+    "hfact": 1.15,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_h118"
+  },
+  {
+   "nom": "f7_h114",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.14,
+    "hfact": 1.13,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_h116"
+  },
+  {
+   "nom": "f7_h112",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.12,
+    "hfact": 1.11,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_h114"
+  },
+  {
+   "nom": "f7_h110",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.1,
+    "hfact": 1.09,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_h112"
+  },
+  {
+   "nom": "f7_h108",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.08,
+    "hfact": 1.07,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_h110"
+  },
+  {
+   "nom": "f7_h106",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.06,
+    "hfact": 1.05,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_h108"
+  },
+  {
+   "nom": "f7_h104",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.04,
+    "hfact": 1.03,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_h106"
+  },
+  {
+   "nom": "f7_h102",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.02,
+    "hfact": 1.01,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_h104"
+  },
+  {
+   "nom": "f7_h100",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.0,
+    "hfact": 0.99,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_h102"
+  },
+  {
+   "nom": "f7_h098",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.98,
+    "hfact": 0.97,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_h100"
+  },
+  {
+   "nom": "f7_h096",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.96,
+    "hfact": 0.95,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_h098"
+  },
+  {
+   "nom": "f7_h094",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.94,
+    "hfact": 0.93,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_h096"
+  },
+  {
+   "nom": "f7_h092",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.92,
+    "hfact": 0.91,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_h094"
+  },
+  {
+   "nom": "f7_h090",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.9,
+    "hfact": 0.89,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_h092"
+  },
+  {
+   "nom": "f7_h088",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.88,
+    "hfact": 0.87,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_h090"
+  },
+  {
+   "nom": "f7_h086",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 0.86,
+    "hfact": 0.85,
+    "i_figure_merit": 7
+   },
+   "depart_de": "f7_h088"
+  }
+ ]
+}

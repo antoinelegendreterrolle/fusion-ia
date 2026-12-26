@@ -916,3 +916,10 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : (provisoire pour la couche 1,5D) dans la convention de la base de données, TORAX + QLKNN prédit pour la machine de 400 MWe un confinement inférieur d'environ un tiers à la moyenne des H-modes (H98 ≈ 0,68), parce qu'un tiers de P_in y est du rayonnement de cœur ; la référence à hfact 1,2 ne suppose que H98 1,06. Le « reste de 4,6 % » de 063 est la part des α non absorbée. Pas de désaccord avec une publication : pas de PR. Rien au CIMETIÈRE. `composants.json` (plasma) mis à jour.
 - Statut de l'unité : A-02h VALIDE.
 - Suite proposée : A-05i16 ; A-02f ; A-11m ; A-12d.
+
+## 2026-12-26 01:45 — [A-05i16] Bases basculées au β total ; campagnes 073 à 084
+- Tenté : `campagnes_a_analyser.sh` vide ; aucune PR ouverte (API GitHub) ; pas la 1re exécution du mois. A-05i16 (sous-unité P3 de A-05, P1) : `i_beta_component = 1 → 0` dans les 8 bases `references/*.DAT` (commentaire de `i_beta_norm_max` corrigé : « total ») ; balayage de tous les `resultats.csv` pour trouver les points faisables à βN total > 3,6 ; `calculs/a05i16_bascule_beta_total/genere_campagnes.py` écrit 12 campagnes (8 contrôles copiés de 064-071, 4 recalculs copiés de 048, 056, 044, 037). Rien installé, aucune simulation locale.
+- Résultat (chiffres, liens vers fichiers) : points touchés (βN total > 3,6, base `large_tokamak_rr10`) : 037 10/75, 044 13/116, 048 6/54, 056 36/52 (058, 059, 072 portent sur β lui-même). Contrôles : βN total ≤ 3,33 sur les 16 points de 064-071, inchangés attendus. 205 configurations poussées (073-080 : 16 ; 081 : 54 ; 082 : 52 ; 083 : 33 ; 084 : 32). Détail : `calculs/a05i16_bascule_beta_total/README.md`.
+- Conclusion : aucune encore ; attendu : leviers de la figure 7 recalculés au β total (072 : −18,06 % au lieu de −20,97 %). Rien au CIMETIÈRE.
+- Statut de l'unité : A-05i16 ATTENTE CALCUL (campagnes 073 à 084).
+- Suite proposée : analyser 073-084 (contrôles au critère de A-05i14 ; 082 `d_dn2_q2_00` contre 072 `t_dn2_q2_00` 8646,16 M$) ; puis A-02f, A-11m, A-12d.

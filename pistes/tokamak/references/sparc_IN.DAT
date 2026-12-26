@@ -291,14 +291,14 @@ beta_total_vol_avg     = 0.012 * total plasma beta (`iteration variable 5`) (cal
 b_plasma_toroidal_on_axis       = 12.2 * toroidal field on axis (T) (`iteration variable 2`)
 nd_plasma_electrons_vol_avg     = 3.1e+20 * electron density (/m3) (`iteration variable 6`)
 beta_norm_max   = 3.0 * ignored: PROCESS v3.4.2 recomputes it when i_beta_norm_max = 1 (kept for history, A-05i14)
-i_beta_norm_max = 1 * Wesson beta limit: thermal betaN <= 4 x li = 3.6 (li 0.9); Sips, arXiv:physics/0410263, p. 19-20; explicit since A-05i14 (was the v3.4.2 default)
+i_beta_norm_max = 1 * Wesson beta limit: total betaN <= 4 x li (total since A-05i16) = 3.6 (li 0.9); Sips, arXiv:physics/0410263, p. 19-20; explicit since A-05i14 (was the v3.4.2 default)
 f_nd_plasma_separatrix_greenwald   = 0.5 * fraction of Greenwald density to set as separatrix density; If `<0`; separatrix
 fkzohm   = 1.02 * Zohm elongation scaling adjustment factor (`i_plasma_geometry=2; 3`)
 f_c_plasma_non_inductive = 0.2 * fraction of the plasma current produced by non-inductive means (`iteration variable 44`)
 ejima_coeff    = 0.3 * Ejima coefficient for resistive startup V-s formula
 hfact    = 1.0 * H factor on energy confinement times; radiation corrected (`iteration variable 10`);
 i_bootstrap_current     = 3 * switch for bootstrap current scaling
-i_beta_component   = 1 * switch for beta limit scaling (`constraint equation 24`)
+i_beta_component   = 0 * A-05i16: beta limit on TOTAL beta (fast alphas incl.), PROCESS v3.4.2 default; was 1 (thermal). Source: plasma_beta.md v3.4.2, Sips arXiv:physics/0410263 p. 19-20
 i_plasma_current = 4 * switch for plasma current scaling to use
 i_density_limit   = 7 * switch for density limit to enforce (`constraint equation 5`)
 i_beta_fast_alpha = 1 * switch for fast alpha pressure calculation
