@@ -1,0 +1,22 @@
+== c25_11_h07 (t 14.00 s) : Paux 11.00, Palpha 27.40, Pohm 0.883, P_loss 39.28, P_net 24.99, P_rad deduit 14.29 MW ; n ligne 3.4428e20, n vol 3.1844e20 ; S deduit 60.98 m2 (Delabie : 58)
+   A-12d (Hughes, P_net / 0.9456 Martin)   : 0.782
+   ITPA 2008 sur P_loss (n ligne)          : 1.163   (seuil 33.78 MW)
+   TC-26(Bt) sur P_loss, D = 1             : 1.120   (seuil 35.08 MW ; TC-26/2008 = 1.039)
+   TC-26(Bt) sur P_loss, D = 1,93          : 0.580
+   TC-26(Bt,Psep) sur P_net, D = 1         : 0.728   (seuil 34.35 MW)
+   TC-26(Bt,Psep) sur P_net, D = 2,17      : 0.335
+== c25_15 (t 14.00 s) : Paux 15.00, Palpha 28.79, Pohm 0.849, P_loss 44.64, P_net 30.19, P_rad deduit 14.45 MW ; n ligne 3.4428e20, n vol 3.1844e20 ; S deduit 60.98 m2 (Delabie : 58)
+   A-12d (Hughes, P_net / 0.9456 Martin)   : 0.945
+   ITPA 2008 sur P_loss (n ligne)          : 1.321   (seuil 33.78 MW)
+   TC-26(Bt) sur P_loss, D = 1             : 1.272   (seuil 35.08 MW ; TC-26/2008 = 1.039)
+   TC-26(Bt) sur P_loss, D = 1,93          : 0.659
+   TC-26(Bt,Psep) sur P_net, D = 1         : 0.879   (seuil 34.35 MW)
+   TC-26(Bt,Psep) sur P_net, D = 2,17      : 0.405
+== c25 (t 14.00 s) : Paux 25.00, Palpha 30.12, Pohm 0.810, P_loss 55.93, P_net 41.28, P_rad deduit 14.65 MW ; n ligne 3.4428e20, n vol 3.1844e20 ; S deduit 60.98 m2 (Delabie : 58)
+   A-12d (Hughes, P_net / 0.9456 Martin)   : 1.292
+   ITPA 2008 sur P_loss (n ligne)          : 1.656   (seuil 33.78 MW)
+   TC-26(Bt) sur P_loss, D = 1             : 1.594   (seuil 35.08 MW ; TC-26/2008 = 1.039)
+   TC-26(Bt) sur P_loss, D = 1,93          : 0.826
+   TC-26(Bt,Psep) sur P_net, D = 1         : 1.202   (seuil 34.35 MW)
+   TC-26(Bt,Psep) sur P_net, D = 2,17      : 0.554
+Controle table 5 (n 2e20, S 58) : ITPA 2008 27.3 MW (publie 21,8 ; sans 2/Meff) ; avec 2/Meff 21.8 ; TC-26(Bt) 18.6 (publie 18,8) ; TC-26(Bt,Psep) 18.3 (publie 18,6)

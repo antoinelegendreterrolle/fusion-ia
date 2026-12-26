@@ -414,8 +414,8 @@
    ],
    "verrous": [
     {
-     "texte": "Au point nominal de SPARC (11 MW d'ICRF), la H-mode ouverte à basse densité ne tient que par l'hystérésis : P_net ≈ 0,78 × le seuil dans TORAX, perdue avec le facteur 0,8 par défaut, tenue avec 0,7 ; quel facteur mesuré utiliser ?",
-     "source": "A-12d, torax/a12d_transition_lh/README.md ; A-12e"
+     "texte": "Tenue de la H-mode au point nominal de SPARC (11 MW d'ICRF) : elle dépend de la convention de puissance. Avec la loi de seuil des parois métalliques (Delabie et al. 2026, sur la puissance totale perdue), le point est 12 % au-dessus du seuil sans aucune hystérésis (vérifié dans TORAX) ; en retirant le rayonnement du cœur (36 % de la puissance dans TORAX, convention de Hughes 2025), il est à 0,73-0,78 du seuil et il faudrait ≈ 19 MW sans hystérésis (estimation). Le facteur d'hystérésis mesuré n'a pas été trouvé chiffré en accès ouvert (ASDEX Upgrade : « usually observed », Plank 2023).",
+     "source": "A-12d, A-12e : torax/a12e_hysteresis/README.md, seuils.txt ; doi:10.1088/1741-4326/ae39f2 ; doi:10.1088/1361-6587/aca35b ; A-12f"
     },
     {
      "texte": "ARC : l'injection revient à 36,8-40,6 MW (publié 38,6) avec un bootstrap calé, mais la base garde le profil de courant par défaut (25,2 MW à 525 MW) : à basculer.",
@@ -428,6 +428,7 @@
     "A-12c",
     "A-12d",
     "A-12e",
+    "A-12f",
     "A-05e"
    ]
   },

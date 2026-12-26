@@ -57,4 +57,8 @@ d'ICRF au plateau suffit dans ce modèle (0,945).
   (le piédestal EPED dépend de la densité) ; densité prescrite (pas de source de particules).
 - Seuil = Martin 2008 sans la loi paroi métallique (−16 % à 12,2 T d'après Hughes 2025, A-12c) : avec elle, le rapport au
   nominal deviendrait ≈ 0,78 / 0,84 = 0,93, au-dessus de 0,8, et la question disparaîtrait **[estimation, non calculé]**.
+  **Corrigé par A-12e** (`../a12e_hysteresis/README.md`) : cette estimation est fausse. La loi paroi métallique (TC-26,
+  Delabie et al. 2026) a un exposant de densité 1,08 : au nominal elle donne un seuil 3,9 % **plus haut** que Martin 2008
+  (−14 % seulement à 2e20). La question tient surtout à la convention de puissance : sur P_loss (rayonnement non retiré,
+  convention de la loi), le nominal est à 1,12 sans hystérésis ; sur P_net, 0,73.
 - Courant non relaxé (temps de diffusion réduit, comme dans la passerelle) ; pas de cendres d'hélium.

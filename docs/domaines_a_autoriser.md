@@ -44,3 +44,10 @@ Vérifié le 19/12/2026 : tous les domaines ci-dessous figurent dans les hôtes 
 **23/12/2026 (A-02d, convention du POPCON de SPARC)**
 - cfspopcon.readthedocs.io : documentation de cfsPOPCON (glossaire des variables, mémo « Changes to SPARC PRD »),
   https://cfspopcon.readthedocs.io/en/latest/ ; le mémo a été lu sur arXiv (2311.05016), qui est autorisé.
+
+**26/12/2026 (A-12e, hystérésis H → L)**
+- pure.mpg.de : versions auteur de l'IPP, dont Ryter et al. 2013 (Nucl. Fusion 53 113003, survey du seuil L-H d'ASDEX Upgrade, valeurs de P_HL/P_LH), https://pure.mpg.de/pubman/item/item_2145275_3/component/file_2145274/Ryter_Survey.pdf
+- lac913.epfl.ch : actes EPS (JET-ILW, transitions H-L, EPS 2013 P2.168), https://lac913.epfl.ch/epsppd3/2013/pdf/P2.168.pdf
+- dspace.mit.edu : rapports PSFC (C-Mod, hystérésis H-L, PSFC/JA-05-35), https://dspace.mit.edu/bitstream/handle/1721.1/94140/05ja035_full.pdf
+- boa.unimib.it : dépôt ouvert (Delabie 2026 ; lu à la place sur iopscience, accès ouvert)
+- scipub.euro-fusion.org n'est pas bloqué mais répondait HTTP 503 (WPJET1CP16_14729, JET-ILW) : à réessayer.
