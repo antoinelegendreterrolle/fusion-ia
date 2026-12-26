@@ -1,0 +1,6 @@
+Contrôle de la loi IPB98 : τ98 TORAX 0.8633 s, formule à la main avec n̄ et P de TORAX 0.8623 s (rapport 1.0011)
+W : TORAX 25.322 MJ (V 20.762 m3), main 25.773 MJ (V 21.123 m3) -> facteur 0.9825 (dont volume 0.9829, densité d'énergie 0.9996)
+P_loss (P_in - P_rad) : TORAX 28.72 MW, main 28.57 MW -> facteur 0.9983
+n̄ : TORAX 3.6692e+20, main 3.5799e+20 -> facteur 0.9900
+Produit 0.9710 : H main 1,100 x produit = 1.0681 ; TORAX calcule 1.0668
+Ramené au volume du modèle à la main (V 21,123 m3, fusion calée) : 1.0854

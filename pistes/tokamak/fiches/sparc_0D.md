@@ -153,6 +153,10 @@ Détail et chiffres : `calculs/a02d_convention_popcon/README.md`, script `conven
 - **H98 équivalent** : en convention cohérente, Pfus 140 MW et Q 10,94 demandent **H98 1,100** aux piquages publiés
   (1,082 / 1,057 / 1,036 avec un seul αn 0,33 / 0,43 / 0,53). L'écart de A-02 aux piquages publiés (057 : Q −26,5 %)
   est donc expliqué au premier ordre par cette convention.
+  *Second outil (A-02f, 2026-12-26)* : TORAX 2.0.0 à profils prescrits redonne **H98 1,067** aux piquages publiés
+  distincts (1,043 / 1,017 avec un seul piquage 1,33 / 1,43), à 3 % du 1,100 à la main ; l'écart vient du volume de la
+  géométrie circulaire et de la densité ligne, chiffrés terme par terme ; en convention P_in : 0,957
+  (`../torax/a02f_piquages_distincts/README.md`).
 - **Portée** : ce n'est pas une remise en cause de SPARC. Les prédictions physiques à profils (Rodriguez-Fernandez 2020,
   TRANSP/TGLF ; TORAX en A-11c, Q 11,10) n'utilisent pas cette convention, et le mémo montre que la version actuelle de
   cfsPOPCON (profils TRANSP, P_in dans τE) redonne Pfus 136 MW, Q 14,35. Ce qui change, c'est la marge de confinement

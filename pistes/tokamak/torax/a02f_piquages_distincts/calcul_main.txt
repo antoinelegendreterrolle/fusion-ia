@@ -1,0 +1,35 @@
+A-02f — TORAX 2.0.0, profils prescrits (paraboliques du mémo arXiv:2311.05016), géométrie circulaire
+Poids des profils : main
+Calage de la fusion (piquages publiés, <Te> 7,3 keV) : Pfus TORAX 149.66 MW -> f = 0.9354 (modèle à la main : 149,89 MW, f = 0,9340)
+
+-- distincts_1.43_1.33 : à <Te> 7.318 keV : <ne> 2.9671e+20, n̄ 3.5811e+20 (n̄/<ne> 1.2069), V 20.762 m3
+   TORAX : <n_DT> 2.5259e+20 (n_DT/ne 0.8538), pic/moyenne ne 1.4984, n_DT 1.3874, T 2.8167
+   Pfus 150.36 MW, Palpha 30.07, Pbrems 5.095 (x2,25 = 11.46), W 25.232 MJ, tau98_T 0.7997 s à P_loss,T 29.69 MW
+   [calé       , P_in - P_rad] Pfus 140 MW à <Te> 7.300 keV : H98 requis 1.0639 (P_loss 29.35 MW, W 25.170 MJ, tauE 0.858 s)
+   [calé       , P_in        ] Pfus 140 MW à <Te> 7.300 keV : H98 requis 0.9606 (P_loss 40.80 MW, W 25.170 MJ, tauE 0.617 s)
+   [sans calage, P_in - P_rad] Pfus 140 MW à <Te> 7.046 keV : H98 requis 1.0247 (P_loss 29.55 MW, W 24.295 MJ, tauE 0.822 s)
+   [sans calage, P_in        ] Pfus 140 MW à <Te> 7.046 keV : H98 requis 0.9272 (P_loss 40.80 MW, W 24.295 MJ, tauE 0.595 s)
+
+-- unique_1.33 : à <Te> 7.318 keV : <ne> 2.9957e+20, n̄ 3.4755e+20 (n̄/<ne> 1.1601), V 20.762 m3
+   TORAX : <n_DT> 2.5353e+20 (n_DT/ne 0.8499), pic/moyenne ne 1.3821, n_DT 1.3822, T 2.8167
+   Pfus 150.36 MW, Palpha 30.07, Pbrems 4.599 (x2,25 = 10.35), W 24.683 MJ, tau98_T 0.7898 s à P_loss,T 29.70 MW
+   [calé       , P_in - P_rad] Pfus 140 MW à <Te> 7.300 keV : H98 requis 1.0415 (P_loss 30.46 MW, W 24.622 MJ, tauE 0.808 s)
+   [calé       , P_in        ] Pfus 140 MW à <Te> 7.300 keV : H98 requis 0.9513 (P_loss 40.80 MW, W 24.622 MJ, tauE 0.603 s)
+   [sans calage, P_in - P_rad] Pfus 140 MW à <Te> 7.046 keV : H98 requis 1.0034 (P_loss 30.65 MW, W 23.767 MJ, tauE 0.776 s)
+   [sans calage, P_in        ] Pfus 140 MW à <Te> 7.046 keV : H98 requis 0.9182 (P_loss 40.80 MW, W 23.767 MJ, tauE 0.583 s)
+
+-- unique_1.43 : à <Te> 7.318 keV : <ne> 2.9671e+20, n̄ 3.5811e+20 (n̄/<ne> 1.2069), V 20.762 m3
+   TORAX : <n_DT> 2.5143e+20 (n_DT/ne 0.8499), pic/moyenne ne 1.4984, n_DT 1.4986, T 2.8167
+   Pfus 166.33 MW, Palpha 33.27, Pbrems 4.857 (x2,25 = 10.93), W 25.513 MJ, tau98_T 0.7453 s à P_loss,T 32.88 MW
+   [calé       , P_in - P_rad] Pfus 140 MW à <Te> 6.919 keV : H98 requis 1.0108 (P_loss 30.17 MW, W 24.121 MJ, tauE 0.799 s)
+   [calé       , P_in        ] Pfus 140 MW à <Te> 6.919 keV : H98 requis 0.9206 (P_loss 40.80 MW, W 24.121 MJ, tauE 0.591 s)
+   [sans calage, P_in - P_rad] Pfus 140 MW à <Te> 6.686 keV : H98 requis 0.9749 (P_loss 30.36 MW, W 23.307 MJ, tauE 0.768 s)
+   [sans calage, P_in        ] Pfus 140 MW à <Te> 6.686 keV : H98 requis 0.8895 (P_loss 40.80 MW, W 23.307 MJ, tauE 0.571 s)
+
+Résumé : H98 requis pour Pfus 140 MW (convention cohérente : W intégré, densité ligne)
+  cas                       | P_in-P_rad calé | P_in-P_rad sans calage | P_in calé | main (A-02d, P_in-P_rad, calé)
+  distincts_1.43_1.33       | 1.0639          | 1.0247                 | 0.9606    | 1.100
+  unique_1.33               | 1.0415          | 1.0034                 | 0.9513    | 1.082
+  unique_1.43               | 1.0108          | 0.9749                 | 0.9206    | 1.057
+  rapport distincts / unique_1.33 (P_in-P_rad, calé) : TORAX 1.0215, main 1.0166
+  rapport distincts / unique_1.43 (P_in-P_rad, calé) : TORAX 1.0525, main 1.0407

@@ -937,3 +937,11 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : aucune encore. Rien au CIMETIÈRE.
 - Statut de l'unité : A-05f6 ATTENTE CALCUL (campagne 085).
 - Suite proposée : analyser 073-084 (A-05i16) et 085 (plafond à 2 MWe près, contraintes à marge nulle, comparaison à 1296 MWe) ; A-02f ; A-12d.
+
+## 2026-12-26 03:30 — [A-02f] SPARC : le H98 1,10 des piquages distincts par un second outil (TORAX)
+- Tenté : `campagnes_a_analyser.sh` vide (073-085 encore en calcul) ; aucune PR ouverte (API GitHub) ; pas la 1re exécution du mois. A-02f (P3, dépend de A-02e VALIDE ; S-02 attend la réponse oui/non d'Antoine). TORAX 2.0.0 installé (`bash scripts/setup.sh torax`, sans erreur). Le push vers `main` était refusé (« missing necessary objects ») : la négociation de push (`push.negotiate`) faisait croire au serveur qu'il avait déjà le commit ; contourné localement par `git -c push.negotiate=false push` (option git, pas un accès réseau). `torax/a02f_piquages_distincts/calcul.py` : profils paraboliques du mémo prescrits, aucun transport, ⟨T⟩ balayé dans le temps, 3 calculs ; `decomposition.py`.
+- Résultat (chiffres, liens vers fichiers) : H98 requis pour Pfus 140 MW (P_in − P_rad, fusion calée, piquages recalés sur le volume de TORAX) : **1,0668** (1,43/1,33), 1,0434 (1,33), 1,0165 (1,43) contre 1,100 / 1,082 / 1,057 à la main ; rapports distincts/unique 1,0224 et 1,0496 (main 1,0166 et 1,0407). Écart de niveau expliqué : W −1,75 % (volume 20,762 contre 21,123 m³), n̄ +2,5 %, produit 0,9710 (→ 1,0681 contre 1,0668). Convention P_in : 0,957 (main 0,985). Loi IPB98 de TORAX = formule à la main à 0,11 % (`calcul_torax.txt`, `decomposition.txt`).
+- Conclusion : le 1,10 tient à 3 % près dans un second outil (1,085 au volume de PROCESS) ; l'effet des piquages distincts (+2 à +5 % de H) est confirmé. Pas de désaccord avec une publication : pas de PR. Rien au CIMETIÈRE. Fiche `sparc_0D.md` et `composants.json` (plasma, mention « PR à vérifier » périmée corrigée) mis à jour.
+- Statut de l'unité : A-02f VALIDE.
+- Suite proposée : analyser 073-085 dès leur retour ; A-12d.
+
