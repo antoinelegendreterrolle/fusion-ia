@@ -1,0 +1,36 @@
+33 configurations, 4 en parallèle (~90 s chacune sur 1 cœur pour le grand tokamak de référence)
+  ref_rr06: ok, faisable=True, 34.5 s, saturées=12
+  ref: ok, faisable=True, 61.7 s, saturées=11
+  ref_rr08: ok, faisable=True, 16.7 s, saturées=12
+  l_q2_90: ok, faisable=True, 19.4 s, saturées=11
+  l_dn1_05: ok, faisable=True, 43.8 s, saturées=11
+  ref_h: ok, faisable=True, 16.6 s, saturées=12
+  l_q2_80: ok, faisable=True, 31.8 s, saturées=11
+  l_dn1_10: ok, faisable=True, 62.1 s, saturées=11
+  l_q2_70: ok, faisable=True, 26.7 s, saturées=11
+  l_dn1_15: ok, faisable=True, 50.8 s, saturées=11
+  l_q2_60: ok, faisable=True, 33.4 s, saturées=11
+  l_dn1_20: ok, faisable=True, 143.8 s, saturées=11
+  l_dn1_25: ok, faisable=True, 25.0 s, saturées=12
+  l_q2_50: ok, faisable=True, 29.8 s, saturées=12
+  l_dn1_30: ok, faisable=True, 12.0 s, saturées=12
+  l_q2_45: ok, faisable=True, 12.1 s, saturées=12
+  l_dn1_35: ok, faisable=True, 11.9 s, saturées=12
+  l_q2_40: ok, faisable=True, 12.1 s, saturées=12
+  l_q2_35: ok, faisable=True, 12.0 s, saturées=12
+  l_dn1_40: ok, faisable=True, 12.1 s, saturées=12
+  l_q2_30: ok, faisable=True, 10.5 s, saturées=13
+  l_dn1_50: ok, faisable=True, 11.9 s, saturées=13
+  l_q2_25: ok, faisable=True, 10.3 s, saturées=13
+  l_dn1_60: ok, faisable=True, 11.9 s, saturées=13
+  l_q2_20: ok, faisable=True, 10.5 s, saturées=13
+  l_dn1_70: ok, faisable=True, 12.0 s, saturées=13
+  l_q2_15: ok, faisable=True, 10.4 s, saturées=13
+  l_dn1_80: ok, faisable=True, 11.9 s, saturées=13
+  l_q2_10: ok, faisable=True, 10.4 s, saturées=13
+  l_dn1_90: ok, faisable=True, 12.0 s, saturées=13
+  l_q2_05: ok, faisable=True, 10.4 s, saturées=13
+  l_dn2_00: ok, faisable=True, 13.5 s, saturées=13
+  l_q2_00: ok, faisable=True, 10.2 s, saturées=13
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/083_betatot_hfact_q95_densite_branche_basse/resultats.csv
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/083_betatot_hfact_q95_densite_branche_basse/verrous.md

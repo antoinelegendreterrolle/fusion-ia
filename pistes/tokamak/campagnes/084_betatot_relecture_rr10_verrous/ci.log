@@ -1,0 +1,35 @@
+32 configurations, 4 en parallèle (~90 s chacune sur 1 cœur pour le grand tokamak de référence)
+  ref_rr06: ok, faisable=True, 32.6 s, saturées=12
+  ref: ok, faisable=True, 60.0 s, saturées=11
+  ref_rr08: ok, faisable=True, 15.9 s, saturées=12
+  l_q2_75: ok, faisable=True, 43.5 s, saturées=11
+  l_hf1_25: ok, faisable=True, 52.4 s, saturées=11
+  l_dnh1_1: ok, faisable=True, 73.2 s, saturées=11
+  ref_h: ok, faisable=True, 16.5 s, saturées=12
+  l_q2_5: ok, faisable=True, 34.1 s, saturées=11
+  l_dnh1_2: ok, faisable=True, 34.3 s, saturées=12
+  l_hf1_3: ok, faisable=True, 53.4 s, saturées=11
+  h_hf1_25: ok, faisable=True, 16.7 s, saturées=12
+  h_q2_75: ok, faisable=True, 23.7 s, saturées=12
+  h_dnh1_1: ok, faisable=True, 24.2 s, saturées=12
+  l_dnh1_4: ok, faisable=True, 17.6 s, saturées=12
+  l_q2_25: ok, faisable=True, 34.0 s, saturées=13
+  l_hf1_35: ok, faisable=True, 53.3 s, saturées=11
+  h_hf1_3: ok, faisable=True, 16.6 s, saturées=12
+  h_dnh1_2: ok, faisable=True, 23.6 s, saturées=12
+  h_q2_5: ok, faisable=True, 24.5 s, saturées=12
+  l_q2_0: ok, faisable=True, 13.2 s, saturées=13
+  l_dnh1_6: ok, faisable=True, 15.8 s, saturées=13
+  l_hf1_4: ok, faisable=True, 72.2 s, saturées=11
+  h_q2_25: ok, faisable=True, 24.6 s, saturées=13
+  h_dnh1_4: ok, faisable=True, 27.0 s, saturées=12
+  h_hf1_35: ok, faisable=True, 33.0 s, saturées=12
+  l_dnh2_0: ok, faisable=True, 16.6 s, saturées=13
+  l_hf1_5: ok, faisable=True, 57.8 s, saturées=12
+  h_dnh1_6: ok, faisable=True, 13.7 s, saturées=13
+  h_q2_0: ok, faisable=True, 15.3 s, saturées=13
+  h_hf1_4: ok, faisable=True, 26.4 s, saturées=12
+  h_dnh2_0: ok, faisable=True, 13.6 s, saturées=13
+  h_hf1_5: ok, faisable=True, 53.4 s, saturées=12
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/084_betatot_relecture_rr10_verrous/resultats.csv
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/084_betatot_relecture_rr10_verrous/verrous.md
