@@ -945,3 +945,10 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Statut de l'unité : A-02f VALIDE.
 - Suite proposée : analyser 073-085 dès leur retour ; A-12d.
 
+## 2026-12-26 03:45 — [A-12d] Transition L–H dynamique de SPARC dans TORAX 2.0.0
+- Tenté : budget restant après A-02f (même exécution). `torax/a12d_transition_lh/cas_transition.py` : cas L-mode de A-12b + piédestal de A-11c + formation `martin_scaling` de TORAX (départ L-mode, hystérésis 0,8), densité prescrite 2,0e20 → 3,188e20 (3 → 8 s), ICRF 25 MW puis 11 ou 15 MW à partir de 9 s. Lu dans le code de TORAX : la loi de Martin y contient déjà 2/A_eff et prend la densité ligne ; préfacteur 0,9456 = (⟨n⟩_vol/n̄)^0,717 pour retrouver le critère de Hughes 2025, au lieu du 0,8 proposé par le DESK (qui aurait compté deux fois l'isotope). 5 calculs : un essai de montage (départ des profils H-mode : transition au 1er pas), puis départ d'une L-mode stationnaire de 6 s.
+- Résultat (chiffres, liens vers fichiers) : accès franchi à 2e20 / 25 MW (1,096 avec le bilan stationnaire de A-12b) ; à 25 MW la H-mode tient jusqu'au nominal (P_net/P_LH 1,401 → 1,292, Pfus 151,3 MW, H98 1,009) ; à 11 MW elle s'équilibre vers 0,78 : retour en L-mode vers 11 s avec l'hystérésis 0,8 (Pfus 0,63 MW), tenue avec 0,7 (Pfus 137,0 MW, H98 1,075) ; à 15 MW 0,945, tenue (`README.md`, `c25.txt`, `c25_11.txt`, `c25_11_h07.txt`, `c25_15.txt`).
+- Conclusion : (provisoire) la tenue du point nominal de SPARC dépend d'un facteur d'hystérésis non sourcé, à 2,5 % près ; c'est ce que A-12c annonçait, pas un désaccord avec Hughes 2025 : pas de PR. Rien au CIMETIÈRE (l'essai de montage est un défaut d'état initial, documenté dans le README). `composants.json` (chauffage) mis à jour.
+- Statut de l'unité : A-12d VALIDE (provisoire) ; nouvelle unité A-12e (A FAIRE, P3 : facteur d'hystérésis mesuré).
+- Suite proposée : analyser 073-085 dès leur retour ; A-12e.
+
