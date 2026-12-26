@@ -15,7 +15,7 @@
   {
    "valeur": "H 0,77",
    "texte": "confinement cohérent 0D/1,5D à 400 MWe : R0 +24 %, coût +44 %",
-   "source": "A-11h, campagne 043"
+   "source": "A-11h, campagne 043 ; A-02h : calculs/a02h_h98_p_in/README.md, h98_p_in.txt"
   }
  ],
  "composants": [
@@ -45,7 +45,7 @@
      "source": "A-11c"
     },
     {
-     "texte": "Machine de 400 MWe : cohérence 0D/1,5D à H ≈ 0,77, soit R0 ≈ 10,3 m (+24 %) et coût ≈ +44 %.",
+     "texte": "Machine de 400 MWe : cohérence 0D/1,5D à H ≈ 0,77, soit R0 ≈ 10,3 m (+24 %) et coût ≈ +44 %. Dans la convention de la base de données d'IPB98 (rayonnement du cœur non retiré), ce H vaut ≈ 0,68 (0,669-0,687) : un confinement inférieur d'environ un tiers à la moyenne des H-modes (provisoire).",
      "source": "A-11h, campagne 043"
     },
     {
@@ -123,8 +123,8 @@
      "source": "A-11i, A-11l : campagnes/062_piquage_coherence/analyse.md, torax/a11l_coherence_lissee/tableau.md"
     },
     {
-     "texte": "Convention de la puissance de perte dans la loi de confinement IPB98 : la base de données d'origine ne retire pas le rayonnement du cœur (P_loss = P_in). Les bases du projet le retirent (calage des reproductions) ; la conversion est exacte : H98 = hfact × (P_in/P_loss)^−0,31. Dans la convention de la base, le point publié de SPARC demande H98 0,943-0,969 (1,042-1,068 en retirant le rayonnement), et les reproductions à hfact 1 supposent H98 0,90-0,93 : les bases sont prudentes de 5 à 10 % sur le confinement.",
-     "source": "A-02g : DESK.md (citations de l'ITER Physics Basis 1999 ch. 2 via arXiv:2311.05016 p. 6, et de Sips et al. 2018, Nucl. Fusion 58 126010, p. 2) ; campagnes/063_sparc_hfact_p_in/analyse.md, verif_063.txt ; fiches/sparc_0D.md"
+     "texte": "Convention de la puissance de perte dans la loi de confinement IPB98 : la base de données d'origine ne retire pas le rayonnement du cœur (P_loss = P_in). Les bases du projet le retirent (calage des reproductions) ; la conversion est exacte : H98 = hfact × (P_in/P_loss)^−0,31. Dans la convention de la base, le point publié de SPARC demande H98 0,943-0,969 (1,042-1,068 en retirant le rayonnement), et les reproductions à hfact 1 supposent H98 0,90-0,93 : les bases sont prudentes de 5 à 10 % sur le confinement. Pour la machine de 400 MWe, le facteur est plus fort (0,88 : un tiers de P_in rayonné) : sa référence à hfact 1,2 suppose H98 1,06 dans la convention de la base, et ses points à densité ×2 seulement 0,98 (A-02h).",
+     "source": "A-02g : DESK.md (citations de l'ITER Physics Basis 1999 ch. 2 via arXiv:2311.05016 p. 6, et de Sips et al. 2018, Nucl. Fusion 58 126010, p. 2) ; campagnes/063_sparc_hfact_p_in/analyse.md, verif_063.txt ; fiches/sparc_0D.md ; A-02h : calculs/a02h_h98_p_in/README.md"
     }
    ],
    "unites": [

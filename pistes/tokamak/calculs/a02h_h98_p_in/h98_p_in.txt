@@ -1,0 +1,16 @@
+| point | fichier | hfact | P_loss MW | retire MW | part retiree | H98(P_in) | facteur | reste / (0,05 Palpha) |
+|---|---|---|---|---|---|---|---|---|
+| SPARC, entrees publiees, hfact 1 | `057_sparc_piquage_publie/an33_q3_44` | 1.0000 | 25.76 | 9.89 | 0.277 | **0.9042** | 0.9042 | 1.057 / 1.136 |
+| ITER, reproduction (A-03c) | `028_iter_rr10_robustesse/rr10` | 1.0000 | 95.48 | 26.11 | 0.215 | **0.9278** | 0.9278 | 3.883 / 4.180 |
+| ARC, reproduction (A-04) | `047_arc_eval_v2/q95_5_6` | 1.8000 | 99.79 | 17.46 | 0.149 | **1.7122** | 0.9512 | 3.892 / 4.203 |
+| 400 MWe, reference rr 1,0 (hfact max 1,2) | `043_hfact_branche_basse/ref` | 1.2000 | 258.55 | 129.08 | 0.333 | **1.0584** | 0.8820 | 15.053 / 16.336 |
+| 400 MWe, reference rr 0,6 | `043_hfact_branche_basse/ref_rr06` | 1.2000 | 441.80 | 169.95 | 0.278 | **1.0848** | 0.9040 | 19.648 / 21.541 |
+| 400 MWe, coherence 0D/1,5D, alphan 1,0 | `043_hfact_branche_basse/m_c077` | 0.7700 | 268.50 | 135.58 | 0.336 | **0.6784** | 0.8810 | 15.949 / 17.159 |
+| 400 MWe, coherence, alphan 0,5 lisse (A-11l : H 0,7637) | `062_piquage_coherence/an05_c077` | 0.7700 | 270.96 | 133.37 | 0.330 | **0.6801** | 0.8833 | 15.962 / 17.171 |
+| 400 MWe, coherence, alphan 1,5 (A-11l : H 0,7834) | `062_piquage_coherence/an15_c077` | 0.7700 | 267.86 | 135.98 | 0.337 | **0.6780** | 0.8805 | 15.935 / 17.147 |
+| 400 MWe, coherence, bornes de la bande | `043_hfact_branche_basse/m_c076` | 0.7600 | 268.83 | 136.00 | 0.336 | **0.6694** | 0.8808 | 15.985 / 17.196 |
+| 400 MWe, coherence, bornes de la bande | `043_hfact_branche_basse/m_c078` | 0.7800 | 268.19 | 135.18 | 0.335 | **0.6873** | 0.8811 | 15.914 / 17.124 |
+| 400 MWe, hfact 1,0 (branche h) | `043_hfact_branche_basse/h_c100` | 1.0000 | 366.45 | 253.47 | 0.409 | **0.8496** | 0.8496 | 20.202 / 21.951 |
+| 400 MWe, figure 7, densite x2 (beta thermique) | `072_beta_total_figure7/p7_dn2_00` | 1.2000 | 199.14 | 178.76 | 0.473 | **0.9839** | 0.8199 | 14.760 / 15.859 |
+| 400 MWe, figure 7, densite x2 + q95 2,0 (beta thermique) | `072_beta_total_figure7/d_dn2_q2_00` | 1.2000 | 194.65 | 183.00 | 0.485 | **0.9771** | 0.8143 | 14.744 / 15.845 |
+| 400 MWe, figure 7, densite x2 + q95 2,0 (beta total) | `072_beta_total_figure7/t_dn2_q2_00` | 1.2000 | 201.19 | 178.40 | 0.470 | **0.9856** | 0.8214 | 14.844 / 15.949 |
