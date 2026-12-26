@@ -930,3 +930,10 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : le défaut de la passerelle n'altère pas les cas αn ≥ 1 ni les bases sans piédestal (SPARC, ITER, ARC) et reproduit A-11k. Rien au CIMETIÈRE. `composants.json` (plasma) et `torax/a11_passerelle/README.md` mis à jour.
 - Statut de l'unité : A-11m VALIDE.
 - Suite proposée : analyser 073-084 (A-05i16) ; A-02f ; A-12d.
+
+## 2026-12-26 02:30 — [A-05f6] Divertor 14 avec c_tf_turn ≤ 150 kA sur la base rr 1,0 : campagne 085
+- Tenté : `campagnes_a_analyser.sh` vide (073-084 pas encore revenues) ; aucune PR ouverte (API GitHub) ; pas la 1re exécution du mois. A-05f6 choisie (sous-unité de A-05, P1 ; A-05i6 attend A-04 et A-06 ; A-02f demande un second outil). Rien installé, aucune simulation locale (format copié à l'identique de 034, déjà calculé). Générateur `pistes/tokamak/calculs/a05f6_divertor14_rr10/genere_campagne.py` → `campagnes/085_divertor14_ctf150_rr10/campagne.json`.
+- Résultat (chiffres, liens vers fichiers) : 158 configurations sur `large_tokamak_rr10_IN.DAT` (β total) : tronc à froid 400 → 1100 MWe ; contrôles des plafonds de 034 (divertor 12 : 1296 MWe, `k12_1296..1300` ; divertor 14 conducteur de la base : 1387 MWe, `k14_1386..1390`) ; `c_tf_turn` ≤ 150 kA : chaîne `c14` par 10 MWe de 1400 à 1600, pas parallèles `j14` +2 à +8 MWe depuis chaque point, chaîne grossière `g14` par 25 MWe jusqu'à 1700. Points de comparaison de 034 : marge Psep > PLH 0,0253 à 1390 MWe, 0,0202 à 1400.
+- Conclusion : aucune encore. Rien au CIMETIÈRE.
+- Statut de l'unité : A-05f6 ATTENTE CALCUL (campagne 085).
+- Suite proposée : analyser 073-084 (A-05i16) et 085 (plafond à 2 MWe près, contraintes à marge nulle, comparaison à 1296 MWe) ; A-02f ; A-12d.

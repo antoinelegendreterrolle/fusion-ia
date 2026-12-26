@@ -1,6 +1,6 @@
 # Statut du projet
 
-Mis à jour : 2026-12-26 02:20
+Mis à jour : 2026-12-26 02:35
 
 ## Où on en est
 - **Couche 0D (PROCESS)** : 72 campagnes revenues de GitHub Actions et analysées. SPARC, ITER et ARC sont validés (A-02 à A-04) : ITER Pfus +3,9 %, Q −0,7 % ; SPARC Pfus −7,7 %, Q −10,8 % ; ARC par écart expliqué terme par terme. **Décisions de l'agent (S-03, relues et validées par une autre exécution le 2026-12-25)** : critère de reproduction = Pfus et Q ±15 % aux piquages publiés + énergie stockée ±15 % ; la mention « provisoire » générale est levée pour la couche 0D (les tendances relatives : quelle contrainte bloque, sens d'un levier) ; restent provisoires les points au-delà de βN thermique 3,0, et toute la couche 1,5D. Limite de β : 3,6 (limite sans paroi 4 lᵢ, Sips 2004), maintenant écrite dans les 8 bases sans rien changer aux résultats (A-05i14, 16 points de contrôle ; écarts ≤ 2e-13, bruit de calcul déjà présent avant). **Convention retenue : cette limite porte sur le β total** (α rapides compris), comme PROCESS par défaut et les mesures qui la fondent (A-05i15) ; calculé sur la machine de 400 MWe : **+3,67 % de coût** au point densité ×2 + q95 2,0 (au lieu de +4,5 % estimés), et abaisser q95 n'y rapporte plus rien. Les 8 bases appliquent maintenant la limite au β total (A-05i16, 2026-12-26) : contrôles et recalcul des leviers en calcul (campagnes 073-084). Les reproductions n'en approchent pas (βN total ≤ 1,9 pour SPARC et ITER, 3,57 pour ARC en évaluation).
@@ -13,6 +13,7 @@ Mis à jour : 2026-12-26 02:20
 
 ## Suite prévue
 - A-05i16 : analyser les campagnes 073-084 (8 contrôles de base, recalcul au β total des chaînes de 037, 044, 048, 056) et corriger les analyses qui citent −19 %, −9 % et −21 %.
+- A-05f6 : analyser la campagne 085 (à quelle puissance la fenêtre de puissance au divertor se ferme quand le conducteur des bobines TF peut porter 150 kA ; plafonds de 034 : 1296 MWe à divertor 12, 1387 MWe à divertor 14).
 - A-02f (SPARC : le H98 1,10 du modèle à la main par un second outil), puis A-12d.
-- Avis d'Antoine attendu : aucune PR ouverte (vérifié le 2026-12-26 01:20). Une vérification oui/non : sur https://antoinelegendreterrolle.github.io/fusion-ia/tokamak.html, la maquette 3D s'affiche-t-elle, et un clic sur une bobine orange ouvre-t-il sa fiche à droite ?
+- Avis d'Antoine attendu : aucune PR ouverte (vérifié le 2026-12-26 02:30). Une vérification oui/non : sur https://antoinelegendreterrolle.github.io/fusion-ia/tokamak.html, la maquette 3D s'affiche-t-elle, et un clic sur une bobine orange ouvre-t-il sa fiche à droite ?
 - Veille de janvier 2027 (V-07) à la 1re exécution du mois.
