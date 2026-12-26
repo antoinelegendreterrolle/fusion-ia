@@ -1,0 +1,25 @@
+## αn 1,0 (pas de lissage) contre A-11h
+n_e prescrit identique : True | densite_lissee_rho_a : None
+  Pfus_MW_moy2                     1700.9109716921537        1700.910971692107  identique=False  écart rel=2.740390546102024e-14
+  H98_moy2                          0.680012172615532       0.6800121726155274  identique=False  écart rel=6.857137109017663e-15
+  Te_vol_keV_moy2                  10.918621423733834       10.918621423733676  identique=False  écart rel=1.4479461515441085e-14
+  Te0_keV                          20.089499546203573        20.08949954619869  identique=False  écart rel=2.429840814822859e-13
+  q_min_moy2                       0.8957552723174008       0.8957552723174199  identique=False  écart rel=-2.1318139690263404e-14
+  amplitude_W_10pc_finaux      0.00023905262646263818   0.00023905262646333305  identique=False  écart rel=-2.9067456092248428e-12
+  profils finaux T_e, T_i, q identiques : False
+## αn 0,5 (lissé ρa 0,75 par défaut) contre A-11k
+n_e prescrit identique : True | densite_lissee_rho_a : 0.75
+  Pfus_MW_moy2                      1634.615051309657        1634.615051309657  identique=True  écart rel=0.0
+  H98_moy2                          0.682113340288809        0.682113340288809  identique=True  écart rel=0.0
+  Te_vol_keV_moy2                    10.8793381738769         10.8793381738769  identique=True  écart rel=0.0
+  Te0_keV                          20.158644983122286       20.158644983122286  identique=True  écart rel=0.0
+  q_min_moy2                        0.897058791808358        0.897058791808358  identique=True  écart rel=0.0
+  amplitude_W_10pc_finaux       3.166457525856813e-05    3.166457525856813e-05  identique=True  écart rel=0.0
+  profils finaux T_e, T_i, q identiques : True
+
+## Re-calcul de A-11h dans la même session (2026-12-26)
+`../a11h_coherence/cas_h.py --campagne 043_hfact_branche_basse --nom m_c077`, code inchangé, relancé dans cette session
+(sortie non versionnée, fichier commité restauré) : Pfus_MW_moy2 1700.9109716921537, Te0_keV 20.089499546203573,
+soit exactement les valeurs du contrôle αn 1,0 de A-11m ci-dessus. L'écart au fichier commité de A-11h (≤ 2,4e-13 sur
+Te0, 2,7e-14 sur Pfus) existe donc sans le changement de code : bruit flottant entre sessions (configuration TORAX
+identique, `config identique: True`).

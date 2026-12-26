@@ -76,3 +76,15 @@ Sensibilité SPARC au haut du piédestal (ρ 0,9) : T_top 3 / 4 / 5 keV → Pfus
   du grand tokamak : vérifié dans le source de PROCESS v3.4.2 (A-11b,
   [physics_variables.py](https://github.com/ukaea/PROCESS/blob/v3.4.2/process/data_structure/physics_variables.py), l. 754).
 - QLKNN n'a pas été validé seul sur un cas publié dans ce projet (A-10 : transport constant).
+
+## Profil de densité à piédestal avec αn < 1 : lissage par défaut (A-11m, 2026-12-26)
+Pour un piédestal (`i_plasma_pedestal = 1`) et `alphan` < 1, la forme PROCESS a une pente infinie en ρ_ped⁻ ;
+transmise telle quelle, elle fait basculer QLKNN dans un état TEM qui divise la fusion par 2 (A-11j, artefact :
+A-11k, A-11l). `construire()` lisse donc maintenant la densité sur [ρ_a = 0,75, ρ_ped] (`LISSAGE_RHO_A`,
+`../a11k_lissage/lissage.profil_lisse` : cubique d'Hermite, même moyenne volumique). Rien ne change pour αn ≥ 1
+ni sans piédestal (SPARC, ITER, ARC). Ancienne forme : `construire(..., lissage_rho_a=None)` ou `--forme_brute`.
+Les scripts historiques qui prescrivent un αn (`a11i`, `a11j`, `a11k`, `a11l`) appellent explicitement l'ancienne
+forme pour rester reproductibles. Contrôles (`../a11m_lissage_defaut/compare.txt`) : `m_c077` à αn 0,5 = A-11k
+lissé ρ_a 0,75 au bit près (1634,615051309657 MW) ; à αn 1,0 = A-11h relancé dans la même session au bit près
+(1700,9109716921537 MW ; 2,7e-14 du fichier commité de A-11h, bruit entre sessions). Seuil exact entre 0,75 et 0,80
+(A-11l) : 0,75 garde une marge.

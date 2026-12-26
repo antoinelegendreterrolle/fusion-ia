@@ -923,3 +923,10 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : aucune encore ; attendu : leviers de la figure 7 recalculés au β total (072 : −18,06 % au lieu de −20,97 %). Rien au CIMETIÈRE.
 - Statut de l'unité : A-05i16 ATTENTE CALCUL (campagnes 073 à 084).
 - Suite proposée : analyser 073-084 (contrôles au critère de A-05i14 ; 082 `d_dn2_q2_00` contre 072 `t_dn2_q2_00` 8646,16 M$) ; puis A-02f, A-11m, A-12d.
+
+## 2026-12-26 02:20 — [A-11m] Lissage de la densité par défaut dans la passerelle PROCESS → TORAX
+- Tenté : budget restant après A-05i16 (même exécution). TORAX 2.0.0 installé (`bash scripts/setup.sh torax`, sans erreur). A-11m choisi parmi les P3 (critère de validation directement testable en local ; A-02f demande d'abord de trouver comment donner à ne et ni des piquages distincts dans un second outil). `construire()` de `torax/a11_passerelle/passerelle.py` lisse maintenant la densité sur [0,75, ρ_ped] si piédestal et αn < 1 (`LISSAGE_RHO_A`, option `lissage_rho_a=None` / `--forme_brute`) ; scripts historiques a11i-a11l figés sur l'ancienne forme ; `torax/a11m_lissage_defaut/cas_m.py` (copie de cas_l sans `--rho_a`), `compare.py` → `compare.txt`. 3 calculs TORAX locaux.
+- Résultat (chiffres, liens vers fichiers) : `m_c077` αn 0,5 : Pfus 1634,615051309657 MW, H98 0,682113340288809, profils finaux identiques à A-11k au bit près. αn 1,0 : configuration identique à A-11h, Pfus 1700,9109716921537 contre 1700,910971692107 commité (2,7e-14 ; Te0 2,4e-13) ; le script A-11h relancé sans changement redonne exactement 1700,9109716921537 : bruit entre sessions (`torax/a11m_lissage_defaut/compare.txt`).
+- Conclusion : le défaut de la passerelle n'altère pas les cas αn ≥ 1 ni les bases sans piédestal (SPARC, ITER, ARC) et reproduit A-11k. Rien au CIMETIÈRE. `composants.json` (plasma) et `torax/a11_passerelle/README.md` mis à jour.
+- Statut de l'unité : A-11m VALIDE.
+- Suite proposée : analyser 073-084 (A-05i16) ; A-02f ; A-12d.

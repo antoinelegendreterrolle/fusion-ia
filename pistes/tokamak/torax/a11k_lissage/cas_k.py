@@ -57,7 +57,7 @@ if __name__ == '__main__':
     base = P.lire_in_dat(os.path.join(P.PISTE, 'references', 'large_tokamak_rr10_IN.DAT'))
     if args.alphan is not None:
         base['alphan'] = args.alphan
-    cfg, entrees = P.construire(pt, base, args.t_final)
+    cfg, entrees = P.construire(pt, base, args.t_final, lissage_rho_a=None)  # forme brute (historique, avant A-11m)
     if args.rho_a is not None:
         a = pt['R0_m'] / pt['A']
         nGW = pt['Ip_MA'] / (math.pi * a**2) * 1e20

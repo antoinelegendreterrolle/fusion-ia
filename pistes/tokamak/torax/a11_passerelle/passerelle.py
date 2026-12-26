@@ -11,6 +11,10 @@ Choix de traduction (tous discutés dans README.md) :
   est comparé au volume PROCESS (c'est la principale approximation géométrique).
 - Densité : non évoluée. Profil PROCESS (parabolique, ou à piédestal si i_plasma_pedestal=1),
   remis à l'échelle sur la moyenne volumique PROCESS (`ne_m3`), puis prescrit dans TORAX.
+  Défaut depuis A-11m (2026-12-26) : pour un piédestal et alphan < 1, la forme est lissée sur
+  [rho_a = 0,75, rho_ped] (`../a11k_lissage/lissage.profil_lisse`, même moyenne volumique), parce
+  que la marche de pente infinie en rho_ped⁻ fait basculer QLKNN dans un état TEM artificiel
+  (A-11j, A-11k, A-11l). `lissage_rho_a=None` (option `--forme_brute`) rend l'ancienne forme.
 - Températures : évoluées par QLKNN (modèle par défaut de TORAX 2.0.0) entre rho 0,15 et le
   haut du piédestal ; haut de piédestal T_top pris dans le profil PROCESS au même rayon
   (piédestal PROCESS si i_plasma_pedestal=1, sinon valeur du profil parabolique). Ti = Te
@@ -26,6 +30,11 @@ import argparse, json, math, os, re, sys, time
 import numpy as np
 
 ICI = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(ICI, '..', 'a11k_lissage'))
+import lissage as LISSAGE  # noqa: E402
+
+# Début du raccord lissé de la densité (A-11k : 0,75 suffit, 0,85 non ; seuil entre 0,75 et 0,80, A-11l).
+LISSAGE_RHO_A = 0.75
 RACINE = os.path.abspath(os.path.join(ICI, '..', '..', '..', '..'))
 PISTE = os.path.join(RACINE, 'pistes', 'tokamak')
 
@@ -83,7 +92,7 @@ def profil_process(rho, moyenne, alpha, ped=None, beta=2.0):
     return prof(0.5 * (lo + hi))
 
 
-def construire(point, base, t_final, rho_top_sans_ped=0.9):
+def construire(point, base, t_final, rho_top_sans_ped=0.9, lissage_rho_a=LISSAGE_RHO_A):
     R0, A, B0 = point['R0_m'], point['A'], point['B0_T']
     a = R0 / A
     Ip = point['Ip_MA'] * 1e6
@@ -99,13 +108,19 @@ def construire(point, base, t_final, rho_top_sans_ped=0.9):
         nped = fgw_ped * nGW
         nsep = base['f_nd_plasma_separatrix_greenwald'] * nGW
         tped, tsep = base['temp_plasma_pedestal_kev'], base['temp_plasma_separatrix_kev']
-        n_prof = profil_process(rho, ne, base['alphan'], (rp_n, nped, nsep), 2.0)
+        if lissage_rho_a is not None and base['alphan'] < 1:
+            n_prof = LISSAGE.profil_lisse(rho, ne, base['alphan'], (rp_n, nped, nsep), lissage_rho_a)
+            lisse = lissage_rho_a
+        else:
+            n_prof = profil_process(rho, ne, base['alphan'], (rp_n, nped, nsep), 2.0)
+            lisse = None
         t_prof = profil_process(rho, Te, base['alphat'], (rp_t, tped, tsep), base.get('tbeta', 2.0))
         rho_top = rp_t
     else:
         n_prof = profil_process(rho, ne, base['alphan'])
         t_prof = profil_process(rho, Te, base['alphat'])
         rho_top = rho_top_sans_ped
+        lisse = None
     T_top = float(np.interp(rho_top, rho, t_prof))
     n_top = float(np.interp(rho_top, rho, n_prof))
     n_bord = max(float(n_prof[-1]), 0.1 * ne)
@@ -216,7 +231,8 @@ def construire(point, base, t_final, rho_top_sans_ped=0.9):
     }
     entrees = {'rho_top': rho_top, 'T_top_keV': T_top, 'n_top_m3': n_top, 'n_bord_m3': n_bord,
                'T_bord_keV': T_bord, 'nGW_m3': nGW, 'especes_ne': especes, 'piedestal_process': pedestal,
-               'T0_process_keV': float(t_prof[0]), 'n0_process_m3': float(n_prof[0])}
+               'T0_process_keV': float(t_prof[0]), 'n0_process_m3': float(n_prof[0]),
+               'densite_lissee_rho_a': lisse}
     return cfg, entrees
 
 
@@ -293,10 +309,13 @@ if __name__ == '__main__':
     ap.add_argument('--sortie', required=True)
     ap.add_argument('--T_top', type=float, default=None,
                     help='sensibilité : impose T au haut du piédestal (keV) au lieu de la valeur PROCESS')
+    ap.add_argument('--forme_brute', action='store_true',
+                    help='densité : forme PROCESS sans lissage même si alphan < 1 (comportement avant A-11m)')
     args = ap.parse_args()
     point = lire_point(args.campagne, args.nom)
     base = lire_in_dat(os.path.join(PISTE, 'references', args.base))
-    cfg, entrees = construire(point, base, args.t_final)
+    cfg, entrees = construire(point, base, args.t_final,
+                              lissage_rho_a=None if args.forme_brute else LISSAGE_RHO_A)
     if args.T_top is not None:
         cfg['pedestal']['structure_model']['T_i_top'] = args.T_top
         cfg['pedestal']['structure_model']['T_e_top'] = args.T_top

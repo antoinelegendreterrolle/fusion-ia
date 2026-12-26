@@ -29,7 +29,7 @@ if __name__ == '__main__':
     base = P.lire_in_dat(os.path.join(P.PISTE, 'references', 'large_tokamak_rr10_IN.DAT'))
     if args.alphan is not None:
         base['alphan'] = args.alphan
-    cfg, entrees = P.construire(pt, base, args.t_final)
+    cfg, entrees = P.construire(pt, base, args.t_final, lissage_rho_a=None)  # forme brute (historique, avant A-11m)
     cfg['mhd'] = {'sawtooth': {'trigger_model': {'model_name': 'simple'},
                                'redistribution_model': {'model_name': 'simple'}}}
     chauff = pt['Palpha_MW'] + pt['Pinj_MW'] + pt['Pohm_MW']
