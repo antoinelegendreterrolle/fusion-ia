@@ -1,7 +1,9 @@
 # A-05i15 — La limite de β 4 lᵢ s'applique-t-elle au β thermique ou au β total ?
 
-**Statut** : question (1) répondue par la source ci-dessous ; question (2) en attente de la campagne
-`campagnes/072_beta_total_figure7/` (2026-12-25 04:55). Provisoire tant que 072 n'est pas analysée.
+**Statut** : VALIDE (2026-12-26). Question (1) répondue par la source ci-dessous ; question (2) par la campagne
+`campagnes/072_beta_total_figure7/` (`analyse.md`) : limite sur le β total = **+3,67 %** de capex au point
+densité ×2 + q95 2,0 (au lieu de +4,5 % interpolés), +1,39 % à densité ×2 ; le levier q95 2,0 n'apporte plus rien
+(+0,014 %). Convention retenue : β total (`i_beta_component = 0`), provisoire ; bascule des bases : A-05i16.
 
 ## (1) Source
 
@@ -24,8 +26,8 @@ sur des βN mesurés de la base ITPA (déjà cité dans S-03).
 
 **Lecture** : le code applique par défaut la limite au β **total** (α rapides et faisceaux compris), et les données
 qui fondent 4 lᵢ sont des βN mesurés, donc totaux. Les 8 bases du projet écrivent `i_beta_component = 1`
-(thermique), écart au défaut du code dont l'origine n'est pas documentée dans le dépôt. Convention proposée
-(**provisoire**, à confirmer à l'analyse de 072) : `i_beta_component = 0` (total). Changer les bases sera une unité
+(thermique), écart au défaut du code dont l'origine n'est pas documentée dans le dépôt. Convention retenue
+(**provisoire**, confirmée par l'analyse de 072 le 2026-12-26) : `i_beta_component = 0` (total). Changer les bases sera une unité
 dédiée, avec contrôles.
 
 ## Portée sur les reproductions (colonne `betaN` = βN total, `campagnes/049_arc_calage_h98/analyse.md` § 7)

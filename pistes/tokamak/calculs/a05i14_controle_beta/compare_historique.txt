@@ -1,0 +1,17 @@
+064/p400 : 8 calculs anterieurs, 2 valeurs distinctes ; identique au bit pres a 6 d'entre eux (021, 022, 023, 029, 030, 032) ; ecart relatif max aux valeurs anterieures 9.4e-15
+064/p400_rr08 : 5 calculs anterieurs, 2 valeurs distinctes ; identique au bit pres a 3 d'entre eux (029, 030, 032) ; ecart relatif max aux valeurs anterieures 3.0e-15
+065/ref : 11 calculs anterieurs, 2 valeurs distinctes ; identique au bit pres a 7 d'entre eux (035, 037, 042, 043, 044, 048, 058) ; ecart relatif max aux valeurs anterieures 2.2e-13
+065/ref_rr06 : 10 calculs anterieurs, 2 valeurs distinctes ; identique au bit pres a 8 d'entre eux (037, 038, 039, 040, 041, 042, 043, 044) ; ecart relatif max aux valeurs anterieures 2.0e-15
+066/rr0_an33_h1000 : 1 calculs anterieurs, 1 valeurs distinctes ; identique au bit pres a 1 d'entre eux (063) ; ecart relatif max aux valeurs anterieures 0.0e+00
+066/ctrl_rr1_an33_h1050 : 2 calculs anterieurs, 1 valeurs distinctes ; identique au bit pres a 2 d'entre eux (061, 063) ; ecart relatif max aux valeurs anterieures 0.0e+00
+067/base : 1 calculs anterieurs, 1 valeurs distinctes ; identique au bit pres a 1 d'entre eux (036) ; ecart relatif max aux valeurs anterieures 0.0e+00
+067/q3_44 : 1 calculs anterieurs, 1 valeurs distinctes ; identique au bit pres a 1 d'entre eux (036) ; ecart relatif max aux valeurs anterieures 0.0e+00
+068/ref : 1 calculs anterieurs, 1 valeurs distinctes ; identique au bit pres a 1 d'entre eux (012) ; ecart relatif max aux valeurs anterieures 0.0e+00
+068/q95_2_8 : 1 calculs anterieurs, 1 valeurs distinctes ; identique au bit pres a 0 d'entre eux (-) ; ecart relatif max aux valeurs anterieures 1.7e-16
+069/rr10 : 2 calculs anterieurs, 2 valeurs distinctes ; identique au bit pres a 1 d'entre eux (028) ; ecart relatif max aux valeurs anterieures 1.4e-15
+069/rr10_at13 : 1 calculs anterieurs, 1 valeurs distinctes ; identique au bit pres a 1 d'entre eux (028) ; ecart relatif max aux valeurs anterieures 0.0e+00
+070/ctl_h1_80 : 2 calculs anterieurs, 1 valeurs distinctes ; identique au bit pres a 2 d'entre eux (049, 052) ; ecart relatif max aux valeurs anterieures 0.0e+00
+070/aj_h1_80 : 1 calculs anterieurs, 1 valeurs distinctes ; identique au bit pres a 1 d'entre eux (052) ; ecart relatif max aux valeurs anterieures 0.0e+00
+071/pub_q7_2 : 1 calculs anterieurs, 1 valeurs distinctes ; identique au bit pres a 1 d'entre eux (055) ; ecart relatif max aux valeurs anterieures 0.0e+00
+071/q95_5_6 : 1 calculs anterieurs, 1 valeurs distinctes ; identique au bit pres a 1 d'entre eux (055) ; ecart relatif max aux valeurs anterieures 0.0e+00
+Bilan : 15/16 points de controle egaux au bit pres a au moins un calcul anterieur de la meme configuration (R0, Pfus, Q, capex)

@@ -1,0 +1,29 @@
+1. Controles (meme configuration que 059) :
+   ref: capex 072 10566.3693 / 059 10566.3693 (+0.0000 %), R0 8.347724 / 8.347724, identique au bit pres : False
+   c7: capex 072 10552.5852 / 059 10552.5852 (-0.0000 %), R0 8.343870 / 8.343870, identique au bit pres : False
+   p7_dn2_00: capex 072 8526.3128 / 059 8529.4520 (-0.0368 %), R0 7.315822 / 7.317055, identique au bit pres : False
+   d_dn2_q2_00: capex 072 8339.9265 / 059 8340.0206 (-0.0011 %), R0 7.248385 / 7.248408, identique au bit pres : False
+   t_c7 contre c7 (072) : capex -0.0028 %, betaN total 2.8046
+2. Cout de la limite sur le beta total (meme campagne, meme point de depart) :
+   t_dn2_00 / p7_dn2_00 : capex 8644.95 / 8526.31 (+1.39 %), R0 7.3334 / 7.3158 (+0.24 %), betaN total 3.6000 / 3.7357
+   t_dn2_q2_00 / d_dn2_q2_00 : capex 8646.16 / 8339.93 (+3.67 %), R0 7.3337 / 7.2484 (+1.18 %), betaN total 3.6000 / 3.9386
+   s_bn3_60 / d_dn2_q2_00 : capex 8643.85 / 8339.93 (+3.64 %), R0 7.3332 / 7.2484 (+1.17 %), betaN total 3.6000 / 3.9386
+3. Leviers relatifs a c7 (figure 7, sans levier) :
+   p7_dn2_00 / c7 : capex -19.20 %
+   d_dn2_q2_00 / c7 : capex -20.97 %
+   t_dn2_00 / t_c7 : capex -18.08 %
+   t_dn2_q2_00 / t_c7 : capex -18.06 %
+   s_bn3_60 / t_c7 : capex -18.09 %
+   apport du q95 2,0 avec beta total : t_dn2_q2_00 / t_dn2_00 = +0.014 % ; avec beta thermique : d_dn2_q2_00 / p7_dn2_00 = -2.186 %
+4. Continuation (regle 4) : s_bn3_60 / t_dn2_q2_00 : capex -0.0267 %, R0 -0.0079 % ; s_bn3_80 capex 8450.87
+5. Bornes et contraintes :
+   c7: statut ok, bornes 'hfact (max) | q95 (min) | dx_tf_turn_steel (min) | c_tf_turn (max)', beta active : False
+   d_dn2_q2_00: statut ok, bornes 'hfact (max) | dx_tf_turn_steel (min)', beta active : True
+   p7_dn2_00: statut ok, bornes 'hfact (max) | q95 (min) | dx_tf_turn_steel (min)', beta active : False
+   ref: statut ok, bornes 'hfact (max) | q95 (min) | dx_tf_turn_steel (min) | c_tf_turn (max)', beta active : False
+   s_bn3_60: statut ok, bornes 'hfact (max) | dx_tf_turn_steel (min)', beta active : True
+   s_bn3_80: statut ok, bornes 'hfact (max) | dx_tf_turn_steel (min)', beta active : True
+   t_c7: statut ok, bornes 'hfact (max) | q95 (min) | dx_tf_turn_steel (min) | c_tf_turn (max)', beta active : False
+   t_dn2_00: statut ok, bornes 'hfact (max) | dx_tf_turn_steel (min)', beta active : True
+   t_dn2_q2_00: statut ok, bornes 'hfact (max) | dx_tf_turn_steel (min)', beta active : True
+Interpolation S-03 a remplacer : +4,5 % (calculs/s03_relecture/relecture.txt) ; calcule : +3.67 % (ecart -0.83 point)
