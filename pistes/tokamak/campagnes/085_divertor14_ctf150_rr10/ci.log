@@ -1,0 +1,235 @@
+158 configurations, 4 en parallèle (~90 s chacune sur 1 cœur pour le grand tokamak de référence)
+  p400: ok, faisable=True, 142.5 s, saturées=11
+  r500: ok, faisable=True, 49.3 s, saturées=11
+  r600: ok, faisable=True, 76.4 s, saturées=11
+  r700: ok, faisable=True, 56.6 s, saturées=11
+  r800: ok, faisable=True, 57.0 s, saturées=11
+  r900: ok, faisable=True, 162.1 s, saturées=11
+  r1000: ok, faisable=True, 59.0 s, saturées=10
+  r1100: ok, faisable=True, 100.5 s, saturées=10
+  r1100_pd12: ok, faisable=True, 51.3 s, saturées=11
+  r1100_pd14: ok, faisable=True, 331.2 s, saturées=11
+  d12_1125: ok, faisable=True, 48.8 s, saturées=11
+  d14_1125: ok, faisable=True, 120.7 s, saturées=11
+  d12_1150: ok, faisable=True, 109.0 s, saturées=11
+  d14_1150: ok, faisable=True, 143.5 s, saturées=11
+  d12_1175: ok, faisable=True, 55.4 s, saturées=11
+  d14_1175: ok, faisable=True, 69.2 s, saturées=11
+  d12_1200: ok, faisable=True, 63.2 s, saturées=12
+  d14_1200: ok, faisable=True, 242.1 s, saturées=11
+  d12_1225: ok, faisable=True, 98.0 s, saturées=10
+  d14_1225: ok, faisable=True, 327.9 s, saturées=11
+  d14_1250: ok, faisable=True, 49.3 s, saturées=11
+  d12_1250: ok, faisable=True, 115.6 s, saturées=10
+  d14_1275: ok, faisable=True, 86.8 s, saturées=11
+  d12_1275: ok, faisable=True, 175.1 s, saturées=10
+  d14_1300: ok, faisable=True, 75.6 s, saturées=11
+  e12_1280: ok, faisable=True, 275.7 s, saturées=10
+  d14_1325: ok, faisable=True, 92.9 s, saturées=11
+  e12_1285: ok, faisable=True, 110.8 s, saturées=10
+  d14_1350: ok, faisable=True, 45.3 s, saturées=11
+  e12_1290: ok, faisable=True, 109.0 s, saturées=10
+  e12_1295: ok, faisable=True, 51.7 s, saturées=10
+  d14_1375: ok, faisable=True, 80.6 s, saturées=11
+  k12_1299: ok, faisable=False, 128.3 s, saturées=7
+  k12_1298: ok, faisable=False, 129.5 s, saturées=6
+  k12_1296: ok, faisable=True, 133.6 s, saturées=10
+  k12_1297: ok, faisable=False, 177.0 s, saturées=6
+  e14_1380: ok, faisable=True, 47.8 s, saturées=11
+  k12_1300: ok, faisable=False, 64.1 s, saturées=5
+  e14_1385: ok, faisable=True, 35.2 s, saturées=11
+  k14_1386: ok, faisable=True, 59.8 s, saturées=11
+  k14_1387: ok, faisable=True, 59.9 s, saturées=11
+  c14_1390: ok, faisable=True, 183.4 s, saturées=11
+  k14_1388: ok, faisable=False, 352.9 s, saturées=8
+  k14_1389: ok, faisable=False, 371.9 s, saturées=7
+  k14_1390: ok, faisable=False, 366.0 s, saturées=7
+  c14_1400: ok, faisable=True, 86.1 s, saturées=11
+  j14_1404: ok, faisable=True, 56.5 s, saturées=11
+  j14_1402: ok, faisable=True, 61.7 s, saturées=11
+  j14_1406: ok, faisable=True, 89.3 s, saturées=11
+  c14_1410: ok, faisable=True, 108.1 s, saturées=11
+  j14_1408: ok, faisable=True, 88.9 s, saturées=11
+  g14_1425: ok, faisable=True, 129.4 s, saturées=11
+  j14_1412: ok, faisable=True, 60.0 s, saturées=11
+  j14_1414: ok, faisable=True, 70.0 s, saturées=11
+  j14_1416: ok, faisable=True, 90.6 s, saturées=11
+  c14_1420: ok, faisable=True, 148.6 s, saturées=11
+  j14_1418: ok, faisable=True, 108.7 s, saturées=11
+  g14_1450: ok, faisable=True, 127.7 s, saturées=12
+  j14_1422: ok, faisable=True, 60.3 s, saturées=11
+  j14_1424: ok, faisable=True, 70.2 s, saturées=11
+  j14_1426: ok, faisable=True, 94.7 s, saturées=11
+  j14_1428: ok, faisable=True, 115.0 s, saturées=11
+  c14_1430: ok, faisable=True, 192.8 s, saturées=11
+  g14_1475: ok, faisable=False, 268.4 s, saturées=6
+  g14_1500: départ g14_1475 non faisable, démarrage à froid
+  j14_1432: ok, faisable=True, 61.2 s, saturées=11
+  j14_1434: ok, faisable=True, 71.1 s, saturées=11
+  g14_1500: ok, faisable=False, 19.8 s, saturées=0
+  j14_1436: ok, faisable=True, 97.1 s, saturées=11
+  j14_1438: ok, faisable=True, 83.2 s, saturées=11
+  c14_1440: ok, faisable=True, 158.8 s, saturées=11
+  g14_1525: départ g14_1500 non faisable, démarrage à froid
+  j14_1442: ok, faisable=True, 60.8 s, saturées=12
+  c14_1450: ok, faisable=True, 93.3 s, saturées=12
+  j14_1444: ok, faisable=True, 102.8 s, saturées=12
+  j14_1446: ok, faisable=True, 108.4 s, saturées=12
+  g14_1525: ok, faisable=False, 17.9 s, saturées=0
+  j14_1448: ok, faisable=True, 91.5 s, saturées=12
+  g14_1550: départ g14_1525 non faisable, démarrage à froid
+  j14_1452: ok, faisable=True, 136.7 s, saturées=12
+  j14_1456: ok, faisable=True, 178.6 s, saturées=12
+  g14_1550: ok, faisable=False, 19.6 s, saturées=0
+  j14_1454: ok, faisable=True, 207.5 s, saturées=12
+  j14_1458: ok, faisable=True, 70.7 s, saturées=12
+  c14_1460: ok, faisable=True, 349.0 s, saturées=12
+  g14_1575: départ g14_1550 non faisable, démarrage à froid
+  j14_1462: ok, faisable=True, 106.3 s, saturées=12
+  j14_1466: ok, faisable=True, 106.7 s, saturées=11
+  g14_1575: ok, faisable=False, 19.4 s, saturées=0
+  j14_1464: ok, faisable=True, 235.5 s, saturées=12
+  c14_1470: ok, faisable=False, 397.7 s, saturées=8
+  j14_1468: ok, faisable=False, 356.6 s, saturées=6
+  c14_1480: départ c14_1470 non faisable, démarrage à froid
+  j14_1472: départ c14_1470 non faisable, démarrage à froid
+  j14_1474: départ c14_1470 non faisable, démarrage à froid
+  j14_1476: départ c14_1470 non faisable, démarrage à froid
+  j14_1478: départ c14_1470 non faisable, démarrage à froid
+  g14_1600: départ g14_1575 non faisable, démarrage à froid
+  j14_1472: ok, faisable=False, 19.7 s, saturées=0
+  j14_1476: ok, faisable=False, 19.9 s, saturées=0
+  c14_1480: ok, faisable=False, 20.0 s, saturées=0
+  j14_1474: ok, faisable=False, 20.0 s, saturées=0
+  j14_1478: ok, faisable=False, 11.4 s, saturées=0
+  g14_1600: ok, faisable=False, 11.3 s, saturées=0
+  c14_1490: départ c14_1480 non faisable, démarrage à froid
+  j14_1482: départ c14_1480 non faisable, démarrage à froid
+  j14_1484: départ c14_1480 non faisable, démarrage à froid
+  j14_1486: départ c14_1480 non faisable, démarrage à froid
+  j14_1488: départ c14_1480 non faisable, démarrage à froid
+  g14_1625: départ g14_1600 non faisable, démarrage à froid
+  j14_1484: ok, faisable=False, 19.5 s, saturées=0
+  j14_1482: ok, faisable=False, 19.5 s, saturées=0
+  j14_1486: ok, faisable=False, 19.7 s, saturées=0
+  c14_1490: ok, faisable=False, 19.7 s, saturées=0
+  g14_1625: ok, faisable=False, 11.2 s, saturées=0
+  j14_1488: ok, faisable=False, 11.4 s, saturées=0
+  c14_1500: départ c14_1490 non faisable, démarrage à froid
+  j14_1492: départ c14_1490 non faisable, démarrage à froid
+  j14_1494: départ c14_1490 non faisable, démarrage à froid
+  j14_1496: départ c14_1490 non faisable, démarrage à froid
+  j14_1498: départ c14_1490 non faisable, démarrage à froid
+  g14_1650: départ g14_1625 non faisable, démarrage à froid
+  j14_1494: ok, faisable=False, 19.7 s, saturées=0
+  c14_1500: ok, faisable=False, 19.9 s, saturées=0
+  j14_1492: ok, faisable=False, 20.3 s, saturées=0
+  j14_1496: ok, faisable=False, 20.3 s, saturées=0
+  j14_1498: ok, faisable=False, 11.4 s, saturées=0
+  g14_1650: ok, faisable=False, 11.4 s, saturées=0
+  c14_1510: départ c14_1500 non faisable, démarrage à froid
+  j14_1502: départ c14_1500 non faisable, démarrage à froid
+  j14_1504: départ c14_1500 non faisable, démarrage à froid
+  j14_1506: départ c14_1500 non faisable, démarrage à froid
+  j14_1508: départ c14_1500 non faisable, démarrage à froid
+  g14_1675: départ g14_1650 non faisable, démarrage à froid
+  j14_1504: ok, faisable=False, 19.6 s, saturées=0
+  j14_1502: ok, faisable=False, 19.7 s, saturées=0
+  c14_1510: ok, faisable=False, 19.9 s, saturées=0
+  j14_1506: ok, faisable=False, 19.8 s, saturées=0
+  g14_1675: ok, faisable=False, 11.3 s, saturées=0
+  j14_1508: ok, faisable=False, 11.4 s, saturées=0
+  c14_1520: départ c14_1510 non faisable, démarrage à froid
+  j14_1512: départ c14_1510 non faisable, démarrage à froid
+  j14_1514: départ c14_1510 non faisable, démarrage à froid
+  j14_1516: départ c14_1510 non faisable, démarrage à froid
+  j14_1518: départ c14_1510 non faisable, démarrage à froid
+  g14_1700: départ g14_1675 non faisable, démarrage à froid
+  j14_1512: ok, faisable=False, 19.8 s, saturées=0
+  c14_1520: ok, faisable=False, 20.0 s, saturées=0
+  j14_1516: ok, faisable=False, 20.0 s, saturées=0
+  j14_1514: ok, faisable=False, 20.2 s, saturées=0
+  j14_1518: ok, faisable=False, 11.3 s, saturées=0
+  g14_1700: ok, faisable=False, 11.3 s, saturées=0
+  c14_1530: départ c14_1520 non faisable, démarrage à froid
+  j14_1522: départ c14_1520 non faisable, démarrage à froid
+  j14_1524: départ c14_1520 non faisable, démarrage à froid
+  j14_1526: départ c14_1520 non faisable, démarrage à froid
+  j14_1528: départ c14_1520 non faisable, démarrage à froid
+  j14_1522: ok, faisable=False, 19.4 s, saturées=0
+  j14_1524: ok, faisable=False, 19.4 s, saturées=0
+  c14_1530: ok, faisable=False, 19.4 s, saturées=0
+  j14_1526: ok, faisable=False, 19.5 s, saturées=0
+  j14_1528: ok, faisable=False, 10.9 s, saturées=0
+  c14_1540: départ c14_1530 non faisable, démarrage à froid
+  j14_1532: départ c14_1530 non faisable, démarrage à froid
+  j14_1534: départ c14_1530 non faisable, démarrage à froid
+  j14_1536: départ c14_1530 non faisable, démarrage à froid
+  j14_1538: départ c14_1530 non faisable, démarrage à froid
+  j14_1532: ok, faisable=False, 19.6 s, saturées=0
+  j14_1536: ok, faisable=False, 19.8 s, saturées=0
+  c14_1540: ok, faisable=False, 19.9 s, saturées=0
+  j14_1534: ok, faisable=False, 20.1 s, saturées=0
+  j14_1538: ok, faisable=False, 11.3 s, saturées=0
+  c14_1550: départ c14_1540 non faisable, démarrage à froid
+  j14_1542: départ c14_1540 non faisable, démarrage à froid
+  j14_1544: départ c14_1540 non faisable, démarrage à froid
+  j14_1546: départ c14_1540 non faisable, démarrage à froid
+  j14_1548: départ c14_1540 non faisable, démarrage à froid
+  j14_1544: ok, faisable=False, 19.6 s, saturées=0
+  j14_1546: ok, faisable=False, 19.7 s, saturées=0
+  c14_1550: ok, faisable=False, 19.7 s, saturées=0
+  j14_1542: ok, faisable=False, 19.9 s, saturées=0
+  j14_1548: ok, faisable=False, 11.2 s, saturées=0
+  c14_1560: départ c14_1550 non faisable, démarrage à froid
+  j14_1552: départ c14_1550 non faisable, démarrage à froid
+  j14_1554: départ c14_1550 non faisable, démarrage à froid
+  j14_1556: départ c14_1550 non faisable, démarrage à froid
+  j14_1558: départ c14_1550 non faisable, démarrage à froid
+  c14_1560: ok, faisable=False, 19.7 s, saturées=0
+  j14_1556: ok, faisable=False, 20.3 s, saturées=0
+  j14_1552: ok, faisable=False, 20.3 s, saturées=0
+  j14_1554: ok, faisable=False, 20.3 s, saturées=0
+  j14_1558: ok, faisable=False, 11.4 s, saturées=0
+  c14_1570: départ c14_1560 non faisable, démarrage à froid
+  j14_1562: départ c14_1560 non faisable, démarrage à froid
+  j14_1564: départ c14_1560 non faisable, démarrage à froid
+  j14_1566: départ c14_1560 non faisable, démarrage à froid
+  j14_1568: départ c14_1560 non faisable, démarrage à froid
+  j14_1562: ok, faisable=False, 19.8 s, saturées=0
+  j14_1564: ok, faisable=False, 19.9 s, saturées=0
+  c14_1570: ok, faisable=False, 20.0 s, saturées=0
+  j14_1566: ok, faisable=False, 20.1 s, saturées=0
+  j14_1568: ok, faisable=False, 11.0 s, saturées=0
+  c14_1580: départ c14_1570 non faisable, démarrage à froid
+  j14_1572: départ c14_1570 non faisable, démarrage à froid
+  j14_1574: départ c14_1570 non faisable, démarrage à froid
+  j14_1576: départ c14_1570 non faisable, démarrage à froid
+  j14_1578: départ c14_1570 non faisable, démarrage à froid
+  c14_1580: ok, faisable=False, 19.7 s, saturées=0
+  j14_1572: ok, faisable=False, 19.9 s, saturées=0
+  j14_1574: ok, faisable=False, 20.1 s, saturées=0
+  j14_1576: ok, faisable=False, 20.2 s, saturées=0
+  j14_1578: ok, faisable=False, 11.1 s, saturées=0
+  c14_1590: départ c14_1580 non faisable, démarrage à froid
+  j14_1582: départ c14_1580 non faisable, démarrage à froid
+  j14_1584: départ c14_1580 non faisable, démarrage à froid
+  j14_1586: départ c14_1580 non faisable, démarrage à froid
+  j14_1588: départ c14_1580 non faisable, démarrage à froid
+  j14_1586: ok, faisable=False, 19.4 s, saturées=0
+  j14_1582: ok, faisable=False, 19.6 s, saturées=0
+  c14_1590: ok, faisable=False, 19.6 s, saturées=0
+  j14_1584: ok, faisable=False, 19.8 s, saturées=0
+  j14_1588: ok, faisable=False, 11.0 s, saturées=0
+  c14_1600: départ c14_1590 non faisable, démarrage à froid
+  j14_1592: départ c14_1590 non faisable, démarrage à froid
+  j14_1594: départ c14_1590 non faisable, démarrage à froid
+  j14_1596: départ c14_1590 non faisable, démarrage à froid
+  j14_1598: départ c14_1590 non faisable, démarrage à froid
+  j14_1594: ok, faisable=False, 19.4 s, saturées=0
+  j14_1596: ok, faisable=False, 19.9 s, saturées=0
+  j14_1592: ok, faisable=False, 20.1 s, saturées=0
+  c14_1600: ok, faisable=False, 20.4 s, saturées=0
+  j14_1598: ok, faisable=False, 11.1 s, saturées=0
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/085_divertor14_ctf150_rr10/resultats.csv
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/085_divertor14_ctf150_rr10/verrous.md
