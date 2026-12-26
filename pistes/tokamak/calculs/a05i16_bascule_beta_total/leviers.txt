@@ -1,0 +1,75 @@
+== Figure 7 : capex relatif a c7 (meme campagne)
+-- 048 -> 081 ; c7 10552.59 -> 10552.59
+p7_dn2_00      8526.31 (-19.20%) bN 3.7357 q95               -> 8656.98 (-17.96%) bN 3.6000
+f7_dn2_00      timeout                                       -> 8642.40 (-18.10%) bN 3.6000
+f7_dn1_80      8659.96 (-17.94%) bN 3.6224 q95               -> 8682.21 (-17.72%) bN 3.6000
+f7_dn1_90      8579.45 (-18.70%) bN 3.6800 q95               -> 8656.91 (-17.96%) bN 3.6000
+f7_q2_00       9600.45 (-9.02%) bN 3.7371 q95                -> 9606.07 (-8.97%) bN 3.6000
+p7_q2_00       9609.61 (-8.94%) bN 3.7359 q95                -> 9617.07 (-8.87%) bN 3.6000
+f7_q2_05       9651.91 (-8.54%) bN 3.6776 q95                -> 9606.12 (-8.97%) bN 3.6000
+f7_q2_15       9661.12 (-8.45%) bN 3.5633 q95                -> 9664.24 (-8.42%) bN 3.5633
+-- 056 -> 082 ; c7 10552.59 -> 10552.59
+p7_dn2_00      8529.45 (-19.17%) bN 3.7359 q95               -> 8656.98 (-17.96%) bN 3.6000
+b_dn2_00       8340.03 (-20.97%) bN 3.9386 q95               -> 8642.40 (-18.10%) bN 3.6000
+d_q2_00        9600.77 (-9.02%) bN 3.7371 q95                -> 9613.35 (-8.90%) bN 3.6000
+d_dn2_q2_00    8340.02 (-20.97%) bN 3.9386 q95               -> 8642.15 (-18.10%) bN 3.6000
+a_q2_00        8339.34 (-20.97%) bN 3.9386 q95               -> 8641.97 (-18.11%) bN 3.6000
+a_q2_90        8448.38 (-19.94%) bN 3.8116 q95               -> 8642.15 (-18.10%) bN 3.6000
+b_dn1_10       9411.42 (-10.81%) bN 3.5773 q95               -> 9391.90 (-11.00%) bN 3.5769
+b_dn1_50       8651.52 (-18.02%) bN 4.0323 q95               -> 8825.06 (-16.37%) bN 3.6000
+w_q2_00_w20    9400.10 (-10.92%) bN 3.7305 q95               -> 9448.88 (-10.46%) bN 3.6000
+w_q2_30_w30    9613.61 (-8.90%) bN 3.4010 q95                -> 9613.61 (-8.90%) bN 3.4010
+072 t_dn2_00     8644.95 (-18.08% vs t_c7)
+072 t_dn2_q2_00  8646.16 (-18.06% vs t_c7)
+072 s_bn3_60     8643.85 (-18.09% vs t_c7)
+082 d_dn2_q2_00 8642.15 contre 072 t_dn2_q2_00 8646.16 : -0.046%
+082 p7_dn2_00 8656.98 contre 072 t_dn2_00 8644.95 : +0.139%
+082 b_dn2_00 8642.40 contre 072 t_dn2_00 8644.95 : -0.029%
+== Figure R0 : R0 et coe relatifs a ref (meme campagne)
+-- 044 -> 083 contre ref
+l_dn1_50   R0 7.32438 (-12.26%) coe 496.10 (-7.36%) Pinj 200.0 bN 3.616 beta_actif False
+           R0 7.33269 (-12.16%) coe 497.17 (-7.16%) Pinj 200.0 bN 3.600 beta_actif True
+l_dn1_60   R0 7.22774 (-13.42%) coe 487.63 (-8.94%) Pinj 200.0 bN 3.682 beta_actif False
+           R0 7.26976 (-12.91%) coe 492.99 (-7.94%) Pinj 200.0 bN 3.600 beta_actif True
+l_dn2_00   R0 7.01200 (-16.00%) coe 470.23 (-12.19%) Pinj 200.0 bN 3.855 beta_actif False
+           R0 7.12995 (-14.59%) coe 485.50 (-9.34%) Pinj 200.0 bN 3.600 beta_actif True
+l_q2_30    R0 7.85896 (-5.86%) coe 536.98 (+0.27%) Pinj 200.0 bN 3.650 beta_actif False
+           R0 7.88269 (-5.57%) coe 540.31 (+0.89%) Pinj 200.0 bN 3.600 beta_actif True
+l_q2_25    R0 7.83787 (-6.11%) coe 533.36 (-0.40%) Pinj 200.0 bN 3.709 beta_actif False
+           R0 7.88267 (-5.57%) coe 540.30 (+0.89%) Pinj 200.0 bN 3.600 beta_actif True
+l_q2_00    R0 7.76665 (-6.96%) coe 518.74 (-3.13%) Pinj 200.0 bN 3.963 beta_actif False
+           R0 7.88267 (-5.57%) coe 540.30 (+0.89%) Pinj 200.0 bN 3.600 beta_actif True
+-- 037 -> 084 contre ref
+h_dnh1_6   R0 7.22849 (-13.41%) coe 487.73 (-8.92%) Pinj 200.0 bN 3.682 beta_actif False
+           R0 7.27050 (-12.90%) coe 493.08 (-7.92%) Pinj 200.0 bN 3.600 beta_actif True
+h_dnh2_0   R0 7.01200 (-16.00%) coe 470.23 (-12.19%) Pinj 200.0 bN 3.855 beta_actif False
+           R0 7.13012 (-14.59%) coe 485.53 (-9.34%) Pinj 200.0 bN 3.600 beta_actif True
+l_dnh2_0   R0 7.01200 (-16.00%) coe 470.23 (-12.19%) Pinj 200.0 bN 3.855 beta_actif False
+           R0 7.13012 (-14.59%) coe 485.53 (-9.34%) Pinj 200.0 bN 3.600 beta_actif True
+h_q2_25    R0 7.83834 (-6.10%) coe 533.44 (-0.39%) Pinj 200.0 bN 3.709 beta_actif False
+           R0 7.88314 (-5.57%) coe 540.37 (+0.91%) Pinj 200.0 bN 3.600 beta_actif True
+h_q2_0     R0 7.76785 (-6.95%) coe 518.96 (-3.09%) Pinj 200.0 bN 3.959 beta_actif False
+           R0 7.88267 (-5.57%) coe 540.30 (+0.89%) Pinj 200.0 bN 3.600 beta_actif True
+l_q2_0     R0 7.76780 (-6.95%) coe 518.95 (-3.09%) Pinj 200.0 bN 3.959 beta_actif False
+           R0 7.88267 (-5.57%) coe 540.31 (+0.89%) Pinj 200.0 bN 3.600 beta_actif True
+h_hf1_5    R0 7.57731 (-9.23%) coe 542.89 (+1.38%) Pinj 200.0 bN 3.880 beta_actif False
+           R0 7.69225 (-7.85%) coe 482.00 (-9.99%) Pinj 75.1 bN 3.600 beta_actif True
+l_hf1_5    R0 7.64432 (-8.43%) coe 475.15 (-11.27%) Pinj 75.1 bN 3.698 beta_actif False
+           R0 7.69258 (-7.85%) coe 482.05 (-9.98%) Pinj 75.1 bN 3.600 beta_actif True
+-- 037 -> 084 contre ref_h
+h_dnh1_6   R0 7.22849 (-12.97%) coe 487.73 (-19.20%) Pinj 200.0 bN 3.682 beta_actif False
+           R0 7.27050 (-12.47%) coe 493.08 (-18.31%) Pinj 200.0 bN 3.600 beta_actif True
+h_dnh2_0   R0 7.01200 (-15.58%) coe 470.23 (-22.10%) Pinj 200.0 bN 3.855 beta_actif False
+           R0 7.13012 (-14.16%) coe 485.53 (-19.56%) Pinj 200.0 bN 3.600 beta_actif True
+l_dnh2_0   R0 7.01200 (-15.58%) coe 470.23 (-22.10%) Pinj 200.0 bN 3.855 beta_actif False
+           R0 7.13012 (-14.16%) coe 485.53 (-19.56%) Pinj 200.0 bN 3.600 beta_actif True
+h_q2_25    R0 7.83834 (-5.63%) coe 533.44 (-11.62%) Pinj 200.0 bN 3.709 beta_actif False
+           R0 7.88314 (-5.09%) coe 540.37 (-10.48%) Pinj 200.0 bN 3.600 beta_actif True
+h_q2_0     R0 7.76785 (-6.48%) coe 518.96 (-14.02%) Pinj 200.0 bN 3.959 beta_actif False
+           R0 7.88267 (-5.10%) coe 540.30 (-10.49%) Pinj 200.0 bN 3.600 beta_actif True
+l_q2_0     R0 7.76780 (-6.48%) coe 518.95 (-14.03%) Pinj 200.0 bN 3.959 beta_actif False
+           R0 7.88267 (-5.10%) coe 540.31 (-10.49%) Pinj 200.0 bN 3.600 beta_actif True
+h_hf1_5    R0 7.57731 (-8.77%) coe 542.89 (-10.06%) Pinj 200.0 bN 3.880 beta_actif False
+           R0 7.69225 (-7.39%) coe 482.00 (-20.15%) Pinj 75.1 bN 3.600 beta_actif True
+l_hf1_5    R0 7.64432 (-7.97%) coe 475.15 (-21.28%) Pinj 75.1 bN 3.698 beta_actif False
+           R0 7.69258 (-7.39%) coe 482.05 (-20.14%) Pinj 75.1 bN 3.600 beta_actif True

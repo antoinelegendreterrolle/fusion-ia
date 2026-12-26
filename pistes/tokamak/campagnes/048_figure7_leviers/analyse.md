@@ -1,5 +1,7 @@
 # Analyse — campagne 048 (A-05i9 et A-05e : leviers en figure de mérite 7, coût d'investissement)
 
+> **Mise à jour A-05i16 (2026-12-26) — limite de β sur le β total.** Depuis A-05i16, les bases appliquent βN ≤ 3,6 au β total (`i_beta_component = 0`). Points à βN total > 3,6 recalculés dans `081_betatot_figure7_leviers/analyse.md` : densité ×2,0 **−17,96 %** (`p7_dn2_00`, au lieu de −19,20 %), q95 2,0 **−8,97 %** (au lieu de −9,02 %) ; leviers `hfact` inchangés (βN ≤ 3,04).
+
 **Résultat (provisoire) : 51/54 faisables (3 dépassements de 900 s). Avec la figure de mérite 7, l'optimiseur
 reste sur la branche Pinj 75 MW pour tous les leviers : les sauts de branche de 044 (densité ×1,25,
 q95 ≤ 2,5) disparaissent. Là où 044 restait sur la même branche, figure 7 et figure R0 donnent le même

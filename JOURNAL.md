@@ -952,3 +952,10 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Statut de l'unité : A-12d VALIDE (provisoire) ; nouvelle unité A-12e (A FAIRE, P3 : facteur d'hystérésis mesuré).
 - Suite proposée : analyser 073-085 dès leur retour ; A-12e.
 
+
+## 2026-12-26 04:45 — [A-05i16] Campagnes 073-084 analysées : leviers de la machine de 400 MWe au β total
+- Tenté : `campagnes_a_analyser.sh` : 073 à 084 revenues (085 encore en calcul) ; aucune PR ouverte (API GitHub) ; pas la 1re exécution du mois. Rien installé, aucune simulation. Scripts `calculs/a05i16_bascule_beta_total/compare.py` (point par point contre 064-071, 048, 056, 044, 037), `compare_historique.py` (contrôles contre tous les calculs antérieurs), `leviers.py` ; `analyse.md` écrit dans les 12 campagnes ; analyses 037, 044, 048, 056 annotées en tête.
+- Résultat (chiffres, liens vers fichiers) : contrôles 16/16 ; SPARC, ITER, ARC au bit près d'un calcul antérieur, grand tokamak à ≤ 5,0e-10 (`compare_historique.txt`). Figure 7 (capex vs `c7`) : densité ×2 −19,20 → −17,96 % (081 `p7_dn2_00`), q95 2,0 −9,02 → −8,97 %, ensemble −20,97 → −18,10 % (082 `d_dn2_q2_00` 8642,15 = 072 à −0,046 %). Figure R0 (vs `ref`) : densité ×2 R0 −16,00 → −14,59 %, coe −12,19 → −9,34 % ; q95 2,0 R0 −6,96 → −5,57 %, coe −3,13 → +0,89 % (q95 quitte sa borne sous ≈ 2,3) ; `hfact` 1,5 R0 −8,43 → −7,85 % ; `h_hf1_5` passe sur la branche Pinj 75 MW. Limite de β active sur les 63 points touchés (`leviers.txt`). Timeouts : 082 `b_dn1_20`, `b_dn1_30` (voisins faisables, non retentés, rien n'en dépend) ; 081 `f7_q2_20` faisable mais optimum local à +26,8 %.
+- Conclusion : (provisoire) les classements des leviers tiennent ; chacun perd 0,05 à 2,9 points ; avec le β total, q95 n'apporte plus rien à densité doublée et devient plus cher que la référence au R0. Conforme à 072 : pas de PR. CIMETIÈRE : tolérances de contrôle de A-05i14 trop strictes quand une base change (optimisés 5e-10 ; figure 7 jusqu'à 0,21 %). `composants.json` (plasma, combustible, bobines PF) et `STATUT.md` corrigés.
+- Statut de l'unité : A-05i16 VALIDE (provisoire).
+- Suite proposée : analyser 085 (A-05f6) dès son retour ; A-12e.

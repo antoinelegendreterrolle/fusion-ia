@@ -95,8 +95,8 @@
      "source": "A-02c, calculs/a02c_sparc_portee/profils_piedestal.txt, rayonnement_coeur.txt, campagnes/060_sparc_piedestal/analyse.md"
     },
     {
-     "texte": "La limite de β appliquée est βN thermique ≤ 3,6 (Wesson, 4 lᵢ, défaut de PROCESS v3.4.2), pas le 3,0 écrit dans les bases. À densité ×2, la relâcher ne rapporte que −1,1 % de capex (elle se libère vers βN total 4,3, puis la bobine TF bute sur ses dimensions minimales imposées) ; la durcir à 3,0 coûterait +8 % (provisoire). Audit de toutes les campagnes : les reproductions de SPARC, ITER et ARC ne s'approchent jamais de la limite (βN thermique ≤ 2,92) ; les leviers de densité, q95 et hfact de la machine de 400 MWe tournent à βN thermique 3,0-3,6 et sont donc obtenus avec 3,6. Choix du projet (S-03) : garder 3,6, la limite sans paroi βN ≈ 4 lᵢ citée par Sips (arXiv:physics/0410263, p. 19-20), en l'écrivant dans les bases (A-05i14) ; les leviers à βN thermique > 3,0 gardent la mention de la sensibilité. Convention retenue (A-05i15, provisoire) : la limite porte sur le β total, α rapides compris, comme le fait PROCESS v3.4.2 par défaut (page « plasma_beta », tableau `i_beta_component`) et comme les βN mesurés qui fondent 4 lᵢ ; les 8 bases l'appliquent au β total depuis A-05i16 (2026-12-26 ; contrôles et recalcul des leviers en cours, campagnes 073-084). Calcul (campagne 072) : +3,67 % de capex au point densité ×2 + q95 2,0, +1,39 % à densité ×2 seule ; avec le β total, abaisser q95 à 2,0 ne rapporte plus rien (+0,014 %), et les leviers densité + q95 passent de −21,0 % à −18,1 %. L'écriture explicite de la limite dans les bases n'a rien changé (A-05i14, 16 points de contrôle).",
-     "source": "A-05i11, A-05i12, A-05i13 (campagnes 056, 058, 059), campagnes/059_figure7_betaN_saisi/analyse.md, calculs/a05i13_audit_beta/audit_beta.txt ; S-03 (DESK.md) ; calculs/s03_relecture/relecture.txt ; campagnes/072_beta_total_figure7/analyse.md ; calculs/a05i14_controle_beta/README.md"
+     "texte": "La limite de β appliquée est βN thermique ≤ 3,6 (Wesson, 4 lᵢ, défaut de PROCESS v3.4.2), pas le 3,0 écrit dans les bases. À densité ×2, la relâcher ne rapporte que −1,1 % de capex (elle se libère vers βN total 4,3, puis la bobine TF bute sur ses dimensions minimales imposées) ; la durcir à 3,0 coûterait +8 % (provisoire). Audit de toutes les campagnes : les reproductions de SPARC, ITER et ARC ne s'approchent jamais de la limite (βN thermique ≤ 2,92) ; les leviers de densité, q95 et hfact de la machine de 400 MWe tournent à βN thermique 3,0-3,6 et sont donc obtenus avec 3,6. Choix du projet (S-03) : garder 3,6, la limite sans paroi βN ≈ 4 lᵢ citée par Sips (arXiv:physics/0410263, p. 19-20), en l'écrivant dans les bases (A-05i14) ; les leviers à βN thermique > 3,0 gardent la mention de la sensibilité. Convention retenue (A-05i15, provisoire) : la limite porte sur le β total, α rapides compris, comme le fait PROCESS v3.4.2 par défaut (page « plasma_beta », tableau `i_beta_component`) et comme les βN mesurés qui fondent 4 lᵢ ; les 8 bases l'appliquent au β total depuis A-05i16 (2026-12-26) : reproductions SPARC, ITER, ARC inchangées au bit près, points optimisés à ≤ 5e-10 (campagnes 073-080) ; leviers recalculés (081-084) : la limite de β devient le relais de la densité, de q95 et de hfact poussés. Calcul (campagne 072) : +3,67 % de capex au point densité ×2 + q95 2,0, +1,39 % à densité ×2 seule ; avec le β total, abaisser q95 à 2,0 ne rapporte plus rien (+0,014 %), et les leviers densité + q95 passent de −21,0 % à −18,1 %. L'écriture explicite de la limite dans les bases n'a rien changé (A-05i14, 16 points de contrôle).",
+     "source": "A-05i11, A-05i12, A-05i13 (campagnes 056, 058, 059), campagnes/059_figure7_betaN_saisi/analyse.md, calculs/a05i13_audit_beta/audit_beta.txt ; S-03 (DESK.md) ; calculs/s03_relecture/relecture.txt ; campagnes/072_beta_total_figure7/analyse.md ; A-05i16, calculs/a05i16_bascule_beta_total/compare.txt, leviers.txt ; calculs/a05i14_controle_beta/README.md"
     },
     {
      "texte": "Portée de l'écart de SPARC : la convention de l'énergie stockée ne touche que SPARC (W publié = 1,02-1,05 × W en moyennes, contre 1,18-1,26 avec les profils) ; ITER a une densité presque plate (c = 1,02) et ARC tire W de β (1,12-1,19 × W en moyennes, c = 1,15). La fusion bouge d'environ ±9 % par 0,1 de piquage de densité pour SPARC et ARC, ±1 % pour ITER (provisoire).",
@@ -280,16 +280,16 @@
    "role": "Les anneaux horizontaux qui façonnent et tiennent le plasma. Ils fixent l'élongation, la triangularité et, avec le courant, le facteur de sécurité q95.",
    "acquis": [
     {
-     "texte": "Abaisser q95 minimal à 2,25 : R0 −6,0 %, coût −11,4 %.",
-     "source": "A-05c, campagne 014"
+     "texte": "Abaisser q95 minimal à 2,25 : R0 −6,0 %, coût −11,4 % (base rr 0,6). Avec la base actuelle et la limite de β sur le β total : R0 −5,1 %, coût −10,5 % contre la référence chère (Pinj 200 MW), et q95 cesse de descendre vers 2,3, retenu par la limite de β.",
+     "source": "A-05c, campagne 014 ; A-05i16, campagnes/084_betatot_relecture_rr10_verrous/analyse.md, 083_betatot_hfact_q95_densite_branche_basse/analyse.md"
     },
     {
-     "texte": "En coût d'investissement : q95 2,0 donne −9,0 %, avec un palier dès 2,3 (TF à ses dimensions minimales).",
-     "source": "A-05i9, campagne 048"
+     "texte": "En coût d'investissement : q95 2,0 donne −9,0 %, avec un palier dès 2,3 (TF à ses dimensions minimales) ; inchangé avec la limite de β sur le β total (−8,97 %).",
+     "source": "A-05i9, campagne 048 ; A-05i16, campagnes/081_betatot_figure7_leviers/analyse.md"
     },
     {
-     "texte": "Densité ×2 et q95 2,0 ensemble : capex −21,0 % (pas −26,5 %) ; q95 s'arrête à 2,74, bloqué par la limite de β. À densité nominale, lever l'encombrement TF porte q95 2,0 à −10,9 %.",
-     "source": "A-05i10, campagne 056"
+     "texte": "Densité ×2 et q95 2,0 ensemble : capex −18,1 % avec la limite de β sur le β total, autant que la densité seule (−21,0 % avec l'ancienne limite sur le β thermique ; addition attendue −26,5 %). À densité nominale, lever l'encombrement TF porte q95 2,0 à −10,5 % (−10,9 % avant).",
+     "source": "A-05i10, campagne 056 ; A-05i16, campagnes/082_betatot_figure7_densite_q95/analyse.md"
     },
     {
      "texte": "ARC : le q95 7,2 publié sort de l'équilibre ACCOME (profils construits pour q95 ≈ 6) ; caler Ip est justifié.",
@@ -316,12 +316,12 @@
    "role": "Les injecteurs de glaçons et de gaz qui alimentent le plasma. La densité est plafonnée par la limite de Greenwald.",
    "acquis": [
     {
-     "texte": "Relâcher la limite de densité ×2 : R0 −15,6 % ; coût d'investissement −19,2 %.",
-     "source": "A-05i (037), A-05i9 (048)"
+     "texte": "Relâcher la limite de densité ×2 (limite de β sur le β total) : R0 −14,6 % ; coût d'investissement −18,0 % (−15,6 % et −19,2 % avec l'ancienne limite sur le β thermique).",
+     "source": "A-05i (037), A-05i9 (048), A-05i16 : campagnes/084_betatot_relecture_rr10_verrous/analyse.md, campagnes/081_betatot_figure7_leviers/analyse.md"
     },
     {
-     "texte": "Combinée à q95 bas, la densité ×2 sature la limite de β : −21,0 % de capex au mieux.",
-     "source": "A-05i10, campagne 056"
+     "texte": "Combinée à q95 bas, la densité ×2 sature la limite de β : −18,1 % de capex au mieux, autant que la densité seule (−21,0 % avec l'ancienne limite sur le β thermique).",
+     "source": "A-05i10, campagne 056 ; A-05i16 : campagnes/082_betatot_figure7_densite_q95/analyse.md"
     },
     {
      "texte": "Plancher de faisabilité à ×0,84 de la limite de densité.",

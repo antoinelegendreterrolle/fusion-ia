@@ -1,5 +1,7 @@
 # Analyse — campagne 056 (A-05i10 : densité et q95 combinés en figure de mérite 7)
 
+> **Mise à jour A-05i16 (2026-12-26) — limite de β sur le β total.** Depuis A-05i16, les bases appliquent βN ≤ 3,6 au β total (`i_beta_component = 0`). Recalculé dans `082_betatot_figure7_densite_q95/analyse.md` : densité ×2 + q95 2,0 **−18,10 %** (`d_dn2_q2_00` 8642,15 M$, au lieu de −20,97 %), égal à densité ×2 seule ; q95 n'apporte plus rien une fois la densité doublée (072 : +0,014 %). La réponse « non, les gains ne s'additionnent pas » est renforcée.
+
 > **Correction (2026-12-22, A-05i11)** : la limite de β appliquée dans cette campagne n'est pas `beta_norm_max` 3,0 mais βN thermique ≤ 3,6 (PROCESS v3.4.2 : `i_beta_norm_max` 1 par défaut, échelle de Wesson 4 × lᵢ, lᵢ 0,9 ; la saisie 3,0 est écrasée). Les chiffres ci-dessous sont inchangés ; voir `../058_figure7_levier_betaN/analyse.md` § 3.
 
 **Résultat (provisoire) : 52/52 faisables. Les leviers ne s'additionnent pas. Densité ×2,0 seule :
