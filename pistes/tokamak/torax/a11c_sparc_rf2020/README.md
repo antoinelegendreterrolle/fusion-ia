@@ -52,6 +52,15 @@ TORAX + QLKNN est **plus sensible au piédestal** que TRANSP + TGLF : Q divisé 
 1/2, contre 3,0 publié. Sur H98 l'écart reste ≤ 7,4 %. L'article ne précise pas sa définition
 de Q : avec Q = Pfus / P_ICRF, le point 1/2 donne 2,34 (−24 %). À creuser (A-11e).
 
+> **Note A-11e (2026-12-27, PR `[À VÉRIFIER PAR ANTOINE]`, provisoire)** : l'article compte
+> l'ohmique dans Q (p. 2 ; POPCON 140 MW / 11,2 = 12,50 MW > P_ICRF 11 MW) : à définition égale
+> l'écart à 1/2 est bien **−38,8 %**, au-delà du seuil de 30 % du DESK. Les profils dégradés de la
+> fig. 6(d) (lus en vecteurs) concordent avec TORAX entre ρ 0,5 et 0,94 (NRMSD ≤ 6,9 %) ; l'écart est
+> au cœur, que le modèle de dents de scie « simple » aplatit (Te(0) 7,9 contre 17,6 keV). Sans dents de
+> scie, Q 4,11 (+34 %) : la valeur publiée est encadrée par les deux réglages. Le « ÷ 5,9 » ci-dessus
+> est donc d'abord un effet du modèle de dents de scie (÷ 3,7 sans, ÷ 3,0 publié). Détails :
+> `../a11e_piedestal/README.md`, `comparer.txt` ; suite : A-11n.
+
 ## Limites
 - Modèle de dents de scie « simple » de TORAX 2.0.0 (déclenchement et redistribution simples),
   pas Porcelli ; le nombre de crashs n'a pas été relevé ; Pfus quasi constante sur 4 – 8 s
