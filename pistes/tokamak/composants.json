@@ -365,14 +365,14 @@
      "source": "campagne 022"
     },
     {
-     "texte": "Plafonds de puissance : 1138 MWe (limite 10), 1296 (12), 1400 MWe (14, avec 150 kA par spire TF).",
-     "source": "A-05f4, A-05f5, campagnes 033-034"
+     "texte": "Plafonds de puissance : 1138 MWe (limite 10), 1296 (12), 1387 (14 avec le conducteur de la base), 1466 MWe (14, avec 150 kA par spire TF ; fenêtre de Psep fermée vers 1443 MWe, le conducteur n'est plus limitant au-delà).",
+     "source": "A-05f4, A-05f5, A-05f6, campagnes 033-034 et 085"
     }
    ],
    "verrous": [
     {
-     "texte": "Où se ferme la fenêtre de Psep à limite 14 ?",
-     "source": "A-05f6"
+     "texte": "Le plafond de 1466 MWe à limite 14 tient-il par pas de 1 MWe (règle 4) ?",
+     "source": "A-05f7"
     },
     {
      "texte": "La physique du divertor n'est pas simulée (code 1D Hermes-3 non branché, attaquabilité 2/5).",
@@ -387,7 +387,8 @@
     "A-05f3",
     "A-05f4",
     "A-05f5",
-    "A-05f6"
+    "A-05f6",
+    "A-05f7"
    ]
   },
   {
@@ -518,8 +519,8 @@
    "role": "Le bilan global : puissance électrique visée, taille et coût. C'est l'objectif que PROCESS optimise.",
    "acquis": [
     {
-     "texte": "Grand tokamak faisable de 100 à 1400 MWe selon les bornes ; coût minimal vers 700 MWe avec le rayonnement du bilan d'ITER.",
-     "source": "A-05d, A-05f, campagnes 011-034"
+     "texte": "Grand tokamak faisable de 100 à 1466 MWe selon les bornes ; coût minimal vers 700 MWe avec le rayonnement du bilan d'ITER.",
+     "source": "A-05d, A-05f, campagnes 011-034 et 085"
     },
     {
      "texte": "Le rayonnement de cœur (0,6 → 1,0) change peu le classement des verrous mais beaucoup les chiffres : coût +27 % à 900 MWe.",
