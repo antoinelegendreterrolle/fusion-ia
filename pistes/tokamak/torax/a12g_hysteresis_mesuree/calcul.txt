@@ -1,0 +1,11 @@
+1. Bande publiée (DIII-D, Thomas 1997, convention P_SEP = P_net) : eta = 0.35-0.70
+   requis 0.728 (TC-26 éq. (6), P_net, D = 1) : tenue si eta <= 0.728 -> bande entière en dessous : True ; marge au haut de bande +0.028
+   requis 0.782 (Hughes 2025 (Martin x 2/A_eff), P_net) : tenue si eta <= 0.782 -> bande entière en dessous : True ; marge au haut de bande +0.082
+
+2. Correction de densité du choc 92091 (eta brut 0,15-0,20, n 2,35 -> 4,48e19)
+   Martin 2008 (n^0.717) : P_LH(n_retour)/P_LH(n_aller) = 1.588 -> eta à densité fixe = 0.094-0.126
+   Delabie 2026 éq. (6) (n^1.07) : P_LH(n_retour)/P_LH(n_aller) = 1.994 -> eta à densité fixe = 0.075-0.100
+
+3. Sans hystérésis (eta = 1 ; JET-ILW et ASDEX Upgrade, parois métalliques, qualitatif) :
+   TC-26 éq. (6), P_net, D = 1 : rapport 0.728 < 1 -> H-mode perdue à 11 MW
+   Hughes 2025 (Martin x 2/A_eff), P_net : rapport 0.782 < 1 -> H-mode perdue à 11 MW

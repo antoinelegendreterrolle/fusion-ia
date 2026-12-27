@@ -51,3 +51,11 @@ Vérifié le 19/12/2026 : tous les domaines ci-dessous figurent dans les hôtes 
 - dspace.mit.edu : rapports PSFC (C-Mod, hystérésis H-L, PSFC/JA-05-35), https://dspace.mit.edu/bitstream/handle/1721.1/94140/05ja035_full.pdf
 - boa.unimib.it : dépôt ouvert (Delabie 2026 ; lu à la place sur iopscience, accès ouvert)
 - scipub.euro-fusion.org n'est pas bloqué mais répondait HTTP 503 (WPJET1CP16_14729, JET-ILW) : à réessayer.
+
+**27/12/2026 (A-12g, hystérésis H → L mesurée)**
+- core.ac.uk : copies ouvertes d'articles C-Mod et JET (seuil H → L), p. ex. https://core.ac.uk/download/78060624.pdf
+- www.mdpi.com : version publiée de l'étude MAST des seuils L-H et H-L (Andrew et al., *Plasma* 2019), https://www.mdpi.com/2571-6182/2/3/24 (lue à la place en rapport UKAEA)
+- repositum.tuwien.at : notice de Ryter et al. 2013 (NF 53 113003), https://repositum.tuwien.at/handle/20.500.12708/155235
+- www.qst.go.jp, mediatum.ub.tum.de, scilit.com : copies ou notices citant P_HL/P_LH (non indispensables)
+- inis.iaea.org (HTTP 403) : notice de Thomas et al. 1998 (lue à la place sur OSTI, accès ouvert)
+- Déjà notés et toujours refusés : pure.mpg.de, lac913.epfl.ch, dspace.mit.edu ; scipub.euro-fusion.org ne répondait pas.
