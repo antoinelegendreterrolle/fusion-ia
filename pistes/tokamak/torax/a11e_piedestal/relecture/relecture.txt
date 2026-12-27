@@ -1,0 +1,21 @@
+1. Fig. 6(c) relue : graduations Q [189.15, 168.07, 146.99, 125.92, 104.84, 83.76] ; x [194.67, 212.65, 230.64, 248.62, 266.61, 284.59]
+   T_ped/EPED = 0.500 : Q publié = 3.063
+   T_ped/EPED = 0.667 : Q publié = 5.093
+   T_ped/EPED = 1.000 : Q publié = 9.047
+
+2. Q TORAX recalculé = Pfus / (P_ICRF + P_ohm) (moyennes 4-8 s)
+   1.000 : Pfus 131.72 MW, P_ICRF 11.00, P_ohm 0.86 -> Q 11.105 ; publié 9.047 ; écart +22.7 %
+   0.667 : Pfus 54.95 MW, P_ICRF 11.00, P_ohm 1.76 -> Q 4.308 ; publié 5.093 ; écart -15.4 %
+   0.500 : Pfus 25.71 MW, P_ICRF 11.00, P_ohm 2.73 -> Q 1.873 ; publié 3.063 ; écart -38.9 %
+
+3. Hypothèses qui pourraient ramener l'écart à 1/2 sous 30 %
+   (a) écart < 30 % seulement si P_ohm(TRANSP, 1/2) < 0.99 MW
+       Pfus TRANSP EPED déduite de p. 11 : 16,6/0,77 x 5 = 107.79 MW ; Q avec 1,3 MW ohmique 8.76, sans 9.80 ; Q publié 9,0 (tableau 3) / 9.05 (fig. 6c)
+       P_ohm impliquée par Q fig. 6c au point EPED : 0.91 MW
+       TORAX : P_ohm x 3.17 entre EPED et 1/2 (plasma plus froid) ; appliqué à TRANSP : 2.90 à 4.12 MW > seuil
+   (b) Q publié = sommet de cycle, moyenne 5 % plus basse : Q moyen publié 2.910, écart -35.6 %
+   (b) Q publié = sommet de cycle, moyenne 10 % plus basse : Q moyen publié 2.757, écart -32.1 %
+   (c) Q = Pfus/P_ICRF pour TORAX : 2.337, écart -23.7 % (POPCON : 140/11,2 = 12.50 MW de dénominateur, > 11 MW : convention écartée)
+   (d) rapport Q(1/2)/Q(EPED) : TORAX 0.169, publié 0.339, écart -50.2 %
+
+4. Sans dents de scie à 1/2 : Q 4.114 (+34.3 %) ; encadrement 1.87 < 3.06 < 4.11 : True
