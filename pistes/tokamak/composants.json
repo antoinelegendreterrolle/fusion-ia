@@ -365,15 +365,11 @@
      "source": "campagne 022"
     },
     {
-     "texte": "Plafonds de puissance : 1138 MWe (limite 10), 1296 (12), 1387 (14 avec le conducteur de la base), 1466 MWe (14, avec 150 kA par spire TF ; fenêtre de Psep fermée vers 1443 MWe, le conducteur n'est plus limitant au-delà).",
-     "source": "A-05f4, A-05f5, A-05f6, campagnes 033-034 et 085"
+     "texte": "Plafonds de puissance : 1138 MWe (limite 10), 1296 (12), 1387 (14 avec le conducteur de la base), 1466 MWe (14, avec 150 kA par spire TF ; fenêtre de Psep fermée vers 1443 MWe, le conducteur n'est plus limitant au-delà). Plafond de 1466 MWe confirmé à 1 MWe près ; au dernier MWe, bobine TF et divertor saturent ensemble.",
+     "source": "A-05f4, A-05f5, A-05f6, A-05f7, campagnes 033-034, 085 et 086"
     }
    ],
    "verrous": [
-    {
-     "texte": "Le plafond de 1466 MWe à limite 14 tient-il par pas de 1 MWe (règle 4) ?",
-     "source": "A-05f7"
-    },
     {
      "texte": "La physique du divertor n'est pas simulée (code 1D Hermes-3 non branché, attaquabilité 2/5).",
      "source": "docs/VERROUS.md"
