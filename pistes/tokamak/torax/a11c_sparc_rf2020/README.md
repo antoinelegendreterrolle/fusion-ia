@@ -69,6 +69,13 @@ de Q : avec Q = Pfus / P_ICRF, le point 1/2 donne 2,34 (−24 %). À creuser (A-
 > T_ped/2 : l'écart à 1/2 repasse sous le seuil de 30 %. Le rapport Q(1/2)/Q(EPED) reste 0,18 (0,34
 > publié) : TORAX + QLKNN reste nettement plus sensible au piédestal, mais l'écart ne vient pas de la
 > fréquence des crashs. Détails : `../a11n_scie/README.md`, `tableau.txt` (sur `main`).
+>
+> **Relecture A-11o (2026-12-28, exécution différente, provisoire)** : amendement confirmé. Période et
+> rayon publiés relus p. 14 (« r/a ∼0.5 », « τsaw ≈1 s ») ; chiffres de `tableau.txt` refaits depuis les
+> séries brutes (à 0,003 près) ; rejeu TORAX de `n5_ttop12_f1_s005` identique ; fenêtre longue 24-30 s :
+> Q(1/2) 2,212 (−27,8 %), Q(EPED) 12,137 (+34,2 %), rapport 0,182. Le passage sous 30 % à T_ped/2 reste
+> à moins d'un point du seuil (−29,2 % à s_critical 0,1) : ce qui est robuste, c'est le rapport 0,18
+> contre 0,34 et l'excès de +34 % au point EPED. Détails : `../a11n_scie/relecture/`.
 
 ## Limites
 - Modèle de dents de scie « simple » de TORAX 2.0.0 (déclenchement et redistribution simples),

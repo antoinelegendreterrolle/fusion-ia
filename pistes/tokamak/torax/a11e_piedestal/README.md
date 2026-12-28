@@ -48,6 +48,10 @@ Rapport Q(1/2)/Q(EPED) : publié 0,338 ; TORAX 0,169 avec dents de scie, 0,271 s
    Le modèle de dents de scie « simple » de TORAX 2.0.0 aplatit le cœur en permanence (profil au pic
    de Te(0) = profil moyen à 0,05 keV près), alors que l'article utilise Porcelli (§ 3.1.2) et montre
    des profils au sommet de cycle.
+   *Note de relecture A-11o (2026-12-28)* : ce cœur « aplati en permanence » venait du facteur 200 de
+   diffusion du courant de la passerelle (déclenchement à chaque pas, 0,039 s), pas du modèle de TORAX ;
+   avec la diffusion physique, Te(0) monte à 8,7-9,0 keV à 1/2 et Q à 2,17-2,22 (−27 à −29 %). Voir
+   `../a11n_scie/README.md` et `../a11n_scie/relecture/` (texte ci-dessus conservé).
 3. **Sans dents de scie**, TORAX surestime Q à tous les piédestaux (+34 à +68 %) : la valeur publiée est
    **encadrée** par les deux modèles de dents de scie de TORAX. L'incertitude dominante à piédestal
    dégradé est la modélisation des dents de scie, pas la raideur QLKNN/TGLF au bord.

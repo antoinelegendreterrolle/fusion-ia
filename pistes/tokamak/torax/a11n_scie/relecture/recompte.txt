@@ -1,0 +1,9 @@
+n1_controle: fenêtre 4.03-8.00 s ; crashs 103 sur 207 pas (cas_n : 103/207) ; période médiane 0.039 s (cas_n 0.039) ; Q trapèzes 11.104 (cas_n 11.105) ; écart publié +22.7 % ; pente Q +0.0044 /s, Q extrapolé à 18 s 11.157 (+23.3 %) ; pente q0 -0.0009 /s ; q0 0.817-1.031
+n2_eped_f1: fenêtre 8.02-14.00 s ; crashs 3 sur 191 pas (cas_n : 3/191) ; période médiane 1.805 s (cas_n 1.805) ; Q trapèzes 12.328 (cas_n 12.331) ; écart publié +36.3 % ; pente Q -0.0082 /s, Q extrapolé à 24 s 12.226 (+35.1 %) ; pente q0 +0.0021 /s ; q0 0.907-1.025
+n3_ttop12_f1: fenêtre 8.03-14.00 s ; crashs 11 sur 155 pas (cas_n : 11/155) ; période médiane 0.544 s (cas_n 0.544) ; Q trapèzes 2.167 (cas_n 2.168) ; écart publié -29.2 % ; pente Q -0.0046 /s, Q extrapolé à 24 s 2.110 (-31.1 %) ; pente q0 -0.0001 /s ; q0 0.921-1.023
+n4_eped_f1_s005: fenêtre 8.01-14.00 s ; crashs 6 sur 194 pas (cas_n : 6/194) ; période médiane 0.993 s (cas_n 0.993) ; Q trapèzes 12.137 (cas_n 12.140) ; écart publié +34.1 % ; pente Q -0.0054 /s, Q extrapolé à 24 s 12.074 (+33.5 %) ; pente q0 +0.0005 /s ; q0 0.938-1.020
+n5_ttop12_f1_s005: fenêtre 8.04-14.00 s ; crashs 23 sur 163 pas (cas_n : 23/163) ; période médiane 0.258 s (cas_n 0.258) ; Q trapèzes 2.221 (cas_n 2.222) ; écart publié -27.5 % ; pente Q -0.0044 /s, Q extrapolé à 24 s 2.166 (-29.3 %) ; pente q0 +0.0001 /s ; q0 0.960-1.018
+
+Q(1/2)/Q(EPED) n3_ttop12_f1/n2_eped_f1 : 0.176 (publié 0.339)
+Q(1/2)/Q(EPED) n5_ttop12_f1_s005/n4_eped_f1_s005 : 0.183 (publié 0.339)
+n1 : période 0.0386 s × 200 = 7.72 s de diffusion physique du courant
