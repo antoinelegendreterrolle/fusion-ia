@@ -50,7 +50,7 @@ Vérifié le 19/12/2026 : tous les domaines ci-dessous figurent dans les hôtes 
 - boa.unimib.it : dépôt ouvert (Delabie 2026 ; lu à la place sur iopscience, accès ouvert)
 - scipub.euro-fusion.org n'est pas bloqué mais répondait HTTP 503 (WPJET1CP16_14729, JET-ILW) : à réessayer.
 
-**28/12/2026 (A-12g, hystérésis H → L mesurée)**
+**28/12/2026**
 Ajoutés :
 - antoinelegendreterrolle.github.io
 - cdnjs.cloudflare.com
