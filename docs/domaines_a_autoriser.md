@@ -7,9 +7,7 @@ l'a autorisé, déplace-la dans **Historique** (liste simple, avec la date et l'
 
 | Domaine | URL | Pourquoi il est utile |
 |---|---|---|
-| antoinelegendreterrolle.github.io | https://antoinelegendreterrolle.github.io/fusion-ia/tokamak.html | Relire la page publiée du tableau de bord (S-02) sans solliciter Antoine (2026-12-25) |
-| cdnjs.cloudflare.com | https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js | Bibliothèque three.js chargée par la vue 3D (S-02) |
-| cdn.jsdelivr.net | https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js | Contrôles de caméra de la vue 3D (S-02) |
+
 
 ## Historique (déjà autorisés)
 
@@ -52,10 +50,8 @@ Vérifié le 19/12/2026 : tous les domaines ci-dessous figurent dans les hôtes 
 - boa.unimib.it : dépôt ouvert (Delabie 2026 ; lu à la place sur iopscience, accès ouvert)
 - scipub.euro-fusion.org n'est pas bloqué mais répondait HTTP 503 (WPJET1CP16_14729, JET-ILW) : à réessayer.
 
-**27/12/2026 (A-12g, hystérésis H → L mesurée)**
-- core.ac.uk : copies ouvertes d'articles C-Mod et JET (seuil H → L), p. ex. https://core.ac.uk/download/78060624.pdf
-- www.mdpi.com : version publiée de l'étude MAST des seuils L-H et H-L (Andrew et al., *Plasma* 2019), https://www.mdpi.com/2571-6182/2/3/24 (lue à la place en rapport UKAEA)
-- repositum.tuwien.at : notice de Ryter et al. 2013 (NF 53 113003), https://repositum.tuwien.at/handle/20.500.12708/155235
-- www.qst.go.jp, mediatum.ub.tum.de, scilit.com : copies ou notices citant P_HL/P_LH (non indispensables)
-- inis.iaea.org (HTTP 403) : notice de Thomas et al. 1998 (lue à la place sur OSTI, accès ouvert)
-- Déjà notés et toujours refusés : pure.mpg.de, lac913.epfl.ch, dspace.mit.edu ; scipub.euro-fusion.org ne répondait pas.
+**28/12/2026 (A-12g, hystérésis H → L mesurée)**
+Ajoutés :
+- antoinelegendreterrolle.github.io
+- cdnjs.cloudflare.com
+- cdn.jsdelivr.net
