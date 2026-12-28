@@ -38,7 +38,7 @@ def calculer(variante, p_icrf, t_final=8.0):
     pt, cfg, entrees = C.construire(variante, t_final)
     cfg['sources']['generic_heat']['P_total'] = p_icrf * 1e6
     entrees['P_ICRF_MW'] = p_icrf
-    dt, duree, erreur = P.lancer(cfg)
+    dt, duree, erreur = P.lancer(cfg, diffusion_physique=False)  # comportement avant A-11q
     res = P.bilan(dt, pt)
     S, nomS = surface_sep(dt)
     d = json.load(open(os.path.join(C.ICI, 'rf2020_courbes.json')))

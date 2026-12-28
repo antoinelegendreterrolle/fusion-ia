@@ -82,7 +82,7 @@ if __name__ == '__main__':
     f = args.fraction if args.fraction is not None else max(frac_process - 0.203, 0.0)
     cfg['sources']['impurity_radiation'] = {'model_name': 'P_in_scaled_flat_profile', 'fraction_P_heating': f}
     entrees.update(variante='scie', rayonnement={'model_name': 'P_in_scaled_flat_profile', 'fraction_P_heating': f})
-    dt, duree, erreur = P.lancer(cfg)
+    dt, duree, erreur = P.lancer(cfg, diffusion_physique=False)  # comportement avant A-11q
     res = P.bilan(dt, pt)
     s = dt['scalars'].dataset
     t = np.asarray(s['time'])

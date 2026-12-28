@@ -41,7 +41,7 @@ if __name__ == '__main__':
     h = {t: (r / rel_nom) ** EXPO for t, r in rel.items()}
     cfg['pedestal']['formation_model']['P_LH_hysteresis_factor'] = h
     ent.update({'A12f': {'prefacteur': PREF_NOM, 'facteur_retour_t': h, 'exposant': EXPO}})
-    dt, duree, err = E.P.lancer(cfg)
+    dt, duree, err = E.P.lancer(cfg, diffusion_physique=False)  # comportement avant A-11q
     s = dt['scalars'].dataset
     t = np.asarray(s['time'])
     g = lambda n: np.asarray(s[n], dtype=float) if n in s else E.chercher(dt, n)

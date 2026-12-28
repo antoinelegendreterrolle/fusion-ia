@@ -88,3 +88,11 @@ forme pour rester reproductibles. Contrôles (`../a11m_lissage_defaut/compare.tx
 lissé ρ_a 0,75 au bit près (1634,615051309657 MW) ; à αn 1,0 = A-11h relancé dans la même session au bit près
 (1700,9109716921537 MW ; 2,7e-14 du fichier commité de A-11h, bruit entre sessions). Seuil exact entre 0,75 et 0,80
 (A-11l) : 0,75 garde une marge.
+
+## Diffusion du courant physique par défaut avec dents de scie (A-11q, 2026-12-28)
+
+`lancer(cfg)` applique maintenant `diffusion_physique_si_scie(cfg)` : quand `cfg['mhd']` contient `sawtooth`, le
+facteur `current_diffusion_time_reduction_factor` (200 dans `construire`) vaut 200 jusqu'à 50 s puis 1 (A-11n, A-11p :
+le facteur 200 permanent faisait crasher le cœur à chaque pas et sous-estimait la fusion de 11 à 21 %). Sans dents de
+scie, rien ne change. `lancer(cfg, diffusion_physique=False)` redonne l'ancien comportement ; les scripts historiques
+l'utilisent. Contrôles au bit près : `../a11q_diffusion_defaut/README.md`.

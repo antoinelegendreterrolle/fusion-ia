@@ -42,7 +42,7 @@ if __name__ == '__main__':
     cfg['sources']['impurity_radiation'] = {'model_name': 'P_in_scaled_flat_profile',
                                             'fraction_P_heating': args.fraction}
     entrees['rayonnement'] = {'model_name': 'P_in_scaled_flat_profile', 'fraction_P_heating': args.fraction}
-    dt, duree, erreur = P.lancer(cfg)
+    dt, duree, erreur = P.lancer(cfg, diffusion_physique=False)  # comportement avant A-11q
     res = P.bilan(dt, pt)
     s = dt['scalars'].dataset
     t = np.asarray(s['time'])

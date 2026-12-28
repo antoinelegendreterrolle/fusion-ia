@@ -78,7 +78,7 @@ if __name__ == '__main__':
     if args.sans_xe:
         cfg['plasma_composition']['impurity']['species'].pop('Xe', None)
         entrees['sans_xe'] = True
-    dt, duree, erreur = P.lancer(cfg)
+    dt, duree, erreur = P.lancer(cfg, diffusion_physique=False)  # comportement avant A-11q
     res = P.bilan(dt, pt)
     s = dt['scalars'].dataset
     t = np.asarray(s['time'])

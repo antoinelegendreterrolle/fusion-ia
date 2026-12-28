@@ -53,7 +53,7 @@ def construire_lmode(n_vol, p_icrf, rho_qlknn_max, chi_bord, t_final):
 
 def calculer(n_vol, p_icrf, rho_qlknn_max, chi_bord, t_final):
     pt, cfg, entrees = construire_lmode(n_vol, p_icrf, rho_qlknn_max, chi_bord, t_final)
-    dt, duree, erreur = P.lancer(cfg)
+    dt, duree, erreur = P.lancer(cfg, diffusion_physique=False)  # comportement avant A-11q
     res = P.bilan(dt, pt)
     S, nomS = M.surface_sep(dt)
     Prad = res['Prad_imp_MW'] + res['Pbrems_MW'] + res['Pcyclo_MW']

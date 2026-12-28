@@ -38,7 +38,7 @@ PREFACTEUR = (1 / 1.0811) ** 0.717
 def profils_lmode(p_icrf):
     """Pré-calcul : L-mode stationnaire de A-12b (⟨n⟩_vol 2,0e20, 6 s) ; renvoie ses profils finaux de Te, Ti."""
     _, cfg0, _ = L.construire_lmode(2.0, p_icrf, 0.9, 1.0, 6.0)
-    dt0, _, err0 = P.lancer(cfg0)
+    dt0, _, err0 = P.lancer(cfg0, diffusion_physique=False)  # comportement avant A-11q
     p = dt0['profiles'].dataset
     out = {}
     for var in ('T_e', 'T_i'):
@@ -106,7 +106,7 @@ if __name__ == '__main__':
                     help='départ des profils H-mode de A-11c (premier essai), au lieu de la L-mode stationnaire de A-12b')
     a = ap.parse_args()
     pt, cfg, ent = construire(a)
-    dt, duree, err = P.lancer(cfg)
+    dt, duree, err = P.lancer(cfg, diffusion_physique=False)  # comportement avant A-11q
     s = dt['scalars'].dataset
     t = np.asarray(s['time'])
     g = lambda n: np.asarray(s[n], dtype=float) if n in s else chercher(dt, n)

@@ -61,7 +61,7 @@ if args.t_bascule is not None:
     cfg['numerics']['current_diffusion_time_reduction_factor'] = {
         0.0: f0, args.t_bascule: f0, args.t_bascule + 1e-3: args.facteur_apres, 1e4: args.facteur_apres}
 
-dt_, duree, erreur = P.lancer(cfg)
+dt_, duree, erreur = P.lancer(cfg, diffusion_physique=False)  # comportement avant A-11q
 s = dt_['scalars'].dataset
 p = dt_['profiles'].dataset
 t = np.asarray(s['time'])

@@ -67,6 +67,10 @@
     {
      "texte": "Machine de 400 MWe : PROCESS (profils à piédestal) et TORAX (densité prescrite) ont le même rendement fusion par unité de pression au carré à 4-5,5 % près (TORAX en dessous, surtout parce que Ti < Te) ; l'écart de 26-33 % de SPARC venait des profils paraboliques. Égaliser ce rendement ne déplace la cohérence 0D/1,5D que de H ≈ 0,77 à 0,79 (provisoire).",
      "source": "A-05g5, calculs/a05g5_grand_tokamak_fusion_pression/README.md"
+    },
+    {
+     "texte": "Audit A-11p (provisoire, PR #8 en contre-expertise) : dans tous les calculs avec dents de scie, l'accélération ×200 de la diffusion du courant de la passerelle fait se déclencher les dents de scie presque à chaque pas et sous-estime la fusion. Avec la diffusion physique : grand tokamak +16 à +21 %, machine de 400 MWe +11 % ; le H de cohérence 0D/1,5D passerait de ≈ 0,77 à ≈ 0,81-0,82 (R0 +20 % au lieu de +24 %, coût +35 % au lieu de +44 %). Sur SPARC à piédestal divisé par 2, ni le patch de transport central ni l'aplatissement après crash n'expliquent le cœur froid (Te(0) 8,9-9,0 keV).",
+     "source": "A-11p : torax/a11p_audit_facteur200/README.md, tableau.txt ; campagne 043 (resultats.csv)"
     }
    ],
    "verrous": [
@@ -127,6 +131,10 @@
      "source": "A-11i, A-11l : campagnes/062_piquage_coherence/analyse.md, torax/a11l_coherence_lissee/tableau.md"
     },
     {
+     "texte": "Avec la diffusion du courant physique devenue le défaut de la passerelle quand les dents de scie sont actives (A-11q, contrôle au bit près), le H de cohérence 0D/1,5D vaut 0,803 (αn 0,5), 0,817 (αn 1,0) et 0,837 (αn 1,5), au lieu de 0,764-0,783 : la correction de A-11p se retrouve à tous les piquages, et la sensibilité au piquage passe de ±0,015 à −0,014/+0,020 ; coût de la machine cohérente 699-739 mUSD/kWh 1990 (αn 0,5 et 1,5 extrapolés au-delà de H 0,80, campagne 087 en calcul) (provisoire).",
+     "source": "A-11q : torax/a11q_diffusion_defaut/README.md, tableau.txt ; campagnes 043, 062"
+    },
+    {
      "texte": "Convention de la puissance de perte dans la loi de confinement IPB98 : la base de données d'origine ne retire pas le rayonnement du cœur (P_loss = P_in). Les bases du projet le retirent (calage des reproductions) ; la conversion est exacte : H98 = hfact × (P_in/P_loss)^−0,31. Dans la convention de la base, le point publié de SPARC demande H98 0,943-0,969 (1,042-1,068 en retirant le rayonnement), et les reproductions à hfact 1 supposent H98 0,90-0,93 : les bases sont prudentes de 5 à 10 % sur le confinement. Pour la machine de 400 MWe, le facteur est plus fort (0,88 : un tiers de P_in rayonné) : sa référence à hfact 1,2 suppose H98 1,06 dans la convention de la base, et ses points à densité ×2 seulement 0,98 (A-02h).",
      "source": "A-02g : DESK.md (citations de l'ITER Physics Basis 1999 ch. 2 via arXiv:2311.05016 p. 6, et de Sips et al. 2018, Nucl. Fusion 58 126010, p. 2) ; campagnes/063_sparc_hfact_p_in/analyse.md, verif_063.txt ; fiches/sparc_0D.md ; A-02h : calculs/a02h_h98_p_in/README.md"
     }
@@ -160,6 +168,7 @@
     "A-11n",
     "A-11o",
     "A-11p",
+    "A-11q",
     "A-11f",
     "A-11h",
     "A-05i11",
