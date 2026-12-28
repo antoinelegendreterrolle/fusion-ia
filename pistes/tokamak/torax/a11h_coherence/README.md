@@ -33,3 +33,5 @@ H de cohérence vaut **0,764-0,783 de αn 0,5 à 1,5** (`../a11l_coherence_lisse
 proposé** : H ≈ 0,77 à αn 1,0 reste le point de cohérence de référence ; le lissage depuis ρ_a 0,75 (aujourd'hui dans
 `../a11k_lissage/lissage.py`, pas encore dans `../a11_passerelle/`) devient le défaut de la passerelle pour αn < 1
 (unité A-11m). Limite : le seuil se situe entre ρ_a 0,75 et 0,80 ; un raccord plus étroit retombe dans l'état bas.
+
+> **Note A-11p (2026-12-28, provisoire, PR à contre-expertiser)** — ces points ont été calculés avec le facteur 200 de diffusion du courant de la passerelle, qui fait se déclencher les dents de scie presque à chaque pas (`m_c077` : 193 crashs sur 387 pas, période 0,259 s) et maintient q0 ≈ 0,90. Avec la diffusion physique (facteur 1 après 50 s), la fusion TORAX monte de +11,1 % (`m_c077` 1700,9 → 1889,5 MW) et +11,3 % (`m_c080`) ; écart TORAX/PROCESS +10,72 % (H 0,77), +3,62 % (0,80), −0,61 % (0,82), −6,34 % (0,85) : **H de cohérence ≈ 0,813-0,817** au lieu de 0,769, R0 ≈ 9,99-10,01 m (+19,6 à +19,9 %), coût ≈ 723-727 (+35,0 à +35,7 %). Détail : `../a11p_audit_facteur200/README.md`, `tableau.txt`.
