@@ -58,3 +58,31 @@ SPARC reste-t-il froid à T_ped/2 (Te(0) ≤ 9 keV) ?
 - Interpolation linéaire du H de cohérence entre 0,80 et 0,82 ; points 0,82 et 0,85 sans témoin facteur 200.
 - Modèle de dents de scie « simple » de TORAX 2.0.0 (pas Porcelli) ; géométrie ITER hybride remise à l'échelle ;
   chaîne 0D non validée sur ARC : **provisoire** (règle 3).
+
+## Relecture (contre-expertise A-11p, exécution différente, 2026-12-28 03:20) — confirmé (provisoire)
+Scripts et sorties : `relecture/relecture.py` → `relecture/relecture.txt` ; 4 calculs TORAX 2.0.0 locaux
+(`relecture/p_*_rel_*.json`, lancés avec `cas_p.py` sans le modifier, puis déplacés).
+- **Source primaire** (code de TORAX 2.0.0 installé, `torax/_src/config/numerics.py`, docstring de `Numerics`) :
+  « current_diffusion_time_reduction_factor: Factor dividing the transient term in the poloidal flux ($psi$) PDE to
+  reduce the current diffusion timescale toward the energy confinement timescale, for testing purposes. Does not modify
+  physical conductivity, loop voltage, or Ohmic heating. » Valeur par défaut : `ValidatedDefault(1.0)` (même fichier).
+  Le déclencheur `simple` (`torax/_src/mhd/sawtooth/simple_trigger.py`, l. 101-105) part dès que ρ(q=1) > `minimum_radius`
+  et s(q=1) > `s_critical` : accélérer 200 fois la remontée du cisaillement fait repartir la condition presque
+  immédiatement après chaque crash. Le facteur 200 est donc un réglage de test, et la diffusion physique (1) est le défaut.
+- **Chiffre clé refait** : `m_c082`, bascule à 50 s, fenêtre 75-100 s : **1680,0 MW** (écart PROCESS −0,61 %), identique
+  au JSON de la PR ; crashs et périodes recomptés depuis les séries brutes : identiques pour les 7 fichiers `m_c`/`gt_xe075`
+  non sous-échantillonnés (ex. `m_c077` facteur 200 : 193 crashs, 0,259 s).
+- **Biais de fenêtre** : moyenne sur un nombre entier de cycles (crash à crash) au lieu de la fenêtre fixe : +0,05 à
+  +0,13 % ; H de cohérence 0,8174 au lieu de 0,8171.
+- **Interpolation** : linéaire 0,80-0,82 → H 0,8171 ; moindres carrés sur les 4 points → 0,8187 ; degré 2 → 0,8170.
+- **Hypothèse qui pourrait renverser (profil de courant hérité du facteur 200)** : bascule à 20 s → 1681,7 MW (−0,51 %) ;
+  à 80 s → 1680,0 MW (−0,60 %), même série décalée de 30 s à 0,67 % près (le plateau au facteur 200 est stationnaire :
+  1507,9-1508,0 MW entre 40 et 50 s). L'instant de bascule ne change pas le résultat de plus de 0,1 point.
+- **Fenêtre longue sur `m_c080`** (200 s, fenêtre 150-200 s) : 1744,5 MW (−0,75 %, comme −0,84 % pour `m_c077`) ;
+  en appliquant cette correction aux deux points qui encadrent le zéro : **H ≈ 0,8135**, R0 10,009 m (+19,9 %), coût
+  726,3 (+35,6 %), dans la fourchette de la PR (0,813-0,817 ; +19,6-19,9 % ; +35,0-35,7 %).
+- **Dépassement** : aucune unité postérieure à la PR sur `main` (seul commit après : la mise EN COURS de cette relecture) ;
+  A-11q (diffusion physique par défaut, refaire A-11i/A-11l) reste A FAIRE et ne contredit pas la PR.
+- **Verdict** : chiffres exacts et robustes à l'instant de bascule, à la fenêtre et à la méthode d'interpolation
+  (H de cohérence 0,813-0,819). Toujours **provisoire** (règle 3 : chaîne 0D non validée sur ARC, modèle de dents de scie
+  « simple », géométrie remise à l'échelle). Recommandation : **fusionner**.

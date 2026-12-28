@@ -1,0 +1,49 @@
+1-2) Recompte depuis `serie` ; moyenne sur fenêtre fixe et sur cycles entiers
+fichier | crashs (JSON / recompte) | période JSON / recompte s | Pfus fenêtre JSON / recalculée | Pfus cycles entiers (nb) | écart cycles/fenêtre
+p_gt_sansxe_bascule50.json | 6 / 0 (série sous-échantillonnée) | 4.54 / None | 632.2 / 632.2 | — | —
+p_gt_sansxe_bascule50_t200.json | 9 / 0 (série sous-échantillonnée) | 5.223 / None | 629.1 / 629.2 | — | —
+p_gt_sansxe_f200.json | 993 / 0 (série sous-échantillonnée) | 0.049 / None | 521.6 / 521.7 | — | —
+p_gt_xe075_bascule50.json | 6 / 6 | 4.498 / 4.498 | 771.7 / 771.7 | 772.4 (5) | +0.08 %
+p_m_c077_bascule50.json | 4 / 4 | 6.572 / 6.572 | 1889.5 / 1889.5 | 1891.9 (3) | +0.13 %
+p_m_c077_bascule50_t200.json | 6 / 6 | 8.767 / 8.767 | 1873.6 / 1873.6 | 1875.9 (5) | +0.12 %
+p_m_c077_f200.json | 193 / 193 | 0.259 / 0.259 | 1700.9 / 1700.9 | 1700.9 (192) | +0.00 %
+p_m_c080_bascule50.json | 4 / 4 | 6.532 / 6.532 | 1757.7 / 1757.7 | 1759.7 (3) | +0.11 %
+p_m_c082_bascule50.json | 4 / 4 | 6.302 / 6.302 | 1680.0 / 1680.0 | 1681.0 (3) | +0.06 %
+p_m_c085_bascule50.json | 4 / 4 | 6.253 / 6.253 | 1575.3 / 1575.3 | 1576.0 (3) | +0.05 %
+p_m_c080_rel_bascule50_t200.json | 6 / 6 | 8.262 / 8.262 | 1744.5 / 1744.5 | 1744.6 (5) | +0.01 %
+p_m_c082_rel_bascule20.json | 4 / 4 | 7.343 / 7.343 | 1681.7 / 1681.7 | 1676.5 (3) | -0.31 %
+p_m_c082_rel_bascule50.json | 4 / 4 | 6.302 / 6.302 | 1680.0 / 1680.0 | 1681.0 (3) | +0.06 %
+p_m_c082_rel_bascule80.json | 4 / 4 | 6.302 / 6.302 | 1680.0 / 1680.0 | 1681.0 (3) | +0.05 %
+
+3) H de cohérence (écart TORAX/PROCESS nul), Pfus PROCESS lue dans 043/resultats.csv
+m_c077 | H 0.7700 | Pfus PROCESS 1706.54 | écart fenêtre +10.72 % | écart cycles entiers +10.86 %
+m_c080 | H 0.8000 | Pfus PROCESS 1696.37 | écart fenêtre +3.62 % | écart cycles entiers +3.74 %
+m_c082 | H 0.8200 | Pfus PROCESS 1690.21 | écart fenêtre -0.61 % | écart cycles entiers -0.55 %
+m_c085 | H 0.8500 | Pfus PROCESS 1681.81 | écart fenêtre -6.34 % | écart cycles entiers -6.29 %
+H0 fenêtre         lin_080_082  : 0.8171
+H0 fenêtre         mc_lin_4pts  : 0.8187
+H0 fenêtre         quad_4pts    : 0.8170
+H0 cycles entiers  lin_080_082  : 0.8174
+H0 cycles entiers  mc_lin_4pts  : 0.8190
+H0 cycles entiers  quad_4pts    : 0.8173
+
+4) R0 et coût interpolés dans 043/resultats.csv (linéaire en H entre les points m_c voisins)
+ref : R0 8.34772 m, coût 535.52
+H 0.7690 : R0 10.323 m (+23.7 %), coût 770.3 (+43.8 %)
+H 0.8170 : R0 9.986 m (+19.6 %), coût 723.2 (+35.0 %)
+H 0.8171 : R0 9.985 m (+19.6 %), coût 723.1 (+35.0 %)
+H 0.8173 : R0 9.984 m (+19.6 %), coût 722.9 (+35.0 %)
+H 0.8174 : R0 9.983 m (+19.6 %), coût 722.9 (+35.0 %)
+H 0.8187 : R0 9.974 m (+19.5 %), coût 721.7 (+34.8 %)
+H 0.8190 : R0 9.972 m (+19.5 %), coût 721.4 (+34.7 %)
+
+5) Calculs de relecture (exécution différente) : sensibilité à l'instant de bascule et à la fenêtre
+p_m_c080_rel_bascule50_t200.json | bascule 50.0 s | fenêtre 150-200 s | Pfus 1744.5 (cycles entiers 1744.6) | écart PROCESS +2.84 % | q0 0.999 | Te0 26.62 | 6 crashs, période 8.26 s | SimError.NO_ERROR
+p_m_c082_rel_bascule20.json | bascule 20.0 s | fenêtre 75-100 s | Pfus 1681.7 (cycles entiers 1676.5) | écart PROCESS -0.51 % | q0 0.999 | Te0 26.46 | 4 crashs, période 7.34 s | SimError.NO_ERROR
+p_m_c082_rel_bascule50.json | bascule 50.0 s | fenêtre 75-100 s | Pfus 1680.0 (cycles entiers 1681.0) | écart PROCESS -0.61 % | q0 1.000 | Te0 25.75 | 4 crashs, période 6.30 s | SimError.NO_ERROR
+p_m_c082_rel_bascule80.json | bascule 80.0 s | fenêtre 105-130 s | Pfus 1680.0 (cycles entiers 1681.0) | écart PROCESS -0.60 % | q0 1.000 | Te0 25.76 | 4 crashs, période 6.30 s | SimError.NO_ERROR
+
+6) Invariance par translation (bascule 80 s contre 50 s) et H de cohérence avec la correction de fenêtre longue de m_c080
+max |Pfus_80(t+30) - Pfus_50(t)| / Pfus_50 : 0.67 %
+plateau facteur 200 (40-50 s) : Pfus 1507.9-1508.0 MW
+correction fenêtre longue m_c080 : -0.75 % ; écarts +2.84 / -1.36 % → H0 0.8135, R0 10.009 m (+19.9 %), coût 726.3 (+35.6 %)
