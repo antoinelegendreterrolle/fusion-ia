@@ -60,6 +60,15 @@ de Q : avec Q = Pfus / P_ICRF, le point 1/2 donne 2,34 (−24 %). À creuser (A-
 > scie, Q 4,11 (+34 %) : la valeur publiée est encadrée par les deux réglages. Le « ÷ 5,9 » ci-dessus
 > est donc d'abord un effet du modèle de dents de scie (÷ 3,7 sans, ÷ 3,0 publié). Détails :
 > `../a11e_piedestal/README.md`, `comparer.txt` ; suite : A-11n.
+>
+> **Amendement A-11n (2026-12-28, provisoire, à relire : A-11o)** : le cœur « aplati en permanence »
+> ne vient pas du modèle de dents de scie de TORAX lui-même mais de la passerelle, qui accélère 200 fois
+> la diffusion du courant (`current_diffusion_time_reduction_factor`) : le déclencheur partait à chaque
+> pas de transport (période 0,039 s). Avec la diffusion physique, la période vaut 1,0-1,8 s (≈ 1 s publié
+> avec `s_critical` 0,05) et Q vaut 12,1-12,3 (+34 à +36 %) au point EPED, **2,17-2,22 (−27 à −29 %)** à
+> T_ped/2 : l'écart à 1/2 repasse sous le seuil de 30 %. Le rapport Q(1/2)/Q(EPED) reste 0,18 (0,34
+> publié) : TORAX + QLKNN reste nettement plus sensible au piédestal, mais l'écart ne vient pas de la
+> fréquence des crashs. Détails : `../a11n_scie/README.md`, `tableau.txt` (sur `main`).
 
 ## Limites
 - Modèle de dents de scie « simple » de TORAX 2.0.0 (déclenchement et redistribution simples),
