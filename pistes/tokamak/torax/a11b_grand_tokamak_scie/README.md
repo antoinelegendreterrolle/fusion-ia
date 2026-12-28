@@ -65,3 +65,5 @@ ci-dessous en viennent ; JSON par cas : `grand_tokamak_<cas>_t100.json`).
 - Pas de désaccord avec une publication (le grand tokamak est un cas d'exemple de PROCESS, pas
   une machine publiée) : pas de PR. Le résultat confirme et durcit celui de A-11 (H = 1,2 non
   retrouvé), dans le même sens.
+
+> **Note A-11p (2026-12-28, provisoire, PR à contre-expertiser)** — les cas `scie*` ont été calculés avec le facteur 200 de diffusion du courant de la passerelle : déclenchement presque à chaque pas (`scie_sansxe` : 993 crashs sur 5090 pas, période 0,049 s). Avec la diffusion physique (facteur 1 après 50 s), `scie_sansxe` donne 632,2 MW (+21,2 %, 629,1 MW sur 150-200 s) et `scie_xe075` 771,7 MW (+16,4 %) : les dents de scie coûtent ≈ 49 % de la fusion à composition égale (1235,5 → 632,2 MW), pas ≈ 58 %. Détail : `../a11p_audit_facteur200/README.md`, `tableau.txt`.
