@@ -1,6 +1,6 @@
 {
  "_lisez_moi": "Texte de la vue 3D du tableau de bord (unité S-02). Tenu par l'agent : quand une unité change un acquis ou un verrou d'un composant, mettre à jour ce fichier dans la même exécution. Les statuts des unités et la couleur des composants sont calculés depuis DESK.md par scripts/tableau_de_bord.py : ne pas les écrire ici. Chaque acquis ou verrou porte sa source (unité, campagne ou fichier).",
- "mis_a_jour": "2026-12-27",
+ "mis_a_jour": "2026-12-28",
  "chiffres_cles": [
   {
    "valeur": "3 / 3",
@@ -87,8 +87,8 @@
      "source": "A-05g2, A-02c, calculs/a05g2_sparc_tau_e/README.md, campagnes/057_sparc_piquage_publie/analyse.md"
     },
     {
-     "texte": "Piédestal de SPARC divisé par 2 : TORAX + QLKNN donne Q 1,87 contre 3,06 publié (TRANSP + TGLF), −39 % à définition de Q égale (P_ICRF + ohmique). Entre ρ 0,5 et 0,94 les profils concordent à 6-7 % ; l'écart est au cœur, aplati par le modèle de dents de scie de TORAX. Sans dents de scie, Q 4,11 (+34 %) : la valeur publiée est encadrée, la modélisation des dents de scie domine l'incertitude (provisoire). Contre-expertise : écart confirmé (−38,9 %), encore −32 % si l'on tient compte de ce que l'article donne Q au sommet du cycle de dents de scie.",
-     "source": "A-11e, torax/a11e_piedestal/README.md, comparer.txt ; relecture : relecture/relecture.txt (PR #7)"
+     "texte": "Piédestal de SPARC divisé par 2 : TORAX + QLKNN donne Q 1,87 contre 3,06 publié (TRANSP + TGLF), −39 % à définition de Q égale (P_ICRF + ohmique). Entre ρ 0,5 et 0,94 les profils concordent à 6-7 % ; l'écart est au cœur, aplati par le modèle de dents de scie de TORAX. Sans dents de scie, Q 4,11 (+34 %) : la valeur publiée est encadrée, la modélisation des dents de scie domine l'incertitude (provisoire). Contre-expertise : écart confirmé (−38,9 %), encore −32 % si l'on tient compte de ce que l'article donne Q au sommet du cycle de dents de scie. Mise à jour A-11n (2026-12-28) : ce cœur « aplati en permanence » venait de la passerelle, qui accélère 200 fois la diffusion du courant ; le déclencheur partait alors à chaque pas (38 ms). Avec la diffusion physique, la période est de 1,0-1,8 s (≈ 1 s publié avec un seuil de cisaillement de 0,05) et l'écart à T_ped/2 tombe à −27 à −29 %, mais le point EPED monte à +34-36 % : le rapport Q(1/2)/Q(EPED) reste 0,18 contre 0,34 publié. Régler la fréquence des dents de scie ne referme pas l'écart de sensibilité au piédestal (provisoire).",
+     "source": "A-11e, torax/a11e_piedestal/README.md, comparer.txt ; relecture : relecture/relecture.txt (PR #7) ; A-11n : torax/a11n_scie/README.md, tableau.txt"
     },
     {
      "texte": "Forme des profils en 0D : à ⟨n⟩, ⟨T⟩ et piquages publiés de SPARC fixés, la seule forme du piédestal fait varier la fusion de 86 à 177 MW (calcul à la main). PROCESS, qui calcule ⟨T⟩ lui-même, reste plus froid (6,2-6,7 keV contre 7,3) : Pfus −28 à −38 %, Q −33 à −39 % au calage d'Ip avec six de ces formes. Ce n'est pas le rayonnement (PROCESS rayonne autant que le modèle publié, 11,5 contre 11,5-12,3 MW, et en retire moins) : l'énergie stockée concorde (22,8 contre 22,0-22,6 MJ). Hypothèse : l'article calcule W avec les moyennes volumiques et la fusion avec les profils (provisoire ; appuyée par le code ouvert de CFS, cfspopcon 9.0.2, PR #4 fusionnée).",
@@ -158,6 +158,8 @@
     "A-11d",
     "A-11e",
     "A-11n",
+    "A-11o",
+    "A-11p",
     "A-11f",
     "A-11h",
     "A-05i11",

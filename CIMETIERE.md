@@ -109,3 +109,9 @@ nouvelle, explicitement décrite.
 - Approche : l'écart de Q à T_ped/2 entre TORAX + QLKNN (1,87) et TRANSP + TGLF (3,06, fig. 6c de Rodriguez-Fernandez 2020) viendrait de ce que l'article définirait Q = Pfus/P_ICRF (sans l'ohmique, qui triple dans TORAX quand le plasma refroidit : 0,86 → 2,73 MW).
 - Pourquoi ça ne marche pas : les chiffres de l'article comptent l'ohmique (POPCON Q = 11,2 à Pfus = 140 MW avec P_ICRF 11 MW : dénominateur 12,50 MW ; point TRANSP 107,73/12,3 = 8,76 contre 9,0 publié, 9,79 sans ohmique). Même avec Pfus/P_ICRF, l'écart resterait −23,6 %, et le rapport Q(1/2)/Q(EPED) de TORAX (0,195) resterait près de la moitié du publié (0,338) (`torax/a11e_piedestal/comparer.txt` § 4).
 - À retenir : l'écart est physique-numérique, au cœur (zone des dents de scie) : profils à 6-7 % entre ρ 0,5 et 0,94, Te(0) 7,9 contre 17,6 keV. Le modèle de dents de scie domine (A-11n).
+
+## 2026-12-28 — [A-11n] Refermer l'écart de sensibilité au piédestal de SPARC en réglant la fréquence des dents de scie
+- Approche : A-11e attribuait le Q(1/2)/Q(EPED) trop bas de TORAX (0,169 contre 0,339 publié) au cœur aplati en permanence par les dents de scie ; on a rendu la diffusion du courant physique (facteur 200 de la passerelle ramené à 1 après 4 s) et réglé `s_critical` (0,1 et 0,05) pour retrouver la période publiée (≈ 1 s).
+- Pourquoi ça ne marche pas : la période devient réaliste (0,993 s au point EPED avec 0,05) et Q monte aux deux points (12,14 et 2,222), mais le rapport ne passe que de 0,169 à 0,176-0,183 (`pistes/tokamak/torax/a11n_scie/tableau.txt`). À T_ped/2, Te(0) reste ≤ 8,97 keV même au sommet du cycle (17,55 publié).
+- À retenir : le cœur « aplati en permanence » était un effet du facteur 200 (déclenchement à chaque pas de 0,039 s) ; la fréquence des crashs n'explique pas l'écart de sensibilité. Pistes restantes : rayon de q = 1 (géométrie, A-11d), patch central et redistribution (A-11p).
+

@@ -1,0 +1,10 @@
+nom | variante | facteur courant après 4 s | s_critical | période médiane [s] | crashs/pas | rayon inversion (rho) | rho(q=1) max | Q moy | Q min-max | écart Q publié | Te0 min-max [keV] | Pfus [MW] | Pohm [MW]
+n1_controle | scie | 200 | 0.1 | 0.039 | 0.498 | 0.215 | 0.279 | 11.105 | 11.097-11.116 | +22.7 % | 16.41-16.45 | 131.72 | 0.861
+n2_eped_f1 | scie | 1 | 0.1 | 1.805 | 0.016 | 0.217 | 0.269 | 12.331 | 11.677-12.788 | +36.3 % | 18.02-19.62 | 145.39 | 0.790
+n3_ttop12_f1 | scie_ttop12 | 1 | 0.1 | 0.544 | 0.071 | 0.214 | 0.285 | 2.168 | 2.140-2.231 | -29.2 % | 8.69-8.90 | 29.50 | 2.607
+n4_eped_f1_s005 | scie | 1 | 0.05 | 0.993 | 0.031 | 0.191 | 0.242 | 12.140 | 11.891-12.378 | +34.2 % | 17.75-18.53 | 143.33 | 0.806
+n5_ttop12_f1_s005 | scie_ttop12 | 1 | 0.05 | 0.258 | 0.141 | 0.191 | 0.256 | 2.222 | 2.210-2.259 | -27.5 % | 8.87-8.97 | 30.21 | 2.598
+
+Q(1/2)/Q(EPED), facteur 200 (A-11e : scie_ttop12 Q 1,873) : 0.169 (publié 0.339) ; Q(1/2) au sommet du cycle : nan
+Q(1/2)/Q(EPED), facteur 1, s_critical 0,1 : 0.176 (publié 0.339) ; Q(1/2) au sommet du cycle : 2.231
+Q(1/2)/Q(EPED), facteur 1, s_critical 0,05 : 0.183 (publié 0.339) ; Q(1/2) au sommet du cycle : 2.259
