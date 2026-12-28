@@ -48,6 +48,10 @@ Rapport Q(1/2)/Q(EPED) : publié 0,338 ; TORAX 0,169 avec dents de scie, 0,271 s
    Le modèle de dents de scie « simple » de TORAX 2.0.0 aplatit le cœur en permanence (profil au pic
    de Te(0) = profil moyen à 0,05 keV près), alors que l'article utilise Porcelli (§ 3.1.2) et montre
    des profils au sommet de cycle.
+   *Note de relecture A-11o (2026-12-28)* : ce cœur « aplati en permanence » venait du facteur 200 de
+   diffusion du courant de la passerelle (déclenchement à chaque pas, 0,039 s), pas du modèle de TORAX ;
+   avec la diffusion physique, Te(0) monte à 8,7-9,0 keV à 1/2 et Q à 2,17-2,22 (−27 à −29 %). Voir
+   `../a11n_scie/README.md` et `../a11n_scie/relecture/` (texte ci-dessus conservé).
 3. **Sans dents de scie**, TORAX surestime Q à tous les piédestaux (+34 à +68 %) : la valeur publiée est
    **encadrée** par les deux modèles de dents de scie de TORAX. L'incertitude dominante à piédestal
    dégradé est la modélisation des dents de scie, pas la raideur QLKNN/TGLF au bord.
@@ -64,3 +68,47 @@ Rapport Q(1/2)/Q(EPED) : publié 0,338 ; TORAX 0,169 avec dents de scie, 0,271 s
 - Pour les machines du projet, les conclusions de la passerelle à piédestal dégradé sont à lire avec une
   barre d'incertitude de l'ordre du facteur 2 sur Q, tant que le modèle de dents de scie n'est pas calé
   (unité A-11n).
+
+> ## Relecture (contre-expertise de la PR #7, 2026-12-27 04:20, exécution différente)
+> Script indépendant : `relecture/relecture.py` → `relecture/relecture.txt` (nouvelle lecture de la
+> fig. 6(c), étalonnage refait, et Q TORAX recalculé depuis les `profils_*.json`).
+>
+> **Source primaire, mot pour mot** (Rodriguez-Fernandez et al. 2020, doi:10.1017/S0022377820001075,
+> PDF OSTI 1705066) :
+> - p. 2 : « Q represents the ratio between the total fusion power and the external power absorbed in
+>   the plasma » ; tableau 1 : « PICRF is the coupled ICRF power » (11 MW) ;
+> - p. 3 : « The maximum fusion gain, Q = 11.2, occurs at the intersection of the curves that limit the
+>   total fusion power [140 MW] and the L–H power threshold » → dénominateur 12,50 MW > 11 MW ;
+> - p. 11 : « 77 % of the alpha power (16.6 MW), 23 % of the ICRF power (2.6 MW) and 1.3 MW of ohmic
+>   power are deposited in the electron channel » ;
+> - p. 9 : « Only profiles at the top of the last simulated sawtooth crash are plotted » ;
+>   p. 14 : variation de Pfus et Q « of about ∼10 % during a sawtooth period ».
+>
+> **Chiffres refaits** : fig. 6(c) relue (graduations Q 189,15 → 83,76 pt pour 0 → 10) : Q publié
+> 9,047 / 5,093 / **3,063** (A-11c : 9,05 / 5,09 / 3,06). Q TORAX = 25,71 / (11,00 + 2,73) = **1,873**,
+> écart **−38,9 %** (PR : −38,8 %). Pfus TRANSP EPED déduite de la p. 11 : 16,6 / 0,77 × 5 = 107,79 MW
+> (PR : 107,73), Q 8,76 avec 1,3 MW d'ohmique, 9,80 sans, 9,0 publié : l'ohmique est bien compté.
+>
+> **Hypothèses qui pourraient renverser la conclusion, chiffrées** :
+> 1. *Ohmique de TRANSP au point dégradé* : l'écart passe sous 30 % seulement si P_ohm(TRANSP, 1/2) < 0,99 MW.
+>    Or il vaut 0,91-1,3 MW au point EPED (implicite fig. 6c / texte p. 11) et un plasma plus froid en
+>    demande plus (×3,17 dans TORAX entre EPED et 1/2, soit 2,9-4,1 MW). **Ne renverse pas.**
+> 2. *Q publié au sommet du cycle de dents de scie, TORAX en moyenne 4-8 s* : convention réelle (p. 9,
+>    p. 14), non relevée par la PR. Moyenne publiée 5 % plus basse : −35,6 % ; 10 % plus basse : **−32,1 %**.
+>    **Ne renverse pas, mais réduit la marge** au-dessus du seuil de 30 % (à chiffrer dans A-11n, qui
+>    produira une série temporelle de Q).
+> 3. *Q sans ohmique* : −23,7 % ; convention écartée par la p. 3 (12,50 MW > 11 MW). Seule hypothèse qui
+>    renverserait, et elle est contredite par la source.
+> 4. *Critère en rapport Q(1/2)/Q(EPED)* : 0,169 contre 0,339 (−50,2 %) : l'écart grandit.
+>
+> **Sur l'explication** : l'encadrement 1,87 < 3,06 < 4,11 est confirmé. Mais « écart venu des dents de
+> scie » est un peu fort : sans dents de scie, TORAX reste plus sensible au piédestal (rapport 0,271 contre
+> 0,338, −20 %) et surestime Q de 68 % au point EPED. Lecture retenue : le modèle de dents de scie est le
+> **levier dominant** (Q × 2,2 entre avec et sans à 1/2), pas la seule cause. Indice supplémentaire à
+> vérifier dans A-11n : le profil « pic » égale le profil moyen à 0,05 keV près, ce qui laisse penser que
+> le déclencheur de TORAX se déclenche presque à chaque pas de temps (cœur aplati en permanence), loin de
+> la période publiée de ≈ 1 s.
+>
+> **Dépassement** : aucune unité plus récente ne touche A-11e (DESK et JOURNAL du 2026-12-27, A-11n
+> encore A FAIRE). **Verdict** : résultat confirmé (provisoire, règle 3) ; la note du README de A-11c est
+> exacte ; recommandation : fusionner.

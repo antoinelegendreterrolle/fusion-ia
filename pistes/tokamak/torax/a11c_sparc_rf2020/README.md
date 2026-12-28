@@ -52,6 +52,31 @@ TORAX + QLKNN est **plus sensible au piédestal** que TRANSP + TGLF : Q divisé 
 1/2, contre 3,0 publié. Sur H98 l'écart reste ≤ 7,4 %. L'article ne précise pas sa définition
 de Q : avec Q = Pfus / P_ICRF, le point 1/2 donne 2,34 (−24 %). À creuser (A-11e).
 
+> **Note A-11e (2026-12-27, PR `[À VÉRIFIER PAR ANTOINE]`, provisoire)** : l'article compte
+> l'ohmique dans Q (p. 2 ; POPCON 140 MW / 11,2 = 12,50 MW > P_ICRF 11 MW) : à définition égale
+> l'écart à 1/2 est bien **−38,8 %**, au-delà du seuil de 30 % du DESK. Les profils dégradés de la
+> fig. 6(d) (lus en vecteurs) concordent avec TORAX entre ρ 0,5 et 0,94 (NRMSD ≤ 6,9 %) ; l'écart est
+> au cœur, que le modèle de dents de scie « simple » aplatit (Te(0) 7,9 contre 17,6 keV). Sans dents de
+> scie, Q 4,11 (+34 %) : la valeur publiée est encadrée par les deux réglages. Le « ÷ 5,9 » ci-dessus
+> est donc d'abord un effet du modèle de dents de scie (÷ 3,7 sans, ÷ 3,0 publié). Détails :
+> `../a11e_piedestal/README.md`, `comparer.txt` ; suite : A-11n.
+>
+> **Amendement A-11n (2026-12-28, provisoire, à relire : A-11o)** : le cœur « aplati en permanence »
+> ne vient pas du modèle de dents de scie de TORAX lui-même mais de la passerelle, qui accélère 200 fois
+> la diffusion du courant (`current_diffusion_time_reduction_factor`) : le déclencheur partait à chaque
+> pas de transport (période 0,039 s). Avec la diffusion physique, la période vaut 1,0-1,8 s (≈ 1 s publié
+> avec `s_critical` 0,05) et Q vaut 12,1-12,3 (+34 à +36 %) au point EPED, **2,17-2,22 (−27 à −29 %)** à
+> T_ped/2 : l'écart à 1/2 repasse sous le seuil de 30 %. Le rapport Q(1/2)/Q(EPED) reste 0,18 (0,34
+> publié) : TORAX + QLKNN reste nettement plus sensible au piédestal, mais l'écart ne vient pas de la
+> fréquence des crashs. Détails : `../a11n_scie/README.md`, `tableau.txt` (sur `main`).
+>
+> **Relecture A-11o (2026-12-28, exécution différente, provisoire)** : amendement confirmé. Période et
+> rayon publiés relus p. 14 (« r/a ∼0.5 », « τsaw ≈1 s ») ; chiffres de `tableau.txt` refaits depuis les
+> séries brutes (à 0,003 près) ; rejeu TORAX de `n5_ttop12_f1_s005` identique ; fenêtre longue 24-30 s :
+> Q(1/2) 2,212 (−27,8 %), Q(EPED) 12,137 (+34,2 %), rapport 0,182. Le passage sous 30 % à T_ped/2 reste
+> à moins d'un point du seuil (−29,2 % à s_critical 0,1) : ce qui est robuste, c'est le rapport 0,18
+> contre 0,34 et l'excès de +34 % au point EPED. Détails : `../a11n_scie/relecture/`.
+
 ## Limites
 - Modèle de dents de scie « simple » de TORAX 2.0.0 (déclenchement et redistribution simples),
   pas Porcelli ; le nombre de crashs n'a pas été relevé ; Pfus quasi constante sur 4 – 8 s
