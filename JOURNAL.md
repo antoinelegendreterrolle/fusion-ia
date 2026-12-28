@@ -1044,3 +1044,10 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : la correction de A-11p (+0,05 sur le H de cohérence) vaut à tous les piquages ; la sensibilité au piquage reste dans ±0,03 mais passe de −0,005/+0,014 à −0,014/+0,020. Provisoire (règle 3 ; αn 0,5 et 1,5 extrapolés au-delà de H 0,80). Pas de PR : suite directe de A-11p (PR #8), sans nouvelle surprise.
 - Statut de l'unité : ATTENTE CALCUL (campagne 087).
 - Suite proposée : à son retour, analyser 087 (contrôle m_c082 / m_c085 au bit près contre 043), puis `cas_q.py --campagne 087_piquage_coherence_h082_085` sur `an05_c082`, `an15_c082`, `an15_c085` pour interpoler.
+
+## 2026-12-28 10:00 — [A-11p] PR #7 et #8 fusionnées par Antoine
+- Tenté : fusion des PR #7 (A-11e, A-11n, A-11o) et #8 (A-11p) à la demande d'Antoine, après leurs contre-expertises. Conflit de la PR #8 résolu : `a11p_audit_facteur200/cas_p.py` pris de `main` (version A-11q, `diffusion_physique=False`), `README.md` pris de la branche (contenu de `main` + encadré « Relecture », 28 lignes ajoutées, aucune retirée).
+- Résultat (chiffres, liens vers fichiers) : les deux PR sont fusionnées ; les notes et les scripts de relecture sont sur `main` (`torax/a11e_piedestal/relecture/`, `torax/a11n_scie/relecture/`, `torax/a11p_audit_facteur200/relecture/`).
+- Conclusion : aucune PR ouverte ; seule la vérification oui/non de la vue 3D (S-02) reste demandée à Antoine.
+- Statut de l'unité : A-11p VALIDE (inchangé, provisoire).
+- Suite proposée : celle du DESK.
