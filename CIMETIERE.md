@@ -115,3 +115,13 @@ nouvelle, explicitement décrite.
 - Pourquoi ça ne marche pas : la période devient réaliste (0,993 s au point EPED avec 0,05) et Q monte aux deux points (12,14 et 2,222), mais le rapport ne passe que de 0,169 à 0,176-0,183 (`pistes/tokamak/torax/a11n_scie/tableau.txt`). À T_ped/2, Te(0) reste ≤ 8,97 keV même au sommet du cycle (17,55 publié).
 - À retenir : le cœur « aplati en permanence » était un effet du facteur 200 (déclenchement à chaque pas de 0,039 s) ; la fréquence des crashs n'explique pas l'écart de sensibilité. Pistes restantes : rayon de q = 1 (géométrie, A-11d), patch central et redistribution (A-11p).
 
+
+## 2026-12-28 — [A-11p] Facteur 200 de diffusion du courant de la passerelle avec les dents de scie actives
+- Approche : garder `current_diffusion_time_reduction_factor` = 200 (passerelle A-11, repris de l'exemple ITER hybride de TORAX) dans tous les calculs avec le modèle de dents de scie (A-11b, A-11g, A-11h, A-11i à A-11m), pour atteindre vite l'équilibre du courant.
+- Pourquoi ça ne marche pas : le déclencheur part presque à chaque pas (993 crashs / 5090 pas pour `gt_sansxe`, 193 / 387 pour `m_c077`), q0 reste à 0,90-0,97, et la fusion est sous-estimée de 11 à 21 % par rapport à la diffusion physique (`pistes/tokamak/torax/a11p_audit_facteur200/tableau.txt`) ; le H de cohérence 0D/1,5D de la machine de 400 MWe en est déplacé de 0,769 à ≈ 0,813-0,817.
+- À retenir : avec les dents de scie, n'utiliser le facteur 200 que pour la mise à l'équilibre, puis repasser à 1 avant la fenêtre d'analyse (A-11q).
+
+## 2026-12-28 — [A-11p] Expliquer le cœur froid de SPARC à T_ped/2 par le patch central ou l'aplatissement après crash
+- Approche : sur le réglage `n5` de A-11n (Te(0) 8,91 keV), diviser par 10 le χ du patch central (ρ < 0,15) ou ramener `flattening_factor` de 1,01 à 1,001.
+- Pourquoi ça ne marche pas : Te(0) 9,02 et 8,90 keV, Q +0,7 % et −0,15 % ; rapport Q(1/2)/Q(EPED) 0,186 contre 0,183 (publié 0,339) (`pistes/tokamak/torax/a11p_audit_facteur200/tableau.txt` § 3). `mixing_radius_multiplier` = 1,0 est refusé par TORAX 2.0.0 (valeur > 1 exigée).
+- À retenir : le cœur froid ne vient ni du patch, ni de la redistribution, ni de la fréquence (A-11n) ; reste le profil de q (ρ(q=1) ≤ 0,27 contre r/a ≈ 0,5 publié), donc la géométrie (A-11d).

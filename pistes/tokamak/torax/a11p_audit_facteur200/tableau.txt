@@ -1,0 +1,30 @@
+1) Facteur de diffusion du courant 200 (passerelle) contre 200 puis 1 après t = 50 s
+cas | réglage | fenêtre | Pfus moy [min-max] MW | H98 | Te0 keV | q0 | crashs / période s | ampl. W | témoin commité Pfus | écart au témoin
+gt_sansxe | f200 | 50-100 s | 521.6 [521.3-522.5] | 0.7714 | 15.86 | 0.973 | 993 / 0.049 | 0.0002 | 521.65 | -0.00 %
+gt_sansxe | bascule50 | 75-100 s | 632.2 [618.1-639.2] | 0.7996 | 24.28 | 1.007 | 6 / 4.540 | 0.0176 | 521.65 | +21.20 %
+gt_sansxe | bascule50_t200 | 150-200 s | 629.1 [613.5-635.0] | 0.7990 | 24.31 | 1.007 | 9 / 5.223 | 0.0171 | 521.65 | +20.61 %
+gt_xe075 | bascule50 | 75-100 s | 771.7 [589.4-977.2] | 0.8101 | 21.57 | 0.997 | 6 / 4.498 | 0.2605 | 663.21 | +16.37 %
+m_c077 | f200 | 50-100 s | 1700.9 [1699.7-1700.9] | 0.6800 | 20.11 | 0.896 | 193 / 0.259 | 0.0002 | 1700.91 | +0.00 %
+m_c077 | bascule50 | 75-100 s | 1889.5 [1812.5-1968.3] | 0.6976 | 26.08 | 1.000 | 4 / 6.572 | 0.0372 | 1700.91 | +11.09 %
+m_c077 | bascule50_t200 | 150-200 s | 1873.6 [1787.2-1942.7] | 0.6956 | 26.80 | 0.999 | 6 / 8.767 | 0.0393 | 1700.91 | +10.15 %
+m_c080 | bascule50 | 75-100 s | 1757.7 [1681.7-1831.9] | 0.7117 | 25.83 | 1.000 | 4 / 6.532 | 0.0386 | 1579.62 | +11.28 %
+m_c082 | bascule50 | 75-100 s | 1680.0 [1603.3-1750.4] | 0.7206 | 25.75 | 1.000 | 4 / 6.302 | 0.0395 | None | —
+m_c085 | bascule50 | 75-100 s | 1575.3 [1500.0-1639.1] | 0.7330 | 25.69 | 1.000 | 4 / 6.253 | 0.0394 | None | —
+
+2) Point de cohérence 0D/1,5D de la machine de 400 MWe (branche Pinj 75 MW, campagnes 042/043), facteur 200 → 1
+point | H PROCESS | R0 m | Pfus PROCESS MW | Pfus TORAX (facteur 1) MW | écart | Pfus TORAX facteur 200 (A-11h) | écart A-11h
+m_c077 | 0.7700 | 10.3154 | 1706.54 | 1889.47 | +10.72 % | 1700.91 | -0.33 %
+m_c080 | 0.8000 | 10.0996 | 1696.37 | 1757.73 | +3.62 % | 1579.62 | -6.88 %
+m_c082 | 0.8200 | 9.9659 | 1690.21 | 1679.96 | -0.61 % | None | —
+m_c085 | 0.8500 | 9.7790 | 1681.81 | 1575.26 | -6.34 % | None | —
+écart nul interpolé (linéaire entre 0.8000 et 0.8200) : H = 0.8171, R0 = 9.9851 m
+avec la correction de fenêtre longue de m_c077 (-0.84 %, 150-200 s contre 75-100 s) : H = 0.8131
+
+3) SPARC à T_ped/2 (configuration n5 de A-11n : facteur 1 après 4 s, s_critical 0,05, fenêtre 8-14 s)
+calcul | changement | période s | Q moy [min-max] | Te0 moy [min-max] keV | rayon d'inversion | ρ(q=1) max
+n5_ttop12_f1_s005 (A-11n) | aucun | 0.258 | 2.2216 [2.210-2.259] | 8.91 [8.87-8.97] | 0.191 | 0.256
+n4_eped_f1_s005 (A-11n) | aucun (EPED) | 0.993 | 12.1401 [11.891-12.378] | 18.06 [17.75-18.53] | 0.191 | 0.242
+p_ttop12_chi01 | patch central χ 1 → 0,1 m²/s | 0.318 | 2.2368 [2.172-2.385] | 9.02 [8.90-9.17] | 0.207 | 0.269
+p_ttop12_flat1001 | flattening_factor 1,01 → 1,001 | 0.305 | 2.2183 [2.191-2.279] | 8.90 [8.84-9.04] | 0.203 | 0.268
+p_eped_chi01 | EPED, patch central χ 0,1 m²/s | 0.918 | 12.0500 [11.762-12.362] | 18.19 [17.76-18.85] | 0.185 | 0.243
+rapport Q(1/2)/Q(EPED) avec patch χ 0,1 : 0.1856 (A-11n : 0.1830 ; publié 0,339)

@@ -67,6 +67,10 @@
     {
      "texte": "Machine de 400 MWe : PROCESS (profils à piédestal) et TORAX (densité prescrite) ont le même rendement fusion par unité de pression au carré à 4-5,5 % près (TORAX en dessous, surtout parce que Ti < Te) ; l'écart de 26-33 % de SPARC venait des profils paraboliques. Égaliser ce rendement ne déplace la cohérence 0D/1,5D que de H ≈ 0,77 à 0,79 (provisoire).",
      "source": "A-05g5, calculs/a05g5_grand_tokamak_fusion_pression/README.md"
+    },
+    {
+     "texte": "Audit A-11p (provisoire, PR #8 en contre-expertise) : dans tous les calculs avec dents de scie, l'accélération ×200 de la diffusion du courant de la passerelle fait se déclencher les dents de scie presque à chaque pas et sous-estime la fusion. Avec la diffusion physique : grand tokamak +16 à +21 %, machine de 400 MWe +11 % ; le H de cohérence 0D/1,5D passerait de ≈ 0,77 à ≈ 0,81-0,82 (R0 +20 % au lieu de +24 %, coût +35 % au lieu de +44 %). Sur SPARC à piédestal divisé par 2, ni le patch de transport central ni l'aplatissement après crash n'expliquent le cœur froid (Te(0) 8,9-9,0 keV).",
+     "source": "A-11p : torax/a11p_audit_facteur200/README.md, tableau.txt ; campagne 043 (resultats.csv)"
     }
    ],
    "verrous": [
@@ -160,6 +164,7 @@
     "A-11n",
     "A-11o",
     "A-11p",
+    "A-11q",
     "A-11f",
     "A-11h",
     "A-05i11",
