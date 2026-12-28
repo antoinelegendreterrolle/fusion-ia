@@ -1,0 +1,6 @@
+r_n5_rejeu : SimError.NO_ERROR, fin 14.0 s, fenêtre 8-14 s ; crashs 23, période 0.258 s ; Q 2.2216 (2.210-2.259) ; écart publié -27.5 % (sommet du cycle -26.2 %) ; q0 0.982 ; Te0 8.87-8.97 keV ; inversion rho 0.191
+r_n5_long : SimError.NO_ERROR, fin 30.0 s, fenêtre 24-30 s ; crashs 22, période 0.259 s ; Q 2.2118 (2.201-2.233) ; écart publié -27.8 % (sommet du cycle -27.1 %) ; q0 0.981 ; Te0 8.89-9.00 keV ; inversion rho 0.191
+r_n4_long : SimError.NO_ERROR, fin 30.0 s, fenêtre 24-30 s ; crashs 6, période 0.994 s ; Q 12.1373 (11.890-12.371) ; écart publié +34.2 % (sommet du cycle +36.7 %) ; q0 0.972 ; Te0 17.85-18.58 keV ; inversion rho 0.190
+
+Rejeu contre A-11n (n5_ttop12_f1_s005) : Q 2.2216 contre 2.2216 (écart relatif +0.0e+00)
+Q(1/2)/Q(EPED), fenêtre 24-30 s, s_critical 0,05 : 0.182 (publié 0.339)
