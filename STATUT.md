@@ -1,6 +1,6 @@
 # Statut du projet
 
-Mis à jour : 2026-12-28 10:00
+Mis à jour : 2026-12-28 10:20
 
 ## Où on en est
 - **Couche 0D (PROCESS)** : 86 campagnes revenues de GitHub Actions et analysées. SPARC, ITER et ARC sont validés (A-02 à A-04) : ITER Pfus +3,9 %, Q −0,7 % ; SPARC Pfus −7,7 %, Q −10,8 % ; ARC par écart expliqué terme par terme. **Décisions de l'agent (S-03, relues et validées par une autre exécution le 2026-12-25)** : critère de reproduction = Pfus et Q ±15 % aux piquages publiés + énergie stockée ±15 % ; la mention « provisoire » générale est levée pour la couche 0D (les tendances relatives : quelle contrainte bloque, sens d'un levier) ; restent provisoires les points au-delà de βN thermique 3,0, et toute la couche 1,5D. Limite de β : 3,6 (limite sans paroi 4 lᵢ, Sips 2004), maintenant écrite dans les 8 bases sans rien changer aux résultats (A-05i14, 16 points de contrôle ; écarts ≤ 2e-13, bruit de calcul déjà présent avant). **Convention retenue : cette limite porte sur le β total** (α rapides compris), comme PROCESS par défaut et les mesures qui la fondent (A-05i15) ; calculé sur la machine de 400 MWe : **+3,67 % de coût** au point densité ×2 + q95 2,0 (au lieu de +4,5 % estimés), et abaisser q95 n'y rapporte plus rien. Les 8 bases appliquent maintenant la limite au β total (A-05i16, validé) : reproductions SPARC, ITER, ARC inchangées au bit près, points optimisés à 5e-10 près (073-080). Les reproductions n'en approchent pas (βN total ≤ 1,9 pour SPARC et ITER, 3,57 pour ARC en évaluation). ARC sur la base Wesson (provisoire) : Q 12,9 (−5,0 %), bootstrap 0,61 (−3,0 %) à Pfus 525 MW.
@@ -14,5 +14,5 @@ Mis à jour : 2026-12-28 10:00
 ## Suite prévue
 - A-11q : au retour de la campagne 087 (optima à H 0,82 et 0,85 pour αn 0,5-1,5), relancer TORAX sur 3 points pour remplacer les deux extrapolations du H de cohérence.
 - A-11d : forme réelle de SPARC dans TORAX (q95 3,4 au lieu de 4,0) ; c'est la dernière piste pour le centre froid de SPARC à bord dégradé (A-11p a écarté le transport central et l'aplatissement).
-- Avis d'Antoine attendu : aucune PR ouverte (PR #7 et #8 fusionnées le 2026-12-28). Une vérification oui/non : sur https://antoinelegendreterrolle.github.io/fusion-ia/tokamak.html, la maquette 3D s'affiche-t-elle, et un clic sur une bobine orange ouvre-t-il sa fiche à droite ?
+- Avis d'Antoine attendu : rien pour l'instant (aucune PR ouverte ; vue 3D S-02 confirmée le 2026-12-28).
 - Veille de janvier 2027 (V-07) à la 1re exécution du mois.

@@ -1051,3 +1051,10 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : aucune PR ouverte ; seule la vérification oui/non de la vue 3D (S-02) reste demandée à Antoine.
 - Statut de l'unité : A-11p VALIDE (inchangé, provisoire).
 - Suite proposée : celle du DESK.
+
+## 2026-12-28 10:20 — [S-02] Vue 3D confirmée par Antoine
+- Tenté : question oui/non posée à Antoine (règle 10) sur la page publiée `tokamak.html`.
+- Résultat (chiffres, liens vers fichiers) : Antoine confirme que la maquette 3D s'affiche et qu'un clic sur une bobine ouvre sa fiche.
+- Conclusion : avec la relecture technique du 2026-12-25, le critère de S-02 est rempli.
+- Statut de l'unité : S-02 VALIDE.
+- Suite proposée : celle du DESK.
