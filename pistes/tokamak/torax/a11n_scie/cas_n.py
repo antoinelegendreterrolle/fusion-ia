@@ -57,7 +57,7 @@ if args.mixing_radius_multiplier is not None:
 if args.crash_step_duration is not None:
     st['crash_step_duration'] = args.crash_step_duration
 
-dt_, duree, erreur = C.P.lancer(cfg)
+dt_, duree, erreur = C.P.lancer(cfg, diffusion_physique=False)  # comportement avant A-11q
 s = dt_['scalars'].dataset
 p = dt_['profiles'].dataset
 t = np.asarray(s['time'])

@@ -109,7 +109,7 @@ if __name__ == '__main__':
     ap.add_argument('--t_final', type=float, default=8.0)
     args = ap.parse_args()
     pt, cfg, entrees = construire(args.variante, args.t_final)
-    dt, duree, erreur = P.lancer(cfg)
+    dt, duree, erreur = P.lancer(cfg, diffusion_physique=False)  # comportement avant A-11q
     res = P.bilan(dt, pt)
     res['Q_ICRF_seul'] = res['Pfus_MW'] / 11.0
     res['nu_Te'] = res['Te0_keV'] / res['Te_vol_keV']; res['nu_Ti'] = res['Ti0_keV'] / res['Ti_vol_keV']

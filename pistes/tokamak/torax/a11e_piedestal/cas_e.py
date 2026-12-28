@@ -21,7 +21,7 @@ pt, cfg, entrees = C.construire(args.variante, 8.0)
 nom = args.variante + ('_sans_scie' if args.sans_scie else '')
 if args.sans_scie:
     cfg.pop('mhd')
-dt, duree, erreur = C.P.lancer(cfg)
+dt, duree, erreur = C.P.lancer(cfg, diffusion_physique=False)  # comportement avant A-11q
 res = C.P.bilan(dt, pt)
 p = dt['profiles'].dataset
 s = dt['scalars'].dataset

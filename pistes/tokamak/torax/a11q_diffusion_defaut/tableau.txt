@@ -1,0 +1,32 @@
+## Contrôle du défaut (m_c077, αn 1,0, fenêtre 75-100 s)
+cas_q.py (défaut A-11q) : 1889.4746863884961 MW ; A-11p cas_p.py --t_bascule 50 : 1889.4746863884961 MW ; identique : True
+
+## Écart Pfus TORAX (moyenne 75-100 s) / PROCESS, machine de 400 MWe, branche Pinj 75 MW
+| αn | point | H | Pfus PROCESS (MW) | Pfus TORAX (MW) | écart | période scie (s) | q0 moy |
+|---|---|---|---|---|---|---|---|
+| 0,5 | an05_c077 | 0.77 | 1707.75 | 1870.68 | +9.54 % | 6.42 | 1.001 |
+| 0,5 | an05_c080 | 0.80 | 1697.40 | 1710.95 | +0.80 % | 6.17 | 1.001 |
+| 1,0 | m_c077 | 0.77 | 1706.54 | 1889.47 | +10.72 % | 6.57 | 1.000 |
+| 1,0 | m_c080 | 0.80 | 1696.37 | 1757.73 | +3.62 % | 6.53 | 1.000 |
+| 1,0 | m_c082 | 0.82 | 1690.21 | 1679.96 | -0.61 % | 6.30 | 1.000 |
+| 1,0 | m_c085 | 0.85 | 1681.81 | 1575.26 | -6.34 % | 6.25 | 1.000 |
+| 1,5 | an15_c077 | 0.77 | 1705.31 | 1940.56 | +13.80 % | 7.48 | 1.001 |
+| 1,5 | an15_c080 | 0.80 | 1695.29 | 1819.99 | +7.36 % | 7.35 | 1.000 |
+
+## H de cohérence par αn (zéro de ln(1+écart), linéaire en H)
+| αn | H de cohérence | mode | Δ vs αn 1,0 | avant A-11q (A-11l) | R0 (m) | coût (mUSD/kWh 1990) | R0 / ref | coût / ref |
+|---|---|---|---|---|---|---|---|---|
+| 0,5 | 0.8029 | EXTRAPOLÉ | -0.0142 | 0.7637 | 10.097 (EXTRAPOLÉ) | 739.0 | +21.0 % | +38.0 % |
+| 1,0 | 0.8171 | interpolé | +0.0000 | 0.7690 | 9.985 (interpolé) | 723.2 | +19.6 % | +35.0 % |
+| 1,5 | 0.8366 | EXTRAPOLÉ | +0.0195 | 0.7834 | 9.818 (EXTRAPOLÉ) | 699.0 | +17.6 % | +30.5 % |
+
+Test de l'extrapolation sur αn 1,0 (depuis H 0,77-0,80 seulement) : 0.8161 contre 0.8171 interpolé.
+ref (043) : R0 8.347724027103258 m, coût 535.5196284286185 mUSD/kWh.
+
+## Échelle de A-11g (campagne 037, branche haute, f_imp = fraction PROCESS − 0,283)
+| point | H | Pinj (MW) | Pfus PROCESS | Pfus TORAX A-11q (75-100 s) | écart A-11q | écart A-11g (facteur 200, 50-100 s) |
+|---|---|---|---|---|---|---|
+| h_c065 | 0.65 | 75.0 | 1763.73 | 2644.79 | +49.95 % | +36.68 % |
+| h_c070 | 0.70 | 75.0 | 1736.15 | 2299.96 | +32.47 % | +19.79 % |
+| h_c075 | 0.75 | 199.2 | 2246.06 | 2238.92 | -0.32 % | -8.28 % |
+Zéro de l'écart (branche haute) : H ≈ 0.7494 (interpolé), contre ≈ 0,735 dans A-11g.

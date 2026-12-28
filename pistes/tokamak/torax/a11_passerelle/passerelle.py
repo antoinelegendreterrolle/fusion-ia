@@ -236,8 +236,31 @@ def construire(point, base, t_final, rho_top_sans_ped=0.9, lissage_rho_a=LISSAGE
     return cfg, entrees
 
 
-def lancer(cfg):
+T_BASCULE_COURANT = 50.0  # A-11q : fin de la mise à l'équilibre rapide du courant (s)
+
+
+def diffusion_physique_si_scie(cfg, t_bascule=T_BASCULE_COURANT):
+    """A-11q : avec dents de scie, facteur de diffusion du courant 200 jusqu'à t_bascule puis 1 (diffusion physique).
+
+    A-11n / A-11p : un facteur 200 permanent fait partir le déclencheur de dents de scie presque à chaque pas et
+    sous-estime la fusion de 11 à 21 %. Même calendrier que `../a11p_audit_facteur200/cas_p.py --t_bascule 50`.
+    Ne touche pas un calcul sans dents de scie, ni un facteur déjà réglé (dict ou 1). Pour t_final < 2 t_bascule,
+    la bascule a lieu à mi-parcours. Renvoie le temps de bascule appliqué (None si rien n'est changé).
+    """
+    num = cfg.get('numerics', {})
+    f0 = num.get('current_diffusion_time_reduction_factor', 1.0)
+    if 'sawtooth' not in cfg.get('mhd', {}) or isinstance(f0, dict) or f0 == 1:
+        return None
+    tb = min(t_bascule, 0.5 * cfg['time_step_calculator']['t_final'])
+    num['current_diffusion_time_reduction_factor'] = {0.0: f0, tb: f0, tb + 1e-3: 1.0, 1e4: 1.0}
+    return tb
+
+
+def lancer(cfg, diffusion_physique=True):
+    """Lance TORAX. diffusion_physique=False : comportement avant A-11q (facteur 200 permanent même avec scie)."""
     import torax
+    if diffusion_physique:
+        diffusion_physique_si_scie(cfg)
     t0 = time.time()
     hist = torax.run_simulation(torax.ToraxConfig.from_dict(cfg))
     duree = time.time() - t0
