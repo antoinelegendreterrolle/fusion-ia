@@ -1,6 +1,6 @@
 {
  "_lisez_moi": "Texte de la vue 3D du tableau de bord (unité S-02). Tenu par l'agent : quand une unité change un acquis ou un verrou d'un composant, mettre à jour ce fichier dans la même exécution. Les statuts des unités et la couleur des composants sont calculés depuis DESK.md par scripts/tableau_de_bord.py : ne pas les écrire ici. Chaque acquis ou verrou porte sa source (unité, campagne ou fichier).",
- "mis_a_jour": "2026-12-28",
+ "mis_a_jour": "2026-12-29",
  "chiffres_cles": [
   {
    "valeur": "3 / 3",
@@ -135,8 +135,12 @@
      "source": "A-11q : torax/a11q_diffusion_defaut/README.md, tableau.txt ; campagnes 043, 062, 087 (087_piquage_coherence_h082_085/analyse.md)"
     },
     {
-     "texte": "Ce décrochage à αn 0,5-0,6 est un seuil net dans le gradient de densité que la passerelle prescrit au dernier point cœur de QLKNN (R/L_ne ≈ 9,2-9,4 en x ≈ 0,886, un peu plus bas quand H monte), avec la signature TEM de A-11k : un artefact de passerelle, réglé par la largeur du raccord de lissage. Le défaut ρ_a 0,75 n'est qu'à 0,0125 du seuil au point cohérent ; avec ρ_a 0,70, le H de cohérence de αn 0,5 passe de 0,802 à 0,814. Avec ρ_a 0,75, le seuil en H est entre 0,825 (−9,6 %) et 0,830 (−33,1 %), soit 0,023-0,028 au-dessus du point cohérent (provisoire).",
+     "texte": "Ce décrochage à αn 0,5-0,6 est un seuil net dans le gradient de densité que la passerelle prescrit au dernier point cœur de QLKNN (R/L_ne ≈ 9,2-9,4 en x ≈ 0,912 — position corrigée par A-11s —, un peu plus bas quand H monte), avec la signature TEM de A-11k : un artefact de passerelle, réglé par la largeur du raccord de lissage. Le défaut ρ_a 0,75 n'est qu'à 0,0125 du seuil au point cohérent ; avec ρ_a 0,70, le H de cohérence de αn 0,5 passe de 0,802 à 0,814. Avec ρ_a 0,75, le seuil en H est entre 0,825 (−9,6 %) et 0,830 (−33,1 %), soit 0,023-0,028 au-dessus du point cohérent (provisoire).",
      "source": "A-11r : torax/a11r_seuil_decrochage/README.md, tableau.txt ; campagnes/088_decrochage_an05_h083_084/analyse.md"
+    },
+    {
+     "texte": "Le réglage du lissage a été choisi par un critère écrit avant les calculs (pente de densité au bord du domaine de QLKNN au moins 0,2 sous le seuil le plus bas mesuré) : début du raccord à ρ 0,575 au lieu de 0,75. Avec ce réglage, les 15 points testés (αn 0,5 à 0,9, H 0,80 à 0,85) restent dans l'état normal, et le H de cohérence vaut 0,818 à 0,823 pour αn 0,5 à 0,9, contre 0,817 à αn 1,0 et 0,838 à αn 1,5 ; le chiffre de tête ne dépend pas du lissage. L'ancien réglage était dans une zone bistable : au même point (αn 0,5, H 0,82), TORAX trouve −7 % ou −31 % de fusion selon l'état de départ ; le nouveau revient à l'état normal même en partant de l'état dégradé. Réserve : ce lissage rapproche le piquage effectif des profils peu piqués de celui de αn 1,0 (provisoire).",
+     "source": "A-11s : torax/a11s_choix_rho_a/README.md, tableau.txt, proxy_ane.txt"
     },
     {
      "texte": "Convention de la puissance de perte dans la loi de confinement IPB98 : la base de données d'origine ne retire pas le rayonnement du cœur (P_loss = P_in). Les bases du projet le retirent (calage des reproductions) ; la conversion est exacte : H98 = hfact × (P_in/P_loss)^−0,31. Dans la convention de la base, le point publié de SPARC demande H98 0,943-0,969 (1,042-1,068 en retirant le rayonnement), et les reproductions à hfact 1 supposent H98 0,90-0,93 : les bases sont prudentes de 5 à 10 % sur le confinement. Pour la machine de 400 MWe, le facteur est plus fort (0,88 : un tiers de P_in rayonné) : sa référence à hfact 1,2 suppose H98 1,06 dans la convention de la base, et ses points à densité ×2 seulement 0,98 (A-02h).",
@@ -175,6 +179,7 @@
     "A-11q",
     "A-11r",
     "A-11s",
+    "A-11t",
     "A-11f",
     "A-11h",
     "A-05i11",

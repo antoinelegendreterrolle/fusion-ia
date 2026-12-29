@@ -125,3 +125,8 @@ nouvelle, explicitement décrite.
 - Approche : sur le réglage `n5` de A-11n (Te(0) 8,91 keV), diviser par 10 le χ du patch central (ρ < 0,15) ou ramener `flattening_factor` de 1,01 à 1,001.
 - Pourquoi ça ne marche pas : Te(0) 9,02 et 8,90 keV, Q +0,7 % et −0,15 % ; rapport Q(1/2)/Q(EPED) 0,186 contre 0,183 (publié 0,339) (`pistes/tokamak/torax/a11p_audit_facteur200/tableau.txt` § 3). `mixing_radius_multiplier` = 1,0 est refusé par TORAX 2.0.0 (valeur > 1 exigée).
 - À retenir : le cœur froid ne vient ni du patch, ni de la redistribution, ni de la fréquence (A-11n) ; reste le profil de q (ρ(q=1) ≤ 0,27 contre r/a ≈ 0,5 publié), donc la géométrie (A-11d).
+
+## 2026-12-29 — [A-11s] Raccord de lissage de la densité à ρ_a 0,75 pour la machine de 400 MWe (αn < 1)
+- Approche : garder le défaut de la passerelle `LISSAGE_RHO_A` 0,75 (A-11k, A-11m) pour les profils de densité peu piqués.
+- Pourquoi ça ne marche pas : la pente de densité prescrite au dernier point cœur de QLKNN (Ane 9,364 à αn 0,5) dépasse le seuil TEM dès H 0,83 (A-11r) et le point H 0,82 est **bistable** : −7,05 % de fusion depuis le profil PROCESS, −30,65 % depuis un état bas (`pistes/tokamak/torax/a11s_choix_rho_a/tableau.txt` § Hystérésis).
+- À retenir : choisir ρ_a par marge au seuil (Ane ≤ 8,995) ; ρ_a 0,575 tient l'état haut sur αn 0,5-0,9 × H 0,80-0,85 et revient à l'état haut depuis un état bas. Le critère « seuil − 0,2 » ne laisse presque pas de marge : Ane a un plancher ≈ 8,97 à αn 0,5 quel que soit ρ_a.
