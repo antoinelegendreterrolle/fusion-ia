@@ -1,0 +1,44 @@
+41 configurations, 4 en parallèle (~90 s chacune sur 1 cœur pour le grand tokamak de référence)
+  ref_rr06: ok, faisable=True, 87.0 s, saturées=12
+  ref_rr08: ok, faisable=True, 13.8 s, saturées=12
+  ref_h: ok, faisable=True, 13.8 s, saturées=12
+  h_c118: ok, faisable=True, 13.8 s, saturées=12
+  h_c116: ok, faisable=True, 13.8 s, saturées=12
+  h_c114: ok, faisable=True, 13.8 s, saturées=12
+  h_c112: ok, faisable=True, 13.7 s, saturées=12
+  h_c110: ok, faisable=True, 13.7 s, saturées=12
+  h_c108: ok, faisable=True, 13.7 s, saturées=12
+  h_c106: ok, faisable=True, 13.7 s, saturées=12
+  h_c104: ok, faisable=True, 13.7 s, saturées=12
+  h_c102: ok, faisable=True, 13.7 s, saturées=12
+  h_c100: ok, faisable=True, 13.7 s, saturées=12
+  h_c095: ok, faisable=True, 16.5 s, saturées=12
+  h_c090: ok, faisable=True, 16.0 s, saturées=12
+  h_c085: ok, faisable=True, 16.0 s, saturées=12
+  h_c080: ok, faisable=True, 15.9 s, saturées=12
+  h_c075: ok, faisable=True, 16.2 s, saturées=11
+  h_c070: ok, faisable=True, 101.7 s, saturées=11
+  m_c071: ok, faisable=True, 73.1 s, saturées=11
+  m_c072: ok, faisable=True, 61.8 s, saturées=11
+  m_c073: ok, faisable=True, 59.9 s, saturées=11
+  m_c074: ok, faisable=True, 469.5 s, saturées=11
+  m_c075: ok, faisable=True, 88.0 s, saturées=11
+  m_c076: ok, faisable=True, 59.5 s, saturées=11
+  m_c077: ok, faisable=True, 115.4 s, saturées=11
+  m_c078: ok, faisable=True, 141.0 s, saturées=11
+  m_c079: ok, faisable=True, 141.4 s, saturées=11
+  m_c080: ok, faisable=True, 100.2 s, saturées=11
+  m_c081: ok, faisable=True, 114.7 s, saturées=11
+  m_c082: ok, faisable=True, 151.7 s, saturées=11
+  an09_c082: ok, faisable=True, 28.9 s, saturées=11
+  an08_c082: ok, faisable=True, 33.4 s, saturées=11
+  an07_c082: ok, faisable=True, 130.8 s, saturées=11
+  an06_c082: ok, faisable=True, 108.9 s, saturées=11
+  an05_c082: ok, faisable=True, 46.4 s, saturées=11
+  an05_c0825: ok, faisable=True, 114.9 s, saturées=11
+  an05_c083: ok, faisable=True, 148.1 s, saturées=11
+  an05_c0835: ok, faisable=True, 114.0 s, saturées=11
+  an05_c084: ok, faisable=True, 69.8 s, saturées=11
+  an05_c0845: ok, faisable=True, 107.3 s, saturées=11
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/088_decrochage_an05_h083_084/resultats.csv
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/088_decrochage_an05_h083_084/verrous.md
