@@ -1093,3 +1093,10 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : (provisoire) la forme d'ITER remise à l'échelle explique l'excès de +34 % au point nominal, mais elle masquait une partie de la sensibilité au piédestal : avec la géométrie publiée, l'écart à T_ped/2 repasse au-delà du seuil de 30 % (−55 à −60 %). Désaccord avec la publication → PR #9 `[À VÉRIFIER PAR ANTOINE]` (non fusionnée, contre-expertise à faire). Notes ajoutées aux README de A-11c et A-11n sur la branche. CIMETIÈRE : 2 entrées. `composants.json` (plasma, pf) mis à jour.
 - Statut de l'unité : A-11d A RELIRE (PR #9) ; nouvelle unité A-11u (A FAIRE, P3 : origine de la sensibilité au piédestal).
 - Suite proposée : contre-expertise de la PR #9 par une autre exécution (passe en premier) ; puis A-11u, A-11t ; V-07 le 1er janvier.
+
+## 2026-12-29 10:00 — [A-11v] Contre-expertise de la PR #9 préparée ; étude de sensibilité A-11w ajoutée
+- Tenté : à la demande d'Antoine, préparation de la contre-expertise de la PR #9 (A-11d, géométrie SPARC publiée) sous forme d'unité, autorisation de fusion consignée, et ajout d'une étude de sensibilité au DESK.
+- Résultat (chiffres, liens vers fichiers) : A-11v (P1) liste 5 points : sources (sha256 des fichiers SPARCPublic au commit 5b913b8, tableau 1 et fig. 6c de Rodriguez-Fernandez 2020), chiffres refaits (`d2` Q 1,290, Q moyens de `d1`/`d2` depuis les séries, test d'Ampère), hypothèses (fenêtre 24-30 s, position du piédestal en ρ, lsf, effet des changements A-11q/A-11s), conclusion, fusion. A-11w (P2) : Q(T_ped/EPED) en 6 points et sensibilités locales à 2/3, ≤ 12 calculs TORAX. A-11u dépend désormais aussi de A-11w. `CLAUDE.md` règle 9 : fusion par l'agent possible si Antoine l'a autorisée et que l'autorisation est écrite dans l'unité.
+- Conclusion : la PR #9 sera fusionnée par l'agent si la contre-expertise confirme « Q nominal à ±10 %, rapport Q(1/2)/Q(EPED) < 0,25 contre 0,339 publié » (accord d'Antoine du 2026-12-29).
+- Statut de l'unité : A-11v A FAIRE (P1) ; A-11w A FAIRE (P2) ; A-11d A RELIRE (inchangé).
+- Suite proposée : A-11v à la prochaine exécution, puis A-11w.

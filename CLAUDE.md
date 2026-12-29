@@ -59,7 +59,9 @@ dépôt est ta seule mémoire.
    campagnes, fiches) est poussé **directement sur `main`**. Un résultat surprenant (une limite
    inattendue, un désaccord avec une publication, un record sur la piste B) passe par une
    branche `claude/...` et une PR intitulée `[À VÉRIFIER PAR ANTOINE]` (le tableau de bord lit ce
-   titre). Ne fusionne pas toi-même.
+   titre). Ne fusionne pas toi-même, sauf si Antoine l'a autorisé pour cette PR et que
+   l'autorisation est écrite dans l'unité du DESK (avec sa date et sa condition) ; respecte alors
+   la condition à la lettre.
    - **Contre-expertise** : une exécution *différente* de celle qui a ouvert la PR la relit avant
      qu'on la soumette à Antoine. Elle passe avant les unités `A FAIRE` (comme les campagnes
      revenues), et la PR la plus ancienne passe en premier. Elle doit : citer la source primaire

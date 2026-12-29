@@ -1,6 +1,6 @@
 # Statut du projet
 
-Mis à jour : 2026-12-29 04:22
+Mis à jour : 2026-12-29 10:00
 
 ## Où on en est
 - **Couche 0D (PROCESS)** : 88 campagnes revenues de GitHub Actions et analysées. SPARC, ITER et ARC sont validés (A-02 à A-04) : ITER Pfus +3,9 %, Q −0,7 % ; SPARC Pfus −7,7 %, Q −10,8 % ; ARC par écart expliqué terme par terme. **Décisions de l'agent (S-03, relues et validées par une autre exécution le 2026-12-25)** : critère de reproduction = Pfus et Q ±15 % aux piquages publiés + énergie stockée ±15 % ; la mention « provisoire » générale est levée pour la couche 0D (les tendances relatives : quelle contrainte bloque, sens d'un levier) ; restent provisoires les points au-delà de βN thermique 3,0, et toute la couche 1,5D. Limite de β : 3,6 (limite sans paroi 4 lᵢ, Sips 2004), maintenant écrite dans les 8 bases sans rien changer aux résultats (A-05i14, 16 points de contrôle ; écarts ≤ 2e-13, bruit de calcul déjà présent avant). **Convention retenue : cette limite porte sur le β total** (α rapides compris), comme PROCESS par défaut et les mesures qui la fondent (A-05i15) ; calculé sur la machine de 400 MWe : **+3,67 % de coût** au point densité ×2 + q95 2,0 (au lieu de +4,5 % estimés), et abaisser q95 n'y rapporte plus rien. Les 8 bases appliquent maintenant la limite au β total (A-05i16, validé) : reproductions SPARC, ITER, ARC inchangées au bit près, points optimisés à 5e-10 près (073-080). Les reproductions n'en approchent pas (βN total ≤ 1,9 pour SPARC et ITER, 3,57 pour ARC en évaluation). ARC sur la base Wesson (provisoire) : Q 12,9 (−5,0 %), bootstrap 0,61 (−3,0 %) à Pfus 525 MW.
@@ -12,8 +12,8 @@ Mis à jour : 2026-12-29 04:22
 - **Champ TF en Nb3Sn : ligne close** (champ crête 11-12 T, provisoire). **Tritium** (V-03) : 56 kg brûlés par an et par GW de fusion, stock mondial ≈ 20 kg.
 
 ## Suite prévue
-- Contre-expertise de la PR #9 (A-11d, géométrie de SPARC) par une autre exécution, avant de la soumettre à Antoine.
-- A-11u : chercher d'où vient la sensibilité excessive de TORAX + QLKNN au piédestal (cœur ou bord, modèle de transport témoin).
-- A-11t : vérifier que le nouveau réglage du lissage ne change pas les calculs SPARC, ITER et ARC avant d'en faire le défaut partout.
-- Veille de janvier 2027 (V-07) à la 1re exécution du mois.
-- Avis d'Antoine attendu : rien pour l'instant (PR #9 ouverte le 2026-12-29, pas encore contre-expertisée).
+- A-11v (P1) : contre-expertise de la PR #9 (géométrie de SPARC) par une autre exécution, avec une liste de points écrite dans le DESK ; si elle confirme, l'agent fusionne la PR (accord d'Antoine du 2026-12-29).
+- A-11w : étude de sensibilité de Q au piédestal de SPARC avec la géométrie publiée (courbe Q(T_ped) en 6 points contre la fig. 6c, et réglages qui la déplacent le plus).
+- A-11u : d'où vient la sensibilité excessive de TORAX + QLKNN au piédestal (cœur ou bord, modèle de transport témoin), à partir de A-11w.
+- A-11t : vérifier que le nouveau réglage du lissage ne change pas les calculs SPARC, ITER et ARC ; veille de janvier 2027 (V-07).
+- Avis d'Antoine attendu : rien (fusion de la PR #9 déjà autorisée sous condition de contre-expertise).
