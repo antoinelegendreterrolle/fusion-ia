@@ -135,8 +135,8 @@
      "source": "A-11q : torax/a11q_diffusion_defaut/README.md, tableau.txt ; campagnes 043, 062, 087 (087_piquage_coherence_h082_085/analyse.md)"
     },
     {
-     "texte": "Ce décrochage à αn 0,5-0,6 est un seuil net dans le gradient de densité que la passerelle prescrit au dernier point cœur de QLKNN (R/L_ne ≈ 9,2-9,4 en x ≈ 0,886, un peu plus bas quand H monte), avec la signature TEM de A-11k : un artefact de passerelle, réglé par la largeur du raccord de lissage. Le défaut ρ_a 0,75 n'est qu'à 0,0125 du seuil au point cohérent ; avec ρ_a 0,70, le H de cohérence de αn 0,5 passe de 0,802 à 0,814 (provisoire).",
-     "source": "A-11r : torax/a11r_seuil_decrochage/README.md, tableau.txt"
+     "texte": "Ce décrochage à αn 0,5-0,6 est un seuil net dans le gradient de densité que la passerelle prescrit au dernier point cœur de QLKNN (R/L_ne ≈ 9,2-9,4 en x ≈ 0,886, un peu plus bas quand H monte), avec la signature TEM de A-11k : un artefact de passerelle, réglé par la largeur du raccord de lissage. Le défaut ρ_a 0,75 n'est qu'à 0,0125 du seuil au point cohérent ; avec ρ_a 0,70, le H de cohérence de αn 0,5 passe de 0,802 à 0,814. Avec ρ_a 0,75, le seuil en H est entre 0,825 (−9,6 %) et 0,830 (−33,1 %), soit 0,023-0,028 au-dessus du point cohérent (provisoire).",
+     "source": "A-11r : torax/a11r_seuil_decrochage/README.md, tableau.txt ; campagnes/088_decrochage_an05_h083_084/analyse.md"
     },
     {
      "texte": "Convention de la puissance de perte dans la loi de confinement IPB98 : la base de données d'origine ne retire pas le rayonnement du cœur (P_loss = P_in). Les bases du projet le retirent (calage des reproductions) ; la conversion est exacte : H98 = hfact × (P_in/P_loss)^−0,31. Dans la convention de la base, le point publié de SPARC demande H98 0,943-0,969 (1,042-1,068 en retirant le rayonnement), et les reproductions à hfact 1 supposent H98 0,90-0,93 : les bases sont prudentes de 5 à 10 % sur le confinement. Pour la machine de 400 MWe, le facteur est plus fort (0,88 : un tiers de P_in rayonné) : sa référence à hfact 1,2 suppose H98 1,06 dans la convention de la base, et ses points à densité ×2 seulement 0,98 (A-02h).",

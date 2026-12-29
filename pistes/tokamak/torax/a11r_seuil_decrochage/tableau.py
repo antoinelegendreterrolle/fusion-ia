@@ -45,5 +45,29 @@ L.append('H de cohérence αn 0,5, ρ_a 0,70 : points ' + ', '.join(f'H {h:.3f} 
          + f' → {coherence(p70):.4f}')
 L.append('H de cohérence αn 0,5, ρ_a 0,75 (A-11q) : points ' + ', '.join(f'H {h:.3f} {100 * e:+.2f} %' for h, e in sorted(p75))
          + f' → {coherence(p75):.4f}')
+
+# Balayage en H à αn 0,5, ρ_a 0,75 : A-11q (H 0,77-0,85) + campagne 088 (H 0,825-0,845, ce dossier).
+L.append('')
+L.append('Balayage en H, αn 0,5, ρ_a 0,75 (A-11q q_*.json + r_*.json de la campagne 088) :')
+L.append('H | source | écart | H98 | <Te> keV | état | Ane x .886 | Ati x .886 | amplitude W 75-100 s | période dents de scie s')
+bal = []
+for f in glob.glob(os.path.join(ICI, '..', 'a11q_diffusion_defaut', 'q_an05_c0*_an0.50.json')):
+    r = json.load(open(f))
+    bal.append((r['process']['H'], 'A-11q ' + r['process']['nom'], r))
+for f in glob.glob(os.path.join(ICI, 'r_an05_c0*_an0.50_ra0.7500.json')):
+    r = json.load(open(f))
+    if r['process']['campagne'].startswith('088'):
+        bal.append((r['process']['H'], '088 ' + r['process']['nom'], r))
+for h, src, r in sorted(bal, key=lambda t: t[0]):
+    e = r.get('qlknn_final', {}).get('entrees')
+    ane = f"{e['Ane'][-3]:.2f}" if e else '—'
+    ati = f"{e['Ati'][-3]:.2f}" if e else '—'
+    etat = 'BAS' if r['ecart_torax_process'] < -0.20 else 'haut'
+    L.append(f"{h:.3f} | {src} | {100 * r['ecart_torax_process']:+.2f} % | {r['H98']['moy']:.3f} | {r['Te_vol_keV']['moy']:.2f} | "
+             f"{etat} | {ane} | {ati} | {100 * r['amplitude_W_fenetre']:.2f} % | {r['periode_mediane_s']:.2f}")
+hs = sorted(bal, key=lambda t: t[0])
+for (h1, s1, r1), (h2, s2, r2) in zip(hs, hs[1:]):
+    if (r1['ecart_torax_process'] < -0.20) != (r2['ecart_torax_process'] < -0.20):
+        L.append(f'→ seuil en H (ρ_a 0,75, αn 0,5) entre {h1:.3f} ({100 * r1["ecart_torax_process"]:+.2f} %) et {h2:.3f} ({100 * r2["ecart_torax_process"]:+.2f} %)')
 open(os.path.join(ICI, 'tableau.txt'), 'w').write('\n'.join(L) + '\n')
 print('\n'.join(L))

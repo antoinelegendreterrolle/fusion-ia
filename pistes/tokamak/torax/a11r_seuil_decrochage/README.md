@@ -9,7 +9,8 @@ le seuil en H et en ρ_a, existe-t-il à αn 0,6-0,8, et ce décrochage est-il p
   dernier appel (technique de `../a11m_lissage_defaut/cas_m.py`, code de TORAX non modifié). Sorties `r_<nom>_an<αn>_ra<ρ_a>.json`.
 - `tableau.py` → `tableau.txt` : **tous les chiffres ci-dessous en viennent.**
 - Campagne PROCESS `../../campagnes/088_decrochage_an05_h083_084/` (41 configurations : chaîne de 087 jusqu'à `an05_c082`,
-  puis H 0,825 / 0,83 / 0,835 / 0,84 / 0,845 à αn 0,5) : poussée le 2026-12-29, **en attente de calcul**.
+  puis H 0,825 / 0,83 / 0,835 / 0,84 / 0,845 à αn 0,5) : revenue le 2026-12-29, analysée (`analyse.md`) ; ses 5 optima
+  passés dans `cas_r.py` à ρ_a 0,75 (5 calculs de plus, 19 au total).
 
 14 calculs TORAX 2.0.0 locaux de 100 s simulées (22-46 s chacun) sur des optima PROCESS existants (062, 087) : diagnostic
 de points déjà calculés, pas une exploration.
@@ -43,6 +44,12 @@ de points déjà calculés, pas une exploration.
    0,80 / 0,82 / 0,85 → **H de cohérence 0,8143**, contre 0,8020 avec ρ_a 0,75. Même « haut », l'état à ρ_a 0,75 est déjà
    dégradé (−7,05 % contre −1,33 % à H 0,82). L'étendue en αn autour de 0,817 passe de −0,015/+0,021 à −0,003/+0,021.
 
+6. **Seuil en H à ρ_a 0,75 (campagne 088, `tableau.txt`, section « Balayage en H »)** : H 0,825 −9,58 % (haut),
+   0,830 −33,14 % (bas), puis −34,27 / −35,37 / −36,43 % à 0,835 / 0,84 / 0,845 → **seuil entre H 0,825 et 0,830**, à
+   0,023-0,028 au-dessus du H de cohérence (0,8020). Ane = 9,36 dans les 5 cas (forme prescrite) : le seuil en Ane passe
+   par 9,36 entre H 0,825 et 0,83, entre les encadrements de H 0,82 (9,36-9,44) et 0,85 (9,19-9,24). Stationnaires
+   (amplitude de W 0,86-2,36 %).
+
 ## Conclusion (provisoire)
 Le décrochage est un **seuil net** dans le gradient de densité que la passerelle prescrit au dernier point de QLKNN
 (Ane ≈ 9,2-9,4, un peu plus bas quand H monte), avec la signature TEM de A-11k. Ce gradient est fixé par un choix de
@@ -52,8 +59,8 @@ seuil (marge 0,0125 en ρ_a, 0,08 en Ane au point cohérent) et fait varier le H
 choix. Pas de PR : rien ne change pour le chiffre de tête (0,817 à αn 1,0, sans lissage) et l'étendue reste dans ±0,03 ;
 suite proposée : A-11s (choisir ρ_a par marge au seuil, refaire αn 0,5-0,9).
 
-**Reste à faire pour valider A-11r** : à son retour, analyser la campagne 088 (H 0,825-0,845) et passer ses optima dans
-`cas_r.py` (ρ_a 0,75) pour chiffrer le seuil en H.
+**Seuil chiffré** : en ρ_a (0,75-0,7625 à H 0,82 ; 0,7125-0,725 à H 0,85) et en H (0,825-0,830 à ρ_a 0,75) ; le point
+cohérent de αn 0,5 calculé à ρ_a 0,75 reste dans l'état haut. Le choix de ρ_a et le test d'hystérésis relèvent de A-11s.
 
 **Limites.** Un seul αn de calage (0,5) pour le seuil en ρ_a ; pas de test d'hystérésis (le même point peut-il être haut ou
 bas selon l'état initial ?) ; mêmes approximations que A-11h-q (géométrie ITER hybride remise à l'échelle, 25 mailles,
