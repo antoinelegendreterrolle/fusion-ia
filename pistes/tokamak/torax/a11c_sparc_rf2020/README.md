@@ -77,6 +77,12 @@ de Q : avec Q = Pfus / P_ICRF, le point 1/2 donne 2,34 (−24 %). À creuser (A-
 > à moins d'un point du seuil (−29,2 % à s_critical 0,1) : ce qui est robuste, c'est le rapport 0,18
 > contre 0,34 et l'excès de +34 % au point EPED. Détails : `../a11n_scie/relecture/`.
 
+> **Note A-11d (2026-12-29, PR `[À VÉRIFIER PAR ANTOINE]`, provisoire)** : avec l'équilibre publié de SPARC
+> (FreeGS, dépôt CFS SPARCPublic) au lieu de la forme d'ITER remise à l'échelle, et la diffusion du courant
+> physique de A-11n : Q **8,88** au point EPED (−1,8 % ; 8,74-9,89 selon la surface de bord et s_critical),
+> q95 3,25-3,41, f_bootstrap 0,155-0,170 ; mais Q **1,29** à T_ped/2 (**−57,9 %** ; −55 à −60 %) : rapport
+> Q(1/2)/Q(EPED) 0,145 contre 0,339 publié. Détails : `../a11d_geometrie_sparc/README.md`, `tableau.txt`.
+
 ## Limites
 - Modèle de dents de scie « simple » de TORAX 2.0.0 (déclenchement et redistribution simples),
   pas Porcelli ; le nombre de crashs n'a pas été relevé ; Pfus quasi constante sur 4 – 8 s

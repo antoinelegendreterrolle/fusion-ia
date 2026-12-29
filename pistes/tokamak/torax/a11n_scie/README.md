@@ -48,6 +48,12 @@ par le DESK (§ 3.5 p. 14), non relus dans cette exécution **[à vérifier]**.
    mais le point EPED s'écarte davantage (+34 à +36 %). La phrase « le modèle de dents de scie aplatit
    le cœur en permanence » de la note de la PR décrit en fait le facteur 200 de la passerelle.
 
+> **Note A-11d (2026-12-29, PR `[À VÉRIFIER PAR ANTOINE]`, provisoire)** : avec l'équilibre publié de SPARC
+> (FreeGS, dépôt CFS SPARCPublic) au lieu de la forme d'ITER remise à l'échelle, et la diffusion du courant
+> physique de A-11n : Q **8,88** au point EPED (−1,8 % ; 8,74-9,89 selon la surface de bord et s_critical),
+> q95 3,25-3,41, f_bootstrap 0,155-0,170 ; mais Q **1,29** à T_ped/2 (**−57,9 %** ; −55 à −60 %) : rapport
+> Q(1/2)/Q(EPED) 0,145 contre 0,339 publié. Détails : `../a11d_geometrie_sparc/README.md`, `tableau.txt`.
+
 ## Limites
 - Après la bascule à 4 s, le courant hors de q = 1 continue d'évoluer lentement (temps résistif de
   SPARC ≫ 10 s) : la fenêtre 8-14 s n'est pas un état stationnaire du courant. q(0) moyen 0,95-0,98.

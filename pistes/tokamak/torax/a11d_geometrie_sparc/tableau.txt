@@ -1,0 +1,25 @@
+Publié (Rodriguez-Fernandez 2020) : Q 9,0 (tableau 3) / 9,047 (fig. 6c, EPED) / 3,063 (fig. 6c, T_ped/2) ;
+  H98 1,0 / 1,047 / 0,754 (fig. 6c) ; q95 ≈ 3,4 ; f_bootstrap ≈ 0,12 ; <Te>/<Ti> 8,2/7,8 keV (tableau 3).
+Fichier d'équilibre : frontière κ 1,955, δ haut 0,561, δ bas 0,491 (verif_eqdsk.txt) ; POPCON du dépôt : κ_sep 1,97, δ_sep 0,54.
+
+calcul                     géom. Tped  s_cr  lsf      Q moyen    écart    Pfus    H98    q95   f_bs    V m3   <Te>   <Ti>    Te0  période   inv.
+d0_iter_eped               iter  1     0.05  None     12.1401   +34.2%  143.33  1.099  4.086  0.191  22.415   9.06   8.47  18.06    0.993  0.191
+d1_sparc_eped              sparc 1     0.05  0.99      8.8849    -1.8%  107.85  1.070  3.248  0.155  19.255   8.58   8.17  15.73    0.293  0.190
+d2_sparc_ttop12            sparc 1/2   0.05  0.99      1.2899   -57.9%   18.82  0.649  3.197  0.073  19.255   4.18   4.23   7.90    0.074  0.191
+d3_sparc_eped_cocos8       sparc 1     0.05  0.99      8.8849    -1.8%  107.85  1.070  3.248  0.155  19.255   8.58   8.17  15.73    0.293  0.190
+d4_sparc_eped_lsf0995      sparc 1     0.05  0.995     9.4957    +5.0%  114.60  1.082  3.351  0.163  19.508   8.76   8.31  16.22    0.316  0.188
+d5_sparc_eped_s01          sparc 1     0.1   0.99      8.7412    -3.4%  106.12  1.072  3.236  0.153  19.255   8.58   8.16  15.51    0.671  0.221
+d6_iter_ttop12             iter  1/2   0.05  None      2.2216   -27.5%   30.21  0.709  3.998  0.091  22.415   4.50   4.55   8.91    0.258  0.191
+d7_sparc_ttop12_lsf0995    sparc 1/2   0.05  0.995     1.3695   -55.3%   19.78  0.659  3.288  0.076  19.508   4.24   4.29   8.00    0.112  0.206
+d8_sparc_ttop12_s01        sparc 1/2   0.1   0.99      1.2398   -59.5%   18.06  0.651  3.172  0.071  19.255   4.19   4.25   7.49    0.280  0.233
+d9_sparc_eped_lsf0998      sparc 1     0.05  0.998     9.8947    +9.4%  118.98  1.088  3.410  0.170  19.668   8.86   8.39  16.56    0.322  0.186
+
+Contrôles contre A-11n (même calcul, forme ITER hybride remise à l'échelle) :
+  d0_iter_eped : Q 12.140128552864313 contre n4_eped_f1_s005 12.140128552864313 -> identique au bit près
+  d6_iter_ttop12 : Q 2.221597828230613 contre n5_ttop12_f1_s005 2.221597828230613 -> identique au bit près
+
+Rapport Q(T_ped/2) / Q(EPED) (publié 3,063 / 9,047 = 0.339) :
+  iter  s_critical 0.05 lsf None : 2.2216 / 12.1401 = 0.183
+  sparc s_critical 0.05 lsf 0.99 : 1.2899 / 8.8849 = 0.145
+  sparc s_critical 0.05 lsf 0.995 : 1.3695 / 9.4957 = 0.144
+  sparc s_critical 0.1 lsf 0.99 : 1.2398 / 8.7412 = 0.142
