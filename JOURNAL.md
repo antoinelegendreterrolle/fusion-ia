@@ -1058,3 +1058,10 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : avec la relecture technique du 2026-12-25, le critère de S-02 est rempli.
 - Statut de l'unité : S-02 VALIDE.
 - Suite proposée : celle du DESK.
+
+## 2026-12-29 01:05 — [A-11q] Campagne 087 analysée : H de cohérence interpolé 0,802 / 0,817 / 0,838 (αn 0,5 / 1,0 / 1,5) ; décrochage de TORAX à αn 0,5, H 0,85
+- Tenté : `campagnes_a_analyser.sh` → 087 à analyser ; aucune PR ouverte ; pas la 1re exécution du mois (V-07 faite le 2026-12-17). Analyse de 087 (`tables_analyse.py` → `.txt`, `analyse.md`). TORAX 2.0.0 installé (`bash scripts/setup.sh torax`, sans erreur) ; 4 calculs `cas_q.py --campagne 087_piquage_coherence_h082_085` (`an05_c082`, `an05_c085`, `an15_c082`, `an15_c085`) ; `tableau.py` étendu (H98, ⟨Te⟩, colonne « extrapolé », R0/coût interpolés dans 062 + 087).
+- Résultat (chiffres, liens vers fichiers) : `pistes/tokamak/campagnes/087_piquage_coherence_h082_085/analyse.md`, `pistes/tokamak/torax/a11q_diffusion_defaut/tableau.txt`. 55/55 faisables, branche Pinj 75 MW tenue (≤ 75,04 MW) ; communes avec 043 à 3,31e-9 (R0), pas au bit près. PROCESS : R0 αn 1,5/0,5 0,99631 (H 0,82), 0,99688 (0,85). TORAX/PROCESS : αn 0,5 −7,05 % (0,82), −37,49 % (0,85 ; H98 0,658, ⟨Te⟩ 8,97 keV, stationnaire) ; αn 1,5 +3,45 / −2,12 %. H de cohérence 0,8020 / 0,8171 / 0,8384 (extrapolé : 0,8029 / 0,8161 / 0,8366) ; R0 10,105 / 9,985 / 9,834 m ; coût 740,1 / 723,2 / 703,0 mUSD/kWh 1990.
+- Conclusion : (provisoire) extrapolations confirmées à 0,002 près ; la sensibilité au piquage reste dans ±0,03 (−0,015 / +0,021). Fait nouveau : à αn 0,5, l'« état bas » de A-11k/A-11l réapparaît avec le lissage par défaut entre H 0,82 et 0,85, après le point cohérent. Pas de PR : phénomène déjà connu, sans effet sur le chiffre de tête. Rien au CIMETIÈRE. `composants.json` (plasma) mis à jour.
+- Statut de l'unité : A-11q VALIDE (provisoire) ; nouvelle unité A-11r (A FAIRE, P3 : seuil et nature du décrochage à αn 0,5).
+- Suite proposée : A-11d, A-11r ; V-07 le 1er janvier.

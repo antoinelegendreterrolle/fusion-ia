@@ -42,9 +42,17 @@ points PROCESS existants (043, 062, 037) : diagnostic, pas une exploration.
 - La correction de A-11p (+0,05 sur le H de cohérence) se retrouve à tous les piquages : 0,80-0,84 au lieu de 0,76-0,78.
 - Le piquage de densité supposé déplace maintenant la machine cohérente de ±2 % en taille et de −4 à +2 % en coût
   autour de αn 1,0. Plus de densité au centre aide un peu plus TORAX qu'avant.
-- Campagne `../../campagnes/087_piquage_coherence_h082_085` (poussée avec cette unité) : optima PROCESS à H 0,82 et
-  0,85 pour αn 0,5-1,5, pour remplacer les extrapolations par des interpolations (TORAX sur `an05_c082`, `an15_c082`,
-  `an15_c085`).
+- Campagne `../../campagnes/087_piquage_coherence_h082_085` : optima PROCESS à H 0,82 et 0,85 pour αn 0,5-1,5 ; voir
+  ci-dessous.
+
+## Interpolation (2026-12-29, campagne 087, provisoire)
+4 calculs `cas_q.py --campagne 087_piquage_coherence_h082_085` (`an05_c082`, `an05_c085`, `an15_c082`, `an15_c085`) ;
+`tableau.py` les intègre (R0 et coût interpolés dans 062 + 087). Analyse : `../../campagnes/087_piquage_coherence_h082_085/analyse.md`.
+- Écarts TORAX/PROCESS : αn 0,5 −7,05 % (H 0,82), −37,49 % (H 0,85) ; αn 1,5 +3,45 % (0,82), −2,12 % (0,85).
+- **H de cohérence interpolé : 0,8020 / 0,8171 / 0,8384** (αn 0,5 / 1,0 / 1,5), contre 0,8029 / 0,8366 extrapolés :
+  extrapolations exactes à 0,002 près. R0 10,105 / 9,985 / 9,834 m, coût 740,1 / 723,2 / 703,0 mUSD/kWh 1990.
+- `an05_c085` tombe dans l'« état bas » de A-11k/A-11l (H98 0,658, ⟨Te⟩ 8,97 keV) : à αn 0,5 TORAX décroche entre H 0,82
+  et 0,85, après le point cohérent. Suivi : A-11r.
 
 ## Limites
 - Bascule à 50 s : courant hors de q = 1 encore marqué par la phase à facteur 200 (même limite que A-11n, A-11p).
