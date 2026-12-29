@@ -80,5 +80,15 @@ for g in grille:
     n = L.profil_lisse(rho, pt['ne_m3'], 0.5, ped, g)
     m = rho <= rp
     lignes.append(f'ρ_a {g} : écart max {100 * np.max(np.abs(n[m] / n0[m] - 1)):.2f} % ; n(0)/<n> {n[0] / pt["ne_m3"]:.4f}')
+
+lignes.append('')
+lignes.append('Piquage effectif n(0)/<n> par αn (point an0X_c082 de 087 ; αn 1,0 : m_c082) : forme PROCESS / lissée ρ_a 0,75 / lissée ρ_a 0,575')
+for an in (0.5, 0.6, 0.7, 0.8, 0.9, 1.0):
+    nom = f'an{int(round(an * 10)):02d}_c082' if an < 1 else 'm_c082'
+    pt = P.lire_point('087_piquage_coherence_h082_085', nom)
+    a = pt['R0_m'] / pt['A']; nGW = pt['Ip_MA'] / (math.pi * a**2) * 1e20
+    ped = (rp, base0.get('f_nd_plasma_pedestal_greenwald', 0.85) * nGW, base0['f_nd_plasma_separatrix_greenwald'] * nGW)
+    v = [P.profil_process(rho, pt['ne_m3'], an, ped, 2.0)[0]] + [L.profil_lisse(rho, pt['ne_m3'], an, ped, g)[0] for g in (0.75, 0.575)]
+    lignes.append(f'{nom} (αn {an:.1f}) : ' + ' / '.join(f'{x / pt["ne_m3"]:.4f}' for x in v))
 open(os.path.join(ICI, 'proxy_ane.txt'), 'w').write('\n'.join(lignes) + '\n')
 print('\n'.join(lignes))

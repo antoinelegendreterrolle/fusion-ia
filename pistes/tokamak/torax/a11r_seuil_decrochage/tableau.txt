@@ -1,4 +1,4 @@
-nom | αn | H | ρ_a | écart | H98 | <Te> keV | état | Ane(x .886/.912/.937) | Ati(idem) | qi_tem | qi_itg | qe_tem (x .937) | qi_itg x .80
+nom | αn | H | ρ_a | écart | H98 | <Te> keV | état | Ane(x .912/.937/.962) | Ati(idem) | qi_tem | qi_itg | qe_tem (x .962) | qi_itg x .80
 an05_c080 | 0.5 | 0.800 | 0.7000 | +3.40 % | 0.706 | 11.07 | haut | 9.16/32.40/56.31 | 7.55/112.54/4585.02 | 56.2 | 229.6 | 46.1 | 7.01 (x 0.797)
 an05_c0825 | 0.5 | 0.825 | 0.7500 | -9.58 % | 0.700 | 10.48 | haut | 9.36/32.46/56.31 | 5.50/111.63/4631.58 | 59.6 | 232.4 | 46.7 | 7.88 (x 0.797)
 an05_c082 | 0.5 | 0.820 | 0.7000 | -1.33 % | 0.714 | 10.94 | haut | 9.16/32.40/56.31 | 6.77/112.29/4597.93 | 56.6 | 230.4 | 46.1 | 6.52 (x 0.797)
@@ -23,7 +23,7 @@ H de cohérence αn 0,5, ρ_a 0,70 : points H 0.800 +3.40 %, H 0.820 -1.33 %, H 
 H de cohérence αn 0,5, ρ_a 0,75 (A-11q) : points H 0.770 +9.54 %, H 0.800 +0.80 %, H 0.820 -7.05 %, H 0.850 -37.49 % → 0.8020
 
 Balayage en H, αn 0,5, ρ_a 0,75 (A-11q q_*.json + r_*.json de la campagne 088) :
-H | source | écart | H98 | <Te> keV | état | Ane x .886 | Ati x .886 | amplitude W 75-100 s | période dents de scie s
+H | source | écart | H98 | <Te> keV | état | Ane x .912 | Ati x .912 | amplitude W 75-100 s | période dents de scie s
 0.770 | A-11q an05_c077 | +9.54 % | 0.690 | 11.19 | haut | — | — | 3.60 % | 6.42
 0.800 | A-11q an05_c080 | +0.80 % | 0.701 | 10.92 | haut | — | — | 3.29 % | 6.17
 0.820 | A-11q an05_c082 | -7.05 % | 0.702 | 10.59 | haut | — | — | 2.67 % | 6.01

@@ -35,6 +35,11 @@ import lissage as LISSAGE  # noqa: E402
 
 # Début du raccord lissé de la densité (A-11k : 0,75 suffit, 0,85 non ; seuil entre 0,75 et 0,80, A-11l).
 LISSAGE_RHO_A = 0.75
+# A-11s (2026-12-29) : ρ_a retenu pour la machine de 400 MWe (base large_tokamak_rr10, αn 0,5-0,9) par marge au seuil
+# TEM (Ane QLKNN ≤ 9,195 − 0,2 au dernier point avant le piédestal ; `../a11s_choix_rho_a/README.md`). Le défaut
+# LISSAGE_RHO_A ci-dessus est gardé tant que ses autres usages (SPARC αn 0,53, ITER, ARC) ne sont pas audités (A-11t) :
+# passer lissage_rho_a=LISSAGE_RHO_A_A11S explicitement.
+LISSAGE_RHO_A_A11S = 0.575
 RACINE = os.path.abspath(os.path.join(ICI, '..', '..', '..', '..'))
 PISTE = os.path.join(RACINE, 'pistes', 'tokamak')
 

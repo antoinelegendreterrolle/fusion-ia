@@ -2,7 +2,7 @@
 
 Par calcul : point PROCESS, ρ_a, écart de fusion TORAX/PROCESS (moyenne 75-100 s), H98, ⟨Te⟩, état (bas si écart
 < −20 %), et, au dernier appel de QLKNN, entrées (Ane = R/L_ne, Ati) et flux par mode aux 3 derniers points de la grille
-QLKNN (x ≈ 0,886 / 0,912 / 0,937) et en x ≈ 0,80. Puis H de cohérence à αn 0,5 (zéro de ln(1 + écart), linéaire en H)
+QLKNN (x ≈ 0,912 / 0,937 / 0,962 ; étiquettes corrigées par A-11s, avant : 0,886 / 0,912 / 0,937) et en x ≈ 0,80. Puis H de cohérence à αn 0,5 (zéro de ln(1 + écart), linéaire en H)
 pour ρ_a 0,70 (ce dossier) et ρ_a 0,75 (../a11q_diffusion_defaut/q_*.json).
 Usage : python -I tableau.py
 """
@@ -10,7 +10,7 @@ import glob, json, math, os
 
 ICI = os.path.dirname(os.path.abspath(__file__))
 L = []
-L.append('nom | αn | H | ρ_a | écart | H98 | <Te> keV | état | Ane(x .886/.912/.937) | Ati(idem) | qi_tem | qi_itg | qe_tem (x .937) | qi_itg x .80')
+L.append('nom | αn | H | ρ_a | écart | H98 | <Te> keV | état | Ane(x .912/.937/.962) | Ati(idem) | qi_tem | qi_itg | qe_tem (x .962) | qi_itg x .80')
 rows = []
 for f in sorted(glob.glob(os.path.join(ICI, 'r_*.json'))):
     r = json.load(open(f))
@@ -49,7 +49,7 @@ L.append('H de cohérence αn 0,5, ρ_a 0,75 (A-11q) : points ' + ', '.join(f'H 
 # Balayage en H à αn 0,5, ρ_a 0,75 : A-11q (H 0,77-0,85) + campagne 088 (H 0,825-0,845, ce dossier).
 L.append('')
 L.append('Balayage en H, αn 0,5, ρ_a 0,75 (A-11q q_*.json + r_*.json de la campagne 088) :')
-L.append('H | source | écart | H98 | <Te> keV | état | Ane x .886 | Ati x .886 | amplitude W 75-100 s | période dents de scie s')
+L.append('H | source | écart | H98 | <Te> keV | état | Ane x .912 | Ati x .912 | amplitude W 75-100 s | période dents de scie s')
 bal = []
 for f in glob.glob(os.path.join(ICI, '..', 'a11q_diffusion_defaut', 'q_an05_c0*_an0.50.json')):
     r = json.load(open(f))

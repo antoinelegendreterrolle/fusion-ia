@@ -15,6 +15,11 @@ le seuil en H et en ρ_a, existe-t-il à αn 0,6-0,8, et ce décrochage est-il p
 14 calculs TORAX 2.0.0 locaux de 100 s simulées (22-46 s chacun) sur des optima PROCESS existants (062, 087) : diagnostic
 de points déjà calculés, pas une exploration.
 
+> **Erratum (A-11s, 2026-12-29)** : les positions x des « 3 derniers points » QLKNN étaient décalées d'un point. Le
+> gradient qui commande le décrochage (Ane 9,16-9,80) est en **x ≈ 0,912** (dernier point avant le piédestal) et les deux
+> points de piédestal en x ≈ 0,937 et 0,962 ; lire « 0,912 » partout où ce document écrit « x ≈ 0,886 ». Les valeurs et les
+> conclusions ne changent pas (`../a11s_choix_rho_a/README.md` § 1 ; `tableau.py` corrigé, `tableau.txt` régénéré).
+
 ## Contrôles
 - `an05_c085` à ρ_a 0,75 : 1051,7868841100847 MW, **identique au bit près** à `../a11q_diffusion_defaut/q_an05_c085_an0.50.json` ;
   `an05_c082` à ρ_a 0,75 : identique au bit près à `q_an05_c082_an0.50.json` (la capture QLKNN ne change rien).

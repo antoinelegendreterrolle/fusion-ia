@@ -1,0 +1,15 @@
+--campagne 062_piquage_coherence --nom an05_c080 --alphan 0.5 --rho_a 0.575
+--campagne 062_piquage_coherence --nom an06_c080 --alphan 0.6 --rho_a 0.575
+--campagne 087_piquage_coherence_h082_085 --nom an06_c082 --alphan 0.6 --rho_a 0.575
+--campagne 087_piquage_coherence_h082_085 --nom an06_c085 --alphan 0.6 --rho_a 0.575
+--campagne 062_piquage_coherence --nom an07_c080 --alphan 0.7 --rho_a 0.575
+--campagne 087_piquage_coherence_h082_085 --nom an07_c082 --alphan 0.7 --rho_a 0.575
+--campagne 087_piquage_coherence_h082_085 --nom an07_c085 --alphan 0.7 --rho_a 0.575
+--campagne 062_piquage_coherence --nom an08_c080 --alphan 0.8 --rho_a 0.575
+--campagne 087_piquage_coherence_h082_085 --nom an08_c082 --alphan 0.8 --rho_a 0.575
+--campagne 087_piquage_coherence_h082_085 --nom an08_c085 --alphan 0.8 --rho_a 0.575
+--campagne 062_piquage_coherence --nom an09_c080 --alphan 0.9 --rho_a 0.575
+--campagne 087_piquage_coherence_h082_085 --nom an09_c082 --alphan 0.9 --rho_a 0.575
+--campagne 087_piquage_coherence_h082_085 --nom an09_c085 --alphan 0.9 --rho_a 0.575
+--campagne 087_piquage_coherence_h082_085 --nom an05_c085 --alphan 0.5 --rho_a 0.575 --depart ../a11r_seuil_decrochage/r_an05_c085_an0.50_ra0.7500.json
+--campagne 087_piquage_coherence_h082_085 --nom an05_c082 --alphan 0.5 --rho_a 0.75 --depart ../a11r_seuil_decrochage/r_an05_c082_an0.50_ra0.7625.json
