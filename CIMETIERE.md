@@ -130,3 +130,13 @@ nouvelle, explicitement décrite.
 - Approche : garder le défaut de la passerelle `LISSAGE_RHO_A` 0,75 (A-11k, A-11m) pour les profils de densité peu piqués.
 - Pourquoi ça ne marche pas : la pente de densité prescrite au dernier point cœur de QLKNN (Ane 9,364 à αn 0,5) dépasse le seuil TEM dès H 0,83 (A-11r) et le point H 0,82 est **bistable** : −7,05 % de fusion depuis le profil PROCESS, −30,65 % depuis un état bas (`pistes/tokamak/torax/a11s_choix_rho_a/tableau.txt` § Hystérésis).
 - À retenir : choisir ρ_a par marge au seuil (Ane ≤ 8,995) ; ρ_a 0,575 tient l'état haut sur αn 0,5-0,9 × H 0,80-0,85 et revient à l'état haut depuis un état bas. Le critère « seuil − 0,2 » ne laisse presque pas de marge : Ane a un plancher ≈ 8,97 à αn 0,5 quel que soit ρ_a.
+
+## 2026-12-29 — [A-11d] Expliquer la sensibilité excessive de SPARC au piédestal par la géométrie (forme d'ITER remise à l'échelle)
+- Approche : remplacer la forme d'ITER hybride remise à l'échelle par l'équilibre publié de SPARC (FreeGS, dépôt CFS SPARCPublic), en espérant rapprocher le rayon de q = 1 du r/a ≈ 0,5 cité et réchauffer le cœur à T_ped/2 (piste restante de A-11n / A-11p).
+- Pourquoi ça ne marche pas : le point nominal se recale (Q 8,885 contre 9,047, −1,8 %), mais à T_ped/2 l'écart se creuse : Q 1,290 contre 3,063 (−57,9 %), rapport Q(1/2)/Q(EPED) 0,145 contre 0,183 avec l'ancienne forme (publié 0,339) ; Te(0) 7,90 keV (8,91 avant), rayon d'inversion ρ 0,19 inchangé (`pistes/tokamak/torax/a11d_geometrie_sparc/tableau.txt`, branche de la PR #9).
+- À retenir : la géométrie n'est pas la cause ; l'ancienne forme (16 % de volume en trop, q95 4,1) compensait en partie. Chercher dans le transport (A-11u).
+
+## 2026-12-29 — [A-11d] Charger l'EQDSK de SPARC dans TORAX 2.0.0 avec la grille d'origine
+- Approche : `geometry` `eqdsk` avec les réglages par défaut (`target_psi_grid_resolution` 128, `last_surface_factor` 0,99 ou 0,98).
+- Pourquoi ça ne marche pas : « No closed contour enclosing the magnetic axis » pour ψ ≥ 0,98 ψ_bord : la grille 129 × 129 (pas 2,7 cm) ne se raffine pas (facteur ceil(128/129) = 1) et TORAX ne cherche les contours que dans la boîte de la frontière ± 1 cm ; près de R min et R max les mailles touchent le masque et les surfaces se coupent en deux (`verif_eqdsk.py`).
+- À retenir : `target_psi_grid_resolution` 516 (×4) suffit jusqu'à `last_surface_factor` 0,995 ; 1032 pour 0,998.
