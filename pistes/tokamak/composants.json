@@ -73,8 +73,8 @@
      "source": "A-11p : torax/a11p_audit_facteur200/README.md, tableau.txt ; campagne 043 (resultats.csv)"
     },
     {
-     "texte": "SPARC dans TORAX avec la géométrie publiée (équilibre FreeGS du dépôt public de CFS) au lieu de la forme d'ITER remise à l'échelle : Q 8,88 au point nominal contre 9,05 publié (−1,8 % ; 8,74-9,89 selon la surface de bord), au lieu de +34 % (provisoire, PR #9 en contre-expertise).",
-     "source": "A-11d : torax/a11d_geometrie_sparc/README.md, tableau.txt"
+     "texte": "SPARC dans TORAX avec la géométrie publiée (équilibre FreeGS du dépôt public de CFS) au lieu de la forme d'ITER remise à l'échelle : Q 8,88 au point nominal contre 9,05 publié (−1,8 % ; 8,74-9,89 selon la surface de bord), au lieu de +34 % (provisoire ; PR #9 contre-expertisée, résultat confirmé, fusion attendue d'Antoine ; −2,1 % sur une fenêtre 24-30 s).",
+     "source": "A-11d : torax/a11d_geometrie_sparc/README.md, tableau.txt ; A-11v : a11d_geometrie_sparc/relecture/chiffres.txt (branche claude/a11d-geometrie-sparc)"
     }
    ],
    "verrous": [
@@ -151,8 +151,8 @@
      "source": "A-02g : DESK.md (citations de l'ITER Physics Basis 1999 ch. 2 via arXiv:2311.05016 p. 6, et de Sips et al. 2018, Nucl. Fusion 58 126010, p. 2) ; campagnes/063_sparc_hfact_p_in/analyse.md, verif_063.txt ; fiches/sparc_0D.md ; A-02h : calculs/a02h_h98_p_in/README.md"
     },
     {
-     "texte": "TORAX + QLKNN est 2,3 fois trop sensible au piédestal sur SPARC : à température de bord divisée par 2, Q 1,24-1,37 contre 3,06 publié (−55 à −60 %) ; rapport Q(1/2)/Q(nominal) 0,14 contre 0,34 (provisoire, PR #9).",
-     "source": "A-11d : torax/a11d_geometrie_sparc/tableau.txt ; suite A-11u"
+     "texte": "TORAX + QLKNN est 2,3 fois trop sensible au piédestal sur SPARC : à température de bord divisée par 2, Q 1,24-1,37 contre 3,06 publié (−55 à −60 %) ; rapport Q(1/2)/Q(nominal) 0,14 contre 0,34 (provisoire, PR #9). Confirmé par la contre-expertise A-11v : 0,145-0,175 selon la fenêtre, la surface de bord ou la définition de Q.",
+     "source": "A-11d : torax/a11d_geometrie_sparc/tableau.txt ; A-11v : a11d_geometrie_sparc/relecture/chiffres.txt (branche claude/a11d-geometrie-sparc) ; suite A-11w, A-11u"
     }
    ],
    "unites": [
@@ -332,7 +332,7 @@
    ],
    "verrous": [
     {
-     "texte": "Avec la géométrie publiée de SPARC (A-11d, provisoire, PR #9 en contre-expertise), q95 3,25-3,41 (≈ 3,4 publié) au lieu de 4,0-4,1 ; reste un écart à piédestal dégradé (voir composant plasma).",
+     "texte": "Avec la géométrie publiée de SPARC (A-11d, provisoire, PR #9 contre-expertisée, fusion attendue d'Antoine), q95 3,25-3,41 (≈ 3,4 publié) au lieu de 4,0-4,1 ; reste un écart à piédestal dégradé (voir composant plasma).",
      "source": "A-11d : torax/a11d_geometrie_sparc/README.md, tableau.txt"
     }
    ],
