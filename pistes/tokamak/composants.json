@@ -75,6 +75,10 @@
     {
      "texte": "SPARC dans TORAX avec la géométrie publiée (équilibre FreeGS du dépôt public de CFS) au lieu de la forme d'ITER remise à l'échelle : Q 8,88 au point nominal contre 9,05 publié (−1,8 % ; 8,74-9,89 selon la surface de bord), au lieu de +34 % (provisoire ; PR #9 contre-expertisée, résultat confirmé, fusion attendue d'Antoine ; −2,1 % sur une fenêtre 24-30 s).",
      "source": "A-11d : torax/a11d_geometrie_sparc/README.md, tableau.txt ; A-11v : a11d_geometrie_sparc/relecture/chiffres.txt (branche claude/a11d-geometrie-sparc)"
+    },
+    {
+     "texte": "Le substitut de TGLF (TGLFNN-UKAEA « multimachine ») est dans son domaine d'entraînement sur SPARC pour 15 points sur 20 (ρ 0,16-0,72) ; au bord, seules l'élongation (1,52-1,65 contre 1,5 au plus) et la triangularité en sortent, et les ramener dans les bornes ne change Q que de 1,3 % (rapport Q(1/2)/Q(nominal) 0,241 inchangé). Il sert donc de témoin pour la sensibilité au piédestal, pas pour le gain absolu (5,4 contre 9,05 publié) (provisoire).",
+     "source": "A-11x : torax/a11x_domaine_tglfnn/README.md, analyse.txt ; bornes : Zanisi et al., IAEA FEC 2025, § 2.1 p. 3 ; van de Plassche et al. 2020, tableau I"
     }
    ],
    "verrous": [
