@@ -71,6 +71,10 @@
     {
      "texte": "Audit A-11p (provisoire, PR #8 en contre-expertise) : dans tous les calculs avec dents de scie, l'accélération ×200 de la diffusion du courant de la passerelle fait se déclencher les dents de scie presque à chaque pas et sous-estime la fusion. Avec la diffusion physique : grand tokamak +16 à +21 %, machine de 400 MWe +11 % ; le H de cohérence 0D/1,5D passerait de ≈ 0,77 à ≈ 0,81-0,82 (R0 +20 % au lieu de +24 %, coût +35 % au lieu de +44 %). Sur SPARC à piédestal divisé par 2, ni le patch de transport central ni l'aplatissement après crash n'expliquent le cœur froid (Te(0) 8,9-9,0 keV).",
      "source": "A-11p : torax/a11p_audit_facteur200/README.md, tableau.txt ; campagne 043 (resultats.csv)"
+    },
+    {
+     "texte": "SPARC dans TORAX avec la géométrie publiée (équilibre FreeGS du dépôt public de CFS) au lieu de la forme d'ITER remise à l'échelle : Q 8,88 au point nominal contre 9,05 publié (−1,8 % ; 8,74-9,89 selon la surface de bord), au lieu de +34 % (provisoire, PR #9 en contre-expertise).",
+     "source": "A-11d : torax/a11d_geometrie_sparc/README.md, tableau.txt"
     }
    ],
    "verrous": [
@@ -145,6 +149,10 @@
     {
      "texte": "Convention de la puissance de perte dans la loi de confinement IPB98 : la base de données d'origine ne retire pas le rayonnement du cœur (P_loss = P_in). Les bases du projet le retirent (calage des reproductions) ; la conversion est exacte : H98 = hfact × (P_in/P_loss)^−0,31. Dans la convention de la base, le point publié de SPARC demande H98 0,943-0,969 (1,042-1,068 en retirant le rayonnement), et les reproductions à hfact 1 supposent H98 0,90-0,93 : les bases sont prudentes de 5 à 10 % sur le confinement. Pour la machine de 400 MWe, le facteur est plus fort (0,88 : un tiers de P_in rayonné) : sa référence à hfact 1,2 suppose H98 1,06 dans la convention de la base, et ses points à densité ×2 seulement 0,98 (A-02h).",
      "source": "A-02g : DESK.md (citations de l'ITER Physics Basis 1999 ch. 2 via arXiv:2311.05016 p. 6, et de Sips et al. 2018, Nucl. Fusion 58 126010, p. 2) ; campagnes/063_sparc_hfact_p_in/analyse.md, verif_063.txt ; fiches/sparc_0D.md ; A-02h : calculs/a02h_h98_p_in/README.md"
+    },
+    {
+     "texte": "TORAX + QLKNN est 2,3 fois trop sensible au piédestal sur SPARC : à température de bord divisée par 2, Q 1,24-1,37 contre 3,06 publié (−55 à −60 %) ; rapport Q(1/2)/Q(nominal) 0,14 contre 0,34 (provisoire, PR #9).",
+     "source": "A-11d : torax/a11d_geometrie_sparc/tableau.txt ; suite A-11u"
     }
    ],
    "unites": [
@@ -197,7 +205,10 @@
     "A-11l",
     "A-02g",
     "A-02h",
-    "A-11m"
+    "A-11m",
+    "A-11u",
+    "A-11v",
+    "A-11w"
    ]
   },
   {
@@ -321,8 +332,8 @@
    ],
    "verrous": [
     {
-     "texte": "Géométrie de SPARC dans la passerelle : q95 4,0-4,1 contre ≈ 3,4 publié.",
-     "source": "A-11d"
+     "texte": "Avec la géométrie publiée de SPARC (A-11d, provisoire, PR #9 en contre-expertise), q95 3,25-3,41 (≈ 3,4 publié) au lieu de 4,0-4,1 ; reste un écart à piédestal dégradé (voir composant plasma).",
+     "source": "A-11d : torax/a11d_geometrie_sparc/README.md, tableau.txt"
     }
    ],
    "unites": [
