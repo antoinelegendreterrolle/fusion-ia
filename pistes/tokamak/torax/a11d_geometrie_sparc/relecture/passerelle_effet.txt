@@ -1,0 +1,11 @@
+lissage_rho_a 0.75 scie         : alphan de la base ? ; densite_lissee_rho_a None ; longueur de la config 4302
+lissage_rho_a 0.75 scie_ttop12  : alphan de la base ? ; densite_lissee_rho_a None ; longueur de la config 4302
+lissage_rho_a 0.575 scie         : alphan de la base ? ; densite_lissee_rho_a None ; longueur de la config 4302
+lissage_rho_a 0.575 scie_ttop12  : alphan de la base ? ; densite_lissee_rho_a None ; longueur de la config 4302
+lissage_rho_a None scie         : alphan de la base ? ; densite_lissee_rho_a None ; longueur de la config 4302
+lissage_rho_a None scie_ttop12  : alphan de la base ? ; densite_lissee_rho_a None ; longueur de la config 4302
+scie         : configuration avec lissage 0.575 identique à celle avec 0.75 : True
+scie         : configuration avec lissage None identique à celle avec 0.75 : True
+scie_ttop12  : configuration avec lissage 0.575 identique à celle avec 0.75 : True
+scie_ttop12  : configuration avec lissage None identique à celle avec 0.75 : True
+cas_n.py appelle 'P.lancer(cfg, diffusion_physique=False)' : True

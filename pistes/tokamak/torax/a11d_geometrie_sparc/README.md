@@ -9,6 +9,41 @@ Rodriguez-Fernandez et al. 2020, doi:10.1017/S0022377820001075) ?
 scie « simple », pas Porcelli). Résultat en désaccord avec la publication à T_ped/2 : PR
 `[À VÉRIFIER PAR ANTOINE]`, contre-expertise à faire par une autre exécution.
 
+> **Relecture (A-11v, contre-expertise par une autre exécution, 2026-12-30) : résultat CONFIRMÉ.**
+> Scripts et sorties dans `relecture/` (`sources.sh` → `sources.txt`, `chiffres.py` → `chiffres.txt`,
+> `volume_piedestal.py` → `volume_piedestal.txt`, `passerelle_effet.py` → `passerelle_effet.txt`, `lancer.sh` → 4 séries `serie_r*.json`).
+>
+> 1. **Sources mot pour mot.** (a) Fichiers retéléchargés au commit `5b913b8216d05346b22e2e1e87c2ff100761613f` :
+>    sha256 identiques à `geo/` (équilibre `6299e73a…85c6`, POPCON `a9962084…b36e`) ; README du dépôt, ligne 64 :
+>    « Initial file list released consistent with figures and data used in the Journal of Plasma Physics 2020
+>    publications. » (`sources.txt`). (b) Rodriguez-Fernandez et al. 2020, J. Plasma Phys. 86, 865860503
+>    (PDF OSTI 1705066), p. 2, tableau 1 : « R0 1.85 m, a 0.57 m, BT 12.2 T, Ip 8.7 MA, κsep 1.97, δsep 0.54,
+>    PICRF 11 MW, fG 0.37 » ; p. 13 : « Figure 6(c) shows that, provided H-mode operation can be sustained at the
+>    same auxiliary input power, Q > 2 can still be achieved […] at 50 % from the peeling-ballooning stability
+>    pressure limit (which results in H98,y2 […] = 0.75 […]) ». Q 9,047 / 3,063 : relecture de la fig. 6(c) dans
+>    A-11e (`../a11e_piedestal/README.md`, encadré). (c) Frontière du fichier κ 1,955 (−0,8 % de 1,97), δ moyen
+>    (0,561 + 0,491)/2 = 0,526 (−2,6 % de 0,54) : compatible ; le POPCON du dépôt redonne 1,97 / 0,54 (`sources.txt`).
+> 2. **Chiffres refaits.** `d2` relancé (`r2_sparc_ttop12_refait`) : Q 1,28994081441337, **identique au bit près**.
+>    Q moyens par trapèzes (code indépendant de `tableau.py`) : `d1` 8,8823, `d2` 1,2894 (écarts −0,03 / −0,04 %
+>    à la somme pondérée de `cas_n.py`) ; rapport 0,1452 (`chiffres.txt`). Convention du flux refaite **sans contour**,
+>    par Grad-Shafranov : Δ*ψ / (−μ0R²p′ − FF′) = 0,995 (médiane sur 709 points, 10-90 % : 0,976-1,000) — 1 attendu
+>    pour un flux par radian, 2π pour des Wb ; ∫ jφ dA = 8,81 MA (8,70 dans le fichier) : la conclusion de
+>    `verif_eqdsk.py` (flux par radian) tient.
+> 3. **Hypothèses qui pourraient renverser, chiffrées** (`chiffres.txt`, `volume_piedestal.txt`, `passerelle_effet.txt`) :
+>    (a) courant non stationnaire : fenêtre 24-30 s → Q 8,857 (EPED, −2,1 %) et 1,299 (T_ped/2, −57,6 %),
+>    rapport **0,147** ; (b) position du piédestal : T_top 4,287 / 2,143 keV et n_top 2,869e20 m⁻³ appliqués à
+>    ρ 0,94 dans les deux géométries ; fraction du volume sous ρ 0,94 : 0,897 (SPARC) contre 0,903 (ITER remise à
+>    l'échelle), r/a au plan médian 0,964 contre 0,961 : le piédestal n'est pas déplacé ; (c) surface de bord :
+>    `d2` à lsf 0,998 → Q 1,478 (−51,8 %), rapport avec `d9` **0,149** ; (d) PR dépassée ? Aucun fichier de
+>    `pistes/tokamak/torax/` n'a changé sur `main` depuis la base de la branche ; la configuration construite est
+>    identique pour un lissage 0,75, 0,575 (A-11s) ou nul (`cas_rf2020` remplace la densité), et `cas_n.py`
+>    appelle `lancer(..., diffusion_physique=False)` avec son propre calendrier (A-11q sans effet) ;
+>    (e) convention de Q : Pfus / P_ICRF seul (P_ohm monte de 1,14 à 3,59 MW à T_ped/2) → 9,80 / 1,71,
+>    rapport **0,175**. Aucune de ces variantes ne remonte le rapport au-dessus de 0,18 (publié 0,339).
+> 4. **Conclusion.** Le constat de la PR tient : Q nominal retrouvé à −2,1 / +9,4 % (fenêtre, surface de bord),
+>    rapport Q(1/2)/Q(EPED) 0,145-0,175 selon la variante, contre 0,339 publié. Reste **provisoire** (règle 3 :
+>    QLKNN au lieu de TGLF, une seule source d'équilibre). Condition de fusion du DESK (A-11v, point 5) remplie.
+
 ## Source de l'équilibre
 Dépôt public de Commonwealth Fusion Systems **SPARCPublic** (https://github.com/cfs-energy/SPARCPublic,
 licence MIT, copie dans `geo/LICENSE_SPARCPublic`), commit `5b913b8216d05346b22e2e1e87c2ff100761613f`

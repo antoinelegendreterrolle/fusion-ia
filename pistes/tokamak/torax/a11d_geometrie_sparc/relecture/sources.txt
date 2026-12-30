@@ -1,0 +1,12 @@
+commit 5b913b8216d05346b22e2e1e87c2ff100761613f
+téléchargé  « 2 - SPARC_DN_PRD_freegs_20221013 » : 6299e73a1ba1f2b8a1bb6d5e0dfa35f424ec09eebe153c96ea7779420eee85c6
+geo/SPARC_DN_PRD_freegs_20221013.geqdsk      : 6299e73a1ba1f2b8a1bb6d5e0dfa35f424ec09eebe153c96ea7779420eee85c6
+téléchargé  « 1 - PRD_POPCON_20221013.csv »  : a996208488df24900d7f11bba370949e78012869b563a32bf0ec32ef2066b36e
+geo/PRD_POPCON_20221013.csv                  : a996208488df24900d7f11bba370949e78012869b563a32bf0ec32ef2066b36e
+équilibre : identique
+POPCON : identique
+README du dépôt, ligne citée :
+64:- Initial file list released consistent with figures and data used in the Journal of Plasma Physics 2020 publications.
+POPCON, lignes de forme :
+Seperatrix elongation,1.97,
+Seperatrix triangularity,0.54,

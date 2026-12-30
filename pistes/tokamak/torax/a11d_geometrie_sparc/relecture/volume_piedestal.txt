@@ -1,0 +1,12 @@
+iter  lsf None  : V 22.415 m³ ; V(ρ ≤ 0,94)/V 0.9028 ; couche de piédestal 2.179 m³ ; r/a au plan médian à ρ 0,94 : 0.9611
+      scie         rho_norm_top 0.94 ; T_e_top 4.2868 keV ; T_i_top 4.2868 keV ; n_e_top 2.8692e+20 m⁻³
+      scie_ttop12  rho_norm_top 0.94 ; T_e_top 2.1434 keV ; T_i_top 2.1434 keV ; n_e_top 2.8692e+20 m⁻³
+sparc lsf 0.99  : V 19.255 m³ ; V(ρ ≤ 0,94)/V 0.8968 ; couche de piédestal 1.986 m³ ; r/a au plan médian à ρ 0,94 : 0.9635
+      scie         rho_norm_top 0.94 ; T_e_top 4.2868 keV ; T_i_top 4.2868 keV ; n_e_top 2.8692e+20 m⁻³
+      scie_ttop12  rho_norm_top 0.94 ; T_e_top 2.1434 keV ; T_i_top 2.1434 keV ; n_e_top 2.8692e+20 m⁻³
+sparc lsf 0.995 : V 19.508 m³ ; V(ρ ≤ 0,94)/V 0.8974 ; couche de piédestal 2.001 m³ ; r/a au plan médian à ρ 0,94 : 0.9647
+      scie         rho_norm_top 0.94 ; T_e_top 4.2868 keV ; T_i_top 4.2868 keV ; n_e_top 2.8692e+20 m⁻³
+      scie_ttop12  rho_norm_top 0.94 ; T_e_top 2.1434 keV ; T_i_top 2.1434 keV ; n_e_top 2.8692e+20 m⁻³
+sparc lsf 0.998 : V 19.668 m³ ; V(ρ ≤ 0,94)/V 0.8979 ; couche de piédestal 2.008 m³ ; r/a au plan médian à ρ 0,94 : 0.9655
+      scie         rho_norm_top 0.94 ; T_e_top 4.2868 keV ; T_i_top 4.2868 keV ; n_e_top 2.8692e+20 m⁻³
+      scie_ttop12  rho_norm_top 0.94 ; T_e_top 2.1434 keV ; T_i_top 2.1434 keV ; n_e_top 2.8692e+20 m⁻³
