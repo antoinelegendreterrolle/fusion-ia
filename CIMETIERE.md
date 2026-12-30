@@ -145,3 +145,8 @@ nouvelle, explicitement décrite.
 - Approche : avec la géométrie publiée de SPARC (A-11d), faire varier lsf (0,99 → 0,995 / 0,998), s_critical (0,05 → 0,1), la densité de bord (×0,9) et Zeff (+0,2) aux points EPED, 2/3 et 1/2.
 - Pourquoi ça ne marche pas : le rapport Q(1/2)/Q(EPED) reste à 0,142-0,149 (publié 0,339) ; à 2/3, Q varie de −5,3 % à +16,1 % autour de 3,064, toujours à −30 % ou plus du publié 5,093 (`pistes/tokamak/torax/a11w_sensibilite_piedestal/tableau.txt`, parties 2 et 3).
 - À retenir : seul le retrait des dents de scie déplace le rapport (0,214), et l'écart est progressif (pente 2,3 → 3,1 contre 1,4 → 1,8) : chercher dans le transport du cœur et dans la redistribution des dents de scie (A-11u).
+
+## 2026-12-30 — [A-11u] Expliquer la sensibilité de SPARC au piédestal par le mode ETG de QLKNN
+- Approche : refaire `d1`/`d2` de A-11d avec QLKNN sans ETG (`include_ETG` False).
+- Pourquoi ça ne marche pas : Q 8,889 / 1,291 contre 8,885 / 1,290, rapport 0,1453 contre 0,1452 (`pistes/tokamak/torax/a11u_coeur_bord/analyse.txt`, § 2) : l'ETG ne pèse rien ici.
+- À retenir : la sensibilité vient de la raideur ITG/TEM de QLKNN dans ρ 0,5-0,94 (deux tiers) et du cœur aplati par les dents de scie (un tiers) ; un témoin sans seuil donne 0,520, TGLFNN-UKAEA 0,241 (A-11u).

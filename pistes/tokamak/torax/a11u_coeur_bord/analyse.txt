@@ -1,0 +1,76 @@
+# A-11u — sorties de analyse.py (chiffres cités par README.md)
+
+## 1. Calculs TORAX (Q = Pfus/(P_ICRF + P_ohm), moyenne sur 8-14 s ; publié : fig. 6(c))
+- u1_qlknn_f100              QLKNN                T_ped/EPED 1.000 : Q 8.88486833575608  Pfus 107.85 MW  Te0 15.73 keV  ρ(q=1) 0.23221149669873542  crashs 21
+- u3_qlknn_f0667             QLKNN                T_ped/EPED 0.667 : Q 3.06350196392946  Pfus 40.87 MW  Te0 10.28 keV  ρ(q=1) 0.24387377464391144  crashs 45
+- u2_qlknn_f050              QLKNN                T_ped/EPED 0.500 : Q 1.28994081441337  Pfus 18.82 MW  Te0 7.90 keV  ρ(q=1) 0.24845036645457882  crashs 70
+- u4_sansetg_f100            QLKNN sans ETG       T_ped/EPED 1.000 : Q 8.88929203101766  Pfus 107.90 MW  Te0 15.72 keV  ρ(q=1) 0.23252190132129893  crashs 21
+- u5_sansetg_f050            QLKNN sans ETG       T_ped/EPED 0.500 : Q 1.29117284651043  Pfus 18.83 MW  Te0 7.91 keV  ρ(q=1) 0.24811412605999253  crashs 70
+- u10_qlknn_f100_sans_scie   QLKNN sans scie      T_ped/EPED 1.000 : Q 11.914999862514  Pfus 141.94 MW  Te0 20.52 keV  ρ(q=1) 0.4695088237252913  crashs 0
+- u11_qlknn_f050_sans_scie   QLKNN sans scie      T_ped/EPED 0.500 : Q 2.55281838332765  Pfus 35.10 MW  Te0 11.31 keV  ρ(q=1) 0.5010085654914763  crashs 0
+- u6_bgb_f100                BgB ×1,2             T_ped/EPED 1.000 : Q 8.91385358479556  Pfus 109.92 MW  Te0 16.17 keV  ρ(q=1) 0.27971644692889447  crashs 41
+- u7_bgb_f050                BgB ×1,2             T_ped/EPED 0.500 : Q 4.63155191052949  Pfus 62.33 MW  Te0 12.68 keV  ρ(q=1) 0.29927186470041767  crashs 98
+- u8_bgb_f100_sans_scie      BgB ×1,2 sans scie   T_ped/EPED 1.000 : Q 11.4652872608712  Pfus 139.03 MW  Te0 19.80 keV  ρ(q=1) 0.4979044288664751  crashs 0
+- u9_bgb_f050_sans_scie      BgB ×1,2 sans scie   T_ped/EPED 0.500 : Q 8.55643702694961  Pfus 108.07 MW  Te0 18.43 keV  ρ(q=1) 0.5601071500730964  crashs 0
+- u12_tglfnn_f100            TGLFNN-UKAEA         T_ped/EPED 1.000 : Q 5.42349513583068  Pfus 68.88 MW  Te0 11.87 keV  ρ(q=1) 0.19405135283538946  crashs 29
+- u13_tglfnn_f050            TGLFNN-UKAEA         T_ped/EPED 0.500 : Q 1.30795870634508  Pfus 19.32 MW  Te0 7.60 keV  ρ(q=1) 0.25332473400890626  crashs 61
+
+## 2. Rapport Q(1/2)/Q(EPED) (publié 0.3386)
+- QLKNN (référence, = d1/d2 de A-11d)        : 8.885 → 1.290, rapport 0.1452
+- QLKNN sans ETG                             : 8.889 → 1.291, rapport 0.1453
+- QLKNN sans dents de scie                   : 11.915 → 2.553, rapport 0.2143
+- Bohm-gyroBohm ×1,2 (témoin sans seuil)     : 8.914 → 4.632, rapport 0.5196
+- Bohm-gyroBohm ×1,2 sans dents de scie      : 11.465 → 8.556, rapport 0.7463
+- TGLFNN-UKAEA multimachine (substitut de TGLF) : 5.423 → 1.308, rapport 0.2412
+
+## 3. Profils TORAX (modèle du nom du calcul, moyenne 8-14 s) contre TRANSP-TGLF (fig. 6(d)), en keV
+u1_qlknn_f100 :
+- EPED Te publié/TORAX  0.00: 22.14/15.73 | 0.20: 17.96/15.52 | 0.40: 12.15/13.27 | 0.50: 10.30/11.33 | 0.70:  6.86/ 7.72 | 0.94:  4.26/ 4.29  ; −dlnT/dρ moyen 0,15-0,5 : 1.811/0.913 ; 0,5-0,94 : 2.003/2.209
+- EPED Ti publié/TORAX  0.00: 19.85/15.42 | 0.20: 15.99/15.07 | 0.40: 11.43/11.96 | 0.50:  9.59/10.26 | 0.70:  6.73/ 7.46 | 0.94:  4.29/ 4.29  ; −dlnT/dρ moyen 0,15-0,5 : 1.706/1.123 ; 0,5-0,94 : 1.829/1.987
+u3_qlknn_f0667 :
+- 2/3  Te publié/TORAX  0.00: 19.19/10.28 | 0.20: 14.68/10.17 | 0.40:  9.41/ 8.42 | 0.50:  7.70/ 7.16 | 0.70:  4.84/ 4.97 | 0.94:  2.85/ 2.86  ; −dlnT/dρ moyen 0,15-0,5 : 2.138/1.014 ; 0,5-0,94 : 2.275/2.087
+- 2/3  Ti publié/TORAX  0.00: 17.04/10.47 | 0.20: 13.62/10.29 | 0.40:  9.15/ 8.17 | 0.50:  7.49/ 6.98 | 0.70:  5.00/ 5.04 | 0.94:  2.89/ 2.86  ; −dlnT/dρ moyen 0,15-0,5 : 1.971/1.126 ; 0,5-0,94 : 2.168/2.033
+u2_qlknn_f050 :
+- 1/2  Te publié/TORAX  0.00: 17.55/ 7.90 | 0.20: 12.84/ 7.82 | 0.40:  7.95/ 6.31 | 0.50:  6.43/ 5.36 | 0.70:  3.92/ 3.74 | 0.94:  2.14/ 2.14  ; −dlnT/dρ moyen 0,15-0,5 : 2.300/1.089 ; 0,5-0,94 : 2.489/2.084
+- 1/2  Ti publié/TORAX  0.00: 15.02/ 8.14 | 0.20: 12.07/ 8.00 | 0.40:  7.92/ 6.27 | 0.50:  6.36/ 5.34 | 0.70:  4.04/ 3.82 | 0.94:  2.14/ 2.14  ; −dlnT/dρ moyen 0,15-0,5 : 2.111/1.173 ; 0,5-0,94 : 2.471/2.078
+u12_tglfnn_f100 :
+- EPED Te publié/TORAX  0.00: 22.14/11.87 | 0.20: 17.96/11.66 | 0.40: 12.15/ 9.49 | 0.50: 10.30/ 8.21 | 0.70:  6.86/ 6.32 | 0.94:  4.26/ 4.29  ; −dlnT/dρ moyen 0,15-0,5 : 1.811/1.023 ; 0,5-0,94 : 2.003/1.478
+- EPED Ti publié/TORAX  0.00: 19.85/13.40 | 0.20: 15.99/13.06 | 0.40: 11.43/ 9.56 | 0.50:  9.59/ 8.20 | 0.70:  6.73/ 6.23 | 0.94:  4.29/ 4.29  ; −dlnT/dρ moyen 0,15-0,5 : 1.706/1.367 ; 0,5-0,94 : 1.829/1.475
+u13_tglfnn_f050 :
+- 1/2  Te publié/TORAX  0.00: 17.55/ 7.60 | 0.20: 12.84/ 7.50 | 0.40:  7.95/ 6.28 | 0.50:  6.43/ 5.16 | 0.70:  3.92/ 3.51 | 0.94:  2.14/ 2.14  ; −dlnT/dρ moyen 0,15-0,5 : 2.300/1.080 ; 0,5-0,94 : 2.489/1.997
+- 1/2  Ti publié/TORAX  0.00: 15.02/ 8.52 | 0.20: 12.07/ 8.37 | 0.40:  7.92/ 6.18 | 0.50:  6.36/ 5.12 | 0.70:  4.04/ 3.54 | 0.94:  2.14/ 2.14  ; −dlnT/dρ moyen 0,15-0,5 : 2.111/1.426 ; 0,5-0,94 : 2.471/1.979
+u6_bgb_f100 :
+- EPED Te publié/TORAX  0.00: 22.14/16.17 | 0.20: 17.96/15.97 | 0.40: 12.15/12.00 | 0.50: 10.30/ 9.78 | 0.70:  6.86/ 6.35 | 0.94:  4.26/ 4.29  ; −dlnT/dρ moyen 0,15-0,5 : 1.811/1.417 ; 0,5-0,94 : 2.003/1.873
+- EPED Ti publié/TORAX  0.00: 19.85/17.52 | 0.20: 15.99/17.25 | 0.40: 11.43/11.86 | 0.50:  9.59/ 9.46 | 0.70:  6.73/ 6.25 | 0.94:  4.29/ 4.29  ; −dlnT/dρ moyen 0,15-0,5 : 1.706/1.736 ; 0,5-0,94 : 1.829/1.799
+u7_bgb_f050 :
+- 1/2  Te publié/TORAX  0.00: 17.55/12.68 | 0.20: 12.84/12.56 | 0.40:  7.95/ 9.21 | 0.50:  6.43/ 7.23 | 0.70:  3.92/ 3.99 | 0.94:  2.14/ 2.14  ; −dlnT/dρ moyen 0,15-0,5 : 2.300/1.589 ; 0,5-0,94 : 2.489/2.762
+- 1/2  Ti publié/TORAX  0.00: 15.02/13.75 | 0.20: 12.07/13.59 | 0.40:  7.92/ 9.18 | 0.50:  6.36/ 7.08 | 0.70:  4.04/ 3.99 | 0.94:  2.14/ 2.14  ; −dlnT/dρ moyen 0,15-0,5 : 2.111/1.878 ; 0,5-0,94 : 2.471/2.714
+
+## 4. Partage cœur (ρ < 0,5) / bord du cœur (0,5-0,94) de ln(Pfus TORAX / Pfus publié), profils T_i
+Contrôle du substitut : Pfus(substitut, profils TORAX) relative au cas EPED, contre Pfus TORAX :
+- u1_qlknn_f100    substitut 1.0000 ; TORAX 1.0000
+- u3_qlknn_f0667   substitut 0.3788 ; TORAX 0.3790
+- u2_qlknn_f050    substitut 0.1743 ; TORAX 0.1745
+- EPED : T_i(0,94) TORAX 4.287 / publié 4.286 keV ; ln(Pfus T/P) à haut égal +0.0419 (avec les hauts propres +0.0424) = cœur -0.1226 + bord +0.1645 ; Pfus T/P 1.043, part du cœur -292 %
+- 2/3  : T_i(0,94) TORAX 2.858 / publié 2.887 keV ; ln(Pfus T/P) à haut égal -0.4210 (avec les hauts propres -0.4449) = cœur -0.2950 + bord -0.1260 ; Pfus T/P 0.656, part du cœur 70 %
+- 1/2  : T_i(0,94) TORAX 2.143 / publié 2.143 keV ; ln(Pfus T/P) à haut égal -0.8733 (avec les hauts propres -0.8727) = cœur -0.4132 + bord -0.4601 ; Pfus T/P 0.418, part du cœur 47 %
+
+Effet sur ln[rapport (1/2)/(EPED)] : -0.9152 (rapport des Pfus ×0.400) = cœur -0.2906 (32 %) + bord -0.6246 (68 %)
+
+## 5. Dents de scie : rayon de q = 1 et q sur l'axe (moyennes 8-14 s)
+- u1_qlknn_f100              ρ(q=1) 0.23221149669873542  q0 0.964  inversion médiane 0.1900400127522916  période médiane 0.29308116256480776 s
+- u2_qlknn_f050              ρ(q=1) 0.24845036645457882  q0 0.966  inversion médiane 0.19098418197310868  période médiane 0.07352705493767431 s
+- u10_qlknn_f100_sans_scie   ρ(q=1) 0.4695088237252913  q0 0.464  inversion médiane None  période médiane None s
+- u11_qlknn_f050_sans_scie   ρ(q=1) 0.5010085654914763  q0 0.406  inversion médiane None  période médiane None s
+- u6_bgb_f100                ρ(q=1) 0.27971644692889447  q0 0.969  inversion médiane 0.2166062371462973  période médiane 0.14643525232793309 s
+- u7_bgb_f050                ρ(q=1) 0.29927186470041767  q0 0.970  inversion médiane 0.22384085951499275  période médiane 0.07384030803853747 s
+- u12_tglfnn_f100            ρ(q=1) 0.19405135283538946  q0 0.967  inversion médiane 0.16437618300317364  période médiane 0.2090792382171509 s
+- u13_tglfnn_f050            ρ(q=1) 0.25332473400890626  q0 0.964  inversion médiane 0.21025969120002885  période médiane 0.11226657547262509 s
+
+## 6. chi turbulent ionique moyen (m²/s) : cœur ρ 0,2-0,5, bord du cœur ρ 0,5-0,94
+- u1_qlknn_f100    cœur 0.457  bord du cœur 0.495
+- u2_qlknn_f050    cœur 0.590  bord du cœur 0.422
+- u6_bgb_f100      cœur 0.256  bord du cœur 0.480
+- u7_bgb_f050      cœur 0.218  bord du cœur 0.364
+- u12_tglfnn_f100  cœur 0.350  bord du cœur 0.403
+- u13_tglfnn_f050  cœur 0.364  bord du cœur 0.372

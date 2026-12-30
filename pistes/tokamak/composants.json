@@ -157,6 +157,10 @@
     {
      "texte": "La sensibilité excessive de TORAX + QLKNN au piédestal de SPARC grandit progressivement, sans seuil : Q −10,5 % à 90 % du piédestal nominal, −39,8 % à 2/3 (seul point publié intermédiaire, 3,06 contre 5,09), −57,9 % à 1/2 ; pente dln Q/dln T_ped 2,3 → 3,1 contre 1,4 → 1,8 publiée. La surface de bord, le déclenchement des dents de scie, la densité de bord (−10 %) et Zeff (+0,2) ne changent pas le rapport Q(1/2)/Q(nominal) (0,142-0,149) ; retirer les dents de scie (diagnostic, l'article en utilise) le porte à 0,214 (publié 0,339) : le modèle de dents de scie en explique au plus un tiers (provisoire).",
      "source": "A-11w : torax/a11w_sensibilite_piedestal/README.md, tableau.txt"
+    },
+    {
+     "texte": "Origine de cette sensibilité (provisoire) : la raideur de QLKNN. Sur le rapport Q(1/2)/Q(nominal), deux tiers de l'écart viennent de la zone ρ 0,5-0,94, où QLKNN garde la pente de température presque fixe quand le piédestal baisse (+5 %, contre +35 % dans TRANSP + TGLF), un tiers du cœur aplati par les dents de scie. Un modèle témoin sans seuil (Bohm-gyroBohm) donne 0,52, au-dessus du publié (0,34) ; le substitut de TGLF (TGLFNN-UKAEA) 0,24 ; retirer l'ETG ne change rien (0,145).",
+     "source": "A-11u : torax/a11u_coeur_bord/README.md, analyse.txt"
     }
    ],
    "unites": [
@@ -211,6 +215,7 @@
     "A-02h",
     "A-11m",
     "A-11u",
+    "A-11x",
     "A-11v",
     "A-11w"
    ]
