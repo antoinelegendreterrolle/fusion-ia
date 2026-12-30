@@ -12,7 +12,7 @@ Choix de traduction (tous discutés dans README.md) :
 - Densité : non évoluée. Profil PROCESS (parabolique, ou à piédestal si i_plasma_pedestal=1),
   remis à l'échelle sur la moyenne volumique PROCESS (`ne_m3`), puis prescrit dans TORAX.
   Défaut depuis A-11m (2026-12-26) : pour un piédestal et alphan < 1, la forme est lissée sur
-  [rho_a = 0,75, rho_ped] (`../a11k_lissage/lissage.profil_lisse`, même moyenne volumique), parce
+  [rho_a, rho_ped], rho_a = 0,575 depuis A-11t (0,75 de A-11m à A-11s) (`../a11k_lissage/lissage.profil_lisse`, même moyenne volumique), parce
   que la marche de pente infinie en rho_ped⁻ fait basculer QLKNN dans un état TEM artificiel
   (A-11j, A-11k, A-11l). `lissage_rho_a=None` (option `--forme_brute`) rend l'ancienne forme.
 - Températures : évoluées par QLKNN (modèle par défaut de TORAX 2.0.0) entre rho 0,15 et le
@@ -33,13 +33,18 @@ ICI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(ICI, '..', 'a11k_lissage'))
 import lissage as LISSAGE  # noqa: E402
 
-# Début du raccord lissé de la densité (A-11k : 0,75 suffit, 0,85 non ; seuil entre 0,75 et 0,80, A-11l).
-LISSAGE_RHO_A = 0.75
-# A-11s (2026-12-29) : ρ_a retenu pour la machine de 400 MWe (base large_tokamak_rr10, αn 0,5-0,9) par marge au seuil
-# TEM (Ane QLKNN ≤ 9,195 − 0,2 au dernier point avant le piédestal ; `../a11s_choix_rho_a/README.md`). Le défaut
-# LISSAGE_RHO_A ci-dessus est gardé tant que ses autres usages (SPARC αn 0,53, ITER, ARC) ne sont pas audités (A-11t) :
-# passer lissage_rho_a=LISSAGE_RHO_A_A11S explicitement.
-LISSAGE_RHO_A_A11S = 0.575
+# Début du raccord lissé de la densité.
+# A-11s (2026-12-29) : ρ_a 0,575 retenu pour la machine de 400 MWe (base large_tokamak_rr10, αn 0,5-0,9) par marge au
+# seuil TEM (Ane QLKNN ≤ 9,195 − 0,2 au dernier point avant le piédestal ; `../a11s_choix_rho_a/README.md`).
+# A-11t (2026-12-30) : défaut passé de 0,75 à 0,575 après audit (`../a11t_audit_lissage/README.md`) : le lissage ne
+# s'applique qu'avec i_plasma_pedestal = 1 et alphan < 1, ce qui n'arrive qu'avec la base large_tokamak_rr10 et un
+# alphan prescrit (A-11m, A-11q, A-11r, A-11s) ; les bases SPARC, ITER et ARC sont sans piédestal PROCESS, et les
+# configurations SPARC publiées (A-11c, A-11d, A-11e, A-11n, A-12*) sont identiques au bit près.
+LISSAGE_RHO_A = 0.575
+LISSAGE_RHO_A_A11S = 0.575  # nom gardé pour les scripts qui l'importent
+# Valeur historique (A-11k : 0,75 suffit, 0,85 non ; seuil entre 0,75 et 0,80, A-11l), défaut de A-11m à A-11s :
+# les scripts de ces unités la passent explicitement pour rester reproductibles au bit près.
+LISSAGE_RHO_A_A11M = 0.75
 RACINE = os.path.abspath(os.path.join(ICI, '..', '..', '..', '..'))
 PISTE = os.path.join(RACINE, 'pistes', 'tokamak')
 

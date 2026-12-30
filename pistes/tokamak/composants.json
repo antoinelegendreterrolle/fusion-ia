@@ -147,6 +147,10 @@
      "source": "A-11s : torax/a11s_choix_rho_a/README.md, tableau.txt, proxy_ane.txt"
     },
     {
+     "texte": "Ce réglage (raccord du lissage depuis ρ 0,575) est devenu le défaut de la passerelle après audit : le lissage ne touche que les plasmas avec piédestal PROCESS et αn < 1, c'est-à-dire la machine de 400 MWe à αn prescrit ; les bases SPARC, ITER et ARC n'ont pas de piédestal PROCESS, et les configurations SPARC publiées (A-11c, A-11d, A-11e, A-11n, A-12) sont identiques au bit près. Les scripts historiques gardent 0,75 explicitement.",
+     "source": "A-11t : torax/a11t_audit_lissage/README.md, audit.txt"
+    },
+    {
      "texte": "Convention de la puissance de perte dans la loi de confinement IPB98 : la base de données d'origine ne retire pas le rayonnement du cœur (P_loss = P_in). Les bases du projet le retirent (calage des reproductions) ; la conversion est exacte : H98 = hfact × (P_in/P_loss)^−0,31. Dans la convention de la base, le point publié de SPARC demande H98 0,943-0,969 (1,042-1,068 en retirant le rayonnement), et les reproductions à hfact 1 supposent H98 0,90-0,93 : les bases sont prudentes de 5 à 10 % sur le confinement. Pour la machine de 400 MWe, le facteur est plus fort (0,88 : un tiers de P_in rayonné) : sa référence à hfact 1,2 suppose H98 1,06 dans la convention de la base, et ses points à densité ×2 seulement 0,98 (A-02h).",
      "source": "A-02g : DESK.md (citations de l'ITER Physics Basis 1999 ch. 2 via arXiv:2311.05016 p. 6, et de Sips et al. 2018, Nucl. Fusion 58 126010, p. 2) ; campagnes/063_sparc_hfact_p_in/analyse.md, verif_063.txt ; fiches/sparc_0D.md ; A-02h : calculs/a02h_h98_p_in/README.md"
     },

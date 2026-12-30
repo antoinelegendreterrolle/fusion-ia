@@ -48,7 +48,7 @@ ap.add_argument('--nom', required=True)
 ap.add_argument('--alphan', type=float, default=None, help='piquage de densité prescrit (sinon celui de la base)')
 ap.add_argument('--t_final', type=float, default=100.0)
 ap.add_argument('--fenetre', type=float, default=75.0)
-ap.add_argument('--rho_a', type=float, default=P.LISSAGE_RHO_A, help='début du raccord de lissage de la densité')
+ap.add_argument('--rho_a', type=float, default=P.LISSAGE_RHO_A_A11M, help='début du raccord de lissage de la densité')
 ap.add_argument('--decalage', type=float, default=0.203, help='f_imp = fraction rayonnée PROCESS − décalage (A-11g : 0,283)')
 args = ap.parse_args()
 

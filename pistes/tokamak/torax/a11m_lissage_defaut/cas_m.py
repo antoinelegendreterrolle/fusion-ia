@@ -56,7 +56,7 @@ if __name__ == '__main__':
     base = P.lire_in_dat(os.path.join(P.PISTE, 'references', 'large_tokamak_rr10_IN.DAT'))
     if args.alphan is not None:
         base['alphan'] = args.alphan
-    cfg, entrees = P.construire(pt, base, args.t_final)  # défaut A-11m
+    cfg, entrees = P.construire(pt, base, args.t_final, lissage_rho_a=P.LISSAGE_RHO_A_A11M)  # défaut A-11m (0,75), explicite depuis A-11t
     if args.depart:
         pf = json.load(open(os.path.join(ICI, args.depart)))['torax']['profil_final']
         for v in ('T_e', 'T_i'):

@@ -1,0 +1,80 @@
+A-11t — effet du défaut LISSAGE_RHO_A (0,75 -> 0,575) sur la configuration TORAX finale
+défaut actuel : 0.575 ; candidat : 0.575
+base large_tokamak_rr10_IN.DAT : alphan 1.0 ; i_plasma_pedestal 1
+base sparc_rr10_IN.DAT : alphan 0.53 ; i_plasma_pedestal 0
+base iter_pub_IN.DAT : alphan 0.03 ; i_plasma_pedestal 0
+base arc_wes_IN.DAT : alphan 0.38 ; i_plasma_pedestal 0
+
+## SPARC, cas_rf2020.construire('base')
+usages : a11c, a11e, a11n, a11p/sparc_p, a12, a12b, a12d, a12e, a12f, et a11d/a11w/a11u (branche PR #9) qui l'enveloppent
+configuration TORAX identique 0,75 / 0,575 : True ; identique 0,75 / forme brute : True
+sha256 de la configuration à 0,75 : 0f83a7628f67cbe4
+
+## SPARC, cas_rf2020.construire('scie')
+usages : a11c, a11e, a11n, a11p/sparc_p, a12, a12b, a12d, a12e, a12f, et a11d/a11w/a11u (branche PR #9) qui l'enveloppent
+configuration TORAX identique 0,75 / 0,575 : True ; identique 0,75 / forme brute : True
+sha256 de la configuration à 0,75 : b985447f6879a65e
+
+## SPARC, cas_rf2020.construire('scie_ttop12')
+usages : a11c, a11e, a11n, a11p/sparc_p, a12, a12b, a12d, a12e, a12f, et a11d/a11w/a11u (branche PR #9) qui l'enveloppent
+configuration TORAX identique 0,75 / 0,575 : True ; identique 0,75 / forme brute : True
+sha256 de la configuration à 0,75 : 2a8a6c51a1b97267
+
+## Machine de 400 MWe, base alphan 1,0 (035 ref)
+usages : a11b, a11f, a11g, a11h, a11p/cas_p (alphan 1,0 forcé)
+configuration TORAX identique 0,75 / 0,575 : True ; identique 0,75 / forme brute : True
+sha256 de la configuration à 0,75 : 742166073fc37a40
+
+## Machine de 400 MWe, alphan prescrit 0.5 (087 an05_c082)
+usages : a11m/cas_m et a11q/cas_q avec --alphan < 1 (défaut) ; a11r/cas_r, a11s/cas_s (--rho_a, défaut = constante)
+configuration TORAX identique 0,75 / 0,575 : False ; identique 0,75 / forme brute : False
+sha256 de la configuration à 0,75 : 23901f63434d6a84
+clés qui diffèrent : ['pedestal/structure_model', 'profile_conditions/n_e']
+n(0)/<n>_vol : brute 1.1178 ; 0,75 1.1305 ; 0,575 1.1477 ; écart max |n(0,575)-n(0,75)|/n 2.67 %
+
+## Machine de 400 MWe, alphan prescrit 0.7 (087 an05_c082)
+usages : a11m/cas_m et a11q/cas_q avec --alphan < 1 (défaut) ; a11r/cas_r, a11s/cas_s (--rho_a, défaut = constante)
+configuration TORAX identique 0,75 / 0,575 : False ; identique 0,75 / forme brute : False
+sha256 de la configuration à 0,75 : 50a55cc1eaa5d8fa
+clés qui diffèrent : ['profile_conditions/n_e']
+n(0)/<n>_vol : brute 1.1478 ; 0,75 1.1549 ; 0,575 1.1654 ; écart max |n(0,575)-n(0,75)|/n 1.54 %
+
+## Machine de 400 MWe, alphan prescrit 0.9 (087 an05_c082)
+usages : a11m/cas_m et a11q/cas_q avec --alphan < 1 (défaut) ; a11r/cas_r, a11s/cas_s (--rho_a, défaut = constante)
+configuration TORAX identique 0,75 / 0,575 : False ; identique 0,75 / forme brute : False
+sha256 de la configuration à 0,75 : 1e305e5411f26c9c
+clés qui diffèrent : ['profile_conditions/n_e']
+n(0)/<n>_vol : brute 1.1779 ; 0,75 1.1802 ; 0,575 1.1837 ; écart max |n(0,575)-n(0,75)|/n 0.49 %
+
+## Ligne de commande, SPARC densité PROCESS (036 q3_44, sparc_rr10_IN.DAT)
+usages : passerelle.py --base sparc_rr10_IN.DAT (aucun résultat publié n'en dépend : A-11c remplace la densité)
+configuration TORAX identique 0,75 / 0,575 : True ; identique 0,75 / forme brute : True
+sha256 de la configuration à 0,75 : 80d0a42ff2442484
+
+## Ligne de commande, ITER (078 rr10, iter_pub_IN.DAT)
+usages : passerelle.py --base iter_pub_IN.DAT (aucun script commité)
+construction impossible, quel que soit le lissage : impuretés PROCESS non traduites : {3: 0.02, 9: 0.0012}
+
+## Ligne de commande, ARC (080 pub_q7_2, arc_wes_IN.DAT)
+usages : passerelle.py --base arc_wes_IN.DAT (aucun script commité)
+configuration TORAX identique 0,75 / 0,575 : True ; identique 0,75 / forme brute : True
+sha256 de la configuration à 0,75 : 3bbe61d557a96422
+
+## Défaut de la passerelle après A-11t
+LISSAGE_RHO_A = 0.575 ; défaut de construire() = 0.575 ; constante historique = 0.75
+a11m_lissage_defaut/cas_m.py : valeur historique 0,75 écrite explicitement : True
+a11q_diffusion_defaut/cas_q.py : valeur historique 0,75 écrite explicitement : True
+a11r_seuil_decrochage/cas_r.py : valeur historique 0,75 écrite explicitement : True
+a11s_choix_rho_a/cas_s.py : valeur historique 0,75 écrite explicitement : True
+
+## Synthèse
+sparc_base               identique
+sparc_scie               identique
+sparc_scie_ttop12        identique
+grand_tokamak_an1        identique
+grand_tokamak_an0.5      CHANGE
+grand_tokamak_an0.7      CHANGE
+grand_tokamak_an0.9      CHANGE
+cli_sparc                identique
+cli_iter                 identique
+cli_arc                  identique
