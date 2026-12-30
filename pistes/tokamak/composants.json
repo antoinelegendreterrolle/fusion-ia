@@ -1,6 +1,6 @@
 {
  "_lisez_moi": "Texte de la vue 3D du tableau de bord (unité S-02). Tenu par l'agent : quand une unité change un acquis ou un verrou d'un composant, mettre à jour ce fichier dans la même exécution. Les statuts des unités et la couleur des composants sont calculés depuis DESK.md par scripts/tableau_de_bord.py : ne pas les écrire ici. Chaque acquis ou verrou porte sa source (unité, campagne ou fichier).",
- "mis_a_jour": "2026-12-29",
+ "mis_a_jour": "2026-12-30",
  "chiffres_cles": [
   {
    "valeur": "3 / 3",
@@ -153,6 +153,10 @@
     {
      "texte": "TORAX + QLKNN est 2,3 fois trop sensible au piédestal sur SPARC : à température de bord divisée par 2, Q 1,24-1,37 contre 3,06 publié (−55 à −60 %) ; rapport Q(1/2)/Q(nominal) 0,14 contre 0,34 (provisoire, PR #9). Confirmé par la contre-expertise A-11v : 0,145-0,175 selon la fenêtre, la surface de bord ou la définition de Q.",
      "source": "A-11d : torax/a11d_geometrie_sparc/tableau.txt ; A-11v : a11d_geometrie_sparc/relecture/chiffres.txt (branche claude/a11d-geometrie-sparc) ; suite A-11w, A-11u"
+    },
+    {
+     "texte": "La sensibilité excessive de TORAX + QLKNN au piédestal de SPARC grandit progressivement, sans seuil : Q −10,5 % à 90 % du piédestal nominal, −39,8 % à 2/3 (seul point publié intermédiaire, 3,06 contre 5,09), −57,9 % à 1/2 ; pente dln Q/dln T_ped 2,3 → 3,1 contre 1,4 → 1,8 publiée. La surface de bord, le déclenchement des dents de scie, la densité de bord (−10 %) et Zeff (+0,2) ne changent pas le rapport Q(1/2)/Q(nominal) (0,142-0,149) ; retirer les dents de scie (diagnostic, l'article en utilise) le porte à 0,214 (publié 0,339) : le modèle de dents de scie en explique au plus un tiers (provisoire).",
+     "source": "A-11w : torax/a11w_sensibilite_piedestal/README.md, tableau.txt"
     }
    ],
    "unites": [

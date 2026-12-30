@@ -140,3 +140,8 @@ nouvelle, explicitement décrite.
 - Approche : `geometry` `eqdsk` avec les réglages par défaut (`target_psi_grid_resolution` 128, `last_surface_factor` 0,99 ou 0,98).
 - Pourquoi ça ne marche pas : « No closed contour enclosing the magnetic axis » pour ψ ≥ 0,98 ψ_bord : la grille 129 × 129 (pas 2,7 cm) ne se raffine pas (facteur ceil(128/129) = 1) et TORAX ne cherche les contours que dans la boîte de la frontière ± 1 cm ; près de R min et R max les mailles touchent le masque et les surfaces se coupent en deux (`verif_eqdsk.py`).
 - À retenir : `target_psi_grid_resolution` 516 (×4) suffit jusqu'à `last_surface_factor` 0,995 ; 1032 pour 0,998.
+
+## 2026-12-30 — [A-11w] Réduire la sensibilité de SPARC au piédestal par la surface de bord, le déclenchement des dents de scie, la densité de bord ou Zeff
+- Approche : avec la géométrie publiée de SPARC (A-11d), faire varier lsf (0,99 → 0,995 / 0,998), s_critical (0,05 → 0,1), la densité de bord (×0,9) et Zeff (+0,2) aux points EPED, 2/3 et 1/2.
+- Pourquoi ça ne marche pas : le rapport Q(1/2)/Q(EPED) reste à 0,142-0,149 (publié 0,339) ; à 2/3, Q varie de −5,3 % à +16,1 % autour de 3,064, toujours à −30 % ou plus du publié 5,093 (`pistes/tokamak/torax/a11w_sensibilite_piedestal/tableau.txt`, parties 2 et 3).
+- À retenir : seul le retrait des dents de scie déplace le rapport (0,214), et l'écart est progressif (pente 2,3 → 3,1 contre 1,4 → 1,8) : chercher dans le transport du cœur et dans la redistribution des dents de scie (A-11u).

@@ -1,0 +1,35 @@
+Contrôle : w0_controle_f050 (cas_w.py, frac 0,5) contre d2_sparc_ttop12 (cas_d.py, scie_ttop12) :
+  1.28994081441337 contre 1.28994081441337 -> identique au bit près
+
+(1) Balayage T_ped/T_ped,EPED (géométrie SPARC, s_critical 0,05, lsf 0,99, fenêtre 8-14 s)
+calcul                 T_ped/EPED  Q TORAX       Q publié    écart Q/Q(1) TORAX Q/Q(1) publié pente locale TORAX pente publiée
+d1_sparc_eped              1.0000    8.885          9.047    -1.8%        1.000         1.000                                 
+w1_f090                    0.9000    6.977  7.792 interp.   -10.5%        0.785         0.861               2.29          1.42
+w2_f0833                   0.8333    5.706  6.987 interp.   -18.3%        0.642         0.772               2.61          1.42
+w3_f0667                   0.6667    3.064          5.093   -39.8%        0.345         0.563               2.79          1.42
+w4_f060                    0.6000    2.255  4.228 interp.   -46.7%        0.254         0.467               2.91          1.77
+d2_sparc_ttop12            0.5000    1.290          3.063   -57.9%        0.145         0.339               3.06          1.77
+  pente locale = dln Q / dln T_ped entre ce point et le précédent ; publiée : entre points interpolés,
+  donc constante par morceaux (1,42 de 1 à 2/3 et 1,77 de 2/3 à 1/2).
+
+(2) Sensibilité locale à T_ped = 2/3 (référence w3_f0667 : Q 3.0635 ; publié 5,093)
+  w5_f0667_s01           s_critical 0,05 -> 0,1                     Q  2.9943    -2.3%  (écart au publié  -41.2%)
+  w6_f0667_lsf0998       lsf 0,99 -> 0,998                          Q  3.5572   +16.1%  (écart au publié  -30.2%)
+  w7_f0667_sans_scie     sans dents de scie                         Q  5.2288   +70.7%  (écart au publié   +2.7%)
+  w8_f0667_ne090         densité de bord ×0,9 (rampe ρ 0,5-0,94)    Q  2.9000    -5.3%  (écart au publié  -43.1%)
+  w9_f0667_zeff02        Zeff +0,2 (n_O/n_e +0,00357)               Q  2.9283    -4.4%  (écart au publié  -42.5%)
+
+(3) Rapport Q(1/2)/Q(EPED) par réglage (publié 3,063 / 9,047 = 0.339)
+  référence            Q(EPED)   8.885 (d1_sparc_eped)  Q(1/2)  1.290 (d2_sparc_ttop12)  rapport 0.145
+  lsf 0,995            Q(EPED)   9.496 (d4_sparc_eped_lsf0995)  Q(1/2)  1.370 (d7_sparc_ttop12_lsf0995)  rapport 0.144
+  s_critical 0,1       Q(EPED)   8.741 (d5_sparc_eped_s01)  Q(1/2)  1.240 (d8_sparc_ttop12_s01)  rapport 0.142
+  sans dents de scie   Q(EPED)  11.915 (w10_f100_sans_scie)  Q(1/2)  2.553 (w11_f050_sans_scie)  rapport 0.214
+  lsf 0,998 : Q(1/2) 1,478 calculé par la relecture A-11v (`a11d_geometrie_sparc/relecture/lancer.sh`,
+  r2_sparc_ttop12_lsf0998, fenêtre 8-14 s, branche de la PR #9), avec d9 : rapport 0.149
+
+    Sensibilité ∂ln Q / ∂ln p (différence finie, p = paramètre du réglage) :
+    lsf 0,99 -> 0,995        EPED    13.20   2/3        —   1/2    11.88
+    lsf 0,99 -> 0,998        EPED    13.38   2/3    18.57   1/2        —
+    s_critical 0,05 -> 0,1   EPED    -0.02   2/3    -0.03   1/2    -0.06
+
+Effet des dents de scie (Q sans / Q avec) : EPED 1.341, 2/3 1.707, 1/2 1.979
