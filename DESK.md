@@ -366,7 +366,7 @@ TBR requis, inventaire de démarrage, modèles ouverts, au moins 2 cas de réfé
 Actualités du mois (SPARC, BEST, NIF, ITER, W7-X, Helion, Proxima, UE, nouveaux codes ouverts).
 Mettre à jour les sections 2 et 4 de l'état de l'art.
 
-### V-10 · Équilibres MHD 3D après Grad · P3 · EN COURS (2026-12-31 04:50 : relecture par une exécution différente) · fiche `docs/fiches/veille_equilibres_3d_grad.md` écrite par l'exécution de 03:55 ; éq. 2.1-2.4 de Landreman vérifiées symboliquement, `verif_landreman_iota2.py` ; à relire par une exécution différente)
+### V-10 · Équilibres MHD 3D après Grad · P3 · VALIDE (2026-12-31 : fiche `docs/fiches/veille_equilibres_3d_grad.md` écrite à 03:55, relue par une exécution différente à 04:15 : citations retrouvées mot pour mot, équilibre et ι = 2 refaits par un calcul indépendant (`docs/fiches/relecture_v10/`), une précision sur la portée de la réfutation, aucune correction de chiffre)
 Résumer arXiv 2609.26742, 2610.07304, 2609.24739 et les questions ouvertes. Elle prépare T-01.
 
 ---

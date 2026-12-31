@@ -1,6 +1,6 @@
 # Veille — équilibres MHD 3D après la conjecture de Grad (V-10)
 
-> **Statut : A RELIRE** (écrite le 2026-12-31 par l'exécution de 03:55 ; à relire par une exécution différente, règle 7).
+> **Statut : VALIDE** (écrite le 2026-12-31 par l'exécution de 03:55 ; relue le 2026-12-31 par l'exécution de 04:15, différente : voir § 7).
 > Sources lues en texte intégral (PDF arXiv, non versionnés) : les trois articles ci-dessous. Toute
 > citation est recopiée du PDF ; les pages sont celles du PDF.
 
@@ -62,3 +62,27 @@ et la famille à ι cisaillé).
   (section 3 de Landreman), section de Poincaré.
 - **Piste B** : un cas test exact pourrait servir à mesurer l'erreur d'équilibre du code utilisé par
   constellaration (VMEC++), **[à vérifier : faisabilité, non étudiée ici]**.
+
+## 7. Relecture (exécution différente, 2026-12-31 04:15)
+- **Sources** : les trois PDF retéléchargés (dernières versions sur arXiv au 2026-12-31 : 2609.24739 v1, 2609.26742 v3,
+  2610.07304 v3, identiques à celles lues) ; chaque citation de la fiche retrouvée mot pour mot à la page indiquée
+  (Gómez-Serrano p. 6 ; Landreman p. 1, 2, 12, 13 ; Issan et al. p. 1, 12). Éq. 2.1-2.4 de Landreman relues p. 3 :
+  « B = ((2zx − (a/b)Fy)/s, (2zy + (b/a)Fx)/s, 1 − s) », « F = √(1 − (1 − s)² − 4z²) > 0 »,
+  « ψ = (x² + y² + 4z² + B² − 2 + ϵ²)/4, p = pa − 2ψ » : conformes au script.
+- **Calcul indépendant** (`relecture_v10/verif_independante.py`, sortie `verif_independante.txt` ; formules recopiées à
+  nouveau, dérivées par différences finies mpmath à 40 chiffres, sans sympy) : en 50 points, |div B| = 0,
+  |(∇×B)×B − ∇p| ≤ 2,0e-40, |B·∇ψ| ≤ 4,6e-41. **ι = 2 refait par tracé de lignes de champ** (RK4, 4 tours, autour de
+  l'axe magnétique réel trouvé comme minimum de ψ) : |ι| = 1,9998 à 2,0000 pour ε 0,3 et 0,6 et trois surfaces
+  (le signe dépend de l'orientation des angles). Sur l'axe : ψ ≤ 1,5e-16 (ψ s'annule bien sur l'axe, comme dit p. 3)
+  et |B| entre 0,80 et 1,00 : **B ne s'annule pas sur l'axe**, à la différence de Gómez-Serrano. L'axe n'est pas plan
+  (z de −0,15 à +0,15 pour ε 0,3 ; −0,30 à +0,30 pour ε 0,6).
+- **Hypothèse qui pourrait renverser la conclusion** : Grad excluait lui-même certains cas (symétries ; Issan et al. p. 2 :
+  « mirror-reflection symmetry with zero rotational transform »). La famille ι = 2 a des lignes de champ fermées partout,
+  comme celle de Gómez-Serrano (« poloidally closed field lines everywhere », Landreman p. 2) : on pourrait objecter que
+  ces cas sont dégénérés. L'objection ne renverse pas la conclusion : la seconde famille de Landreman a un ι cisaillé
+  « taking on both rational and irrational values » (p. 12), et Landreman précise la portée exacte : contre-exemples
+  à « Conjecture 1 in Constantin et al. (2021) or Conjecture 2.5 in Cardona et al. (2025) » (p. 12). **Précision apportée
+  à la fiche** : « réfutent la formulation mathématique » s'entend de ces énoncés précis ; la famille ι = 2 seule, à lignes
+  fermées, serait un contre-exemple plus faible.
+- **Dépassement** : aucune unité plus récente ne contredit la fiche ; T-01 en dépend et peut partir.
+- **Verdict** : fiche confirmée, une précision (ci-dessus), aucune correction de chiffre.

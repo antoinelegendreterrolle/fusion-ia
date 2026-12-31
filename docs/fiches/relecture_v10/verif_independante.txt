@@ -1,0 +1,13 @@
+1) Équilibre, 50 points (eps 0,3 / 0,6), différences finies mpmath 40 chiffres :
+   max |div B| = 0
+   max |force| = 1.96e-40
+   max |B.grad psi| = 4.59e-41
+2) Axe magnétique (minimum de ψ) et transformée rotationnelle par tracé de lignes de champ (4 tours) :
+   eps 0.3 : sur l'axe, max |ψ| = 1.5e-16, |B| entre 0.954 et 1.000 ; sqrt(s) de l'axe 0.837-1.140, z -0.150 à +0.150
+     départ sqrt(s) = axe + 0.03 (phi = 0, z = 0) : iota = -2.0000
+     départ sqrt(s) = axe + 0.1 (phi = 0, z = 0) : iota = -1.9999
+     départ sqrt(s) = axe + 0.2 (phi = 0, z = 0) : iota = -2.0000
+   eps 0.6 : sur l'axe, max |ψ| = 8.3e-17, |B| entre 0.801 et 1.000 ; sqrt(s) de l'axe 0.632-1.265, z -0.300 à +0.300
+     départ sqrt(s) = axe + 0.03 (phi = 0, z = 0) : iota = -1.9999
+     départ sqrt(s) = axe + 0.1 (phi = 0, z = 0) : iota = -2.0000
+     départ sqrt(s) = axe + 0.2 (phi = 0, z = 0) : iota = -1.9998
