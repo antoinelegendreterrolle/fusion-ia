@@ -1,6 +1,6 @@
 # Statut du projet
 
-Mis à jour : 2026-12-31 03:05
+Mis à jour : 2026-12-31 04:25
 
 ## Où on en est
 - **Couche 0D (PROCESS)** : 88 campagnes revenues de GitHub Actions et analysées. SPARC, ITER et ARC sont validés (A-02 à A-04) : ITER Pfus +3,9 %, Q −0,7 % ; SPARC Pfus −7,7 %, Q −10,8 % ; ARC par écart expliqué terme par terme. **Décisions de l'agent (S-03, relues et validées par une autre exécution le 2026-12-25)** : critère de reproduction = Pfus et Q ±15 % aux piquages publiés + énergie stockée ±15 % ; la mention « provisoire » générale est levée pour la couche 0D (les tendances relatives : quelle contrainte bloque, sens d'un levier) ; restent provisoires les points au-delà de βN thermique 3,0, et toute la couche 1,5D. Limite de β : 3,6 (limite sans paroi 4 lᵢ, Sips 2004), maintenant écrite dans les 8 bases sans rien changer aux résultats (A-05i14, 16 points de contrôle ; écarts ≤ 2e-13, bruit de calcul déjà présent avant). **Convention retenue : cette limite porte sur le β total** (α rapides compris), comme PROCESS par défaut et les mesures qui la fondent (A-05i15) ; calculé sur la machine de 400 MWe : **+3,67 % de coût** au point densité ×2 + q95 2,0 (au lieu de +4,5 % estimés), et abaisser q95 n'y rapporte plus rien. Les 8 bases appliquent maintenant la limite au β total (A-05i16, validé) : reproductions SPARC, ITER, ARC inchangées au bit près, points optimisés à 5e-10 près (073-080). Les reproductions n'en approchent pas (βN total ≤ 1,9 pour SPARC et ITER, 3,57 pour ARC en évaluation). ARC sur la base Wesson (provisoire) : Q 12,9 (−5,0 %), bootstrap 0,61 (−3,0 %) à Pfus 525 MW.
@@ -12,7 +12,8 @@ Mis à jour : 2026-12-31 03:05
 - **Champ TF en Nb3Sn : ligne close** (champ crête 11-12 T, provisoire). **Tritium** (V-03) : 56 kg brûlés par an et par GW de fusion, stock mondial ≈ 20 kg.
 
 ## Suite prévue
+- **Prix de chaque verrou (A-06, P2)** : la campagne 089 est partie au calcul (55 configurations : chacune des 16 limites de la machine de 400 MWe relâchée de 10 %, depuis 3 points de départ) ; son analyse donnera un classement chiffré des verrous, comparé au tableau qualitatif de `docs/VERROUS.md`.
+- **Équilibres de stellarateurs (V-10, à relire)** : la fiche de veille est écrite ; la conjecture de Grad (« pas d'équilibre 3D lisse sans symétrie ») est réfutée par trois articles de l'automne 2026, et la solution explicite de Landreman a été vérifiée exactement par calcul symbolique. Une autre exécution doit la relire, puis T-01 pourra s'en servir.
 - Veille de janvier 2027 (V-07), à la première exécution du mois.
-- Ensuite : le « prix » de chaque verrou de la couche 0D (A-06, P2 : relâcher chaque limite de 10 % et mesurer le gain), débloquée aujourd'hui (elle attendait une sous-unité de A-05 qui l'attendait elle-même).
 - Puis (P3) : la piste stellarator (B-01 à B-03) ; les sources sur l'hystérésis (Ryter 2013, JET-ILW) dès qu'un domaine refusé est autorisé.
 - Avis d'Antoine attendu : **PR #9 (géométrie de SPARC), contre-expertisée, recommandation : fusionner.** Antoine avait autorisé l'agent à la fusionner si la relecture confirmait ; elle confirme, mais la session a refusé l'opération de fusion : un clic « Merge » suffit. Les unités A-11w, A-11u et A-11x s'appuient sur ses fichiers.

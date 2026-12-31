@@ -1,0 +1,12 @@
+Numérique : 200 points du domaine (eps 0,25 / 0,5 / 0,7), 30 chiffres
+  max |div B| = 1.58e-30
+  max |B.grad psi| = 2.37e-30
+  max |force_x| = 3.25e-30
+  max |force_y| = 4.73e-30
+  max |force_z| = 2.37e-30
+Symbolique (reste du numérateur modulo F² = G et b² = 2 - a²) :
+  div B : reste = 0
+  B.grad psi : reste = 0
+  force_x : reste = 0
+  force_y : reste = 0
+  force_z : reste = 0
