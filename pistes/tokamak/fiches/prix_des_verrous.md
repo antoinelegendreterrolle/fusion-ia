@@ -1,0 +1,57 @@
+# Fiche — le prix de chaque verrou de la machine de 400 MWe (A-06)
+
+> Rédigée le 2026-12-31 par l'unité A-06. Tous les chiffres viennent de
+> `campagnes/089_prix_des_verrous/resultats.csv`, recalculés par `campagnes/089_prix_des_verrous/prix.py`
+> (sortie `prix.txt`) ; détails et réserves dans `campagnes/089_prix_des_verrous/analyse.md`.
+> Classement relatif : tendance de la chaîne 0D validée (A-02 à A-04, S-03). Valeurs : **provisoires**.
+
+## Principe
+On prend la machine de référence (grand tokamak, 400 MWe nets, R0 8,35 m, base `large_tokamak_rr10_IN.DAT`,
+β total) et, pour chaque limite qui la dimensionne, on relâche cette limite de 10 % dans le sens favorable.
+PROCESS réoptimise (R0 minimal). Le « prix » d'un verrou est ce qu'on gagnerait s'il était levé de 10 %.
+
+## Tableau trié (départ à froid ; entre parenthèses, la plage sur les trois départs)
+
+| Rang | Verrou (limite relâchée de 10 %) | Gain de taille R0 | Gain de coût de l'électricité | Verrou de `docs/VERROUS.md` |
+|---|---|---|---|---|
+| 1 | Confinement de l'énergie (hfact max) | −3,8 % (−3,8 à −3,9) | −5,3 % (−4,7 à −5,4) | 5 Scénarios et transport |
+| 2 | Limite de densité (Greenwald) | −2,4 % (−2,4 à −3,5) | −4,5 % (−4,5 à −5,9) | 5 |
+| 3 | Stabilité MHD (q95 min) | −1,5 % (−1,5 à −2,5) | −4,0 % (−4,0 à −5,3) | 5 (et 4 Disruptions) |
+| 4 | Évacuation de puissance (PsepBt/qAR) | −1,2 % (−0,8 à −1,3) | −1,7 % (−1,1 à −1,8) | 7 Divertor |
+| 5 | Durée de palier (7200 s) | −1,3 % (−1,1 à −1,4) | **+1,6 %** (+1,5 à +1,9) : pas un verrou de coût | 6 Modèles système |
+| 6 | Solénoïde central : contrainte (Tresca) | −0,8 % (−0,7 à −0,9) | −0,6 % (−0,4 à −0,7) | 9 Aimants |
+| 7 | Bobine TF : contrainte du boîtier | −0,6 % (−0,6 à −0,8) | −1,3 % (−1,3 à −1,6) | 9 Aimants |
+| 8 | Cendres d'hélium (τα/τE) | −0,4 % (−0,4 à −0,8) | −0,9 % (−0,9 à −1,5) | 5 |
+| 9 | Bobine TF : conducteur, quench, courant critique (5 limites réunies) | −0,6 % en tout | ≈ −0,5 % en tout | 9 Aimants |
+| 10 | Chauffage max ; marge en température du solénoïde | ≈ 0 | ≈ 0 (chauffage : +1,7 % sur la branche à 200 MW) | — |
+| — | Tout relâché ensemble | −10,7 % (−10,7 à −12,1) | −13,2 % (de −13,2 à **+1,0 %** selon la branche) | — |
+
+Ligne 9 : somme à froid de c33, c34, c35 et des deux bornes de spire (−0,02 −0,12 −0,15 −0,17 −0,16 %
+en R0 ; −0,09 −0,16 −0,26 −0,00 −0,02 % en coût, `prix.txt`). Avec le boîtier (ligne 7), toute la bobine TF
+vaut −1,2 % de R0.
+
+## Confrontation au tableau qualitatif (`docs/VERROUS.md`)
+- **Accord** : le verrou 5 (scénarios et transport : confinement, densité, stabilité) est de loin le plus
+  cher. Ses trois limites valent ensemble −7,7 % de R0 et −13,8 % de coût, soit plus de six fois toute la
+  bobine TF. C'était le « premier signal » de la campagne 001 (H = 1,2 et q95 = 3 en butée) : il est maintenant chiffré.
+- **Accord** : le divertor (verrou 7, ★★★) arrive juste après la physique du cœur (−1,2 % de R0, −1,7 % de coût),
+  et il fixe le plafond de puissance de la machine (A-05f6, 1138 à 1466 MWe selon sa limite).
+- **Désaccord apparent : les aimants (verrou 9).** `docs/VERROUS.md` (§ Lecture) dit que les limites des
+  aimants TF « dimensionnent la machine » ; elles sont bien saturées (`verrous.md` : 49 à 55 configurations
+  sur 55), mais **chacune pèse peu** : 10 % de plus sur l'une d'elles rapporte au plus 0,6 % de taille. Plusieurs
+  limites TF saturent ensemble et se relaient (relâcher le courant critique fait apparaître la marge en
+  température du supraconducteur) : lever l'une ne suffit pas, c'est l'aimant entier qu'il faudrait améliorer.
+  Cette conclusion vaut pour le modèle Nb₃Sn de PROCESS et cette base ; pour un aimant HTS à champ élevé (ARC,
+  SPARC), le prix de l'aimant se mesure autrement (champ crête plus haut, pas 10 % de marge en plus).
+- **Ce que le tableau qualitatif ne voit pas** : la durée de palier et la puissance de chauffage réduisent la
+  taille mais **renchérissent** l'électricité ; une limite saturée peut avoir un prix nul (marge du solénoïde) ;
+  et le choix de branche de fonctionnement (75 ou 220 MW de chauffage) change le coût autant qu'un verrou (+1,0 %
+  ou −13,2 % pour la même liste de relâchements).
+- **Hors du champ de la couche 0D** : tritium (verrou 3), matériaux (8), disruptions (4) n'apparaissent pas comme
+  limites de PROCESS dans cette base ; leur absence du tableau ne dit rien de leur prix.
+
+## Limite de la méthode
+10 % n'est pas le même effort partout : 10 % de confinement en plus est une hypothèse de physique ambitieuse
+(hfact 1,32, soit H98 ≈ 1,16 dans la convention de la base d'IPB98 avec le facteur 0,88 de la référence, A-02h),
+10 % de contrainte admissible sur un acier est un choix d'ingénierie. Le tableau mesure la sensibilité de la
+machine à chaque limite, pas le coût pour la relâcher.

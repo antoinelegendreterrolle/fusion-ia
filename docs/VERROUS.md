@@ -35,6 +35,11 @@
   limites des **aimants TF**, la **limite de densité** et les **hypothèses de confinement et de
   stabilité** (H = 1,2 et q95 = 3 en butée) dimensionnent la machine. Cela recoupe les verrous
   « aimants HTS » (9) et « scénarios et transport » (5).
+- **Prix chiffré (A-06, campagne 089, 2026-12-31 ; valeurs provisoires)** : sur la machine de 400 MWe,
+  relâcher de 10 % le confinement, la densité ou q95 réduit R0 de 3,8 %, 2,4 % et 1,5 % (coût −5,3 %, −4,5 %,
+  −4,0 %) ; le divertor −1,2 % ; chaque limite de la bobine TF au plus −0,6 %, toutes ensemble −1,2 %. Le verrou 5
+  domine donc ; les aimants (9) saturent mais chacun pèse peu (plusieurs limites se relaient). Tableau, accords et
+  désaccords : [`pistes/tokamak/fiches/prix_des_verrous.md`](../pistes/tokamak/fiches/prix_des_verrous.md).
 - **Piste B (secondaire) : ConStellaration (verrou 1).** Le juge est déjà branché.
 - **À ne pas viser directement** : matériaux, aimants (fabrication), inertiel. La simulation
   permet de mesurer *combien ils coûtent* à la conception d'une machine, pas de les résoudre.

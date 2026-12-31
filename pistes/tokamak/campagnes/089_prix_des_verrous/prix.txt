@@ -1,0 +1,28 @@
+Contrôles (084 : ref 8,34772 m / 535,52 ; ref_h 8,30607 m / 603,61) :
+  ref: R0 8.347724 m, coe 535.520
+  ref_h: R0 8.306071 m, coe 603.607
+
+limite                       |   dR0 f   dR0 r   dR0 h |  dcoe f  dcoe r  dcoe h | relais (f) ; relais (h)
+tout                         |  -10.72  -12.13  -11.70 |  -13.23   +1.00  -10.40 | +TF coil superconductor temperature margin lower limit, +borne dr_tf_wp_with_insulation (min), +⟨β⟩ upper limit ; −TF coil superconductor critical current density upper limit, −borne dx_tf_turn_steel (min), −borne q95 (min) ;; +TF coil superconductor temperature margin lower limit, +⟨β⟩ upper limit ; −TF coil superconductor critical current density upper limit, −borne q95 (min)
+b_hfact_max                  |   -3.76   -3.81   -3.91 |   -5.30   -5.40   -4.65 |  ;; 
+c05_densite                  |   -2.36   -2.38   -3.45 |   -4.49   -4.55   -5.87 |  ;; 
+b_q95_min                    |   -1.54   -1.58   -2.50 |   -4.00   -4.11   -5.30 |  ;; 
+c13_duree_palier             |   -1.34   -1.39   -1.10 |   +1.57   +1.46   +1.94 |  ;; 
+c16_pnet_objectif            |   -1.29   -1.31   -1.33 |   +7.63   +7.55   +7.72 |  ;; 
+c68_divertor                 |   -1.21   -1.25   -0.82 |   -1.72   -1.81   -1.12 |  ;; 
+c72_tresca_cs                |   -0.83   -0.88   -0.68 |   -0.55   -0.66   -0.42 |  ;; 
+c31_boitier_tf               |   -0.56   -0.61   -0.77 |   -1.34   -1.46   -1.59 |  ;; 
+c62_cendres_he               |   -0.38   -0.42   -0.79 |   -0.91   -1.00   -1.47 |  ;; 
+b_courant_spire_max          |   -0.17   -0.22   -0.26 |   -0.00   -0.12   -0.13 |  ;; 
+b_acier_spire_min            |   -0.16   -0.20   -0.21 |   -0.02   -0.13   -0.07 |  ;; 
+c35_point_chaud_tf           |   -0.15   -0.20   -0.21 |   -0.26   -0.38   -0.33 |  ;; 
+c34_tension_decharge         |   -0.12   -0.17   -0.18 |   -0.16   -0.28   -0.23 |  ;; 
+c33_courant_critique_tf      |   -0.02   -0.07   -0.02 |   -0.09   -0.21   -0.06 | +TF coil superconductor temperature margin lower limit ; −TF coil superconductor critical current density upper limit ;; +TF coil superconductor temperature margin lower limit ; −TF coil superconductor critical current density upper limit
+c30_chauffage_max            |   -0.00   -0.05   -0.22 |   -0.00   -0.12   +1.73 |  ;; 
+c60_marge_temp_cs            |   +0.00   -0.05   +0.00 |   +0.00   -0.12   +0.00 |  ;; 
+
+Pinj (MW) des « tout » : f_tout 75.1, r_tout 220.0, h_tout 220.0
+Somme des gains individuels de R0 (hors c16, tout) vs gain « tout » :
+  f: somme -12.61 %, tout -10.72 %
+  r: somme -13.26 %, tout -12.13 %
+  h: somme -15.12 %, tout -11.70 %

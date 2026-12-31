@@ -582,12 +582,16 @@
     {
      "texte": "Le rayonnement de cœur (0,6 → 1,0) change peu le classement des verrous mais beaucoup les chiffres : coût +27 % à 900 MWe.",
      "source": "A-05f, campagne 029"
+    },
+    {
+     "texte": "Prix de chaque verrou (relâché de 10 %) sur la machine de 400 MWe : confinement −3,8 % de R0, densité −2,4 %, q95 −1,5 %, divertor −1,2 % ; chaque limite de la bobine TF au plus −0,6 %, toutes ensemble −1,2 % (provisoire).",
+     "source": "A-06, campagne 089, fiches/prix_des_verrous.md"
     }
    ],
    "verrous": [
     {
-     "texte": "Classement quantitatif de chaque verrou (gain si on le relâche de 10 %) à faire.",
-     "source": "A-06"
+     "texte": "Comparer les verrous à effort égal (10 % de confinement n'est pas 10 % d'acier), et refaire le classement sur une machine HTS.",
+     "source": "A-06b, A-06c"
     },
     {
      "texte": "Choix du premier zoom après la couche 0D.",
@@ -603,7 +607,9 @@
     "A-05d5",
     "A-05i8",
     "A-06",
-    "D-01"
+    "D-01",
+    "A-06b",
+    "A-06c"
    ]
   }
  ],
