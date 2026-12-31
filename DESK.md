@@ -241,7 +241,7 @@ Une campagne par question, avec continuation (`depart_de`) depuis la référence
 **Validé si** : pour chaque campagne, un `analyse.md` répond à la question en citant les chiffres de
 `resultats.csv` et nomme la contrainte responsable de chaque changement de régime.
 
-#### A-06 · Le « prix » de chaque verrou · P2 · A FAIRE · dépend de A-05
+#### A-06 · Le « prix » de chaque verrou · P2 · EN COURS (2026-12-31 03:30) · dépend de A-05
 *Dépendance (décision de l'agent, 2026-12-31, réversible)* : A-05 reste `A FAIRE` à cause de la seule sous-unité ouverte A-05i6, qui elle-même ne doit être prise « qu'après A-04 et A-06 » : blocage circulaire. A-06 est donc considérée comme débloquée par toutes les sous-unités de A-05 **sauf A-05i6** (toutes VALIDE ; A-05i14 VALIDE le 2026-12-26). Raison : A-05i6 porte sur un coin à H irréaliste (`hfact` 0,42), sans effet sur la référence dont A-06 relâche les limites.
 Pour chaque contrainte saturée et chaque borne atteinte de la référence, relâcher la limite de
 10 % (une config par limite) et mesurer le gain sur l'objectif (R0) et sur le coût de l'électricité.
