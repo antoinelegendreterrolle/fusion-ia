@@ -58,6 +58,9 @@ Lecture :
   RAPTOR 0,4443). Hypothèse non vérifiée : TORAX 2.0.0 calcule une charge moyenne du néon
   qui dépend de Te (< 10 au bord froid), alors que le tableau II fixait Zimp = 10 ; la dilution
   et la résistivité au bord changent. Suivi : unité A-10b.
+  **Vérifié (A-10b, 2026-12-31, `../a10b_charge_neon/`)** : n_i expliqué par la charge du néon
+  (8,08 au bord ; charge fixée à 10 : écart 0,032 %) ; P_ohm par un changement de définition
+  (TORAX v0.x : j_total·E ; 2.0.0 : σE², courant ohmique seul) : 2,5 % de RAPTOR avec l'ancienne formule.
 - Grandeurs globales TORAX 2.0.0 à t = 10 s (`comparaison.json`, `scalaires_t10`) :
   P_fus 28,4 MW, Q 0,54, P_ohm 2,53 MW, I_bootstrap 1,01 MA, q95 4,30, τE 1,50 s,
   W_th 87,3 MJ, ⟨ne⟩_ligne 0,652e20 m⁻³. L'article n'en publie pas : non comparées.

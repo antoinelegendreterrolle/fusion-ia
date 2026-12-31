@@ -1,6 +1,6 @@
 {
  "_lisez_moi": "Texte de la vue 3D du tableau de bord (unité S-02). Tenu par l'agent : quand une unité change un acquis ou un verrou d'un composant, mettre à jour ce fichier dans la même exécution. Les statuts des unités et la couleur des composants sont calculés depuis DESK.md par scripts/tableau_de_bord.py : ne pas les écrire ici. Chaque acquis ou verrou porte sa source (unité, campagne ou fichier).",
- "mis_a_jour": "2026-12-30",
+ "mis_a_jour": "2026-12-31",
  "chiffres_cles": [
   {
    "valeur": "3 / 3",
@@ -39,6 +39,10 @@
     {
      "texte": "TORAX 2.0.0 reproduit le cas ITER L-mode publié à ≤ 1,5 %.",
      "source": "A-10"
+    },
+    {
+     "texte": "Les deux petits écarts de TORAX 2.0.0 à TORAX 2024 sur ce cas sont expliqués : la charge du néon, qui dépend maintenant de la température (n_i au bord), et la définition de la puissance ohmique, qui ne compte plus le courant de bootstrap (avec l'ancienne formule : 2,5 % de RAPTOR).",
+     "source": "A-10b : pistes/tokamak/torax/a10b_charge_neon/README.md, tableau.txt"
     },
     {
      "texte": "SPARC en 1,5D avec QLKNN : Q 11,1 contre 9,0 pour TRANSP + TGLF (+23 %).",
