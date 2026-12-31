@@ -45,6 +45,10 @@
      "source": "A-10b : pistes/tokamak/torax/a10b_charge_neon/README.md, tableau.txt"
     },
     {
+     "texte": "TORAX 2.0.0 reproduit aussi le cas dynamique publié (ITER, 300 s de rampes de courant et de chauffage modulé) : écart aux températures moyennes de RAPTOR 2,0-2,3 %, sous le critère de 5 % de l'article, et 0,4-0,6 % à la version 2024 de TORAX.",
+     "source": "A-10c : pistes/tokamak/torax/a10c_rampe_dynamique/README.md, tableau.txt"
+    },
+    {
      "texte": "SPARC en 1,5D avec QLKNN : Q 11,1 contre 9,0 pour TRANSP + TGLF (+23 %).",
      "source": "A-11c"
     },

@@ -66,5 +66,7 @@ Lecture :
   W_th 87,3 MJ, ⟨ne⟩_ligne 0,652e20 m⁻³. L'article n'en publie pas : non comparées.
 
 **Conclusion** : la chaîne TORAX 2.0.0 de ce dépôt reproduit le cas de vérification publié
-(fig. 6) ; elle peut servir de couche 1,5D pour A-11. Limite : cas à coefficients de transport
+(fig. 6) ; elle peut servir de couche 1,5D pour A-11.
+Le cas dynamique de la fig. 7 (300 s, rampes de courant et chauffage modulé) est reproduit
+par A-10c (`../a10c_rampe_dynamique/`) : ⟨Te⟩ 2,0 %, ⟨Ti⟩ 2,3 % de RAPTOR (critère < 5 %). Limite : cas à coefficients de transport
 **constants** ; la physique du transport (QLKNN) n'est pas validée par ce cas.
