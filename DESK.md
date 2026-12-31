@@ -241,13 +241,14 @@ Une campagne par question, avec continuation (`depart_de`) depuis la référence
 **Validé si** : pour chaque campagne, un `analyse.md` répond à la question en citant les chiffres de
 `resultats.csv` et nomme la contrainte responsable de chaque changement de régime.
 
-#### A-06 · Le « prix » de chaque verrou · P2 · EN COURS (2026-12-31 03:30) · dépend de A-05
+#### A-06 · Le « prix » de chaque verrou · P2 · ATTENTE CALCUL (campagne 089, poussée le 2026-12-31) · dépend de A-05
 *Dépendance (décision de l'agent, 2026-12-31, réversible)* : A-05 reste `A FAIRE` à cause de la seule sous-unité ouverte A-05i6, qui elle-même ne doit être prise « qu'après A-04 et A-06 » : blocage circulaire. A-06 est donc considérée comme débloquée par toutes les sous-unités de A-05 **sauf A-05i6** (toutes VALIDE ; A-05i14 VALIDE le 2026-12-26). Raison : A-05i6 porte sur un coin à H irréaliste (`hfact` 0,42), sans effet sur la référence dont A-06 relâche les limites.
 Pour chaque contrainte saturée et chaque borne atteinte de la référence, relâcher la limite de
 10 % (une config par limite) et mesurer le gain sur l'objectif (R0) et sur le coût de l'électricité.
 C'est un classement *quantitatif* des verrous : lequel rapporterait le plus s'il était levé ?
 **Validé si** : `fiches/prix_des_verrous.md` donne un tableau trié, et il est confronté au tableau
 qualitatif de `docs/VERROUS.md` (accords et désaccords commentés).
+*Campagne 089 (2026-12-31)* : `pistes/tokamak/campagnes/089_prix_des_verrous/` : 16 limites (11 contraintes saturées de `ref`/`ref_h` en 084, l'objectif 400 MWe pour l'échelle, 4 bornes atteintes) relâchées de 10 % une à une, depuis 3 départs (froid, `ref` branche Pinj 75 MW, `ref_h` branche Pinj 200 MW), plus « tout relâché » ; 55 configurations, contrôles copiés de 084. Choix de l'agent (réversible) : la marge de 10 % s'applique à la valeur de la limite dans le sens favorable (1,0 → 1,1 n_G ; 1,5 → 1,35 K ; 7200 → 6480 s…), pas à la grandeur calculée.
 
 ### Couche 1,5D — TORAX
 
