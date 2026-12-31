@@ -150,3 +150,8 @@ nouvelle, explicitement décrite.
 - Approche : refaire `d1`/`d2` de A-11d avec QLKNN sans ETG (`include_ETG` False).
 - Pourquoi ça ne marche pas : Q 8,889 / 1,291 contre 8,885 / 1,290, rapport 0,1453 contre 0,1452 (`pistes/tokamak/torax/a11u_coeur_bord/analyse.txt`, § 2) : l'ETG ne pèse rien ici.
 - À retenir : la sensibilité vient de la raideur ITG/TEM de QLKNN dans ρ 0,5-0,94 (deux tiers) et du cœur aplati par les dents de scie (un tiers) ; un témoin sans seuil donne 0,520, TGLFNN-UKAEA 0,241 (A-11u).
+
+## 2026-12-31 — [A-12h] Tenir la H-mode nominale de SPARC à 11 MW d'ICRF grâce à l'hystérésis H → L mesurée sur paroi métallique
+- Approche : trouver, en accès ouvert, un rapport P_HL/P_LH ≤ 0,73 (à densité fixe, convention P_net) mesuré sur JET-ILW, ASDEX Upgrade ou C-Mod.
+- Pourquoi ça ne marche pas : aucune valeur chiffrée ouverte ; JET-ILW : « on JET the L-H hysteresis has not been observed, or at least it is very weak » (Huber et al. 2017, NME 12 100, p. 107, convention P_sep) ; AUG : hystérésis à densité fixe affirmée, non chiffrée (Plank 2023, p. 10) ; la revue ITPA 2025 (NF 65 033001, p. 90) : « not quantified well in most experiments ». Sources primaires JET-ILW (EPS), Ryter 2013 et C-Mod : domaines refusés (`pistes/tokamak/torax/a12h_hysteresis_paroi_metallique/README.md`).
+- À retenir : compter 17-19 MW d'ICRF pour la H-mode nominale de SPARC (A-12f) ; ne retenter qu'avec Ryter 2013 ou les actes EPS JET-ILW lus en entier.
