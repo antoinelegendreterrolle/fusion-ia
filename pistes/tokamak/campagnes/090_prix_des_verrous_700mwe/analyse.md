@@ -55,3 +55,55 @@ d'hélium), avec la densité et q95, et un meilleur confinement seul ne rapporte
 conclusion : il passe par une PR `[À VÉRIFIER PAR ANTOINE]` et une contre-expertise (règle 9). À vérifier par
 celle-ci : l'équation de la contrainte 62 de PROCESS v3.4.2 (`ext/`), l'origine des valeurs 5 et 0,10 de la
 base, et si la même bascule apparaît à 400 MWe en abaissant la fraction d'hélium max.
+
+---
+## Relecture (contre-expertise de la PR #10, exécution du 2027-01-01 04:15 UTC, différente de celle qui a ouvert la PR)
+
+**Verdict : résultat confirmé comme calcul PROCESS ; sa portée physique dépend d'une hypothèse de la base (fraction
+d'hélium max 0,10), à chiffrer par A-06d. Provisoire (règle 3).** Fichiers : `relecture/cendres_independant.py`
+→ `relecture/cendres_independant.txt`.
+
+1. **Source primaire (PROCESS v3.4.2, tag `v3.4.2` de github.com/ukaea/PROCESS)**
+   - `process/core/solver/constraints.py`, `constraint_equation_62` : « Lower limit on f_t_alpha_energy_confinement
+     the ratio of alpha particle to energy confinement times » ; `return geq(data.physics.f_t_alpha_energy_confinement,
+     data.constraints.f_t_alpha_energy_confinement_min, ...)`.
+   - `process/models/physics/physics.py`, l. 1556-1563 et 1592 : « # Alpha particle confinement time (s) / # Number of
+     alphas / alpha production rate » ; `t_alpha_confinement = ... nd_plasma_alphas_thermal_vol_avg / fusden_alpha_total` ;
+     `f_t_alpha_energy_confinement = t_alpha_confinement / t_energy_confinement`.
+   - `process/core/solver/iteration_variables.py`, l. 103 : `109: IterationVariable("f_nd_alpha_thermal_electron",
+     "physics", 0.05, 0.15)` (bornes par défaut 0,05-0,15) ; `process/data_structure/constraint_variables.py`, l. 114 :
+     `f_t_alpha_energy_confinement_min: float = 5.0` (défaut du code).
+   - Origine de 5 et 0,10 : `references/large_tokamak_rr10_IN.DAT`, l. 112-113 (`icc = 62`,
+     `f_t_alpha_energy_confinement_min = 5.0`) et l. 236-238 (`* Helium fraction (f_nd_alpha_electron)`, `ixc = 109`,
+     `boundu(109) = 0.1`), copiées du fichier d'exemple UKAEA « Generic large tokamak file, James Morris, UKAEA,
+     28/06/23 » (`examples/data/large_tokamak_IN.DAT` de PROCESS). Aucune source physique n'y est donnée : 5 est le défaut
+     du code, 0,10 un choix du fichier d'exemple, plus strict que le défaut 0,15.
+   - Ordre de grandeur publié : un point ITER-FEAT pris par Vitela et Martinell (arXiv:physics/0410118, p. 3-4) :
+     « The helium ash fraction nominal value is f0 = 0.045 » et « the ratio r = τα/τE [...] mean value r̄ = 4.5 ».
+     La référence τ*He/τE ≤ 5 des documents ITER (ITER Physics Basis, Nucl. Fusion 39, 1999) n'a pas été lue :
+     **[à vérifier]** (scipub.euro-fusion.org et lac913.epfl.ch refusés par le réseau).
+
+2. **Mécanisme, refait indépendamment** : en régime stationnaire, la définition de PROCESS donne
+   f_He = n_He/n_e ≥ 5 τE S_α / n_e (S_α = P_α / (3,52 MeV · V)). Recalculé sur les colonnes `Palpha_MW`, `V_m3`,
+   `tauE_s`, `ne_m3` seules : **f_He minimal = 0,1006 à `r700`** (borne 0,10, écart 0,6 % dû à P_α et à n_e moyens) ;
+   0,0751 à `p400`, 0,0862 à `r500`, 0,0978 à `r600` (tous à H = 1,2, borne f_He inactive) ; 0,0966 pour
+   `s_c62_cendres_he` (r_min 4,5, borne inactive, H 1,2) ; 0,1103 pour `s_b_fraction_he_max` (borne 0,11 active). La
+   colonne `bornes_atteintes` concorde dans les 8 cas. Le H que permet la borne 0,10 est estimé à 1,084 (PROCESS : 1,0907).
+   La lecture de la PR (« τα* ≥ 5 τE plus f_He ≤ 0,10 plafonnent τE, donc H ≈ 1,09 ») est exacte.
+
+3. **Hypothèse qui renverserait la conclusion, chiffrée** : la borne f_He max.
+   - Avec le défaut de PROCESS (0,15), il faudrait f_He ≈ 0,111 pour H = 1,2 à 700 MWe : la borne hélium serait
+     inactive, hfact redeviendrait le verrou, et le classement de 089 reviendrait (090 le montre déjà à 0,11 :
+     `s_b_fraction_he_max`, H = 1,2000).
+   - Dans l'autre sens, la bascule existe aussi à 400 MWe dès que f_He max < 0,075 ; avec l'ordre de grandeur ITER-FEAT
+     (0,045), la borne hélium commanderait aux deux puissances (estimation à contraintes actives fixées, à calculer).
+   - Donc le résultat n'est pas « à 700 MWe le confinement ne sert plus à rien » dans l'absolu, mais : **dans cette
+     base, le confinement utile est limité par l'évacuation de l'hélium dès que la centrale dépasse ≈ 600-700 MWe, et le
+     seuil dépend directement de la fraction d'hélium tolérée**. La conclusion de la PR reste juste à la convention de
+     la base ; elle doit être énoncée avec cette dépendance.
+
+4. **Dépassement par des unités plus récentes** : non. 091 et 092 (A-06b, analysées après l'ouverture) sont à 400 MWe,
+   où H reste en butée à 1,2 et la borne hélium inactive (f_He minimal 0,075) : cohérent avec la PR.
+
+**Suite** : A-06d (balayage de la borne f_He max 0,05-0,15 et de τα/τE min 4,5-10 aux points 400 et 700 MWe) devient
+l'unité qui tranche la portée ; la phrase de conclusion de `analyse.md` est à lire avec le point 3.
