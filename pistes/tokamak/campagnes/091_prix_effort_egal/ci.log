@@ -1,0 +1,18 @@
+13 configurations, 4 en parallèle (~90 s chacune sur 1 cœur pour le grand tokamak de référence)
+  f_h1_02: code_1, faisable=False, 6.8 s, saturées=0
+  f_boitier660: ok, faisable=True, 108.7 s, saturées=11
+  f_v20kv: ok, faisable=True, 129.0 s, saturées=11
+  f_h1_38: ok, faisable=True, 137.1 s, saturées=11
+  ref: ok, faisable=True, 139.0 s, saturées=11
+  r_h1_15: code_1, faisable=False, 5.5 s, saturées=0
+  r_boitier660: ok, faisable=True, 76.2 s, saturées=11
+  r_demo_a: ok, faisable=True, 73.3 s, saturées=11
+  r_v20kv: ok, faisable=True, 85.2 s, saturées=11
+  r_h1_38: ok, faisable=True, 99.8 s, saturées=11
+  r_h1_10: départ r_h1_15 non faisable, démarrage à froid
+  r_h1_10: ok, faisable=True, 59.6 s, saturées=11
+  r_h1_05: code_1, faisable=False, 3.7 s, saturées=0
+  r_h1_02: départ r_h1_05 non faisable, démarrage à froid
+  r_h1_02: code_1, faisable=False, 3.7 s, saturées=0
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/091_prix_effort_egal/resultats.csv
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/091_prix_effort_egal/verrous.md
