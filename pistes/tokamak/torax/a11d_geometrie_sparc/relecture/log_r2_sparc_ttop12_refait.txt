@@ -1,0 +1,78 @@
+2026-12-30 00:17:06,579 [    INFO] EQDSK identified as COCOS 7.
+2026-12-30 00:17:06,579 [    INFO] Converting EQDSK to COCOS 11.
+2026-12-30 00:17:06,579 [    INFO] EQDSK identified as COCOS 11.
+2026-12-30 00:17:06,591 [    INFO] Unable to initialize backend 'tpu': INTERNAL: Failed to open libtpu.so: libtpu.so: cannot open shared object file: No such file or directory
+2026-12-30 00:17:06,591 [    INFO] Unable to initialize backend 'proxy': The 'proxy' backend requires the address of an IFRT Proxy server. Set it via the JAX_BACKEND_TARGET environment variable or the jax_backend_target config option, e.g. JAX_BACKEND_TARGET=grpc://localhost:29000.
+2026-12-30 00:17:06,973 [ WARNING] The input equilibrium grid is coarse (max rho_norm spacing = 0.0816 > 0.0200). This can create numerical artifacts in derived quantities such as j_toroidal_total. Consider using a higher-resolution equilibrium file.
+Simulating:   0%|          | 0/100 [00:00<?, ?it/s]2026-12-30 00:17:07,939 [    INFO] Loading QLKNNModel from /home/user/fusion-ia/.venv-torax/lib/python3.13/site-packages/fusion_surrogates/qlknn/models/qlknn_7_11.qlknn
+Simulating (t=0.00001):   0%|          | 0/100 [00:25<?, ?it/s]Simulating (t=0.00001):   0%|          | 0/100 [00:25<?, ?it/s]Simulating (t=0.08595):   1%|          | 1/100 [00:25<42:38, 25.85s/it]Simulating (t=0.08595):   1%|          | 1/100 [00:25<42:38, 25.85s/it]Simulating (t=0.30985):   2%|▏         | 2/100 [00:25<21:07, 12.93s/it]Simulating (t=0.30985):   2%|▏         | 2/100 [00:25<21:07, 12.93s/it]Simulating (t=0.67091):   5%|▌         | 5/100 [00:25<08:11,  5.18s/it]Simulating (t=0.67091):   5%|▌         | 5/100 [00:25<08:11,  5.18s/it]Simulating (t=1.01958):   7%|▋         | 7/100 [00:25<05:44,  3.70s/it]Simulating (t=1.01958):   7%|▋         | 7/100 [00:25<05:44,  3.70s/it]Simulating (t=1.33681):  10%|█         | 10/100 [00:25<03:53,  2.59s/it]Simulating (t=1.33681):  10%|█         | 10/100 [00:25<03:53,  2.59s/it]Simulating (t=1.64445):  12%|█▏        | 12/100 [00:25<03:10,  2.16s/it]Simulating (t=1.64445):  12%|█▏        | 12/100 [00:25<03:10,  2.16s/it]Simulating (t=1.95246):  14%|█▍        | 14/100 [00:25<02:39,  1.85s/it]Simulating (t=1.95246):  14%|█▍        | 14/100 [00:25<02:39,  1.85s/it]Simulating (t=2.26060):  16%|█▌        | 16/100 [00:25<02:16,  1.62s/it]Simulating (t=2.26060):  16%|█▌        | 16/100 [00:25<02:16,  1.62s/it]Simulating (t=2.56859):  18%|█▊        | 18/100 [00:25<01:58,  1.44s/it]Simulating (t=2.56859):  18%|█▊        | 18/100 [00:25<01:58,  1.44s/it]Simulating (t=2.87684):  21%|██        | 21/100 [00:26<01:37,  1.24s/it]Simulating (t=2.87684):  21%|██        | 21/100 [00:26<01:37,  1.24s/it]Simulating (t=3.18538):  23%|██▎       | 23/100 [00:26<01:27,  1.13s/it]Simulating (t=3.18538):  23%|██▎       | 23/100 [00:26<01:27,  1.13s/it]Simulating (t=3.49413):  25%|██▌       | 25/100 [00:26<01:18,  1.04s/it]Simulating (t=3.49413):  25%|██▌       | 25/100 [00:26<01:18,  1.04s/it]Simulating (t=3.80292):  27%|██▋       | 27/100 [00:26<01:10,  1.04it/s]Simulating (t=3.80292):  27%|██▋       | 27/100 [00:26<01:10,  1.04it/s]Simulating (t=4.23411):  30%|███       | 30/100 [00:26<01:00,  1.15it/s]Simulating (t=4.23411):  30%|███       | 30/100 [00:26<01:00,  1.15it/s]Simulating (t=4.75098):  34%|███▍      | 34/100 [00:26<00:50,  1.30it/s]Simulating (t=4.75098):  34%|███▍      | 34/100 [00:26<00:50,  1.30it/s]Simulating (t=5.26786):  38%|███▊      | 38/100 [00:26<00:42,  1.45it/s]Simulating (t=5.26786):  38%|███▊      | 38/100 [00:26<00:42,  1.45it/s]Simulating (t=5.82152):  42%|████▏     | 42/100 [00:26<00:36,  1.60it/s]Simulating (t=5.82152):  42%|████▏     | 42/100 [00:26<00:36,  1.60it/s]Simulating (t=6.33672):  45%|████▌     | 45/100 [00:26<00:32,  1.71it/s]Simulating (t=6.33672):  45%|████▌     | 45/100 [00:26<00:32,  1.71it/s]Simulating (t=6.85359):  49%|████▉     | 49/100 [00:26<00:27,  1.85it/s]Simulating (t=6.85359):  49%|████▉     | 49/100 [00:26<00:27,  1.85it/s]Simulating (t=7.40640):  53%|█████▎    | 53/100 [00:26<00:23,  2.00it/s]Simulating (t=7.40640):  53%|█████▎    | 53/100 [00:26<00:23,  2.00it/s]Simulating (t=7.92170):  57%|█████▋    | 57/100 [00:26<00:20,  2.15it/s]Simulating (t=7.92170):  57%|█████▋    | 57/100 [00:26<00:20,  2.15it/s]Simulating (t=8.47494):  61%|██████    | 61/100 [00:26<00:16,  2.30it/s]Simulating (t=8.47494):  61%|██████    | 61/100 [00:26<00:16,  2.30it/s]Simulating (t=8.99127):  64%|██████▍   | 64/100 [00:26<00:14,  2.41it/s]Simulating (t=8.99127):  64%|██████▍   | 64/100 [00:26<00:14,  2.41it/s]Simulating (t=9.50800):  68%|██████▊   | 68/100 [00:26<00:12,  2.56it/s]Simulating (t=9.50800):  68%|██████▊   | 68/100 [00:26<00:12,  2.56it/s]Simulating (t=10.02333):  72%|███████▏  | 72/100 [00:26<00:10,  2.71it/s]Simulating (t=10.02333):  72%|███████▏  | 72/100 [00:26<00:10,  2.71it/s]Simulating (t=10.49678):  75%|███████▌  | 75/100 [00:26<00:08,  2.82it/s]Simulating (t=10.49678):  75%|███████▌  | 75/100 [00:26<00:08,  2.82it/s]Simulating (t=11.00482):  79%|███████▉  | 79/100 [00:26<00:07,  2.97it/s]Simulating (t=11.00482):  79%|███████▉  | 79/100 [00:26<00:07,  2.97it/s]Simulating (t=11.51168):  82%|████████▏ | 82/100 [00:26<00:05,  3.08it/s]Simulating (t=11.51168):  82%|████████▏ | 82/100 [00:26<00:05,  3.08it/s]Simulating (t=12.01890):  86%|████████▌ | 86/100 [00:26<00:04,  3.22it/s]Simulating (t=12.01890):  86%|████████▌ | 86/100 [00:26<00:04,  3.22it/s]Simulating (t=12.52615):  89%|████████▉ | 89/100 [00:26<00:03,  3.33it/s]Simulating (t=12.52615):  89%|████████▉ | 89/100 [00:26<00:03,  3.33it/s]Simulating (t=13.03342):  93%|█████████▎| 93/100 [00:26<00:02,  3.48it/s]Simulating (t=13.03342):  93%|█████████▎| 93/100 [00:26<00:02,  3.48it/s]Simulating (t=13.54036):  97%|█████████▋| 97/100 [00:26<00:00,  3.63it/s]Simulating (t=13.54036):  97%|█████████▋| 97/100 [00:26<00:00,  3.63it/s]Simulating (t=14.00000): 100%|██████████| 100/100 [00:26<00:00,  3.74it/s]Simulating (t=14.00000): 100%|██████████| 100/100 [00:26<00:00,  3.74it/s]Simulating (t=14.00000): 100%|██████████| 100/100 [00:26<00:00,  3.71it/s]
+{
+ "variante": "scie_ttop12",
+ "nom": "r2_sparc_ttop12_refait",
+ "reglages": {
+  "variante": "scie_ttop12",
+  "nom": "r2_sparc_ttop12_refait",
+  "t_final": 14.0,
+  "max_steps": 40000,
+  "t_bascule": 4.0,
+  "facteur_apres": 1.0,
+  "s_critical": 0.05,
+  "minimum_radius": null,
+  "flattening_factor": null,
+  "mixing_radius_multiplier": null,
+  "crash_step_duration": null,
+  "fenetre": 8.0
+ },
+ "erreur_torax": "SimError.NO_ERROR",
+ "duree_calcul_s": 28.748053312301636,
+ "t_final_atteint_s": 14.0,
+ "n_pas": 660,
+ "fenetre_debut_s": 8.0,
+ "pas_median_fenetre_s": 0.036256926406575296,
+ "n_crash_fenetre": 70,
+ "n_pas_fenetre": 235,
+ "fraction_pas_avec_crash": 0.2978723404255319,
+ "periode_mediane_s": 0.07352705493767431,
+ "periode_min_max_s": [
+  0.07186519021126081,
+  0.1107554620578064
+ ],
+ "rayon_inversion_median": 0.19098418197310868,
+ "rho_q1_moy": 0.24845036645457882,
+ "rho_q1_min_max": [
+  0.22117501713121526,
+  0.26680786203444185
+ ],
+ "Pfus_MW_moy": 18.815253189305217,
+ "Pohm_MW_moy": 3.5861295279831222,
+ "Q_moy": 1.28994081441337,
+ "Q_min_max": [
+  1.2574892620871074,
+  1.3130921443517964
+ ],
+ "Te0_keV_moy": 7.902679108293814,
+ "Te0_keV_min_max": [
+  7.797069624597853,
+  7.97309932076429
+ ],
+ "Te_vol_keV_moy": 4.178888069196181,
+ "q0_moy": 0.965576897350778
+}
+{
+ "q95": 3.197242413684378,
+ "f_bootstrap": 0.07291305589313915,
+ "I_bootstrap": 634732.9179806755,
+ "li3": 0.7226388351769929,
+ "beta_N": 0.587928010844349,
+ "H98": 0.6486508905808597,
+ "tau_E": 0.6830101876032852,
+ "n_e_volume_avg": 3.1657715059204286e+20,
+ "T_e_volume_avg": 4.18143851961267,
+ "T_i_volume_avg": 4.233599702539623,
+ "P_ohmic_e": 3588892.0947461957,
+ "q_min": 0.9710166944454527,
+ "R_major": 1.8508492314999998,
+ "a_minor": 0.5698608945,
+ "B_0": 12.15117883036493,
+ "V_m3": 19.254559464817987
+}
