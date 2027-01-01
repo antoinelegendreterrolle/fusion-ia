@@ -1233,3 +1233,10 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : le prix du confinement est asymétrique à 400 MWe (provisoire) ; la PR #10 est confirmée comme calcul PROCESS, sa portée dépend de la fraction d'hélium tolérée (provisoire). Recommandation : fusionner.
 - Statut de l'unité : A-06b VALIDE ; A-06c VALIDE (PR #10 en attente d'Antoine).
 - Suite proposée : A-06d (balayage f_He max et τα/τE min à 400 et 700 MWe) ; A-06b2.
+
+## 2027-01-01 10:00 — [A-11d, A-06c] PR #9 et #10 fusionnées par Antoine
+- Tenté : fusion des PR #9 (A-11d, géométrie SPARC, contre-expertise A-11v) et #10 (A-06c, cendres d'hélium à 700 MWe, contre-expertise du 2027-01-01) à la demande d'Antoine. Conflit de la PR #10 résolu : `campagnes/090_prix_des_verrous_700mwe/analyse.md` pris de la branche (analyse complète et encadré « Relecture ») à la place du fichier provisoire « en contre-expertise » de `main`.
+- Résultat (chiffres, liens vers fichiers) : les deux PR sont fusionnées ; `torax/a11d_geometrie_sparc/cas_d.py` est désormais sur `main`, ce qui rend exécutable `torax/a11w_sensibilite_piedestal/cas_w.py`.
+- Conclusion : aucune PR ouverte. Remarque : la fusion autorisée sous condition (règle 9) a été refusée le 2026-12-30 par le contrôle des permissions des sessions planifiées ; une autorisation écrite dans le DESK ne suffit donc pas, la fusion reste à faire par Antoine ou dans une session interactive.
+- Statut de l'unité : A-11d VALIDE (provisoire), A-06c VALIDE (provisoire), inchangés.
+- Suite proposée : celle du DESK (A-06d, A-11u).

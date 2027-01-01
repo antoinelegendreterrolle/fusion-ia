@@ -1,6 +1,6 @@
 # Statut du projet
 
-Mis à jour : 2027-01-01 05:05
+Mis à jour : 2027-01-01 10:00
 
 ## Où on en est
 - **Couche 0D (PROCESS)** : 88 campagnes revenues de GitHub Actions et analysées. SPARC, ITER et ARC sont validés (A-02 à A-04) : ITER Pfus +3,9 %, Q −0,7 % ; SPARC Pfus −7,7 %, Q −10,8 % ; ARC par écart expliqué terme par terme. **Décisions de l'agent (S-03, relues et validées par une autre exécution le 2026-12-25)** : critère de reproduction = Pfus et Q ±15 % aux piquages publiés + énergie stockée ±15 % ; la mention « provisoire » générale est levée pour la couche 0D (les tendances relatives : quelle contrainte bloque, sens d'un levier) ; restent provisoires les points au-delà de βN thermique 3,0, et toute la couche 1,5D. Limite de β : 3,6 (limite sans paroi 4 lᵢ, Sips 2004), maintenant écrite dans les 8 bases sans rien changer aux résultats (A-05i14, 16 points de contrôle ; écarts ≤ 2e-13, bruit de calcul déjà présent avant). **Convention retenue : cette limite porte sur le β total** (α rapides compris), comme PROCESS par défaut et les mesures qui la fondent (A-05i15) ; calculé sur la machine de 400 MWe : **+3,67 % de coût** au point densité ×2 + q95 2,0 (au lieu de +4,5 % estimés), et abaisser q95 n'y rapporte plus rien. Les 8 bases appliquent maintenant la limite au β total (A-05i16, validé) : reproductions SPARC, ITER, ARC inchangées au bit près, points optimisés à 5e-10 près (073-080). Les reproductions n'en approchent pas (βN total ≤ 1,9 pour SPARC et ITER, 3,57 pour ARC en évaluation). ARC sur la base Wesson (provisoire) : Q 12,9 (−5,0 %), bootstrap 0,61 (−3,0 %) à Pfus 525 MW.
@@ -14,4 +14,4 @@ Mis à jour : 2027-01-01 05:05
 - **A-06d** : à partir de quelle puissance et de quelle fraction d'hélium tolérée les cendres plafonnent le confinement (balayage 0,05-0,15 et τα/τE 4,5-10, à 400 et 700 MWe).
 - **A-06b2** : écarts publiés pour la densité, q95 et les autres limites, pour compléter le classement à effort égal.
 - **Équilibres de stellarateurs** (T-01, P3) : reproduire la seconde famille de Landreman, à ι cisaillé ; puis la piste stellarator (B-01 à B-03).
-- Avis d'Antoine attendu : **PR #9 (géométrie de SPARC), contre-expertisée, recommandation : fusionner** ; **PR #10 (cendres d'hélium à 700 MWe), contre-expertisée le 2027-01-01, recommandation : fusionner** (la réserve sur la fraction d'hélium est écrite dans l'analyse).
+- Avis d'Antoine attendu : rien (PR #9 et #10 fusionnées le 2027-01-01 ; aucune PR ouverte).
