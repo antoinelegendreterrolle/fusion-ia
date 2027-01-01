@@ -7,12 +7,6 @@ l'a autorisé, déplace-la dans **Historique** (liste simple, avec la date et l'
 
 | Domaine | URL | Pourquoi il est utile |
 |---|---|---|
-| www.sangiin.go.jp | https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/pdf/s0902220042220.pdf | Texte de la loi japonaise de promotion de la fusion (V-07, veille de janvier 2027) |
-| news.web.nhk | https://news.web.nhk/newsweb/na/nd-20261211de90260 | Date d'adoption de cette loi (V-07) |
-| w3.pppl.gov | https://w3.pppl.gov/~hammett/refs/2003/crossv-talk.pdf | Erreur quadratique (RMSE) de la loi IPB98(y,2) et validation croisée (A-06b, prix à effort égal) |
-| pure.mpg.de | https://pure.mpg.de/rest/items/item_3325255_5/component/file_3357083/content | Version auteur de Verdoolaege et al. 2021 (Nucl. Fusion 61 076006), RMSE des lois de confinement (A-06b). Domaine noté autorisé le 26/12/2026 mais refusé (HTTP 403) le 01/01/2027 |
-| scipub.euro-fusion.org | https://scipub.euro-fusion.org/wp-content/uploads/2014/11/EFDC020217.pdf | Étude JET des cendres d'hélium (τHe*/τE < 5, rapport 0,2 pour ITER selon l'ITER Physics Basis, d'après un résumé de recherche **[à vérifier]**) : source de la borne τα/τE de PROCESS (A-06c, A-06d). Connexion coupée le 01/01/2027 |
-| lac913.epfl.ch | https://lac913.epfl.ch/epsppd3/2002/pdf/O5_02.pdf | Actes EPS 2002 sur l'évacuation de l'hélium (A-06d). HTTP 403 le 01/01/2027 |
 
 
 ## Historique (déjà autorisés)
@@ -61,3 +55,11 @@ Ajoutés :
 - antoinelegendreterrolle.github.io
 - cdnjs.cloudflare.com
 - cdn.jsdelivr.net
+**01/01/2027**
+  Ajoutés :
+- www.sangiin.go.jp
+- news.web.nhk
+- w3.pppl.gov
+- pure.mpg.de
+- scipub.euro-fusion.org
+- lac913.epfl.ch
