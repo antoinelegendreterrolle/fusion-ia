@@ -1,0 +1,41 @@
+38 configurations, 4 en parallèle (~90 s chacune sur 1 cœur pour le grand tokamak de référence)
+  f_c34_tension_decharge: ok, faisable=False, 103.4 s, saturées=0
+  f_c33_courant_critique_tf: ok, faisable=False, 103.6 s, saturées=0
+  f_c31_boitier_tf: ok, faisable=False, 103.6 s, saturées=0
+  f_c35_point_chaud_tf: ok, faisable=False, 20.6 s, saturées=0
+  f_c60_marge_temp_cs: ok, faisable=False, 20.9 s, saturées=0
+  f_c62_cendres_he: ok, faisable=False, 21.3 s, saturées=0
+  f_c72_tresca_cs: ok, faisable=False, 20.0 s, saturées=0
+  f_c05_densite: ok, faisable=False, 20.1 s, saturées=0
+  f_c68_divertor: ok, faisable=False, 20.9 s, saturées=0
+  f_c13_duree_palier: ok, faisable=False, 20.1 s, saturées=0
+  f_c16_pnet_objectif: ok, faisable=False, 20.1 s, saturées=0
+  f_b_hfact_max: ok, faisable=False, 20.8 s, saturées=0
+  f_b_q95_min: ok, faisable=False, 20.3 s, saturées=0
+  f_b_acier_spire_min: ok, faisable=False, 20.5 s, saturées=0
+  f_b_courant_spire_max: ok, faisable=False, 20.6 s, saturées=0
+  f_b_fraction_he_max: ok, faisable=False, 13.8 s, saturées=0
+  f_tout: ok, faisable=False, 15.7 s, saturées=0
+  p400: ok, faisable=True, 231.2 s, saturées=11
+  r500: ok, faisable=True, 50.2 s, saturées=11
+  r600: ok, faisable=True, 77.2 s, saturées=11
+  r700: ok, faisable=True, 58.3 s, saturées=11
+  s_c35_point_chaud_tf: ok, faisable=True, 82.7 s, saturées=11
+  s_c33_courant_critique_tf: ok, faisable=True, 88.3 s, saturées=11
+  s_c34_tension_decharge: ok, faisable=True, 91.9 s, saturées=11
+  s_c60_marge_temp_cs: ok, faisable=True, 72.6 s, saturées=11
+  s_c72_tresca_cs: ok, faisable=True, 97.8 s, saturées=11
+  s_c31_boitier_tf: ok, faisable=True, 200.1 s, saturées=11
+  s_c68_divertor: ok, faisable=True, 102.4 s, saturées=11
+  s_c13_duree_palier: ok, faisable=True, 68.4 s, saturées=11
+  s_c05_densite: ok, faisable=True, 113.1 s, saturées=11
+  s_c62_cendres_he: ok, faisable=True, 236.6 s, saturées=11
+  s_b_hfact_max: ok, faisable=True, 72.9 s, saturées=11
+  s_b_acier_spire_min: ok, faisable=True, 118.2 s, saturées=11
+  s_b_courant_spire_max: ok, faisable=True, 103.0 s, saturées=11
+  s_b_q95_min: ok, faisable=True, 155.9 s, saturées=11
+  s_tout: ok, faisable=True, 97.7 s, saturées=13
+  s_b_fraction_he_max: ok, faisable=True, 106.2 s, saturées=11
+  s_c16_pnet_objectif: ok, faisable=True, 291.6 s, saturées=11
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/090_prix_des_verrous_700mwe/resultats.csv
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/090_prix_des_verrous_700mwe/verrous.md
