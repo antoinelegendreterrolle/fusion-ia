@@ -1191,3 +1191,10 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : mois riche en jalons privés mais sans résultat qui touche la chaîne de calcul ; la publication PRL conforte la source de A-12 sans changer ses chiffres. Aucun résultat surprenant : pas de PR.
 - Statut de l'unité : V-07 A RELIRE (relecture par une exécution différente).
 - Suite proposée : relecture de V-07 (autre exécution) ; fusion de la PR #9 par Antoine ; puis A-06b / A-06c (P3) ou piste B (B-01 à B-03).
+
+## 2027-01-01 01:50 — [V-07] Relecture de la veille de janvier 2027
+- Tenté : `campagnes_a_analyser.sh` vide ; PR #9 ouverte, déjà contre-expertisée (commentaire du 2026-12-30). V-07 déjà faite ce mois-ci (00:55, autre exécution) : relecture (A RELIRE, P3). Relu directement : les 6 articles ANS cités, le communiqué TMTG/TAE (PDF, pdftotext), la page arXiv 2605.00624, le rapport annuel LLNL 2025 (page NIF, PDF).
+- Résultat (chiffres, liens vers fichiers) : tous les chiffres retrouvés mot pour mot (UE 2030/2034/2028/2029/T2-T4 2027/77 M€ ; Zap > 15 µs, 2,4 GPa, > 1 keV ; WHAM > 2 keV, juillet, certifié DOE ; Inertia 10 kJ, 351 nm, 10 Hz, 10 %, 2029 ; EPFL 43/73 MW, 26/25 MW ; General Fusion 1,1 / 1,2 / 0,46 / 10 keV). Deux corrections dans `docs/ETAT_DE_L_ART.md` : « TAE devient une filiale » n'est pas dans le communiqué (retiré, marqué) ; le 26/10/2026 est la date de la v3 arXiv, pas une mise en ligne PRL. Source ajoutée : NIF 8,6 MJ, gain 4,13, 7/4/2025 (rapport annuel LLNL). Réserve : Physics of Plasmas 33, 102507 (Zap) n'est lu que dans l'URL du lien ANS. Loi japonaise : adoption le 11/12/2026, loi n° 101 du 18/12/2026 selon une recherche **[à vérifier]** ; news.web.nhk et www.sangiin.go.jp non résolus → `docs/domaines_a_autoriser.md`.
+- Conclusion : veille confirmée avec deux corrections mineures, aucune qui touche la chaîne de calcul.
+- Statut de l'unité : V-07 VALIDE (pour janvier 2027).
+- Suite proposée : A-06c ou A-06b (P3) ; piste B (B-01 à B-03) ; loi japonaise à la veille de février si les domaines sont autorisés.

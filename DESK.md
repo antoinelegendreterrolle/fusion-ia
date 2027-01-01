@@ -362,7 +362,7 @@ Ouvrir chaque source de `docs/SOURCES.md` et vérifier le chiffre cité. Remplac
 TBR requis, inventaire de démarrage, modèles ouverts, au moins 2 cas de référence reproductibles
 (géométrie, matériaux, TBR publié). Elle prépare A-20.
 
-### V-07 · Veille du mois · P3 · EN COURS (2027-01-01 01:20 : relecture par une exécution différente ; 2027-01-01 00:55 : veille de janvier 2027 écrite, section « Veille de janvier 2027 » de `docs/ETAT_DE_L_ART.md`, 8 faits sourcés, 3 non retenus faute de source lue ; à relire par une exécution différente) · récurrente (1re exécution de chaque mois)
+### V-07 · Veille du mois · P3 · VALIDE (2027-01-01 01:45 : veille de janvier relue par une exécution différente, tous les chiffres retrouvés mot pour mot dans les 8 sources, 2 corrections (« TAE devient une filiale » absent du communiqué ; 26/10/2026 = version 3 arXiv, pas date PRL), source LLNL ajoutée pour le record NIF, encadré « Relecture » en fin de section ; 2027-01-01 00:55 : veille de janvier 2027 écrite, section « Veille de janvier 2027 » de `docs/ETAT_DE_L_ART.md`, 8 faits sourcés, 3 non retenus faute de source lue ; à relire par une exécution différente) · récurrente (1re exécution de chaque mois)
 Actualités du mois (SPARC, BEST, NIF, ITER, W7-X, Helion, Proxima, UE, nouveaux codes ouverts).
 Mettre à jour les sections 2 et 4 de l'état de l'art.
 

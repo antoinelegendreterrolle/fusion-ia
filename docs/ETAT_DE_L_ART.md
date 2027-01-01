@@ -139,7 +139,7 @@ Faits issus d'une recherche web, puis relus le 2026-12-04 par lecture directe de
   strategy for fusion energy leadership », visant une commercialisation d'ici 2034 et deux installations pilotes
   d'essai (magnétique et inertielle) ([World Nuclear News, 4/12/2026](https://www.world-nuclear-news.org/articles/eu-launches-fusion-energy-strategy)).
 
-### Veille de janvier 2027 (V-07, écrite le 2027-01-01, à relire)
+### Veille de janvier 2027 (V-07, écrite le 2027-01-01, relue le 2027-01-01 par une exécution différente : 2 corrections, voir l'encadré en fin de section)
 
 Actualités de décembre 2026, pages lues directement (ANS Nuclear Newswire, communiqué de presse, arXiv) :
 - **UE, stratégie fusion (suite)** : cadre juridique européen « risk-based » proposé avant 2030 ; centrales
@@ -160,12 +160,13 @@ Actualités de décembre 2026, pages lues directement (ANS Nuclear Newswire, com
   de rendement à la prise ; Thunderwall attendu en 2029
   ([ANS, 9/12/2026](https://www.ans.org/news/2026-12-09/article-8647/inertiallnl-fusion-partnership-reports-progress-on-design/)).
 - **TAE Technologies** : fusion par échange d'actions avec Trump Media & Technology Group conclue le
-  16/12/2026 ; TAE devient une filiale ; aucun nouveau jalon technique ni calendrier de centrale dans
+  16/12/2026 ; *(corrigé à la relecture : « TAE devient une filiale » retiré, le communiqué ne le dit pas)* ; aucun nouveau jalon technique ni calendrier de centrale dans
   le communiqué ([communiqué GlobeNewswire, 16/12/2026](https://s3.amazonaws.com/b2icontent.irpass.cc/2660/rl173987.pdf)).
 - **Théorie du seuil L–H (EPFL)** : l'article De Lucca, Ricci, Labit *et al.*, « Theory for the power
   threshold of the L-H transition in tokamaks » ([arXiv 2605.00624](https://arxiv.org/abs/2605.00624)),
-  est publié dans *Physical Review Letters* (doi:10.1103/rw25-wy15, en ligne le 26/10/2026 selon
-  arXiv) ; l'ANS en reprend les chiffres : au moins 43 MW pour ITER (73 MW prévus), environ 26 MW
+  est publié dans *Physical Review Letters* (selon l'ANS ; DOI associé sur la page arXiv :
+  10.1103/rw25-wy15 ; *corrigé à la relecture : le 26/10/2026 est la date de la version 3 sur arXiv,
+  pas une date de mise en ligne dans PRL*) ; l'ANS en reprend les chiffres : au moins 43 MW pour ITER (73 MW prévus), environ 26 MW
   pour SPARC (25 MW prévus) ([ANS, 23/12/2026](https://www.ans.org/news/2026-12-23/article-8694/swiss-researchers-develop-theory-to-explain-lh-transition-in-tokamaks/)).
   C'est la source de l'unité A-12, qui a recodé ses équations (SPARC 25,68 MW, ITER 42,95 MW :
   `pistes/tokamak/torax/a12_marge_lh/README.md`) : rien ne change pour le projet, la version
@@ -179,12 +180,25 @@ Actualités de décembre 2026, pages lues directement (ANS Nuclear Newswire, com
   [préprint Thomson](https://generalfusion.com/wp-content/uploads/2026/10/Thomson-Scattering-Measurement-of-1-keV-Electron-Temperature-on-Lawson-Machine-26.pdf) ;
   préprints non ouverts depuis la session).
 - Rien de nouveau trouvé ce mois-ci sur SPARC (dernier billet CFS repéré : 2/11/2026), NIF (record
-  toujours 8,6 MJ, 7/4/2025, d'après le rapport annuel LLNL repéré en recherche), W7-X, Helion, Proxima.
+  toujours 8,6 MJ, gain cible 4,13, 7/4/2025 : [rapport annuel LLNL 2025, p. NIF](https://annual.llnl.gov/sites/annual/files/2026-02/llnlannual25-3-national-ignition-facility.pdf), lu à la relecture), W7-X, Helion, Proxima.
 - *Non retenu faute de source lue* : loi japonaise de promotion de la fusion (date de vote non
   confirmée) ; étude Xcimer / Platte River d'une centrale laser de 400 MW à Rawhide (Colorado) pour
   2035 (coloradopolitics.com non résolu) ; sous-assemblage du secteur n° 2 d'ITER à partir du
   10/12/2026 (iter.org : HTTP 403). Domaines inaccessibles : thefusionreport.substack.com,
   coloradopolitics.com, ocbj.com, finviz.com (non résolus), journals.aps.org, iter.org (HTTP 403).
+- *Relecture (2027-01-01, exécution différente de celle qui a écrit la section)* : les 6 pages ANS, le
+  communiqué TAE/TMTG (pdftotext) et la page arXiv relus ; chaque chiffre retrouvé mot pour mot (UE :
+  « before 2030 », « by 2034 », « engineering designs by 2028 », « construction by 2029 », « second quarter
+  of 2027 », « fourth quarter of 2027 », « €77 million », « matched by industry » ; Zap : « more than
+  15 microseconds », « 2.4 GPa », « above 1 keV » ; WHAM : « more than 2 kiloelectron volts », données
+  « last July », « certified by the Department of Energy », article « intends to write and publish » ;
+  Inertia : 3/12, 10 kJ, 351 nm, 10 Hz, 10 %, « have not yet been demonstrated », 2029 ; EPFL : 43 MW /
+  73 MW, 26 MW / 25 MW ; General Fusion : 1,1 keV Thomson avant le pic, 1,2 keV AXUV au pic, 0,46 keV,
+  10 keV). Réserve mineure : la référence *Physics of Plasmas* 33, 102507 de Zap est lue dans l'URL du
+  lien de l'ANS, pas dans son texte. Deux corrections (filiale, date PRL) et une source ajoutée (NIF).
+  Loi japonaise : une recherche donne une adoption par la Chambre des conseillers le 11/12/2026 et une loi
+  n° 101 du 18/12/2026 **[à vérifier]** (news.web.nhk et www.sangiin.go.jp non résolus depuis la
+  session, ajoutés à `docs/domaines_a_autoriser.md`) : toujours non retenue.
 
 ## 3. Politiques publiques
 

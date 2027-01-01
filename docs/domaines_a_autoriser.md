@@ -7,6 +7,8 @@ l'a autorisé, déplace-la dans **Historique** (liste simple, avec la date et l'
 
 | Domaine | URL | Pourquoi il est utile |
 |---|---|---|
+| www.sangiin.go.jp | https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/pdf/s0902220042220.pdf | Texte de la loi japonaise de promotion de la fusion (V-07, veille de janvier 2027) |
+| news.web.nhk | https://news.web.nhk/newsweb/na/nd-20261211de90260 | Date d'adoption de cette loi (V-07) |
 
 
 ## Historique (déjà autorisés)
