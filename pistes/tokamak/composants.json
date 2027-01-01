@@ -590,8 +590,8 @@
    ],
    "verrous": [
     {
-     "texte": "Comparer les verrous à effort égal (10 % de confinement n'est pas 10 % d'acier), et refaire le classement sur une machine HTS.",
-     "source": "A-06b, A-06c"
+     "texte": "Comparer les verrous à effort égal (10 % de confinement n'est pas 10 % d'acier : ±15 % d'incertitude publiée sur le confinement, limites d'ingénierie du modèle DEMO A), et refaire le classement au point de coût minimal (700 MWe) ; la version HTS attend une référence PROCESS optimisable.",
+     "source": "A-06b (campagne 091 ; Hall et al. IAEA FEC 2021 diapositive 13 ; Kovari et al. 2016 tableau 5), A-06b2, A-06c (campagne 090), A-05a2"
     },
     {
      "texte": "Choix du premier zoom après la couche 0D.",
@@ -609,7 +609,8 @@
     "A-06",
     "D-01",
     "A-06b",
-    "A-06c"
+    "A-06c",
+    "A-06b2"
    ]
   }
  ],

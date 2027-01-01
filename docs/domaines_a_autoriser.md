@@ -9,6 +9,8 @@ l'a autorisé, déplace-la dans **Historique** (liste simple, avec la date et l'
 |---|---|---|
 | www.sangiin.go.jp | https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/pdf/s0902220042220.pdf | Texte de la loi japonaise de promotion de la fusion (V-07, veille de janvier 2027) |
 | news.web.nhk | https://news.web.nhk/newsweb/na/nd-20261211de90260 | Date d'adoption de cette loi (V-07) |
+| w3.pppl.gov | https://w3.pppl.gov/~hammett/refs/2003/crossv-talk.pdf | Erreur quadratique (RMSE) de la loi IPB98(y,2) et validation croisée (A-06b, prix à effort égal) |
+| pure.mpg.de | https://pure.mpg.de/rest/items/item_3325255_5/component/file_3357083/content | Version auteur de Verdoolaege et al. 2021 (Nucl. Fusion 61 076006), RMSE des lois de confinement (A-06b). Domaine noté autorisé le 26/12/2026 mais refusé (HTTP 403) le 01/01/2027 |
 
 
 ## Historique (déjà autorisés)
