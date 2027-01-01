@@ -1,0 +1,17 @@
+config                       H r_min  fHe_min borne fHe active
+p400                    1.2000   5.0   0.0751            False
+r500                    1.2000   5.0   0.0862            False
+r600                    1.2000   5.0   0.0978            False
+r700                    1.0907   5.0   0.1006             True
+s_b_hfact_max           1.0907   5.0   0.1006             True
+s_c62_cendres_he        1.2000   4.5   0.0966            False
+s_b_fraction_he_max     1.2000   5.0   0.1103             True
+s_c05_densite           1.1808   5.0   0.1006             True
+
+r700 : f_He nécessaire pour H = 1,2 ≈ 0.1107 (090 : borne 0,11 → H = 1.2000)
+p400 : la borne f_He plafonnerait H sous 1,2 si f_He max < 0.0751
+  f_He max 0.045 : H plafonné ≈ 0.488 à 700 MWe, 0.719 à 400 MWe
+  f_He max 0.050 : H plafonné ≈ 0.542 à 700 MWe, 0.799 à 400 MWe
+  f_He max 0.075 : H plafonné ≈ 0.813 à 700 MWe, 1.199 à 400 MWe
+  f_He max 0.100 : H plafonné ≈ 1.084 à 700 MWe, 1.200 à 400 MWe
+  f_He max 0.150 : H plafonné ≈ 1.200 à 700 MWe, 1.200 à 400 MWe
