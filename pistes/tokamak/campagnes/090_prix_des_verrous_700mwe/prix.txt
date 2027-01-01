@@ -1,0 +1,24 @@
+Contrôle : r700 090 R0 9.42005951762363 m, coe 403.4546497815705 ; r700 086 R0 9.42005951762363 m, coe 403.4546497815705 ; identiques : True
+p400 (= ref 089) : R0 8.347724 m, coe 535.520 ; r700 : hfact (H) 1.0907, Pinj 75.0 MW
+Démarrages à froid : 0/17 faisables ; R0 rendus : ['8.0'], Pnet : ['96.199']
+
+limite                     |     dR0    dcoe |      H   Pinj | 089 400 MWe dR0 dcoe | relais
+tout                       |  -16.60  -12.94 | 1.3185  200.0 |  -12.13   +1.00 | +Plasma injected power (Pₐᵤₓ) upper limit, +TF coil superconductor temperature margin lower limit, +borne hfact (max), +⟨β⟩ upper limit ; −TF coil superconductor critical current density upper limit, −borne f_nd_alpha_thermal_electron (max), −borne q95 (min)
+c05_densite                |   -5.96  -10.75 | 1.1808   75.1 |   -2.38   -4.55 | 
+b_q95_min                  |   -3.82   -8.34 | 1.1327   75.1 |   -1.58   -4.11 | 
+c62_cendres_he             |   -4.45   -7.24 | 1.2000   75.1 |   -0.42   -1.00 | +borne hfact (max) ; −borne f_nd_alpha_thermal_electron (max)
+b_fraction_he_max          |   -3.63   -5.09 | 1.2000   75.1 |    +nan    +nan | +borne hfact (max)
+c68_divertor               |   -2.08   -3.21 | 1.1210   75.0 |   -1.25   -1.81 | 
+c31_boitier_tf             |   -0.83   -2.05 | 1.0919   75.0 |   -0.61   -1.46 | 
+c72_tresca_cs              |   -1.29   -1.06 | 1.0904   75.0 |   -0.88   -0.66 | 
+c35_point_chaud_tf         |   -0.21   -0.39 | 1.0909   75.0 |   -0.20   -0.38 | 
+c34_tension_decharge       |   -0.20   -0.33 | 1.0909   75.0 |   -0.17   -0.28 | 
+c33_courant_critique_tf    |   -0.02   -0.08 | 1.0907   75.0 |   -0.07   -0.21 | +TF coil superconductor temperature margin lower limit ; −TF coil superconductor critical current density upper limit
+b_courant_spire_max        |   -0.16   -0.07 | 1.0881   75.0 |   -0.22   -0.12 | 
+b_acier_spire_min          |   -0.18   -0.05 | 1.0908   75.0 |   -0.20   -0.13 | 
+b_hfact_max                |   -0.00   -0.01 | 1.0907   75.0 |   -3.81   -5.40 | 
+c60_marge_temp_cs          |   -0.00   -0.01 | 1.0907   75.0 |   -0.05   -0.12 | 
+c16_pnet_objectif          |   -5.14   +0.40 | 1.1900   75.0 |   -1.31   +7.55 | +borne hfact (max)
+c13_duree_palier           |   -1.45   +1.49 | 1.0903   75.0 |   -1.39   +1.46 | 
+
+Somme des gains isolés de R0 (hors c16, tout) : -24.29 % ; tout : -16.60 %
