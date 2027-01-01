@@ -155,3 +155,8 @@ nouvelle, explicitement décrite.
 - Approche : trouver, en accès ouvert, un rapport P_HL/P_LH ≤ 0,73 (à densité fixe, convention P_net) mesuré sur JET-ILW, ASDEX Upgrade ou C-Mod.
 - Pourquoi ça ne marche pas : aucune valeur chiffrée ouverte ; JET-ILW : « on JET the L-H hysteresis has not been observed, or at least it is very weak » (Huber et al. 2017, NME 12 100, p. 107, convention P_sep) ; AUG : hystérésis à densité fixe affirmée, non chiffrée (Plank 2023, p. 10) ; la revue ITPA 2025 (NF 65 033001, p. 90) : « not quantified well in most experiments ». Sources primaires JET-ILW (EPS), Ryter 2013 et C-Mod : domaines refusés (`pistes/tokamak/torax/a12h_hysteresis_paroi_metallique/README.md`).
 - À retenir : compter 17-19 MW d'ICRF pour la H-mode nominale de SPARC (A-12f) ; ne retenter qu'avec Ryter 2013 ou les actes EPS JET-ILW lus en entier.
+
+## 2027-01-01 — [A-06b] Abaisser la borne haute de `hfact` sans abaisser sa valeur de départ (campagne 091)
+- Tenté : `boundu(10)` 1,15 ; 1,05 ; 1,02 depuis `ref` (hfact 1,2), en chaîne, ou à froid (hfact 1,1 de la base).
+- Pourquoi ça ne marche pas : 4 configurations sur 13 en `code_1` en 3,7-6,8 s : le point de départ est au-dessus de la nouvelle borne, pyvmcon le refuse (même erreur d'entrée que 007/008, entrée du 2026-12-05) ; seule `r_h1_10` passe, partie à froid avec le 1,1 de la base (égal à la borne).
+- À retenir : leçon déjà écrite mais non appliquée : avant de pousser une campagne qui abaisse une borne haute, fixer aussi la valeur de départ sous la borne dans `params` de chaque configuration. Reprise en campagne 092.

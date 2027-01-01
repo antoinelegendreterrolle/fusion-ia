@@ -1,0 +1,16 @@
+ref 091 : R0 8.347724 m, coe 535.520 ; ref 089 : R0 8.347724 m, coe 535.520
+
+Configs non faisables : f_h1_02 (code_1, 6.8 s), r_h1_02 (code_1, 3.7 s), r_h1_05 (code_1, 3.7 s), r_h1_15 (code_1, 5.5 s)
+
+cas                                        |   dR0 r   dR0 f |  dcoe r  dcoe f | 089 pour 10 % (r) : dR0 dcoe | extrapolé linéaire dR0 dcoe
+hfact 1,2 → 1,38 (+15 %)                   |   -5.46   -5.42 |   -7.57   -7.48 |   -3.81   -5.40 |   -5.71   -8.10
+hfact 1,2 → 1,10 (−8,3 %)                  |   +3.71    +nan |   +5.69    +nan |   -3.81   -5.40 |   +3.17   +4.50
+tension de décharge 10 → 20 kV (+100 %)    |   -0.78   -0.74 |   -0.93   -0.81 |   -0.17   -0.28 |   -1.72   -2.83
+boîtier TF 750 → 660 MPa (−12 %)           |   +0.80   +0.85 |   +1.95   +2.06 |   -0.61   -1.46 |   +0.73   +1.75
+20 kV et 660 MPa ensemble                  |   +0.08    +nan |   +1.13    +nan
+
+r_h1_10 est parti à froid (son départ r_h1_15 a échoué) : libellé r_, calcul à froid.
+Somme 20 kV + 660 MPa isolés (r) vs ensemble :
+  somme +0.02 %, ensemble +0.08 %
+Pinj (MW) : f_boitier660 75.1, f_h1_38 75.1, f_v20kv 75.1, r_boitier660 75.1, r_demo_a 75.1, r_h1_10 75.1, r_h1_38 75.1, r_v20kv 75.1, ref 75.1
+Actives/bornes identiques à ref pour toutes les faisables : True

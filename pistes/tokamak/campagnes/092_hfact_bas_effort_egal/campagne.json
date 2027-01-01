@@ -1,0 +1,91 @@
+{
+ "description": "A-06b (provisoire), reprise du cote bas de 091. Question : que coute une degradation du confinement d'un ecart publie (-15 % sur hfact, 1,2 -> 1,02 ; Hall, Zhang, Verdoolaege, IAEA FEC 2021, diapositive 13 : tau_E,th(ITER) = 3,02 +- 0,45 s) ? Les 4 echecs de 091 (code_1 en 3,7-6,8 s) sont l'erreur d'entree deja connue (CIMETIERE 2026-12-05, A-05b2) : hfact de depart au-dessus de la nouvelle borne. Ici hfact de depart = borne - 0,01. Chaine r_ par pas de 0,05 depuis ref ; chemins paralleles d_ (directement depuis ref) et f_ (a froid) pour ne pas perdre la serie derriere un premier echec. Base large_tokamak_rr10_IN.DAT, R0 5-12 m, ref = controle de 089/091 (R0 8,347724 m, cout 535,520). A l'analyse : gain relatif de R0 et coe_mUSD_kWh_1990 vs ref, compare a +15 % (091 : -5,46 % / -7,57 %) et au lineaire de 089.",
+ "base": "references/large_tokamak_rr10_IN.DAT",
+ "configs": [
+  {
+   "nom": "ref",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0
+   }
+  },
+  {
+   "nom": "r_h1_15",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.15,
+    "hfact": 1.14
+   },
+   "depart_de": "ref"
+  },
+  {
+   "nom": "r_h1_10",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.1,
+    "hfact": 1.09
+   },
+   "depart_de": "r_h1_15"
+  },
+  {
+   "nom": "r_h1_05",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.05,
+    "hfact": 1.04
+   },
+   "depart_de": "r_h1_10"
+  },
+  {
+   "nom": "r_h1_02",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.02,
+    "hfact": 1.01
+   },
+   "depart_de": "r_h1_05"
+  },
+  {
+   "nom": "d_h1_02",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.02,
+    "hfact": 1.01
+   },
+   "depart_de": "ref"
+  },
+  {
+   "nom": "d_h1_05",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.05,
+    "hfact": 1.04
+   },
+   "depart_de": "ref"
+  },
+  {
+   "nom": "f_h1_02",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.02,
+    "hfact": 1.01
+   }
+  },
+  {
+   "nom": "f_h1_10",
+   "params": {
+    "boundu(3)": 12.0,
+    "boundl(3)": 5.0,
+    "boundu(10)": 1.1,
+    "hfact": 1.09
+   }
+  }
+ ]
+}

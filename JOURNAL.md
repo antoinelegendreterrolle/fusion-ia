@@ -1212,3 +1212,10 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : aucune encore. Seules deux familles de limites ont un écart publié lu ; densité, q95, palier, divertor, Tresca, τα/τE restent sans unité d'effort sourcée → nouvelle unité A-06b2.
 - Statut de l'unité : A-06b ATTENTE CALCUL (campagne 091).
 - Suite proposée : analyser 090 et 091 ; A-06b2 (sources des autres limites) ; piste B (B-01 à B-03).
+
+## 2027-01-01 03:40 — [A-06b] Prix à effort égal : campagne 091 analysée, campagne 092 poussée
+- Tenté : analyse de 091 (13 configurations) avec `campagnes/091_prix_effort_egal/prix.py` (→ `prix.txt`), comparaison aux prix pour 10 % de 089 et à leur extrapolation linéaire.
+- Résultat (chiffres, liens vers fichiers) : 9/13 faisables, `ref` = 089 au bit près (R0 8,347724 m, coût 535,520). hfact 1,38 (+15 %) : R0 −5,46 %, coût −7,57 % (linéaire de 089 : −5,71 / −8,10) ; hfact 1,10 : +3,71 / +5,69 % ; tension de décharge 20 kV : −0,78 / −0,93 % (linéaire : −1,72 / −2,83) ; boîtier 660 MPa : +0,80 / +1,95 % ; DEMO A ensemble : +0,08 / +1,13 %. Mêmes 11 contraintes et 4 bornes actives partout. `campagnes/091_prix_effort_egal/analyse.md`, fiche `fiches/prix_des_verrous.md` § « À effort égal », `composants.json` (un acquis ajouté).
+- Conclusion : à effort publié, le confinement pèse ≈ 7 fois la tension de décharge sur R0 ; conclusion de 089 renforcée (provisoire). Rien d'inattendu : pas de PR. Les 4 échecs (`code_1` en 3,7-6,8 s) sont l'erreur d'entrée connue (hfact de départ au-dessus de la borne) : CIMETIÈRE ; campagne 092 (9 configurations, hfact de départ = borne − 0,01, chaîne et chemins parallèles) poussée.
+- Statut de l'unité : ATTENTE CALCUL (campagne 092).
+- Suite proposée : analyser 092 (côté −15 %) puis A-06b2 (écarts publiés pour densité, q95 et autres limites).

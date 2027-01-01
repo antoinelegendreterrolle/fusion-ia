@@ -55,3 +55,19 @@ vaut −1,2 % de R0.
 (hfact 1,32, soit H98 ≈ 1,16 dans la convention de la base d'IPB98 avec le facteur 0,88 de la référence, A-02h),
 10 % de contrainte admissible sur un acier est un choix d'ingénierie. Le tableau mesure la sensibilité de la
 machine à chaque limite, pas le coût pour la relâcher.
+
+## À effort égal (A-06b, campagne 091, provisoire)
+Chaque limite déplacée d'un écart **publié** plutôt que de 10 % (sources : `campagnes/091_prix_effort_egal/campagne.json` ;
+chiffres : `campagnes/091_prix_effort_egal/analyse.md` et `prix.txt`) :
+
+| Déplacement publié | ΔR0 | Δcoût |
+|---|---|---|
+| Confinement +15 % (hfact 1,38 ; ± de la prédiction ITPA20 pour ITER, Hall et al. IAEA FEC 2021, diap. 13) | −5,46 % | −7,57 % |
+| Confinement −8,3 % (hfact 1,10) | +3,71 % | +5,69 % |
+| Tension de décharge TF 20 kV au lieu de 10 (DEMO A, Kovari et al. 2016, tableau 5) | −0,78 % | −0,93 % |
+| Boîtier TF 660 MPa au lieu de 750 (DEMO A, plus sévère) | +0,80 % | +1,95 % |
+
+Le confinement reste de loin le verrou le plus cher (facteur ≈ 7 sur R0 face à la tension de décharge) ; son prix
+est presque linéaire (la règle de trois de 089 donnait −5,71 %), celui de la tension de décharge très sous-linéaire
+(−1,72 % prédits, −0,78 % obtenus). Côté confinement dégradé à −15 % : campagne 092. Densité, q95 et autres
+limites : pas encore d'écart publié lu (A-06b2).
