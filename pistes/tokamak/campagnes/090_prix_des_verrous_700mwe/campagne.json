@@ -1,0 +1,428 @@
+{
+ "description": "A-06c (provisoire). Question : le classement des verrous de A-06 (089, point 400 MWe, R0 8,348 m, cout 535,52) tient-il au point de cout minimal de la meme base ? Base large_tokamak_rr10_IN.DAT (beta total), figure de merite R0. Point choisi : r700 de la campagne 086 (700 MWe, R0 9,42006 m, cout 403,455 m$/kWh, minimum du cout de la chaine p400-r1100 de 086 ; Pinj 75 MW ; hfact 1,091 sous sa borne 1,2). La machine HTS (base ARC) n'est pas utilisable : references/arc_IN.DAT est un cas d'evaluation a supraconducteur artificiel (i_tf_sc_mat 4), une reference HTS optimisable est l'objet de A-05a2. Chaine p400 -> r500 -> r600 -> r700 copiee a l'identique de 086 (controle au bit pres : R0 9,42005951762363). A r700 : 11 contraintes saturees (les memes qu'a 400 MWe : c16, c33, c34, c35, c60, c62, c72, c68, c31, c05, c13) et 4 bornes atteintes (q95 min 3,0, acier de spire min 8 mm, courant de spire max 90 kA, et f_nd_alpha_thermal_electron max 0,10 (ixc 109), nouvelle par rapport a 400 MWe ; hfact n'est plus en butee). Chaque limite est relachee de 10 % dans le sens favorable (memes valeurs que 089), une config par limite ; hfact 1,32 garde comme controle (gain attendu nul si la borne reste inactive) ; c30 (chauffage max) omis, inactif a r700 (Pinj 75 MW). c16 700 -> 630 MWe donne l'echelle, pas un verrou. Deux departs : s_ = depuis r700 ; f_ = a froid (regle 4). *_tout = les 15 relachements ensemble, sans c16. A l'analyse : gain relatif de R0 et de coe_mUSD_kWh_1990 par limite et par depart, contrainte qui prend le relais, comparaison terme a terme avec le classement de 089 (fiches/prix_des_verrous.md) : les limites TF restent-elles bon marche, hfact/densite/q95 dominent-ils encore ? Un relachement qui ne converge pas n'est pas une infaisabilite (regle 4) : depart alternatif ou pas plus petit.",
+ "base": "references/large_tokamak_rr10_IN.DAT",
+ "configs": [
+  {
+   "nom": "p400",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 400
+   }
+  },
+  {
+   "nom": "r500",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 500
+   },
+   "depart_de": "p400"
+  },
+  {
+   "nom": "r600",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 600
+   },
+   "depart_de": "r500"
+  },
+  {
+   "nom": "r700",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700
+   },
+   "depart_de": "r600"
+  },
+  {
+   "nom": "s_c31_boitier_tf",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "sig_tf_case_max": 825000000.0
+   },
+   "depart_de": "r700"
+  },
+  {
+   "nom": "s_c33_courant_critique_tf",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "f_j_tf_wp_critical_max": 0.77
+   },
+   "depart_de": "r700"
+  },
+  {
+   "nom": "s_c34_tension_decharge",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "v_tf_coil_dump_quench_max_kv": 11.0
+   },
+   "depart_de": "r700"
+  },
+  {
+   "nom": "s_c35_point_chaud_tf",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "temp_tf_conductor_quench_max": 165.0
+   },
+   "depart_de": "r700"
+  },
+  {
+   "nom": "s_c60_marge_temp_cs",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "temp_cs_superconductor_margin_min": 1.35
+   },
+   "depart_de": "r700"
+  },
+  {
+   "nom": "s_c62_cendres_he",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "f_t_alpha_energy_confinement_min": 4.5
+   },
+   "depart_de": "r700"
+  },
+  {
+   "nom": "s_c72_tresca_cs",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "stress_cs_steel_max": 825000000.0
+   },
+   "depart_de": "r700"
+  },
+  {
+   "nom": "s_c68_divertor",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "p_div_bt_q_aspect_rmajor_max_mw": 11.0
+   },
+   "depart_de": "r700"
+  },
+  {
+   "nom": "s_c05_densite",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "f_nd_plasma_electron_limit_max": 1.1
+   },
+   "depart_de": "r700"
+  },
+  {
+   "nom": "s_c13_duree_palier",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "t_burn_min": 6480.0
+   },
+   "depart_de": "r700"
+  },
+  {
+   "nom": "s_c16_pnet_objectif",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 630
+   },
+   "depart_de": "r700"
+  },
+  {
+   "nom": "s_b_hfact_max",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "boundu(10)": 1.32
+   },
+   "depart_de": "r700"
+  },
+  {
+   "nom": "s_b_q95_min",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "boundl(18)": 2.7
+   },
+   "depart_de": "r700"
+  },
+  {
+   "nom": "s_b_acier_spire_min",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "boundl(58)": 0.0072
+   },
+   "depart_de": "r700"
+  },
+  {
+   "nom": "s_b_courant_spire_max",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "boundu(60)": 99000.0
+   },
+   "depart_de": "r700"
+  },
+  {
+   "nom": "s_b_fraction_he_max",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "boundu(109)": 0.11
+   },
+   "depart_de": "r700"
+  },
+  {
+   "nom": "s_tout",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "sig_tf_case_max": 825000000.0,
+    "f_j_tf_wp_critical_max": 0.77,
+    "v_tf_coil_dump_quench_max_kv": 11.0,
+    "temp_tf_conductor_quench_max": 165.0,
+    "temp_cs_superconductor_margin_min": 1.35,
+    "f_t_alpha_energy_confinement_min": 4.5,
+    "stress_cs_steel_max": 825000000.0,
+    "p_div_bt_q_aspect_rmajor_max_mw": 11.0,
+    "f_nd_plasma_electron_limit_max": 1.1,
+    "t_burn_min": 6480.0,
+    "boundu(10)": 1.32,
+    "boundl(18)": 2.7,
+    "boundl(58)": 0.0072,
+    "boundu(60)": 99000.0,
+    "boundu(109)": 0.11
+   },
+   "depart_de": "r700"
+  },
+  {
+   "nom": "f_c31_boitier_tf",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "sig_tf_case_max": 825000000.0
+   }
+  },
+  {
+   "nom": "f_c33_courant_critique_tf",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "f_j_tf_wp_critical_max": 0.77
+   }
+  },
+  {
+   "nom": "f_c34_tension_decharge",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "v_tf_coil_dump_quench_max_kv": 11.0
+   }
+  },
+  {
+   "nom": "f_c35_point_chaud_tf",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "temp_tf_conductor_quench_max": 165.0
+   }
+  },
+  {
+   "nom": "f_c60_marge_temp_cs",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "temp_cs_superconductor_margin_min": 1.35
+   }
+  },
+  {
+   "nom": "f_c62_cendres_he",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "f_t_alpha_energy_confinement_min": 4.5
+   }
+  },
+  {
+   "nom": "f_c72_tresca_cs",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "stress_cs_steel_max": 825000000.0
+   }
+  },
+  {
+   "nom": "f_c68_divertor",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "p_div_bt_q_aspect_rmajor_max_mw": 11.0
+   }
+  },
+  {
+   "nom": "f_c05_densite",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "f_nd_plasma_electron_limit_max": 1.1
+   }
+  },
+  {
+   "nom": "f_c13_duree_palier",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "t_burn_min": 6480.0
+   }
+  },
+  {
+   "nom": "f_c16_pnet_objectif",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 630
+   }
+  },
+  {
+   "nom": "f_b_hfact_max",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "boundu(10)": 1.32
+   }
+  },
+  {
+   "nom": "f_b_q95_min",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "boundl(18)": 2.7
+   }
+  },
+  {
+   "nom": "f_b_acier_spire_min",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "boundl(58)": 0.0072
+   }
+  },
+  {
+   "nom": "f_b_courant_spire_max",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "boundu(60)": 99000.0
+   }
+  },
+  {
+   "nom": "f_b_fraction_he_max",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "boundu(109)": 0.11
+   }
+  },
+  {
+   "nom": "f_tout",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "sig_tf_case_max": 825000000.0,
+    "f_j_tf_wp_critical_max": 0.77,
+    "v_tf_coil_dump_quench_max_kv": 11.0,
+    "temp_tf_conductor_quench_max": 165.0,
+    "temp_cs_superconductor_margin_min": 1.35,
+    "f_t_alpha_energy_confinement_min": 4.5,
+    "stress_cs_steel_max": 825000000.0,
+    "p_div_bt_q_aspect_rmajor_max_mw": 11.0,
+    "f_nd_plasma_electron_limit_max": 1.1,
+    "t_burn_min": 6480.0,
+    "boundu(10)": 1.32,
+    "boundl(18)": 2.7,
+    "boundl(58)": 0.0072,
+    "boundu(60)": 99000.0,
+    "boundu(109)": 0.11
+   }
+  }
+ ]
+}
