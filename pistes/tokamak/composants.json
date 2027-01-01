@@ -588,8 +588,8 @@
      "source": "A-06, campagne 089, fiches/prix_des_verrous.md"
     },
     {
-     "texte": "À effort égal (écart publié au lieu de 10 %) : +15 % de confinement (incertitude ITPA20) donne −5,5 % de R0 et −7,6 % de coût ; doubler la tension de décharge TF (choix DEMO A) seulement −0,8 % ; le boîtier TF à 660 MPa (DEMO A, plus sévère) coûte +0,8 % de R0 (provisoire).",
-     "source": "A-06b, campagne 091 (analyse.md, prix.txt)"
+     "texte": "À effort égal (écart publié au lieu de 10 %) : +15 % de confinement (incertitude ITPA20) donne −5,5 % de R0 et −7,6 % de coût ; doubler la tension de décharge TF (choix DEMO A) seulement −0,8 % ; le boîtier TF à 660 MPa (DEMO A, plus sévère) coûte +0,8 % de R0 ; −15 % de confinement coûte +7,2 % de R0 et +11,4 % de coût, plus que le gain symétrique (provisoire).",
+     "source": "A-06b, campagnes 091 et 092 (analyse.md, prix.txt)"
     }
    ],
    "verrous": [

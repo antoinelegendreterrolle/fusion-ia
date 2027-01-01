@@ -56,7 +56,7 @@ vaut −1,2 % de R0.
 10 % de contrainte admissible sur un acier est un choix d'ingénierie. Le tableau mesure la sensibilité de la
 machine à chaque limite, pas le coût pour la relâcher.
 
-## À effort égal (A-06b, campagne 091, provisoire)
+## À effort égal (A-06b, campagnes 091 et 092, provisoire)
 Chaque limite déplacée d'un écart **publié** plutôt que de 10 % (sources : `campagnes/091_prix_effort_egal/campagne.json` ;
 chiffres : `campagnes/091_prix_effort_egal/analyse.md` et `prix.txt`) :
 
@@ -64,10 +64,12 @@ chiffres : `campagnes/091_prix_effort_egal/analyse.md` et `prix.txt`) :
 |---|---|---|
 | Confinement +15 % (hfact 1,38 ; ± de la prédiction ITPA20 pour ITER, Hall et al. IAEA FEC 2021, diap. 13) | −5,46 % | −7,57 % |
 | Confinement −8,3 % (hfact 1,10) | +3,71 % | +5,69 % |
+| Confinement −15 % (hfact 1,02 ; campagne 092, `analyse.md`) | +7,17 % | +11,39 % |
 | Tension de décharge TF 20 kV au lieu de 10 (DEMO A, Kovari et al. 2016, tableau 5) | −0,78 % | −0,93 % |
 | Boîtier TF 660 MPa au lieu de 750 (DEMO A, plus sévère) | +0,80 % | +1,95 % |
 
 Le confinement reste de loin le verrou le plus cher (facteur ≈ 7 sur R0 face à la tension de décharge) ; son prix
 est presque linéaire (la règle de trois de 089 donnait −5,71 %), celui de la tension de décharge très sous-linéaire
-(−1,72 % prédits, −0,78 % obtenus). Côté confinement dégradé à −15 % : campagne 092. Densité, q95 et autres
+(−1,72 % prédits, −0,78 % obtenus). Le prix du confinement est asymétrique : un écart en moins coûte 1,3 fois
+plus de R0 (1,5 fois plus de coût) qu'un écart en plus n'en rapporte (campagne 092, `prix.txt`). Densité, q95 et autres
 limites : pas encore d'écart publié lu (A-06b2).
