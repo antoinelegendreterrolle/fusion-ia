@@ -615,6 +615,7 @@
  ],
  "hors_maquette": {
   "V-02b": "chiffres de l'état de l'art, pas un composant",
-  "V-10": "équilibres MHD 3D (stellarators), hors tokamak"
+  "V-10": "équilibres MHD 3D (stellarators), hors tokamak",
+    "V-07": "veille mensuelle de l'état de l'art, pas un composant"
  }
 }

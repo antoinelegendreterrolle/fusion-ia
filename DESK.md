@@ -362,7 +362,7 @@ Ouvrir chaque source de `docs/SOURCES.md` et vérifier le chiffre cité. Remplac
 TBR requis, inventaire de démarrage, modèles ouverts, au moins 2 cas de référence reproductibles
 (géométrie, matériaux, TBR publié). Elle prépare A-20.
 
-### V-07 · Veille du mois · P3 · EN COURS (2027-01-01 00:20 : veille de janvier 2027 ; précédente : 2026-12, VALIDE le 2026-12-17) · récurrente (1re exécution de chaque mois)
+### V-07 · Veille du mois · P3 · A RELIRE (2027-01-01 00:55 : veille de janvier 2027 écrite, section « Veille de janvier 2027 » de `docs/ETAT_DE_L_ART.md`, 8 faits sourcés, 3 non retenus faute de source lue ; à relire par une exécution différente) · récurrente (1re exécution de chaque mois)
 Actualités du mois (SPARC, BEST, NIF, ITER, W7-X, Helion, Proxima, UE, nouveaux codes ouverts).
 Mettre à jour les sections 2 et 4 de l'état de l'art.
 

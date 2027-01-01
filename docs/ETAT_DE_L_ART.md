@@ -132,12 +132,59 @@ Faits issus d'une recherche web, puis relus le 2026-12-04 par lecture directe de
 - Allemagne : programme « Milestone » de l'agence SPRIND pour le compte du BMFTR, 500 M€ jusqu'en 2029
   (jusqu'à 2,5 Md€ ensuite), paiements par jalons, dernier jalon = rapport de conception technique
   d'une centrale de démonstration (14 octobre 2026 : [ANS](https://www.ans.org/news/2026-10-14/article-8485/germany-launches-its-own-fusion-milestone-program/)).
-- General Fusion : résultats du T3 2026 publiés le 16/11/2026 ([MENAFN](https://menafn.com/1111971799/General-Fusion-Reports-Third-Quarter-2026-Results)) ; *non relu : menafn.com, sec.gov et financialcontent.com bloqués depuis la session*. Selon les seuls résultats de recherche, LM26 aurait atteint 1 keV d'électrons par compression lente **[à vérifier]** ; ne pas citer avant relecture de la source primaire (dépôt 6-K sur sec.gov).
+- General Fusion : résultats du T3 2026 publiés le 16/11/2026 ([MENAFN](https://menafn.com/1111971799/General-Fusion-Reports-Third-Quarter-2026-Results)) ; *non relu : menafn.com, sec.gov et financialcontent.com bloqués depuis la session*. Selon les seuls résultats de recherche, LM26 aurait atteint 1 keV d'électrons par compression lente **[à vérifier]** ; ne pas citer avant relecture de la source primaire (dépôt 6-K sur sec.gov). *(Ajout V-07, 2027-01-01 : source trouvée, ANS du 9/10/2026 et préprints de General Fusion, voir la veille de janvier 2027.)*
 - Rien trouvé de nouveau ce mois-ci sur SPARC, ITER, NIF, Helion *(corrigé par V-02 le 2026-12-14 : la 12e ignition de NIF
   date du 18/10/2026 et le 7e module d'ITER a été annoncé le 1/12/2026 ; voir plus haut)*.
 - *(Ajout V-02, 2026-12-14)* UE : la Commission a présenté la première stratégie fusion de l'UE, « European Union
   strategy for fusion energy leadership », visant une commercialisation d'ici 2034 et deux installations pilotes
   d'essai (magnétique et inertielle) ([World Nuclear News, 4/12/2026](https://www.world-nuclear-news.org/articles/eu-launches-fusion-energy-strategy)).
+
+### Veille de janvier 2027 (V-07, écrite le 2027-01-01, à relire)
+
+Actualités de décembre 2026, pages lues directement (ANS Nuclear Newswire, communiqué de presse, arXiv) :
+- **UE, stratégie fusion (suite)** : cadre juridique européen « risk-based » proposé avant 2030 ; centrales
+  en Europe visées pour 2034 ; installations d'essai magnétique et inertielle : conception d'ingénierie
+  visée en 2028, début de construction 2029, exploitation au début des années 2030, financées et
+  construites par les États membres ; appel à manifestation d'intérêt pour les sites au T2 2027, choix
+  visé au T4 2027 ; partenariat public-privé cofinancé par 77 M€ d'Euratom, à parité avec l'industrie,
+  grand appel début 2027 ([ANS, 3/12/2026](https://www.ans.org/news/2026-12-03/article-8633/ec-plans-fusion-framework-calls-for-new-test-facilities/)).
+- **Zap Energy** (programme Milestone du DOE) : deux jalons ; FuZE-Q : colonnes de plasma stables
+  plus de 15 µs (résultat publié dans *Physics of Plasmas* 33, 102507) ; FuZE-3 : pression de pointe
+  2,4 GPa, à des températures électroniques au-dessus de 1 keV
+  ([ANS, 4/12/2026](https://www.ans.org/news/2026-12-04/article-8636/zap-reaches-doe-milestones-for-plasma-pressure-and-stability/)).
+- **Realta Fusion / UW-Madison** : le miroir magnétique WHAM atteint des énergies ioniques moyennes
+  de plus de 2 keV (données de juillet 2026, jalon certifié par le DOE ; article de résultats
+  annoncé, pas encore publié) ([ANS, 11/12/2026](https://www.ans.org/news/2026-12-11/article-8656/wham-reaches-ion-energies-greater-than-2-kev/)).
+- **Inertia / LLNL** : revue de conception (3/12/2026) d'une chaîne laser à l'état solide pompée par
+  diodes pour Thunderwall ; cibles de conception, non démontrées : 10 kJ, 351 nm, 10 Hz, 10 %
+  de rendement à la prise ; Thunderwall attendu en 2029
+  ([ANS, 9/12/2026](https://www.ans.org/news/2026-12-09/article-8647/inertiallnl-fusion-partnership-reports-progress-on-design/)).
+- **TAE Technologies** : fusion par échange d'actions avec Trump Media & Technology Group conclue le
+  16/12/2026 ; TAE devient une filiale ; aucun nouveau jalon technique ni calendrier de centrale dans
+  le communiqué ([communiqué GlobeNewswire, 16/12/2026](https://s3.amazonaws.com/b2icontent.irpass.cc/2660/rl173987.pdf)).
+- **Théorie du seuil L–H (EPFL)** : l'article De Lucca, Ricci, Labit *et al.*, « Theory for the power
+  threshold of the L-H transition in tokamaks » ([arXiv 2605.00624](https://arxiv.org/abs/2605.00624)),
+  est publié dans *Physical Review Letters* (doi:10.1103/rw25-wy15, en ligne le 26/10/2026 selon
+  arXiv) ; l'ANS en reprend les chiffres : au moins 43 MW pour ITER (73 MW prévus), environ 26 MW
+  pour SPARC (25 MW prévus) ([ANS, 23/12/2026](https://www.ans.org/news/2026-12-23/article-8694/swiss-researchers-develop-theory-to-explain-lh-transition-in-tokamaks/)).
+  C'est la source de l'unité A-12, qui a recodé ses équations (SPARC 25,68 MW, ITER 42,95 MW :
+  `pistes/tokamak/torax/a12_marge_lh/README.md`) : rien ne change pour le projet, la version
+  publiée n'a pas été relue (journals.aps.org : HTTP 403).
+- **General Fusion, LM26 (rattrapage)** : le « 1 keV » laissé **[à vérifier]** dans la veille de
+  décembre a une source primaire : deux préprints soumis à relecture par les pairs, température
+  électronique d'environ 1,1 keV juste avant le pic de compression par diffusion Thomson (avec
+  l'UKAEA), environ 1,2 keV au pic par diagnostic AXUV ; chauffage ionique d'environ 0,46 keV
+  déduit, non mesuré ; prochaine cible 10 keV
+  ([ANS, 9/10/2026](https://www.ans.org/news/2026-10-09/article-8478/general-fusion-reports-electron-temperatures-exceeding-1-kev/),
+  [préprint Thomson](https://generalfusion.com/wp-content/uploads/2026/10/Thomson-Scattering-Measurement-of-1-keV-Electron-Temperature-on-Lawson-Machine-26.pdf) ;
+  préprints non ouverts depuis la session).
+- Rien de nouveau trouvé ce mois-ci sur SPARC (dernier billet CFS repéré : 2/11/2026), NIF (record
+  toujours 8,6 MJ, 7/4/2025, d'après le rapport annuel LLNL repéré en recherche), W7-X, Helion, Proxima.
+- *Non retenu faute de source lue* : loi japonaise de promotion de la fusion (date de vote non
+  confirmée) ; étude Xcimer / Platte River d'une centrale laser de 400 MW à Rawhide (Colorado) pour
+  2035 (coloradopolitics.com non résolu) ; sous-assemblage du secteur n° 2 d'ITER à partir du
+  10/12/2026 (iter.org : HTTP 403). Domaines inaccessibles : thefusionreport.substack.com,
+  coloradopolitics.com, ocbj.com, finviz.com (non résolus), journals.aps.org, iter.org (HTTP 403).
 
 ## 3. Politiques publiques
 
@@ -165,6 +212,7 @@ Faits issus d'une recherche web, puis relus le 2026-12-04 par lecture directe de
 |---|---|---|
 | 2027 | Démarrage de SPARC, puis campagne Q > 1 (mode L à 12,2 T, ou mode H à 8-9 T) | Premier Q > 1 magnétique, validation des aimants HTS |
 | fin 2027 | Achèvement de BEST, puis opérations DT | Combustion DT, Q jusqu'à 5, cycle tritium en réel |
+| T4 2027 | Choix des sites des deux installations d'essai de l'UE ([ANS, 3/12/2026](https://www.ans.org/news/2026-12-03/article-8633/ec-plans-fusion-framework-calls-for-new-test-facilities/)) | Début du programme pilote européen (conception d'ingénierie 2028, construction 2029) |
 | 2025-2027 | NIF à 2,6 MJ | Gains cibles plus élevés |
 | fin 2028 | Helion Orion raccordé (contrat Microsoft) | Premier test commercial (échéance incertaine) |
 | début des années 2030 | Proxima Alpha | Q > 1 en stellarator, fonctionnement continu |
