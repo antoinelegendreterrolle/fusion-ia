@@ -1,0 +1,12 @@
+9 configurations, 4 en parallèle (~90 s chacune sur 1 cœur pour le grand tokamak de référence)
+  ref: ok, faisable=True, 94.2 s, saturées=11
+  f_h1_02: ok, faisable=True, 94.7 s, saturées=11
+  f_h1_10: ok, faisable=True, 134.0 s, saturées=11
+  r_h1_15: ok, faisable=True, 36.0 s, saturées=11
+  d_h1_02: ok, faisable=True, 81.1 s, saturées=11
+  d_h1_05: ok, faisable=True, 103.7 s, saturées=11
+  r_h1_10: ok, faisable=True, 71.1 s, saturées=11
+  r_h1_05: ok, faisable=True, 37.8 s, saturées=11
+  r_h1_02: ok, faisable=True, 37.7 s, saturées=11
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/092_hfact_bas_effort_egal/resultats.csv
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/092_hfact_bas_effort_egal/verrous.md
