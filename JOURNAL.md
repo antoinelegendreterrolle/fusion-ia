@@ -1219,3 +1219,10 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : à effort publié, le confinement pèse ≈ 7 fois la tension de décharge sur R0 ; conclusion de 089 renforcée (provisoire). Rien d'inattendu : pas de PR. Les 4 échecs (`code_1` en 3,7-6,8 s) sont l'erreur d'entrée connue (hfact de départ au-dessus de la borne) : CIMETIÈRE ; campagne 092 (9 configurations, hfact de départ = borne − 0,01, chaîne et chemins parallèles) poussée.
 - Statut de l'unité : ATTENTE CALCUL (campagne 092).
 - Suite proposée : analyser 092 (côté −15 %) puis A-06b2 (écarts publiés pour densité, q95 et autres limites).
+
+## 2027-01-01 04:10 — [A-06c] Prix des verrous à 700 MWe : campagne 090 analysée, PR #10 ouverte
+- Tenté : analyse de 090 (38 configurations) avec `prix.py` (→ `prix.txt`, branche `claude/a06c-cendres-700mwe`), comparaison terme à terme à 089.
+- Résultat (chiffres, liens vers fichiers) : `r700` identique à 086 au bit près (R0 9,42005951762363 m, coût 403,4546) ; 17/17 continuations faisables, 17/17 démarrages à froid `ifail` 5 sans pas (CIMETIÈRE). hfact max : −0,00 % R0 / −0,01 % coût (H 1,0907 sous sa borne ; 089 : −3,81 / −5,40) ; τα/τE 5 → 4,5 : −4,45 / −7,24 % ; fraction d'hélium 0,10 → 0,11 : −3,63 / −5,09 % (H remonte à 1,2000) ; densité −5,96 / −10,75 % ; q95 −3,82 / −8,34 % ; divertor −2,08 / −3,21 % ; limites TF ≤ −0,83 % ; tout −16,60 / −12,94 %.
+- Conclusion : au point de coût minimal, le classement de 089 change : les cendres d'hélium plafonnent le confinement utile (provisoire). Résultat surprenant (règle 9) : PR #10 `[À VÉRIFIER PAR ANTOINE]`, non fusionnée ; sur `main`, `analyse.md` de 090 est un renvoi vers la PR.
+- Statut de l'unité : A RELIRE (contre-expertise par une exécution différente).
+- Suite proposée : contre-expertise de la PR #10 (contrainte 62 de PROCESS v3.4.2, origine de 5 et 0,10, test à 400 MWe), puis A-06d (nouvelle unité).

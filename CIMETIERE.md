@@ -160,3 +160,9 @@ nouvelle, explicitement décrite.
 - Tenté : `boundu(10)` 1,15 ; 1,05 ; 1,02 depuis `ref` (hfact 1,2), en chaîne, ou à froid (hfact 1,1 de la base).
 - Pourquoi ça ne marche pas : 4 configurations sur 13 en `code_1` en 3,7-6,8 s : le point de départ est au-dessus de la nouvelle borne, pyvmcon le refuse (même erreur d'entrée que 007/008, entrée du 2026-12-05) ; seule `r_h1_10` passe, partie à froid avec le 1,1 de la base (égal à la borne).
 - À retenir : leçon déjà écrite mais non appliquée : avant de pousser une campagne qui abaisse une borne haute, fixer aussi la valeur de départ sous la borne dans `params` de chaque configuration. Reprise en campagne 092.
+
+## 2027-01-01 — [A-06c] Démarrages à froid à 700 MWe pour le prix des verrous (campagne 090)
+- Tenté : 17 configurations `f_` (chaque limite relâchée de 10 %, et « tout »), parties à froid de la base à 700 MWe.
+- Pourquoi ça ne marche pas : 17/17 `ifail` 5 aux valeurs d'entrée (R0 8,0 m, Pnet 96,2 MW), aucun pas, comme `froid700` en 035 (A-05h). Les 17 mêmes relâchements par continuation depuis `r700` sont faisables : pas d'infaisabilité (règle 4).
+- À retenir : au-dessus de ~600 MWe dans cette base, un démarrage à froid est inutile ; n'utiliser que la continuation (chaîne p400 → r500 → r600 → r700), ou prévoir un second chemin par continuation.
+
