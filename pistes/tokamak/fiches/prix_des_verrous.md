@@ -77,4 +77,12 @@ limites : pas encore d'écart publié lu (A-06b2).
 
 ## Origine des hypothèses « cendres d'hélium » (A-06d, 2027-01-02)
 
-τα/τE min = 5 (contrainte 62, défaut de PROCESS) est la règle de conception d'ITER (f_He moyen 3,2 % à ITER) ; f_He max = 0,10 reprend le seuil « helium concentration can be maintained below 10% » des modèles d'ITER, qui n'est pas une limite mesurée. Citations, pages et empreintes : `../campagnes/093_cendres_he_puissance/sources_helium.md`. Sensibilité du verrou à ces deux choix : campagne 093 (en calcul).
+τα/τE min = 5 (contrainte 62, défaut de PROCESS) est la règle de conception d'ITER (f_He moyen 3,2 % à ITER) ; f_He max = 0,10 reprend le seuil « helium concentration can be maintained below 10% » des modèles d'ITER, qui n'est pas une limite mesurée. Citations, pages et empreintes : `../campagnes/093_cendres_he_puissance/sources_helium.md`. Sensibilité du verrou à ces deux choix : campagne 093 : voir ci-dessous.
+
+## Cendres d'hélium selon la puissance et la tolérance d'hélium (A-06d, campagne 093, provisoire)
+
+Chiffres : `../campagnes/093_cendres_he_puissance/analyse.md` (extraits par `extrait.py` → `extrait.txt`).
+- Base (f_He max 0,10, τα/τE 5) : le confinement est le verrou jusqu'à 600 MWe (H 1,2000 en butée) ; les deux bornes sont atteintes ensemble à 625 MWe (H 1,1978) ; au-delà, les cendres plafonnent le confinement utile (H 1,0907 à 700, 0,7261 à 1100 MWe).
+- Prix des cendres selon la puissance : f_He max 0,10 → 0,11 vaut −0,00 % de R0 à 600, −3,63 % à 700, −6,88 % à 1100 MWe ; τα/τE 5 → 4,5 vaut −0,62 %, −4,45 %, −13,41 %.
+- À 400 MWe, le verrou apparaît à f_He max 0,075 ou τα/τE 7 (R0 +7,30 % à τα/τE 7) ; à 700 MWe, f_He max 0,075 coûte +21,76 % de R0 et +40,82 % de coût, f_He max 0,15 ramène le confinement en tête (hfact 1,32 : −3,22 %).
+- Reprise à petits pas des échecs et minimum du coût à f_He max 0,075 : campagne 094 (en calcul).

@@ -1,0 +1,632 @@
+{
+ "description": "A-06d, suite de 093 (règle 4, provisoire). Base large_tokamak_rr10_IN.DAT, figure de mérite R0. Questions : (1) les cendres d'hélium rendent-elles infaisables 400 MWe à f_He max 0,05 et 700 MWe sous f_He max 0,075, ou ce sont des échecs de continuation ? Descente de boundu(109) par pas de 0,005 (400 MWe) et 0,0025 (700 MWe), boundl(109) abaissée à 0,01 et départ de la variable 109 mis sous la borne (093 : départ 0,049 sous la borne basse 0,05 -> erreur d'entrée). (2) Jusqu'où monte tau_alpha/tau_E min par pas de 0,5 (093 : échecs 7 -> 8,5 à f_He 0,075 et 8,5 -> 10 à 0,10 pour 400 MWe ; 5 -> 6 à 0,075 et 6 -> 7 à 0,10 pour 700 MWe) ? (3) À f_He max 0,075, à quelle puissance est le minimum du coût (chaîne 300-650 MWe depuis g400_f0750) ? Contrôle : r700 R0 9,42005951762 m, g400_f0750 R0 8,3437 m, g700_f0750 R0 11,4696 m (093).",
+ "base": "references/large_tokamak_rr10_IN.DAT",
+ "configs": [
+  {
+   "nom": "p400",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 400
+   }
+  },
+  {
+   "nom": "r500",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 500
+   },
+   "depart_de": "p400"
+  },
+  {
+   "nom": "r600",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 600
+   },
+   "depart_de": "r500"
+  },
+  {
+   "nom": "r700",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700
+   },
+   "depart_de": "r600"
+  },
+  {
+   "nom": "g400_f0875",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 400,
+    "boundu(109)": 0.0875,
+    "boundl(109)": 0.01,
+    "f_nd_alpha_thermal_electron": 0.0865
+   },
+   "depart_de": "p400"
+  },
+  {
+   "nom": "g400_f0750",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 400,
+    "boundu(109)": 0.075,
+    "boundl(109)": 0.01,
+    "f_nd_alpha_thermal_electron": 0.074
+   },
+   "depart_de": "g400_f0875"
+  },
+  {
+   "nom": "g400_f0625",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 400,
+    "boundu(109)": 0.0625,
+    "boundl(109)": 0.01,
+    "f_nd_alpha_thermal_electron": 0.0615
+   },
+   "depart_de": "g400_f0750"
+  },
+  {
+   "nom": "g400_f0575",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 400,
+    "boundu(109)": 0.0575,
+    "boundl(109)": 0.01,
+    "f_nd_alpha_thermal_electron": 0.0565
+   },
+   "depart_de": "g400_f0625"
+  },
+  {
+   "nom": "g400_f0525",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 400,
+    "boundu(109)": 0.0525,
+    "boundl(109)": 0.01,
+    "f_nd_alpha_thermal_electron": 0.0515
+   },
+   "depart_de": "g400_f0575"
+  },
+  {
+   "nom": "g400_f0500",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 400,
+    "boundu(109)": 0.05,
+    "boundl(109)": 0.01,
+    "f_nd_alpha_thermal_electron": 0.049
+   },
+   "depart_de": "g400_f0525"
+  },
+  {
+   "nom": "g400_f0750_t060",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 400,
+    "f_t_alpha_energy_confinement_min": 6.0,
+    "boundu(109)": 0.075
+   },
+   "depart_de": "g400_f0750"
+  },
+  {
+   "nom": "g400_f0750_t070",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 400,
+    "f_t_alpha_energy_confinement_min": 7.0,
+    "boundu(109)": 0.075
+   },
+   "depart_de": "g400_f0750_t060"
+  },
+  {
+   "nom": "g400_f0750_t075",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 400,
+    "f_t_alpha_energy_confinement_min": 7.5,
+    "boundu(109)": 0.075
+   },
+   "depart_de": "g400_f0750_t070"
+  },
+  {
+   "nom": "g400_f0750_t080",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 400,
+    "f_t_alpha_energy_confinement_min": 8.0,
+    "boundu(109)": 0.075
+   },
+   "depart_de": "g400_f0750_t075"
+  },
+  {
+   "nom": "g400_f0750_t085",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 400,
+    "f_t_alpha_energy_confinement_min": 8.5,
+    "boundu(109)": 0.075
+   },
+   "depart_de": "g400_f0750_t080"
+  },
+  {
+   "nom": "g400_f0750_t090",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 400,
+    "f_t_alpha_energy_confinement_min": 9.0,
+    "boundu(109)": 0.075
+   },
+   "depart_de": "g400_f0750_t085"
+  },
+  {
+   "nom": "g400_f0750_t095",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 400,
+    "f_t_alpha_energy_confinement_min": 9.5,
+    "boundu(109)": 0.075
+   },
+   "depart_de": "g400_f0750_t090"
+  },
+  {
+   "nom": "g400_f0750_t100",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 400,
+    "f_t_alpha_energy_confinement_min": 10.0,
+    "boundu(109)": 0.075
+   },
+   "depart_de": "g400_f0750_t095"
+  },
+  {
+   "nom": "g400_f1000_t060",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 400,
+    "f_t_alpha_energy_confinement_min": 6.0
+   },
+   "depart_de": "p400"
+  },
+  {
+   "nom": "g400_f1000_t070",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 400,
+    "f_t_alpha_energy_confinement_min": 7.0
+   },
+   "depart_de": "g400_f1000_t060"
+  },
+  {
+   "nom": "g400_f1000_t085",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 400,
+    "f_t_alpha_energy_confinement_min": 8.5
+   },
+   "depart_de": "g400_f1000_t070"
+  },
+  {
+   "nom": "g400_f1000_t090",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 400,
+    "f_t_alpha_energy_confinement_min": 9.0
+   },
+   "depart_de": "g400_f1000_t085"
+  },
+  {
+   "nom": "g400_f1000_t095",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 400,
+    "f_t_alpha_energy_confinement_min": 9.5
+   },
+   "depart_de": "g400_f1000_t090"
+  },
+  {
+   "nom": "g400_f1000_t100",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 400,
+    "f_t_alpha_energy_confinement_min": 10.0
+   },
+   "depart_de": "g400_f1000_t095"
+  },
+  {
+   "nom": "g700_f0875",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "boundu(109)": 0.0875,
+    "boundl(109)": 0.01,
+    "f_nd_alpha_thermal_electron": 0.0865
+   },
+   "depart_de": "r700"
+  },
+  {
+   "nom": "g700_f0750",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "boundu(109)": 0.075,
+    "boundl(109)": 0.01,
+    "f_nd_alpha_thermal_electron": 0.074
+   },
+   "depart_de": "g700_f0875"
+  },
+  {
+   "nom": "g700_f0725",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "boundu(109)": 0.0725,
+    "boundl(109)": 0.01,
+    "f_nd_alpha_thermal_electron": 0.0715
+   },
+   "depart_de": "g700_f0750"
+  },
+  {
+   "nom": "g700_f0700",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "boundu(109)": 0.07,
+    "boundl(109)": 0.01,
+    "f_nd_alpha_thermal_electron": 0.069
+   },
+   "depart_de": "g700_f0725"
+  },
+  {
+   "nom": "g700_f0675",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "boundu(109)": 0.0675,
+    "boundl(109)": 0.01,
+    "f_nd_alpha_thermal_electron": 0.0665
+   },
+   "depart_de": "g700_f0700"
+  },
+  {
+   "nom": "g700_f0650",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "boundu(109)": 0.065,
+    "boundl(109)": 0.01,
+    "f_nd_alpha_thermal_electron": 0.064
+   },
+   "depart_de": "g700_f0675"
+  },
+  {
+   "nom": "g700_f0625",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "boundu(109)": 0.0625,
+    "boundl(109)": 0.01,
+    "f_nd_alpha_thermal_electron": 0.0615
+   },
+   "depart_de": "g700_f0650"
+  },
+  {
+   "nom": "g700_f0600",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "boundu(109)": 0.06,
+    "boundl(109)": 0.01,
+    "f_nd_alpha_thermal_electron": 0.059
+   },
+   "depart_de": "g700_f0625"
+  },
+  {
+   "nom": "g700_f0575",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "boundu(109)": 0.0575,
+    "boundl(109)": 0.01,
+    "f_nd_alpha_thermal_electron": 0.0565
+   },
+   "depart_de": "g700_f0600"
+  },
+  {
+   "nom": "g700_f0550",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "boundu(109)": 0.055,
+    "boundl(109)": 0.01,
+    "f_nd_alpha_thermal_electron": 0.054
+   },
+   "depart_de": "g700_f0575"
+  },
+  {
+   "nom": "g700_f0525",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "boundu(109)": 0.0525,
+    "boundl(109)": 0.01,
+    "f_nd_alpha_thermal_electron": 0.0515
+   },
+   "depart_de": "g700_f0550"
+  },
+  {
+   "nom": "g700_f0500",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "boundu(109)": 0.05,
+    "boundl(109)": 0.01,
+    "f_nd_alpha_thermal_electron": 0.049
+   },
+   "depart_de": "g700_f0525"
+  },
+  {
+   "nom": "g700_f0750_t055",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "f_t_alpha_energy_confinement_min": 5.5,
+    "boundu(109)": 0.075
+   },
+   "depart_de": "g700_f0750"
+  },
+  {
+   "nom": "g700_f0750_t060",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "f_t_alpha_energy_confinement_min": 6.0,
+    "boundu(109)": 0.075
+   },
+   "depart_de": "g700_f0750_t055"
+  },
+  {
+   "nom": "g700_f0750_t065",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "f_t_alpha_energy_confinement_min": 6.5,
+    "boundu(109)": 0.075
+   },
+   "depart_de": "g700_f0750_t060"
+  },
+  {
+   "nom": "g700_f0750_t070",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "f_t_alpha_energy_confinement_min": 7.0,
+    "boundu(109)": 0.075
+   },
+   "depart_de": "g700_f0750_t065"
+  },
+  {
+   "nom": "g700_f1000_t055",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "f_t_alpha_energy_confinement_min": 5.5
+   },
+   "depart_de": "r700"
+  },
+  {
+   "nom": "g700_f1000_t060",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "f_t_alpha_energy_confinement_min": 6.0
+   },
+   "depart_de": "g700_f1000_t055"
+  },
+  {
+   "nom": "g700_f1000_t065",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "f_t_alpha_energy_confinement_min": 6.5
+   },
+   "depart_de": "g700_f1000_t060"
+  },
+  {
+   "nom": "g700_f1000_t070",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "f_t_alpha_energy_confinement_min": 7.0
+   },
+   "depart_de": "g700_f1000_t065"
+  },
+  {
+   "nom": "g700_f1000_t075",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "f_t_alpha_energy_confinement_min": 7.5
+   },
+   "depart_de": "g700_f1000_t070"
+  },
+  {
+   "nom": "g700_f1000_t080",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 700,
+    "f_t_alpha_energy_confinement_min": 8.0
+   },
+   "depart_de": "g700_f1000_t075"
+  },
+  {
+   "nom": "c450_f0750",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 450,
+    "boundu(109)": 0.075
+   },
+   "depart_de": "g400_f0750"
+  },
+  {
+   "nom": "c500_f0750",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 500,
+    "boundu(109)": 0.075
+   },
+   "depart_de": "c450_f0750"
+  },
+  {
+   "nom": "c550_f0750",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 550,
+    "boundu(109)": 0.075
+   },
+   "depart_de": "c500_f0750"
+  },
+  {
+   "nom": "c600_f0750",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 600,
+    "boundu(109)": 0.075
+   },
+   "depart_de": "c550_f0750"
+  },
+  {
+   "nom": "c650_f0750",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 650,
+    "boundu(109)": 0.075
+   },
+   "depart_de": "c600_f0750"
+  },
+  {
+   "nom": "c350_f0750",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 350,
+    "boundu(109)": 0.075
+   },
+   "depart_de": "g400_f0750"
+  },
+  {
+   "nom": "c300_f0750",
+   "params": {
+    "boundu(3)": 25.0,
+    "boundl(3)": 5.0,
+    "p_fusion_total_max_mw": 8000,
+    "p_plant_electric_net_required_mw": 300,
+    "boundu(109)": 0.075
+   },
+   "depart_de": "c350_f0750"
+  }
+ ]
+}

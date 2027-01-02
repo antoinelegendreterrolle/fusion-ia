@@ -166,3 +166,13 @@ nouvelle, explicitement décrite.
 - Pourquoi ça ne marche pas : 17/17 `ifail` 5 aux valeurs d'entrée (R0 8,0 m, Pnet 96,2 MW), aucun pas, comme `froid700` en 035 (A-05h). Les 17 mêmes relâchements par continuation depuis `r700` sont faisables : pas d'infaisabilité (règle 4).
 - À retenir : au-dessus de ~600 MWe dans cette base, un démarrage à froid est inutile ; n'utiliser que la continuation (chaîne p400 → r500 → r600 → r700), ou prévoir un second chemin par continuation.
 
+
+## 2027-01-02 — [A-06d] Borne f_He max 0,05 avec départ sous la borne basse (campagne 093)
+- Tenté : `g400_f0500`, `g700_f0500` (et leurs 10 suites en τα/τE) : `boundu(109)` 0,05 et départ de `f_nd_alpha_thermal_electron` à 0,049.
+- Pourquoi ça ne marche pas : `code_1` en 3,6-6,0 s, `ValueError: x is initially in an infeasible region because at least one x is lower than a lower bound` : la borne basse de la variable 109 vaut 0,05 par défaut, le départ 0,049 est dessous. Les suites échouent en cascade (démarrage à froid au-dessus de la borne haute resserrée). Erreur d'entrée, pas une infaisabilité.
+- À retenir : en resserrant une borne haute jusqu'à la borne basse par défaut, abaisser aussi `boundl(N)`. Repris en campagne 094 (`boundl(109)` 0,01).
+
+## 2027-01-02 — [A-06d] Grands pas en τα/τE et en f_He max (campagne 093)
+- Tenté : continuations τα/τE 7 → 8,5 (400 MWe, f_He 0,075), 8,5 → 10 (400 MWe, 0,10 ; 700 MWe, 0,15), 5 → 6 (700 MWe, 0,075), 6 → 7 (700 MWe, 0,10), et f_He max 0,075 → 0,0625 (700 MWe).
+- Pourquoi ça ne marche pas : 6 `ifail` 5 ; le dernier point faisable a déjà R0 +15 à +42 % (ex. `g400_f0750_t070` R0 11,907 m, +42,63 %). Probable approche d'un plafond, non démontrée (règle 4).
+- À retenir : au-delà de ~+15 % de R0 sous le verrou des cendres, pas de 0,5 en τα/τE et de 0,0025 en f_He. Repris en campagne 094.

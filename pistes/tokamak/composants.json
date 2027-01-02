@@ -598,8 +598,8 @@
      "source": "A-06b (campagnes 091 et 092 ; Hall et al. IAEA FEC 2021 diapositive 13 ; Kovari et al. 2016 tableau 5), A-06b2, A-06c (campagne 090), A-05a2"
     },
     {
-     "texte": "À 700 MWe, les cendres d'hélium plafonnent le confinement utile ; les deux nombres qui fixent ce verrou sont des hypothèses de conception : τHe*/τE = 5 est la règle d'ITER (f_He moyen 3,2 % à ITER) et 10 % d'hélium est un seuil de modélisation, pas une limite mesurée. Sensibilité en calcul (campagne 093).",
-     "source": "A-06d, campagnes/093_cendres_he_puissance/sources_helium.md (ITER FDR 2000 ch. 4 p. 9 tableau 4.3.1-1 ; Campbell et al. IAEA 1998 ITER/1 p. 6)"
+     "texte": "À 700 MWe, les cendres d'hélium plafonnent le confinement utile ; les deux nombres qui fixent ce verrou sont des hypothèses de conception : τHe*/τE = 5 est la règle d'ITER (f_He moyen 3,2 % à ITER) et 10 % d'hélium est un seuil de modélisation, pas une limite mesurée. Avec ces valeurs, les cendres prennent la main entre 600 et 625 MWe (H utilisable 1,09 à 700 MWe, 0,73 à 1100 MWe) ; à 7,5 % d'hélium toléré, 700 MWe coûte 41 % de plus ; à 15 %, le confinement redevient le verrou (provisoire). Reprise à petits pas : campagne 094.",
+     "source": "A-06d, campagnes/093_cendres_he_puissance/analyse.md et sources_helium.md (ITER FDR 2000 ch. 4 p. 9 tableau 4.3.1-1 ; Campbell et al. IAEA 1998 ITER/1 p. 6)"
     },
     {
      "texte": "Choix du premier zoom après la couche 0D.",
