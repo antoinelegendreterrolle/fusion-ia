@@ -1,0 +1,64 @@
+ref 095 : R0 8.3477240267 m, coe 535.519628
+ref 089 : R0 8.3477240267 m, coe 535.519628
+ref 091 : R0 8.3477240267 m, coe 535.519628
+
+Non faisables : f_cs375 (statut ok, 101.2 s, R0 8.0000), r_cs375 (statut ok, 12.2 s, R0 9.4934)
+
+cas                                            |   dR0 r   dR0 d   dR0 f |  dcoe r  dcoe d  dcoe f | 089 (+10 %, r) dR0 dcoe | linéaire dR0 dcoe
+Tresca CS 750 → 667 MPa (ITER, −11,1 %)        |   +1.35    +nan    +nan |   +0.90    +nan    +nan |   -0.88   -0.66 |   +0.97   +0.73
+Tresca CS 750 → 600 MPa (EU-DEMO, −20 %)       |   +3.06   +3.06   +3.10 |   +2.27   +2.27   +2.39 |   -0.88   -0.66 |   +1.76   +1.33
+Tresca CS 750 → 500 MPa (−33 %)                |   +7.09    +nan    +nan |   +5.76    +nan    +nan |   -0.88   -0.66 |   +2.93   +2.21
+Tresca CS 750 → 450 MPa (−40 %)                |  +13.72    +nan    +nan |  +22.47    +nan    +nan |   -0.88   -0.66 |   +3.52   +2.65
+Tresca CS 750 → 375 MPa (fatigue, −50 %)       |    +nan    +nan    +nan |    +nan    +nan    +nan |   -0.88   -0.66 |   +4.40   +3.31
+Tresca CS 750 → 1000 MPa (CHSN01, +33 %)       |   -1.94    +nan    +nan |   -1.23    +nan    +nan |   -0.88   -0.66 |   -2.93   -2.21
+divertor 10 → 9 MW T/m (EU DEMO1, −10 %)       |   +1.19    +nan   +0.46 |   +1.67    +nan  +14.35 |   -1.25   -1.81 |   +1.25   +1.81
+densité 1,0 → 0,9 n_G (−10 %)                  |   +2.78    +nan   +2.85 |   +5.97    +nan   +6.16 |   -2.38   -4.55 |   +2.38   +4.55
+τα/τE min 5 → 4 (ITER FDR, relâchement 20 %)   |   -0.75    +nan   -0.72 |   -1.79    +nan   -1.71 |   -0.42   -1.00 |   -0.83   -2.00
+CS 600 + divertor 9 + boîtier TF 660           |   +5.50    +nan   +5.55 |   +6.66    +nan   +6.79
+
+Relais : contraintes actives et bornes atteintes qui changent par rapport à ref (faisables)
+  d_cs600    : +CS coil BOP current density limit; −CS superconductor temperature margin lower limit
+  f_cs600    : +CS coil BOP current density limit; −CS superconductor temperature margin lower limit
+  f_dens090  : aucun
+  f_div9     : +Plasma injected power (Pₐᵤₓ) upper limit
+  f_prudent  : +CS coil BOP current density limit; −CS superconductor temperature margin lower limit
+  f_tae40    : aucun
+  r_cs1000   : aucun
+  r_cs450    : +CS coil BOP current density limit; −CS superconductor temperature margin lower limit; +borne dr_cs (min); −borne q95 (min)
+  r_cs500    : +CS coil BOP current density limit; −CS superconductor temperature margin lower limit
+  r_cs600    : +CS coil BOP current density limit; −CS superconductor temperature margin lower limit
+  r_cs667    : +CS coil BOP current density limit; −CS superconductor temperature margin lower limit
+  r_dens090  : aucun
+  r_div9     : aucun
+  r_prudent  : +CS coil BOP current density limit; −CS superconductor temperature margin lower limit
+  r_tae40    : aucun
+
+nom                     R0_m              B0_T             ne_m3           Pinj_MW             Ip_MA           Pfus_MW            B_pk_T        dr_tf_wp_m    capex_MUSD1990 coe_mUSD_kWh_1990
+d_cs600               8.6029           4.70775       6.95566e+19           75.0793           19.0643           1628.48           10.6231          0.459265           10814.3           547.699
+f_cs375                    8               5.7           7.5e+19           125.043           18.3985           1051.23            13.009               0.5           10641.9           2603.99
+f_cs600              8.60674           4.70638       6.95055e+19           75.0784           19.0673           1628.67           10.6459          0.460598           10827.6           548.345
+f_dens090            8.58556           5.05517       6.92429e+19           75.0463             20.43           1636.37           11.4738          0.520963           11211.2           568.488
+f_div9               8.38628           5.30903       8.04668e+19               200           20.9579           2162.32           12.2167          0.574544           12101.1           612.368
+f_prudent            8.81077           4.68695       6.76156e+19           75.0938           19.4387           1639.28           10.4814           0.45549           11304.9           571.894
+f_tae40              8.28785           4.71327       7.22855e+19           75.0887           18.3877           1621.55           10.8639          0.466832           10389.2           526.384
+r_cs1000             8.18561           4.88164       7.58028e+19           75.0748           18.8096           1622.88           11.3136          0.496388           10432.6           528.936
+r_cs375              9.49344            5.5748       5.84073e+19           75.0453           19.4943           1660.03            12.077          0.607798           13025.7           655.336
+r_cs450              9.49344            5.5748       5.84073e+19           75.0453           19.4943           1660.03            12.077          0.607798           13035.2           655.855
+r_cs500              8.93976           4.57831       6.50954e+19           75.0715           19.2661           1634.38           10.1334          0.435216           11194.8           566.363
+r_cs600               8.6029           4.70775       6.95567e+19           75.0793           19.0643           1628.48           10.6231          0.459265           10814.3           547.699
+r_cs667              8.46029           4.76535       7.15945e+19           75.0811           18.9777            1626.3           10.8466          0.470826           10664.9           540.366
+r_dens090            8.57983           5.05719       6.93168e+19           75.0468           20.4245           1636.08           11.4443          0.519006           11191.3           567.516
+r_div9               8.44745           4.82633        7.2621e+19           75.1007           19.1914           1630.92           10.9969          0.481294           10744.6           544.463
+r_prudent            8.80667           4.68832       6.76669e+19           75.0942           19.4353           1639.06           10.4581          0.454137             11290           571.171
+r_tae40              8.28493           4.71437       7.23279e+19            75.089           18.3855           1621.41           10.8464          0.465787           10379.7            525.92
+ref                  8.34772           4.81228       7.32747e+19           75.0793           18.9096            1624.9           11.0603          0.482571           10566.4            535.52
+
+Chaîne CS : pente de R0 (cm par MPa retiré) entre paliers
+  750 → 667 MPa : 0.136 cm/MPa
+  667 → 600 MPa : 0.213 cm/MPa
+  600 → 500 MPa : 0.337 cm/MPa
+  500 → 450 MPa : 1.107 cm/MPa
+
+Chemins CS 600 : r (chaîne) / d (direct) / f (froid) R0 = 8.602903 / 8.602905 / 8.606740
+Divertor 9 : r R0 8.447449 coe 544.463 Pinj 75.1 ; f R0 8.386281 coe 612.368 Pinj 200.0
+Prudent : somme des isolés (CS 600 r, div 9 r, boîtier 660 r de 091) +5.05 %, ensemble r +5.50 %
