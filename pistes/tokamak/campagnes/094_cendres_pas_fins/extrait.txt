@@ -1,0 +1,116 @@
+== 1. Contrôle contre 093 ==
+p400         R0 094 8.347724034465847 093 8.347724034466102 écart rel -3.06e-14 coe 094 535.5196 093 535.5196
+r500         R0 094 8.593309155324683 093 8.593309155324643 écart rel +4.44e-15 coe 094 461.4339 093 461.4339
+r600         R0 094 8.832427784440219 093 8.832427784439599 écart rel +7.02e-14 coe 094 413.8201 093 413.8201
+r700         R0 094 9.42005951762363 093 9.4200595176228 écart rel +8.82e-14 coe 094 403.4546 093 403.4546
+g400_f0875   R0 094 8.34374266693914 093 8.343742666908518 écart rel +3.67e-12 coe 094 534.8797 093 534.8797
+g400_f0750   R0 094 8.343683388492513 093 8.343683388551218 écart rel -7.04e-12 coe 094 534.8702 093 534.8702
+g700_f0875   R0 094 10.140316752295492 093 10.140316752179205 écart rel +1.15e-11 coe 094 453.3101 093 453.3101
+g700_f0750   R0 094 11.469639885396296 093 11.469639885342934 écart rel +4.65e-12 coe 094 568.1326 093 568.1326
+
+== 2. Descente de f_He max (τα/τE 5) ==
+-- 400 MWe (écarts vs p400)
+  p400               dep —                Pnet  400.0 R0   8.3477 (  +0.00 %) coe   535.52 (  +0.00 %) H 1.2000 fHe 0.0746 [H-] Pfus  1624.9
+  g400_f0875         dep p400             Pnet  400.0 R0   8.3437 (  -0.05 %) coe   534.88 (  -0.12 %) H 1.2000 fHe 0.0746 [H-] Pfus  1624.7
+  g400_f0750         dep g400_f0875       Pnet  400.0 R0   8.3437 (  -0.05 %) coe   534.87 (  -0.12 %) H 1.2000 fHe 0.0746 [HF] Pfus  1624.7
+  g400_f0625         dep g400_f0750       Pnet  400.0 R0   9.4532 ( +13.24 %) coe   652.57 ( +21.86 %) H 0.9168 fHe 0.0625 [-F] Pfus  1658.0
+  g400_f0575         dep g400_f0625       Pnet  400.0 R0  10.2763 ( +23.10 %) coe   759.18 ( +41.77 %) H 0.7857 fHe 0.0575 [-F] Pfus  1689.8
+  g400_f0525         dep g400_f0575       Pnet  400.0 R0  11.6501 ( +39.56 %) coe   978.61 ( +82.74 %) H 0.6405 fHe 0.0525 [-F] Pfus  1759.9
+  g400_f0500         dep g400_f0525       Pnet  400.0 R0  12.8278 ( +53.67 %) coe  1166.97 (+117.91 %) H 0.5689 fHe 0.0500 [-F] Pfus  1824.7
+-- 700 MWe (écarts vs r700)
+  r700               dep r600             Pnet  700.0 R0   9.4201 (  +0.00 %) coe   403.45 (  +0.00 %) H 1.0907 fHe 0.1000 [-F] Pfus  2431.9
+  g700_f0875         dep r700             Pnet  700.0 R0  10.1403 (  +7.65 %) coe   453.31 ( +12.36 %) H 0.9265 fHe 0.0875 [-F] Pfus  2461.7
+  g700_f0750         dep g700_f0875       Pnet  700.0 R0  11.4696 ( +21.76 %) coe   568.13 ( +40.82 %) H 0.7322 fHe 0.0750 [-F] Pfus  2527.3
+  g700_f0725         dep g700_f0750       Pnet  700.0 R0  11.8864 ( +26.18 %) coe   610.09 ( +51.22 %) H 0.6888 fHe 0.0725 [-F] Pfus  2550.2
+  g700_f0700         dep g700_f0725       Pnet  700.0 R0  12.5452 ( +33.18 %) coe   665.65 ( +64.99 %) H 0.6521 fHe 0.0700 [-F] Pfus  2570.0
+  g700_f0675         dep g700_f0700       Pnet  700.0 R0  13.4456 ( +42.73 %) coe   727.46 ( +80.31 %) H 0.6106 fHe 0.0675 [-F] Pfus  2616.6
+  g700_f0650         dep g700_f0675       ÉCHEC code_1 ifail None 23.1 s erreur File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/scipy/optimize/ viol []
+  g700_f0625         dep g700_f0650       ÉCHEC ok ifail 5.0 11.4 s erreur None viol ['TF quench hotspot current density upper limit -1.006', 'Net electric power lower limit -0.731', '(PₛₑₚBₜ / q₉₅AR₀) upper limit -0.472', 'Burn time lower limit -0.389']
+  g700_f0600         dep g700_f0625       ÉCHEC ok ifail 5.0 11.4 s erreur None viol ['TF quench hotspot current density upper limit -1.006', 'Net electric power lower limit -0.722', '(PₛₑₚBₜ / q₉₅AR₀) upper limit -0.491', 'Burn time lower limit -0.388']
+  g700_f0575         dep g700_f0600       ÉCHEC ok ifail 5.0 11.6 s erreur None viol ['TF quench hotspot current density upper limit -1.006', 'Net electric power lower limit -0.713', '(PₛₑₚBₜ / q₉₅AR₀) upper limit -0.511', 'Burn time lower limit -0.386']
+  g700_f0550         dep g700_f0575       ÉCHEC ok ifail 5.0 11.5 s erreur None viol ['TF quench hotspot current density upper limit -1.006', 'Net electric power lower limit -0.704', '(PₛₑₚBₜ / q₉₅AR₀) upper limit -0.530', 'Burn time lower limit -0.385']
+  g700_f0525         dep g700_f0550       ÉCHEC ok ifail 5.0 11.5 s erreur None viol ['TF quench hotspot current density upper limit -1.006', 'Net electric power lower limit -0.695', '(PₛₑₚBₜ / q₉₅AR₀) upper limit -0.549', 'Burn time lower limit -0.383']
+  g700_f0500         dep g700_f0525       ÉCHEC ok ifail 5.0 11.6 s erreur None viol ['TF quench hotspot current density upper limit -1.006', 'Net electric power lower limit -0.685', '(PₛₑₚBₜ / q₉₅AR₀) upper limit -0.569', 'Burn time lower limit -0.382']
+
+== 3. Montée de τα/τE min ==
+-- 400 MWe, f_He max 0.075 (écarts vs p400)
+  g400_f0750_t060    dep g400_f0750       Pnet  400.0 R0   9.6568 ( +15.68 %) coe   681.39 ( +27.24 %) H 0.8908 fHe 0.0750 [-F] Pfus  1668.1
+  g400_f0750_t070    dep g400_f0750_t060  Pnet  400.0 R0  11.9067 ( +42.63 %) coe  1034.44 ( +93.16 %) H 0.6360 fHe 0.0750 [-F] Pfus  1776.9
+  g400_f0750_t075    dep g400_f0750_t070  ÉCHEC ok ifail 5.0 132.1 s erreur None viol ['(PₛₑₚBₜ / q₉₅AR₀) upper limit -0.155', 'Net electric power lower limit -0.144', 'CS coil BOP current density limit -0.006', 'TF quench dump voltage upper limit -0.003']
+  g400_f0750_t080    dep g400_f0750_t075  ÉCHEC code_1 ifail None 8.3 s erreur File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pyvmcon/vmcon.p viol []
+  g400_f0750_t085    dep g400_f0750_t080  ÉCHEC code_1 ifail None 7.9 s erreur File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pyvmcon/vmcon.p viol []
+  g400_f0750_t090    dep g400_f0750_t085  ÉCHEC code_1 ifail None 7.9 s erreur File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pyvmcon/vmcon.p viol []
+  g400_f0750_t095    dep g400_f0750_t090  ÉCHEC code_1 ifail None 8.1 s erreur File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pyvmcon/vmcon.p viol []
+  g400_f0750_t100    dep g400_f0750_t095  ÉCHEC code_1 ifail None 5.1 s erreur File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pyvmcon/vmcon.p viol []
+-- 400 MWe, f_He max 0.100 (écarts vs p400)
+  g400_f1000_t060    dep p400             Pnet  400.0 R0   8.4136 (  +0.79 %) coe   545.99 (  +1.95 %) H 1.2000 fHe 0.0918 [H-] Pfus  1628.6
+  g400_f1000_t070    dep g400_f1000_t060  Pnet  400.0 R0   8.9571 (  +7.30 %) coe   606.37 ( +13.23 %) H 1.0560 fHe 0.1000 [-F] Pfus  1649.2
+  g400_f1000_t085    dep g400_f1000_t070  Pnet  400.0 R0  10.9645 ( +31.35 %) coe   880.80 ( +64.48 %) H 0.7377 fHe 0.1000 [-F] Pfus  1730.9
+  g400_f1000_t090    dep g400_f1000_t085  Pnet  400.0 R0  11.9788 ( +43.50 %) coe  1056.32 ( +97.25 %) H 0.6468 fHe 0.1000 [-F] Pfus  1783.3
+  g400_f1000_t095    dep g400_f1000_t090  Pnet  400.0 R0  13.6913 ( +64.01 %) coe  1270.81 (+137.30 %) H 0.5725 fHe 0.1000 [-F] Pfus  1874.6
+  g400_f1000_t100    dep g400_f1000_t095  ÉCHEC ok ifail 5.0 21.7 s erreur None viol ['Alpha to energy confinement ratio (τ α/τₑ) lo -0.050']
+-- 700 MWe, f_He max 0.075 (écarts vs r700)
+  g700_f0750_t055    dep g700_f0750       Pnet  700.0 R0  13.5858 ( +44.22 %) coe   735.69 ( +82.35 %) H 0.6123 fHe 0.0750 [-F] Pfus  2625.4
+  g700_f0750_t060    dep g700_f0750_t055  ÉCHEC ok ifail 5.0 20.6 s erreur None viol ['Alpha to energy confinement ratio (τ α/τₑ) lo -0.083', 'TF coil case stress upper limit -0.007']
+  g700_f0750_t065    dep g700_f0750_t060  ÉCHEC code_1 ifail None 7.9 s erreur File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pyvmcon/vmcon.p viol []
+  g700_f0750_t070    dep g700_f0750_t065  ÉCHEC code_1 ifail None 8.0 s erreur File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pyvmcon/vmcon.p viol []
+-- 700 MWe, f_He max 0.100 (écarts vs r700)
+  g700_f1000_t055    dep r700             Pnet  700.0 R0  10.0802 (  +7.01 %) coe   452.47 ( +12.15 %) H 0.9514 fHe 0.1000 [-F] Pfus  2460.8
+  g700_f1000_t060    dep g700_f1000_t055  Pnet  700.0 R0  10.8604 ( +15.29 %) coe   518.78 ( +28.58 %) H 0.8283 fHe 0.1000 [-F] Pfus  2498.7
+  g700_f1000_t065    dep g700_f1000_t060  Pnet  700.0 R0  11.9198 ( +26.54 %) coe   619.81 ( +53.63 %) H 0.7235 fHe 0.1000 [-F] Pfus  2540.5
+  g700_f1000_t070    dep g700_f1000_t065  Pnet  700.0 R0  13.8682 ( +47.22 %) coe   748.89 ( +85.62 %) H 0.6287 fHe 0.1000 [-F] Pfus  2643.4
+  g700_f1000_t075    dep g700_f1000_t070  ÉCHEC ok ifail 5.0 15.3 s erreur None viol ['Alpha to energy confinement ratio (τ α/τₑ) lo -0.067', 'TF coil case stress upper limit -0.003']
+  g700_f1000_t080    dep g700_f1000_t075  ÉCHEC ok ifail 5.0 14.7 s erreur None viol ['TF quench hotspot current density upper limit -1.006', 'Net electric power lower limit -0.863', 'Burn time lower limit -0.412', 'CS superconductor temperature margin lower li -0.219']
+
+== 4. Chaîne en puissance à f_He max 0,075 (τα/τE 5) ==
+  c300_f0750         dep c350_f0750       Pnet  300.0 R0   8.0699 (  -3.28 %) coe   657.00 ( +22.83 %) H 1.2000 fHe 0.0637 [H-] Pfus  1360.3
+  c350_f0750         dep g400_f0750       Pnet  350.0 R0   8.2111 (  -1.59 %) coe   587.72 (  +9.88 %) H 1.2000 fHe 0.0691 [H-] Pfus  1492.6
+  g400_f0750         dep g400_f0875       Pnet  400.0 R0   8.3437 (  +0.00 %) coe   534.87 (  +0.00 %) H 1.2000 fHe 0.0746 [HF] Pfus  1624.7
+  c450_f0750         dep g400_f0750       Pnet  450.0 R0   8.7971 (  +5.43 %) coe   523.05 (  -2.21 %) H 1.0963 fHe 0.0750 [-F] Pfus  1768.4
+  c500_f0750         dep c450_f0750       Pnet  500.0 R0   9.2882 ( +11.32 %) coe   520.57 (  -2.67 %) H 1.0013 fHe 0.0750 [-F] Pfus  1915.1
+  c550_f0750         dep c500_f0750       Pnet  550.0 R0   9.8013 ( +17.47 %) coe   524.37 (  -1.96 %) H 0.9200 fHe 0.0750 [-F] Pfus  2063.9
+  c600_f0750         dep c550_f0750       Pnet  600.0 R0  10.3324 ( +23.84 %) coe   533.49 (  -0.26 %) H 0.8493 fHe 0.0750 [-F] Pfus  2215.2
+  c650_f0750         dep c600_f0750       Pnet  650.0 R0  10.8863 ( +30.47 %) coe   548.30 (  +2.51 %) H 0.7872 fHe 0.0750 [-F] Pfus  2369.4
+  g700_f0750         dep g700_f0875       Pnet  700.0 R0  11.4696 ( +37.46 %) coe   568.13 (  +6.22 %) H 0.7322 fHe 0.0750 [-F] Pfus  2527.3
+Référence f_He max 0,10 (même base) :
+  p400               dep —                Pnet  400.0 R0   8.3477 (  +0.00 %) coe   535.52 (  +0.00 %) H 1.2000 fHe 0.0746 [H-] Pfus  1624.9
+  r500               dep p400             Pnet  500.0 R0   8.5933 (  +2.94 %) coe   461.43 ( -13.83 %) H 1.2000 fHe 0.0857 [H-] Pfus  1889.0
+  r600               dep r500             Pnet  600.0 R0   8.8324 (  +5.81 %) coe   413.82 ( -22.73 %) H 1.2000 fHe 0.0972 [H-] Pfus  2153.7
+  r700               dep r600             Pnet  700.0 R0   9.4201 ( +12.85 %) coe   403.45 ( -24.66 %) H 1.0907 fHe 0.1000 [-F] Pfus  2431.9
+
+== 5. Recalcul indépendant de f_He requis (ratio x tauE x S_alpha / n_e) ==
+c300_f0750         ratio  5.0 f_He requis 0.0637 solution 0.0637 écart  +0.12 %
+c350_f0750         ratio  5.0 f_He requis 0.0692 solution 0.0691 écart  +0.12 %
+c450_f0750         ratio  5.0 f_He requis 0.0751 solution 0.0750 écart  +0.12 %
+c500_f0750         ratio  5.0 f_He requis 0.0751 solution 0.0750 écart  +0.12 %
+c550_f0750         ratio  5.0 f_He requis 0.0751 solution 0.0750 écart  +0.12 %
+c600_f0750         ratio  5.0 f_He requis 0.0751 solution 0.0750 écart  +0.11 %
+c650_f0750         ratio  5.0 f_He requis 0.0751 solution 0.0750 écart  +0.11 %
+g400_f0500         ratio  5.0 f_He requis 0.0501 solution 0.0500 écart  +0.10 %
+g400_f0525         ratio  5.0 f_He requis 0.0526 solution 0.0525 écart  +0.10 %
+g400_f0575         ratio  5.0 f_He requis 0.0576 solution 0.0575 écart  +0.11 %
+g400_f0625         ratio  5.0 f_He requis 0.0626 solution 0.0625 écart  +0.11 %
+g400_f0750         ratio  5.0 f_He requis 0.0747 solution 0.0746 écart  +0.12 %
+g400_f0750_t060    ratio  6.0 f_He requis 0.0751 solution 0.0750 écart  +0.11 %
+g400_f0750_t070    ratio  7.0 f_He requis 0.0751 solution 0.0750 écart  +0.11 %
+g400_f0875         ratio  5.0 f_He requis 0.0747 solution 0.0746 écart  +0.12 %
+g400_f1000_t060    ratio  6.0 f_He requis 0.0919 solution 0.0918 écart  +0.12 %
+g400_f1000_t070    ratio  7.0 f_He requis 0.1001 solution 0.1000 écart  +0.12 %
+g400_f1000_t085    ratio  8.5 f_He requis 0.1001 solution 0.1000 écart  +0.11 %
+g400_f1000_t090    ratio  9.0 f_He requis 0.1001 solution 0.1000 écart  +0.11 %
+g400_f1000_t095    ratio  9.5 f_He requis 0.1001 solution 0.1000 écart  +0.11 %
+g700_f0675         ratio  5.0 f_He requis 0.0676 solution 0.0675 écart  +0.11 %
+g700_f0700         ratio  5.0 f_He requis 0.0701 solution 0.0700 écart  +0.11 %
+g700_f0725         ratio  5.0 f_He requis 0.0726 solution 0.0725 écart  +0.11 %
+g700_f0750         ratio  5.0 f_He requis 0.0751 solution 0.0750 écart  +0.11 %
+g700_f0750_t055    ratio  5.5 f_He requis 0.0751 solution 0.0750 écart  +0.11 %
+g700_f0875         ratio  5.0 f_He requis 0.0876 solution 0.0875 écart  +0.12 %
+g700_f1000_t055    ratio  5.5 f_He requis 0.1001 solution 0.1000 écart  +0.12 %
+g700_f1000_t060    ratio  6.0 f_He requis 0.1001 solution 0.1000 écart  +0.12 %
+g700_f1000_t065    ratio  6.5 f_He requis 0.1001 solution 0.1000 écart  +0.11 %
+g700_f1000_t070    ratio  7.0 f_He requis 0.1001 solution 0.1000 écart  +0.11 %
+p400               ratio  5.0 f_He requis 0.0747 solution 0.0746 écart  +0.12 %
+r500               ratio  5.0 f_He requis 0.0858 solution 0.0857 écart  +0.13 %
+r600               ratio  5.0 f_He requis 0.0973 solution 0.0972 écart  +0.13 %
+r700               ratio  5.0 f_He requis 0.1001 solution 0.1000 écart  +0.13 %
+écart min +0.10 % max +0.13 % sur 34 faisables
