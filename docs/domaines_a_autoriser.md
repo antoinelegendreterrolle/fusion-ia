@@ -63,3 +63,10 @@ Ajoutés :
 - pure.mpg.de
 - scipub.euro-fusion.org
 - lac913.epfl.ch
+
+**02/01/2027** (A-06b2, limites du solénoïde et du divertor d'EU-DEMO)
+- infoscience.epfl.ch — https://infoscience.epfl.ch/record/302289/files/Parametric_DEMO_CS_Final.pdf — étude paramétrique du solénoïde d'EU-DEMO (contrainte admissible en fatigue).
+- mediatum.ub.tum.de — https://mediatum.ub.tum.de/doc/1765620/1765620.pdf — thèse donnant PsepB/qAR = 9,2 MW T/m pour EU-DEMO.
+- publikationen.bibliothek.kit.edu — https://publikationen.bibliothek.kit.edu/1000138063/127699596 — critère de protection du divertor d'EU-DEMO.
+- core.ac.uk — https://core.ac.uk/download/210923036.pdf — version ouverte d'un article sur les limites du divertor de DEMO.
+- pure.mpg.de répond maintenant 403 (serveur) pour Siccinio_Figure.pdf, bien qu'autorisé le 01/01/2027.
