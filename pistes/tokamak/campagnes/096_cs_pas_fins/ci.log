@@ -1,0 +1,32 @@
+25 configurations, 4 en parallèle (~90 s chacune sur 1 cœur pour le grand tokamak de référence)
+  f_cs500: ok, faisable=True, 133.4 s, saturées=11
+  f_cs450: ok, faisable=True, 133.4 s, saturées=11
+  f_div9: ok, faisable=True, 135.1 s, saturées=12
+  ref: ok, faisable=True, 140.2 s, saturées=11
+  b_div10: ok, faisable=True, 16.2 s, saturées=12
+  r_cs667: ok, faisable=True, 52.9 s, saturées=11
+  d_cs450: ok, faisable=True, 75.3 s, saturées=11
+  d_cs500: ok, faisable=True, 100.9 s, saturées=11
+  b_div9: ok, faisable=True, 10.6 s, saturées=12
+  r_cs600: ok, faisable=True, 30.0 s, saturées=11
+  r_cs500: ok, faisable=True, 31.9 s, saturées=11
+  p_cs487_5: ok, faisable=True, 35.6 s, saturées=11
+  r_cs450: ok, faisable=True, 64.2 s, saturées=11
+  p_cs475: ok, faisable=True, 33.1 s, saturées=11
+  q_cs425: ok, faisable=True, 191.7 s, saturées=12
+  p_cs462_5: ok, faisable=True, 35.7 s, saturées=11
+  q_cs400: ok, faisable=False, 46.6 s, saturées=2
+  q_cs375: départ q_cs400 non faisable, démarrage à froid
+  q_cs375: ok, faisable=False, 7.9 s, saturées=0
+  p_cs450: ok, faisable=True, 50.5 s, saturées=11
+  p_cs437_5: ok, faisable=True, 109.9 s, saturées=11
+  p_cs425: ok, faisable=True, 78.8 s, saturées=12
+  p_cs412_5: ok, faisable=False, 45.0 s, saturées=3
+  p_cs400: départ p_cs412_5 non faisable, démarrage à froid
+  p_cs400: ok, faisable=False, 7.6 s, saturées=0
+  p_cs387_5: départ p_cs400 non faisable, démarrage à froid
+  p_cs387_5: ok, faisable=False, 7.6 s, saturées=0
+  p_cs375: départ p_cs387_5 non faisable, démarrage à froid
+  p_cs375: ok, faisable=False, 7.5 s, saturées=0
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/096_cs_pas_fins/resultats.csv
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/096_cs_pas_fins/verrous.md
