@@ -58,5 +58,11 @@ for n in R:
     e = 100 * (req / fhe(n) - 1); ec.append(e)
     p(f"{n:18s} ratio {ratio:4.1f} f_He requis {req:.4f} solution {fhe(n):.4f} écart {e:+6.2f} %")
 p(f"écart min {min(ec):+.2f} % max {max(ec):+.2f} % sur {len(ec)} faisables")
+
+p("\n== 6. Même exigence f_He max / (τα/τE min), tolérance d'hélium différente (effet de dilution) ==")
+for a, b in (("g400_f0625", "g400_f0750_t060"), ("g400_f0575", "g400_f1000_t085"), ("g700_f0675", "g700_f0750_t055"), ("g700_f0700", "g700_f1000_t070")):
+    qa = J[a]["params"]["boundu(109)"] / float(J[a]["params"].get("f_t_alpha_energy_confinement_min", 5.0))
+    qb = J[b]["params"].get("boundu(109)", 0.10) / float(J[b]["params"].get("f_t_alpha_energy_confinement_min", 5.0))
+    p(f"{a:12s} quotient {qa:.5f} R0 {f(a,'R0_m'):.4f} | {b:16s} quotient {qb:.5f} R0 {f(b,'R0_m'):.4f} ({g(b,a,'R0_m'):+.2f} %)")
 (ici / "extrait.txt").write_text("\n".join(out) + "\n")
 print("\n".join(out))

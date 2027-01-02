@@ -85,4 +85,6 @@ Chiffres : `../campagnes/093_cendres_he_puissance/analyse.md` (extraits par `ext
 - Base (f_He max 0,10, τα/τE 5) : le confinement est le verrou jusqu'à 600 MWe (H 1,2000 en butée) ; les deux bornes sont atteintes ensemble à 625 MWe (H 1,1978) ; au-delà, les cendres plafonnent le confinement utile (H 1,0907 à 700, 0,7261 à 1100 MWe).
 - Prix des cendres selon la puissance : f_He max 0,10 → 0,11 vaut −0,00 % de R0 à 600, −3,63 % à 700, −6,88 % à 1100 MWe ; τα/τE 5 → 4,5 vaut −0,62 %, −4,45 %, −13,41 %.
 - À 400 MWe, le verrou apparaît à f_He max 0,075 ou τα/τE 7 (R0 +7,30 % à τα/τE 7) ; à 700 MWe, f_He max 0,075 coûte +21,76 % de R0 et +40,82 % de coût, f_He max 0,15 ramène le confinement en tête (hfact 1,32 : −3,22 %).
-- Reprise à petits pas des échecs et minimum du coût à f_He max 0,075 : campagne 094 (en calcul).
+- Reprise à petits pas (campagne 094, `../campagnes/094_cendres_pas_fins/analyse.md`, `extrait.py` → `extrait.txt`) : aucune infaisabilité démontrée. 400 MWe passe à f_He max 0,05 (R0 +53,67 %, coût +117,91 %) ; 700 MWe jusqu'à 0,0675 (R0 +42,73 %, coût +80,31 %), plafond plus bas non tranché (plantage numérique à 0,065).
+- À f_He max 0,075, le coût minimal de la chaîne passe de 700 MWe à 500 MWe (520,57, +29,03 % par rapport à `r700` à 0,10), fond plat (+0,48 % à 450, +0,73 % à 550 MWe).
+- À exigence f_He max / (τα/τE min) égale, tolérer plus d'hélium coûte plus (dilution) : +1,04 à +10,55 % de R0 sur 4 paires.

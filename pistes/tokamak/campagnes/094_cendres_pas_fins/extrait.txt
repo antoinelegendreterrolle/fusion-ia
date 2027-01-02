@@ -114,3 +114,9 @@ r500               ratio  5.0 f_He requis 0.0858 solution 0.0857 écart  +0.13 %
 r600               ratio  5.0 f_He requis 0.0973 solution 0.0972 écart  +0.13 %
 r700               ratio  5.0 f_He requis 0.1001 solution 0.1000 écart  +0.13 %
 écart min +0.10 % max +0.13 % sur 34 faisables
+
+== 6. Même exigence f_He max / (τα/τE min), tolérance d'hélium différente (effet de dilution) ==
+g400_f0625   quotient 0.01250 R0 9.4532 | g400_f0750_t060  quotient 0.01250 R0 9.6568 (+2.15 %)
+g400_f0575   quotient 0.01150 R0 10.2763 | g400_f1000_t085  quotient 0.01176 R0 10.9645 (+6.70 %)
+g700_f0675   quotient 0.01350 R0 13.4456 | g700_f0750_t055  quotient 0.01364 R0 13.5858 (+1.04 %)
+g700_f0700   quotient 0.01400 R0 12.5452 | g700_f1000_t070  quotient 0.01429 R0 13.8682 (+10.55 %)

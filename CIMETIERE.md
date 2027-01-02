@@ -176,3 +176,8 @@ nouvelle, explicitement décrite.
 - Tenté : continuations τα/τE 7 → 8,5 (400 MWe, f_He 0,075), 8,5 → 10 (400 MWe, 0,10 ; 700 MWe, 0,15), 5 → 6 (700 MWe, 0,075), 6 → 7 (700 MWe, 0,10), et f_He max 0,075 → 0,0625 (700 MWe).
 - Pourquoi ça ne marche pas : 6 `ifail` 5 ; le dernier point faisable a déjà R0 +15 à +42 % (ex. `g400_f0750_t070` R0 11,907 m, +42,63 %). Probable approche d'un plafond, non démontrée (règle 4).
 - À retenir : au-delà de ~+15 % de R0 sous le verrou des cendres, pas de 0,5 en τα/τE et de 0,0025 en f_He. Repris en campagne 094.
+
+## 2027-01-02 — [A-06d] Reprise à petits pas des cendres d'hélium (campagne 094)
+- Tenté : descente de f_He max à 700 MWe par pas de 0,0025 sous 0,0675 ; montée de τα/τE min par pas de 0,5 au-delà des derniers faisables.
+- Pourquoi ça ne marche pas : `g700_f0650` plante en 23,1 s dans une résolution interne (`RuntimeError: Failed to converge after 50 iterations, value is nan`, scipy `newton`), ce n'est pas un `ifail` ; les 6 suites partent à froid (R0 8,0 m) et échouent (`ifail` 5, point chaud TF −1,006). τα/τE : `ifail` 5 au pas suivant le dernier faisable (`g400_f0750_t075` ; `g400_f1000_t100` ; `g700_f0750_t060` ; `g700_f1000_t075`), contrainte τα/τE violée de 5 à 8 % ; cascades `code_1` (départ au-dessus de la borne). Derniers faisables : R0 11,9-13,9 m (+42 à +64 %).
+- À retenir : pas d'infaisabilité démontrée (règle 4). Une reprise demande des pas de 0,001 en f_He et 0,1 en τα/τE (A-06e) ; dans une chaîne, un point planté fait partir tous les suivants à froid : prévoir des chemins parallèles depuis le dernier faisable.
