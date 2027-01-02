@@ -72,7 +72,28 @@ Le confinement reste de loin le verrou le plus cher (facteur ≈ 7 sur R0 face �
 est presque linéaire (la règle de trois de 089 donnait −5,71 %), celui de la tension de décharge très sous-linéaire
 (−1,72 % prédits, −0,78 % obtenus). Le prix du confinement est asymétrique : un écart en moins coûte 1,3 fois
 plus de R0 (1,5 fois plus de coût) qu'un écart en plus n'en rapporte (campagne 092, `prix.txt`). Densité, q95 et autres
-limites : pas encore d'écart publié lu (A-06b2).
+limites : voir ci-dessous (A-06b2).
+
+### Limites restantes à une valeur publiée (A-06b2, campagne 095, provisoire)
+Valeurs publiées et citations : `../campagnes/095_prix_effort_egal_2/sources_limites.md` ; chiffres :
+`../campagnes/095_prix_effort_egal_2/analyse.md` et `prix.txt`.
+
+| Limite à une valeur publiée | ΔR0 | Δcoût |
+|---|---|---|
+| Solénoïde 667 MPa (ITER ; base 750) | +1,35 % | +0,90 % |
+| Solénoïde 600 MPa (EU-DEMO) | +3,06 % | +2,27 % |
+| Solénoïde 450 MPa | +13,72 % | +22,47 % |
+| Solénoïde 375 MPa (fatigue) | non convergé (reprise en 096) | |
+| Solénoïde 1000 MPa (CHSN01) | −1,94 % | −1,23 % |
+| Divertor 9 MW T/m (EU DEMO1 ; base 10) | +1,19 % | +1,67 % |
+| Densité 0,9 n_G | +2,78 % | +5,97 % |
+| τα/τE 4 (ITER FDR ; base 5) | −0,75 % | −1,79 % |
+| CS 600 + divertor 9 + boîtier TF 660 ensemble | +5,50 % | +6,66 % |
+
+Le solénoïde est un verrou convexe : 0,14 cm de R0 par MPa retiré près de 750 MPa, 1,1 cm/MPa entre 500 et
+450 MPa ; le relâcher (1000 MPa) rapporte peu. Densité, divertor et cendres restent presque linéaires. Aligner
+la base sur EU-DEMO coûte autant qu'un écart publié de confinement. Au divertor 9, un départ à froid trouve un
+R0 plus petit (+0,46 %) mais un coût +14,35 % (chauffage 200 MW) : le minimum de R0 n'est pas unique.
 
 
 ## Origine des hypothèses « cendres d'hélium » (A-06d, 2027-01-02)

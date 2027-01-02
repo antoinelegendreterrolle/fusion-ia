@@ -1268,3 +1268,11 @@ Une entrée par exécution, la plus récente en bas. Format dans `CLAUDE.md`.
 - Conclusion : les valeurs publiées pour le solénoïde et le divertor sont plus sévères que la base : la question devient « combien coûte l'alignement sur EU-DEMO », pas seulement « combien rapporte un relâchement ». Provisoire, en attente de 095.
 - Statut de l'unité : ATTENTE CALCUL (campagne 095).
 - Suite proposée : analyser 095 (contrôle `ref` au bit près de 089/091 ; ΔR0 et Δcoût par limite, relais ; tableau à effort égal complet dans `fiches/prix_des_verrous.md`) ; reprendre à petits pas les chaînes CS qui échouent (règle 4).
+
+## 2027-01-02 04:45 — [A-06b2] Campagne 095 analysée : s'aligner sur EU-DEMO coûte 5,5 % de R0 ; campagne 096 poussée
+- Tenté : `campagnes_a_analyser.sh` → 095 à analyser (traitée d'abord) ; aucune PR ouverte (API). Pas de V-07 (faite le 2027-01-01). Rien installé. Script `095_prix_effort_egal_2/prix.py` (→ `prix.txt`) : écarts à `ref`, comparaison et extrapolation linéaire de 089, relais de contraintes, pentes de la chaîne CS. Analyse `095_prix_effort_egal_2/analyse.md`. Campagne `096_cs_pas_fins` (25 configurations, `generer.py`, dépendances vérifiées, `ref` identique à 095).
+- Résultat (chiffres, liens vers fichiers) : 16/18 faisables ; `ref` R0 8,3477240267 m = 089/091. CS 600 (EU-DEMO) +3,06 % de R0 ; CS 450 +13,72 % / coût +22,47 % ; CS 1000 −1,94 % ; divertor 9 +1,19 % (chaîne) ou +0,46 % avec coût +14,35 % (à froid, Pinj 200 MW) ; densité 0,9 +2,78 % ; τα/τE 4 −0,75 % ; ensemble EU-DEMO +5,50 % / +6,66 % (somme des isolés +5,05 %). CS 375 : 2 échecs (`ifail` 5) → CIMETIÈRE.
+- Conclusion : la base est optimiste sur le solénoïde et le divertor par rapport à EU-DEMO ; le solénoïde est un verrou convexe (pente ×8 entre 750 et 450 MPa) ; densité, divertor et cendres restent linéaires (provisoire). Rien de contraire à une publication : pas de PR. Fiche `prix_des_verrous.md` et `composants.json` complétés.
+- Statut de l'unité : A-06b2 ATTENTE CALCUL (campagne 096).
+- Suite proposée : analyser 096 (contrôle au bit près ; CS 375 faisable ? saut à 450 = branche ou pente ; branche Pinj 200 à divertor 10 contre `ref`) ; puis clore A-06b2 ; T-01 ou piste B.
+

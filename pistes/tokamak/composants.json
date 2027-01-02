@@ -590,6 +590,10 @@
     {
      "texte": "À effort égal (écart publié au lieu de 10 %) : +15 % de confinement (incertitude ITPA20) donne −5,5 % de R0 et −7,6 % de coût ; doubler la tension de décharge TF (choix DEMO A) seulement −0,8 % ; le boîtier TF à 660 MPa (DEMO A, plus sévère) coûte +0,8 % de R0 ; −15 % de confinement coûte +7,2 % de R0 et +11,4 % de coût, plus que le gain symétrique (provisoire).",
      "source": "A-06b, campagnes 091 et 092 (analyse.md, prix.txt)"
+    },
+    {
+     "texte": "Limites d'ingénierie aux valeurs publiées d'ITER et d'EU-DEMO : solénoïde à 600 MPa au lieu de 750, +3,1 % de R0 ; à 450 MPa, +13,7 % (le prix s'emballe) ; divertor à 9 MW T/m au lieu de 10, +1,2 % ; densité à 0,9 fois Greenwald, +2,8 % ; les trois choix d'EU-DEMO ensemble (avec le boîtier TF à 660 MPa), +5,5 % de R0 et +6,7 % de coût, autant qu'un écart publié de confinement (provisoire).",
+     "source": "A-06b2, campagnes/095_prix_effort_egal_2/analyse.md, prix.txt et sources_limites.md (Auclair et al. arXiv:2606.07201 tableau 3 p. 13 ; Asakura et al. LLNL-CONF-855676 p. 6)"
     }
    ],
    "verrous": [

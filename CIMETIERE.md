@@ -181,3 +181,9 @@ nouvelle, explicitement décrite.
 - Tenté : descente de f_He max à 700 MWe par pas de 0,0025 sous 0,0675 ; montée de τα/τE min par pas de 0,5 au-delà des derniers faisables.
 - Pourquoi ça ne marche pas : `g700_f0650` plante en 23,1 s dans une résolution interne (`RuntimeError: Failed to converge after 50 iterations, value is nan`, scipy `newton`), ce n'est pas un `ifail` ; les 6 suites partent à froid (R0 8,0 m) et échouent (`ifail` 5, point chaud TF −1,006). τα/τE : `ifail` 5 au pas suivant le dernier faisable (`g400_f0750_t075` ; `g400_f1000_t100` ; `g700_f0750_t060` ; `g700_f1000_t075`), contrainte τα/τE violée de 5 à 8 % ; cascades `code_1` (départ au-dessus de la borne). Derniers faisables : R0 11,9-13,9 m (+42 à +64 %).
 - À retenir : pas d'infaisabilité démontrée (règle 4). Une reprise demande des pas de 0,001 en f_He et 0,1 en τα/τE (A-06e) ; dans une chaîne, un point planté fait partir tous les suivants à froid : prévoir des chemins parallèles depuis le dernier faisable.
+
+## 2027-01-02 — [A-06b2] Tresca du solénoïde à 375 MPa (campagne 095)
+- Tenté : `r_cs375` depuis `r_cs450` (pas de 75 MPa) et `f_cs375` à froid, sur la base `large_tokamak_rr10_IN.DAT` à 400 MWe.
+- Pourquoi ça ne marche pas : `r_cs375` `ifail` 5 en 12,2 s, resté au point de départ (Tresca violée de 20,0 %) ; `f_cs375` `ifail` 5 au point initial (R0 8,0 m, Pnet 96 MWe). Le dernier faisable (`r_cs450`) a déjà R0 +13,72 %, coût +22,47 %.
+- À retenir : pas d'infaisabilité démontrée (règle 4) ; sous 500 MPa, pas de 12,5 à 25 MPa. Repris en campagne 096.
+
