@@ -73,3 +73,8 @@ est presque linéaire (la règle de trois de 089 donnait −5,71 %), celui de la
 (−1,72 % prédits, −0,78 % obtenus). Le prix du confinement est asymétrique : un écart en moins coûte 1,3 fois
 plus de R0 (1,5 fois plus de coût) qu'un écart en plus n'en rapporte (campagne 092, `prix.txt`). Densité, q95 et autres
 limites : pas encore d'écart publié lu (A-06b2).
+
+
+## Origine des hypothèses « cendres d'hélium » (A-06d, 2027-01-02)
+
+τα/τE min = 5 (contrainte 62, défaut de PROCESS) est la règle de conception d'ITER (f_He moyen 3,2 % à ITER) ; f_He max = 0,10 reprend le seuil « helium concentration can be maintained below 10% » des modèles d'ITER, qui n'est pas une limite mesurée. Citations, pages et empreintes : `../campagnes/093_cendres_he_puissance/sources_helium.md`. Sensibilité du verrou à ces deux choix : campagne 093 (en calcul).
