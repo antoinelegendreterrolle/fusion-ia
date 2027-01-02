@@ -1,0 +1,21 @@
+18 configurations, 4 en parallèle (~90 s chacune sur 1 cœur pour le grand tokamak de référence)
+  f_cs375: ok, faisable=False, 101.2 s, saturées=0
+  f_div9: ok, faisable=True, 243.2 s, saturées=12
+  f_cs600: ok, faisable=True, 257.2 s, saturées=11
+  ref: ok, faisable=True, 258.3 s, saturées=11
+  f_dens090: ok, faisable=True, 262.9 s, saturées=11
+  f_tae40: ok, faisable=True, 143.2 s, saturées=11
+  f_prudent: ok, faisable=True, 141.2 s, saturées=11
+  r_cs667: ok, faisable=True, 96.0 s, saturées=11
+  d_cs600: ok, faisable=True, 111.7 s, saturées=11
+  r_cs1000: ok, faisable=True, 114.5 s, saturées=11
+  r_div9: ok, faisable=True, 115.9 s, saturées=11
+  r_dens090: ok, faisable=True, 48.4 s, saturées=11
+  r_tae40: ok, faisable=True, 67.3 s, saturées=11
+  r_cs600: ok, faisable=True, 48.1 s, saturées=11
+  r_cs500: ok, faisable=True, 52.9 s, saturées=11
+  r_prudent: ok, faisable=True, 55.6 s, saturées=11
+  r_cs450: ok, faisable=True, 106.0 s, saturées=11
+  r_cs375: ok, faisable=False, 12.2 s, saturées=9
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/095_prix_effort_egal_2/resultats.csv
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/095_prix_effort_egal_2/verrous.md
