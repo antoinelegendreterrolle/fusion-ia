@@ -1,0 +1,70 @@
+53 configurations, 4 en parallèle (~90 s chacune sur 1 cœur pour le grand tokamak de référence)
+  p400: ok, faisable=True, 156.0 s, saturées=11
+  r500: ok, faisable=True, 66.3 s, saturées=11
+  g400_f0875: ok, faisable=True, 77.3 s, saturées=11
+  g400_f1000_t060: ok, faisable=True, 166.5 s, saturées=11
+  g400_f0750: ok, faisable=True, 58.4 s, saturées=11
+  r600: ok, faisable=True, 101.6 s, saturées=11
+  g400_f1000_t070: ok, faisable=True, 243.1 s, saturées=11
+  r700: ok, faisable=True, 109.2 s, saturées=11
+  g400_f0625: ok, faisable=True, 209.2 s, saturées=11
+  g400_f1000_t085: ok, faisable=True, 300.3 s, saturées=11
+  g400_f0750_t060: ok, faisable=True, 311.0 s, saturées=11
+  c450_f0750: ok, faisable=True, 204.4 s, saturées=11
+  c350_f0750: ok, faisable=True, 132.2 s, saturées=11
+  g700_f0875: ok, faisable=True, 171.8 s, saturées=11
+  g400_f0750_t070: ok, faisable=True, 236.5 s, saturées=11
+  g400_f1000_t090: ok, faisable=True, 258.4 s, saturées=11
+  c300_f0750: ok, faisable=True, 124.7 s, saturées=11
+  c500_f0750: ok, faisable=True, 154.0 s, saturées=11
+  g700_f1000_t055: ok, faisable=True, 226.3 s, saturées=11
+  g400_f0575: ok, faisable=True, 510.3 s, saturées=11
+  g400_f0750_t075: ok, faisable=False, 132.1 s, saturées=2
+  g400_f0525: ok, faisable=True, 141.1 s, saturées=11
+  g700_f0750: ok, faisable=True, 161.8 s, saturées=11
+  g400_f1000_t095: ok, faisable=True, 181.5 s, saturées=10
+  c550_f0750: ok, faisable=True, 114.6 s, saturées=11
+  g700_f1000_t060: ok, faisable=True, 405.2 s, saturées=11
+  g400_f0750_t080: départ g400_f0750_t075 non faisable, démarrage à froid
+  g400_f0750_t080: code_1, faisable=False, 8.3 s, saturées=0
+  g400_f1000_t100: ok, faisable=False, 21.7 s, saturées=9
+  g700_f0725: ok, faisable=True, 127.5 s, saturées=12
+  g400_f0500: ok, faisable=True, 133.2 s, saturées=10
+  g700_f0750_t055: ok, faisable=True, 136.3 s, saturées=10
+  g700_f1000_t065: ok, faisable=True, 153.1 s, saturées=11
+  c600_f0750: ok, faisable=True, 146.7 s, saturées=11
+  g400_f0750_t085: départ g400_f0750_t080 non faisable, démarrage à froid
+  g400_f0750_t085: code_1, faisable=False, 7.9 s, saturées=0
+  g700_f0750_t060: ok, faisable=False, 20.6 s, saturées=8
+  c650_f0750: ok, faisable=True, 64.1 s, saturées=11
+  g700_f0700: ok, faisable=True, 135.8 s, saturées=10
+  g700_f1000_t070: ok, faisable=True, 139.2 s, saturées=10
+  g400_f0750_t090: départ g400_f0750_t085 non faisable, démarrage à froid
+  g700_f0750_t065: départ g700_f0750_t060 non faisable, démarrage à froid
+  g700_f0750_t065: code_1, faisable=False, 7.9 s, saturées=0
+  g400_f0750_t090: code_1, faisable=False, 7.9 s, saturées=0
+  g700_f1000_t075: ok, faisable=False, 15.3 s, saturées=8
+  g700_f0675: ok, faisable=True, 107.8 s, saturées=10
+  g400_f0750_t095: départ g400_f0750_t090 non faisable, démarrage à froid
+  g700_f0750_t070: départ g700_f0750_t065 non faisable, démarrage à froid
+  g700_f1000_t080: départ g700_f1000_t075 non faisable, démarrage à froid
+  g700_f0750_t070: code_1, faisable=False, 8.0 s, saturées=0
+  g400_f0750_t095: code_1, faisable=False, 8.1 s, saturées=0
+  g700_f1000_t080: ok, faisable=False, 14.7 s, saturées=0
+  g700_f0650: code_1, faisable=False, 23.1 s, saturées=0
+  g400_f0750_t100: départ g400_f0750_t095 non faisable, démarrage à froid
+  g700_f0625: départ g700_f0650 non faisable, démarrage à froid
+  g400_f0750_t100: code_1, faisable=False, 5.1 s, saturées=0
+  g700_f0625: ok, faisable=False, 11.4 s, saturées=0
+  g700_f0600: départ g700_f0625 non faisable, démarrage à froid
+  g700_f0600: ok, faisable=False, 11.4 s, saturées=0
+  g700_f0575: départ g700_f0600 non faisable, démarrage à froid
+  g700_f0575: ok, faisable=False, 11.6 s, saturées=0
+  g700_f0550: départ g700_f0575 non faisable, démarrage à froid
+  g700_f0550: ok, faisable=False, 11.5 s, saturées=0
+  g700_f0525: départ g700_f0550 non faisable, démarrage à froid
+  g700_f0525: ok, faisable=False, 11.5 s, saturées=0
+  g700_f0500: départ g700_f0525 non faisable, démarrage à froid
+  g700_f0500: ok, faisable=False, 11.6 s, saturées=0
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/094_cendres_pas_fins/resultats.csv
+→ /home/runner/work/fusion-ia/fusion-ia/pistes/tokamak/campagnes/094_cendres_pas_fins/verrous.md
